@@ -14,7 +14,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 DATA_DIR = ROOT / "data"
 OUT = ROOT / "public"
-BATCHES = ["batch-%s" % c for c in "abcdefghij"]
+BATCHES = ["batch-%s" % c for c in "abcdefghijk"]
 SITE_NAME = "The Best Albuquerque"
 DOMAIN = "https://thebestalbuquerque.com"
 UPDATED = "November 2026"
@@ -49,7 +49,9 @@ CATEGORIES = [
                   "best audiologists in albuquerque nm",
                   "best gynecologist in albuquerque",
                   "best podiatrist in albuquerque",
-                  "best neurologist in albuquerque"]},
+                  "best neurologist in albuquerque",
+                  "best bariatric surgeons in albuquerque",
+                  "best cataract surgeon in albuquerque"]},
     {"slug": "home-services", "name": "Home Services",
      "tag": "Pros who show up and do it right",
      "desc": ("When something breaks at home, you want someone who shows up "
@@ -86,7 +88,9 @@ LATEST_KEYWORDS = ["best commercial truck dealerships albuquerque",
                    "best gynecologist in albuquerque",
                    "best lawyers in albuquerque",
                    "best podiatrist in albuquerque",
-                   "best neurologist in albuquerque"]
+                   "best neurologist in albuquerque",
+                   "best bariatric surgeons in albuquerque",
+                   "best cataract surgeon in albuquerque"]
 
 # ---------------------------------------------------------------- helpers
 def slugify(keyword: str) -> str:

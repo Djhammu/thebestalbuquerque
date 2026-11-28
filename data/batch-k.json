@@ -1,0 +1,650 @@
+[
+ {
+  "businesses": [
+   {
+    "address": "10511 Golf Course Rd NW Ste 103, Albuquerque, NM 87114",
+    "hours": null,
+    "image_url": "https://photos.healthgrades.com/img/prov/G/D/F/GDF8X_w90h120_v29324.jpg?name=Dr.%20Ryan%20Tyner%2C%20MD",
+    "name": "Dr. Ryan Tyner, MD",
+    "phone": "(505) 262-7281",
+    "price_range": null,
+    "rank": 1,
+    "rating": 4.8,
+    "review_count": 44,
+    "reviews": [
+     {
+      "source": "Healthgrades",
+      "text": "I’ve had two surgeries with Dr. Tyner. He has great bedside manners, is honest, knowledgeable, and is a great surgeon. I am beyond happy with my results."
+     },
+     {
+      "source": "Birdeye",
+      "text": "I have never felt better. It’s been 5 years and I have keep the weight off and can enjoy my kids and Grandkids!!! Amazing Dr. I would definitely recommend him to start your journey for anyone who is serious about changing their life for the better!"
+     },
+     {
+      "source": "Healthgrades",
+      "summary": true,
+      "text": "Reviewers praise Dr. Tyner for explaining conditions well, low wait times, friendly staff and easy scheduling, with 95 percent of his Healthgrades ratings at five stars."
+     }
+    ],
+    "services": [
+     "Sleeve gastrectomy",
+     "Gastric bypass",
+     "Laparoscopic surgery",
+     "General surgery",
+     "Hernia repair",
+     "Endoscopy"
+    ],
+    "website": "https://lovelacemedicalgroup.com",
+    "why_it_ranks": "4.8 stars across 44 Healthgrades ratings, with 14 written reviews"
+   },
+   {
+    "address": "4420 Irving Blvd NW, Albuquerque, NM 87114",
+    "hours": "Monday to Friday 8:00 AM to 5:00 PM",
+    "image_url": null,
+    "name": "Dr. Benedict Hui, MD",
+    "phone": "(505) 727-2790",
+    "price_range": null,
+    "rank": 2,
+    "rating": 5.0,
+    "review_count": 9,
+    "reviews": [
+     {
+      "source": "Birdeye",
+      "text": "I had my gastric bypass RNY done by Dr Hui in December 2023. From the time I started the journey in July 2023 until now, I have lost 180 pounds. I couldn’t be happier with this outcome and the wonderful care I received from Dr Hui and the whole team."
+     },
+     {
+      "source": "Birdeye",
+      "text": "As a person who has been involved in the Bariatrics program at Loveless often on for the last 12 years, I would say that Dr. Hui is a welcome change to the program! I was not impressed with the most recent surgeon in the program, and Dr. Hui has a professional, confident, and disarming bedside manner."
+     },
+     {
+      "source": "Birdeye",
+      "summary": true,
+      "text": "Reviewers say the office staff are caring, professional and supportive, and that Dr. Hui went above and beyond to help a patient meet the pre requirements for insurance approval."
+     }
+    ],
+    "services": [
+     "Gastric bypass",
+     "Sleeve gastrectomy",
+     "Bariatric surgery",
+     "Laparoscopic surgery",
+     "General surgery",
+     "Endoscopy"
+    ],
+    "website": "https://lovelacemedicalgroup.com",
+    "why_it_ranks": "5.0 stars across 9 Birdeye reviews"
+   },
+   {
+    "address": "2400 Unser Blvd SE Ste 8200, Rio Rancho, NM 87124",
+    "hours": null,
+    "image_url": "https://photos.healthgrades.com/img/prov/G/F/M/GFMH7_w90h120_v30244.jpg?name=Dr.%20William%20Van%20Rice%20Jr%2C%20MD",
+    "name": "Dr. William Van Rice Jr, MD",
+    "phone": "(505) 253-6050",
+    "price_range": null,
+    "rank": 3,
+    "rating": 4.6,
+    "review_count": 22,
+    "reviews": [
+     {
+      "source": "Healthgrades",
+      "text": "Dr. William Rice is an excellent clinician and surgeon. He performed the Sleeve gastric surgery on me in Jan 2020. I went I to surgery fully prepared with all my questions and concerns addressed. From the first visit to the baratric clinic to the surgery date total of 5 months, Dr. Rice and his team supported me all the way. I recovered without incident and have continued to loose weight."
+     },
+     {
+      "source": "Healthgrades",
+      "summary": true,
+      "text": "Reviewers praise Dr. Rice for explaining conditions well, friendly staff, easy scheduling and good patient care, with 91 percent of his Healthgrades ratings at five stars."
+     }
+    ],
+    "services": [
+     "Sleeve gastrectomy",
+     "Gastric bypass",
+     "Duodenal switch",
+     "SADI",
+     "Revision bariatric surgery",
+     "Minimally invasive bariatric surgery"
+    ],
+    "website": "https://www.phs.org/bariatrics",
+    "why_it_ranks": "4.6 stars across 22 Healthgrades ratings, with 14 written reviews"
+   },
+   {
+    "address": "2400 Unser Blvd SE Ste 8200, Rio Rancho, NM 87124",
+    "hours": null,
+    "image_url": null,
+    "name": "Dr. David May, DO",
+    "phone": "(505) 253-6100",
+    "price_range": null,
+    "rank": 4,
+    "rating": 5.0,
+    "review_count": 3,
+    "reviews": [
+     {
+      "source": "Healthgrades",
+      "text": "Dr May & his group exhibited exceptional caring & surgical skills."
+     },
+     {
+      "source": "Healthgrades",
+      "summary": true,
+      "text": "Reviewers note that Dr. May explains conditions well, with low wait times, friendly staff and easy scheduling."
+     }
+    ],
+    "services": [
+     "Sleeve gastrectomy",
+     "Bariatric surgery",
+     "Minimally invasive bariatric surgery",
+     "Foregut surgery",
+     "General surgery",
+     "Hernia repair"
+    ],
+    "website": "https://www.phs.org/bariatrics",
+    "why_it_ranks": "5.0 stars across 3 Healthgrades ratings, with 2 written reviews"
+   },
+   {
+    "address": "3001 Broadmoor Blvd NE, Rio Rancho, NM 87144",
+    "hours": null,
+    "image_url": null,
+    "name": "Dr. Steven Bock, MD",
+    "phone": "(505) 994-7154",
+    "price_range": null,
+    "rank": 5,
+    "rating": 4.5,
+    "review_count": 8,
+    "reviews": [
+     {
+      "source": "Healthgrades",
+      "text": "I knew that he was an excellent surgeon going into my first appointment. Many surgeons have a prickly bedside manner, but Dr. Bock and I established a great patient-practitioner relationship and he has been exceptional. I have had no complications during surgical recovery and during the weight loss time."
+     },
+     {
+      "source": "Healthgrades",
+      "summary": true,
+      "text": "Reviewers say Dr. Bock explains conditions well and has friendly staff."
+     }
+    ],
+    "services": [
+     "Sleeve gastrectomy",
+     "Gastric bypass",
+     "Revision bariatric surgery",
+     "Laparoscopic surgery",
+     "General surgery"
+    ],
+    "website": "https://unmhealth.org/services/bariatric/team.html",
+    "why_it_ranks": "4.5 stars across 8 Healthgrades ratings"
+   },
+   {
+    "address": "715 Dr Martin Luther King Jr Ave NE Ste 301, Albuquerque, NM 87102",
+    "hours": "Monday to Friday 9:00 AM to 6:00 PM",
+    "image_url": null,
+    "name": "Dr. Lilibeth Sanchez-Geswaldo, DO",
+    "phone": "(505) 262-7281",
+    "price_range": null,
+    "rank": 6,
+    "rating": 4.2,
+    "review_count": 5,
+    "reviews": [
+     {
+      "source": "Healthgrades",
+      "summary": true,
+      "text": "Reviewers say Dr. Sanchez-Geswaldo explains conditions well, with low wait times, friendly staff and easy scheduling."
+     },
+     {
+      "source": "Healthgrades",
+      "summary": true,
+      "text": "Four of her five Healthgrades ratings are five stars, with one one star rating bringing the average to 4.2 stars."
+     }
+    ],
+    "services": [
+     "Bariatric surgery",
+     "Laparoscopic surgery",
+     "General surgery"
+    ],
+    "website": "https://lovelacemedicalgroup.com",
+    "why_it_ranks": "4.2 stars across 5 Healthgrades ratings"
+   },
+   {
+    "address": "3001 Broadmoor Blvd NE, Rio Rancho, NM 87144",
+    "hours": null,
+    "image_url": null,
+    "name": "Dr. Ethan Benning, MD",
+    "phone": "(505) 994-7000",
+    "price_range": null,
+    "rank": 7,
+    "rating": 5.0,
+    "review_count": 1,
+    "reviews": [
+     {
+      "source": "Healthgrades",
+      "text": "Dr. Benning was a skilled and knowledgeable surgeon. He has a great bedside manner and explained the procedure both before and after from my highly complicated case."
+     },
+     {
+      "source": "Healthgrades",
+      "summary": true,
+      "text": "Reviewers say Dr. Benning explains conditions well, is trustworthy and has friendly staff."
+     }
+    ],
+    "services": [
+     "Bariatric surgery",
+     "Sleeve gastrectomy",
+     "Gastric bypass",
+     "Laparoscopic hernia repair",
+     "Reflux surgery",
+     "General surgery"
+    ],
+    "website": "https://unmhealth.org/services/bariatric/team.html",
+    "why_it_ranks": "5.0 stars across 1 Healthgrades rating"
+   },
+   {
+    "address": "2211 Lomas Blvd NE, Albuquerque, NM 87106",
+    "hours": null,
+    "image_url": null,
+    "name": "Dr. Ramses Saavedra, MD",
+    "phone": "(505) 272-2336",
+    "price_range": null,
+    "rank": 8,
+    "rating": null,
+    "review_count": null,
+    "reviews": [
+     {
+      "source": "Healthgrades",
+      "summary": true,
+      "text": "No patient reviews were found for Dr. Saavedra on Healthgrades or WebMD at the time of research."
+     },
+     {
+      "source": "UNM Health System",
+      "summary": true,
+      "text": "UNM describes its bariatric team as a great multidisciplinary group, and Dr. Saavedra says the bariatric team there is fantastic."
+     }
+    ],
+    "services": [
+     "Robotic bariatric surgery",
+     "Laparoscopic bariatric surgery",
+     "Gastric sleeve surgery",
+     "Gastric bypass",
+     "General surgery"
+    ],
+    "website": "https://unmhealth.org/services/bariatric/team.html",
+    "why_it_ranks": "No patient rating was found on Healthgrades or WebMD at the time of research; included for his UNM bariatric surgery role and robotic and laparoscopic bariatric work"
+   },
+   {
+    "address": "201 Cedar St SE Ste 306, Albuquerque, NM 87106",
+    "hours": null,
+    "image_url": null,
+    "name": "Dr. Mandip Joshi, MD",
+    "phone": null,
+    "price_range": null,
+    "rank": 9,
+    "rating": 5.0,
+    "review_count": 1,
+    "reviews": [
+     {
+      "source": "Healthgrades",
+      "text": "Dr. Mandip Joshi is a physician with Davita Health care and not Presbyterian health care. He is an outstanding general surgeon. His patient-physician skills are also outstanding. The support staff is professional and efficient. I would not hesitate to recommend Dr. Joshi to anyone looking for a general surgeon."
+     },
+     {
+      "source": "Healthgrades",
+      "summary": true,
+      "text": "A directory summary notes that one available patient account praises Dr. Joshi's rapport and professional office staff, but says the sample is too small to establish a broader pattern."
+     }
+    ],
+    "services": [
+     "General surgery",
+     "Bariatric surgery"
+    ],
+    "website": null,
+    "why_it_ranks": "5.0 stars across 1 Healthgrades rating, though that profile now lists Weston, Florida as his main location"
+   },
+   {
+    "address": "7510 Montgomery Blvd NE Ste 202, Albuquerque, NM 87109",
+    "hours": null,
+    "image_url": null,
+    "name": "Albuquerque Bariatric Clinic",
+    "phone": "(855) 734-2468",
+    "price_range": null,
+    "rank": 10,
+    "rating": null,
+    "review_count": null,
+    "reviews": [
+     {
+      "source": "Manta",
+      "summary": true,
+      "text": "No reviews were listed for the Albuquerque clinic on Manta at the time of research."
+     },
+     {
+      "source": "Las Palmas Del Sol Healthcare",
+      "summary": true,
+      "text": "Las Palmas Del Sol Healthcare describes its bariatric surgery program as the region's only Center of Excellence bariatric surgery program."
+     }
+    ],
+    "services": [
+     "Bariatric surgery",
+     "Weight loss surgery",
+     "Gastric sleeve surgery",
+     "Gastric bypass surgery",
+     "Weight loss surgery seminars"
+    ],
+    "website": null,
+    "why_it_ranks": "No patient rating was found for this clinic at the time of research; included as a dedicated Albuquerque bariatric clinic"
+   }
+  ],
+  "keyword": "best bariatric surgeons in albuquerque"
+ },
+ {
+  "businesses": [
+   {
+    "address": "8801 Horizon Blvd NE Ste 130, Albuquerque, NM 87113",
+    "hours": "Monday to Friday, 8 in the morning to 5 in the afternoon",
+    "image_url": "https://www.julietteeye.com/wp-content/uploads/dr-photos-in-laser--scaled.jpg",
+    "name": "Dr. Robert F. Melendez, MD",
+    "phone": "(505) 355-2020",
+    "price_range": null,
+    "rank": 1,
+    "rating": 4.8,
+    "review_count": 634,
+    "reviews": [
+     {
+      "source": "Birdeye",
+      "summary": true,
+      "text": "Patients say Dr. Melendez replaced the lenses in both eyes within two weeks and that vision came out better than 20/20."
+     },
+     {
+      "source": "Birdeye",
+      "summary": true,
+      "text": "Reviewers describe a smooth cataract surgery experience and say Dr. Melendez checked on them at home after surgery."
+     }
+    ],
+    "services": [
+     "Cataract surgery",
+     "Laser cataract surgery",
+     "Refractive lens exchange",
+     "Premium intraocular lenses",
+     "LASIK",
+     "Comprehensive eye exams"
+    ],
+    "website": "https://www.julietteeye.com/",
+    "why_it_ranks": "4.8 stars across 634 Birdeye ratings, the largest review volume of any cataract surgeon on this list, and first surgeon to offer laser cataract surgery in Albuquerque."
+   },
+   {
+    "address": "5757 Harper Dr NE, Albuquerque, NM 87109",
+    "hours": "Monday to Friday, 7 in the morning to 5 in the afternoon; Saturday, 8 in the morning to 11 in the morning",
+    "image_url": "https://www.eyenm.com/wp-content/uploads/2023/06/Ogawa-819x1024.jpeg",
+    "name": "Dr. Gregory Ogawa, MD",
+    "phone": "(505) 888-5757",
+    "price_range": null,
+    "rank": 2,
+    "rating": 5.0,
+    "review_count": 6,
+    "reviews": [
+     {
+      "source": "Healthgrades",
+      "summary": true,
+      "text": "Patients say Dr. Ogawa listened, cared, and found a solution to their problem, and call him professional and caring."
+     },
+     {
+      "source": "Healthgrades",
+      "summary": true,
+      "text": "Reviewers say they can see clearly and with bright colors after surgery and praise his bedside manner."
+     }
+    ],
+    "services": [
+     "Cataract surgery",
+     "Intraocular lens implant",
+     "Cornea care",
+     "Laser vision correction",
+     "Vitrectomy"
+    ],
+    "website": "https://www.eyenm.com/",
+    "why_it_ranks": "5.0 stars across 6 Healthgrades ratings, with every rating at five stars, and more than 35 years of experience in cornea and cataract care."
+   },
+   {
+    "address": "5757 Harper Dr NE, Albuquerque, NM 87109",
+    "hours": "Monday to Friday, 7 in the morning to 5 in the afternoon; Saturday, 8 in the morning to 11 in the morning",
+    "image_url": "https://www.eyenm.com/wp-content/uploads/2023/10/Ritsema-WebBkgrd-819x1024.png",
+    "name": "Dr. Molly Ritsema, MD",
+    "phone": "(505) 888-5757",
+    "price_range": null,
+    "rank": 3,
+    "rating": 4.8,
+    "review_count": 16,
+    "reviews": [
+     {
+      "source": "Healthgrades",
+      "summary": true,
+      "text": "Patients describe Dr. Ritsema as professional, competent, and dedicated to improving vision."
+     },
+     {
+      "source": "Facebook",
+      "summary": true,
+      "text": "Reviewers praise her cataract surgery results and say she is thorough, considerate, and caring."
+     }
+    ],
+    "services": [
+     "Cataract surgery",
+     "Intraocular lens implant",
+     "Macular degeneration care",
+     "Glaucoma care",
+     "Comprehensive ophthalmology"
+    ],
+    "website": "https://www.eyenm.com/",
+    "why_it_ranks": "4.8 stars across 16 Healthgrades ratings, and rated Distinguished in cataract care by MediFind."
+   },
+   {
+    "address": "2211 Lomas Blvd NE, Albuquerque, NM 87106",
+    "hours": null,
+    "image_url": null,
+    "name": "Dr. Rachel Davis, MD",
+    "phone": "(505) 272-2341",
+    "price_range": null,
+    "rank": 4,
+    "rating": 4.6,
+    "review_count": 10,
+    "reviews": [
+     {
+      "source": "Healthgrades",
+      "summary": true,
+      "text": "Patients say Dr. Davis explains conditions well and that staff are friendly, with short wait times."
+     },
+     {
+      "source": "Healthgrades",
+      "summary": true,
+      "text": "Reviewers say appointments were not rushed and that Dr. Davis listened and answered questions."
+     }
+    ],
+    "services": [
+     "Cataract surgery",
+     "Anterior segment surgery",
+     "Glaucoma surgery",
+     "Comprehensive ophthalmology"
+    ],
+    "website": "http://hospitals.unm.edu/eyes/",
+    "why_it_ranks": "4.6 stars across 10 Healthgrades ratings, with fellowship training in anterior segment ophthalmology and cataract surgery."
+   },
+   {
+    "address": "1600 University Blvd NE, Albuquerque, NM 87102",
+    "hours": "Monday to Friday, 8 in the morning to 4 in the afternoon",
+    "image_url": "https://directory-tools.health.unm.edu/uploaded_photos/SOM-BAvery-photo.jpg",
+    "name": "Dr. Robert Avery, MD",
+    "phone": "(505) 272-2553",
+    "price_range": null,
+    "rank": 5,
+    "rating": 4.5,
+    "review_count": 16,
+    "reviews": [
+     {
+      "source": "Healthgrades",
+      "summary": true,
+      "text": "Patients say Dr. Avery explains conditions well and that scheduling is easy."
+     },
+     {
+      "source": "Healthline",
+      "summary": true,
+      "text": "One reviewer said the office did not return calls after a referral, so follow up can be slow at times."
+     }
+    ],
+    "services": [
+     "Cataract surgery",
+     "Intraocular lens implant",
+     "Glaucoma care",
+     "Macular degeneration care",
+     "Diabetic eye care"
+    ],
+    "website": "http://hospitals.unm.edu/eyes/",
+    "why_it_ranks": "4.5 stars across 16 Healthgrades ratings, and rated Advanced in cataract care by MediFind, with 83 Medicare cataract procedures on record."
+   },
+   {
+    "address": "5757 Harper Dr NE, Albuquerque, NM 87109",
+    "hours": "Monday to Friday, 7 in the morning to 5 in the afternoon; Saturday, 8 in the morning to 11 in the morning",
+    "image_url": "https://www.nmao.org/wp-content/uploads/Charles-Chiang-MD.jpg",
+    "name": "Dr. Charles Chiang, MD",
+    "phone": "(505) 888-5757",
+    "price_range": null,
+    "rank": 6,
+    "rating": 4.5,
+    "review_count": 2,
+    "reviews": [
+     {
+      "source": "WebMD",
+      "summary": true,
+      "text": "A patient says Dr. Chiang advised on corrective lens options, performed the surgery, and that the difference in vision is life changing."
+     },
+     {
+      "source": "WebMD",
+      "summary": true,
+      "text": "Another patient calls Dr. Chiang an outstanding physician who explained everything before cataract surgery on both eyes."
+     }
+    ],
+    "services": [
+     "Cataract surgery",
+     "Intraocular lens implant",
+     "Pterygium treatment",
+     "Dry eye care",
+     "Comprehensive ophthalmology"
+    ],
+    "website": "https://www.eyenm.com/",
+    "why_it_ranks": "4.5 stars across 2 WebMD ratings, and rated Distinguished in cataract care by MediFind."
+   },
+   {
+    "address": "5757 Harper Dr NE, Albuquerque, NM 87109",
+    "hours": "Monday to Friday, 7 in the morning to 5 in the afternoon; Saturday, 8 in the morning to 11 in the morning",
+    "image_url": "https://www.eyenm.com/wp-content/uploads/2023/12/Allen-WebBkrd-819x1024.jpg",
+    "name": "Dr. Rebekah Allen, MD",
+    "phone": "(505) 888-5757",
+    "price_range": null,
+    "rank": 7,
+    "rating": 4.4,
+    "review_count": 26,
+    "reviews": [
+     {
+      "source": "Healthgrades",
+      "summary": true,
+      "text": "A patient says Dr. Allen was very friendly and informative about the condition of their eyes."
+     },
+     {
+      "source": "Healthgrades",
+      "summary": true,
+      "text": "Reviewers say she explains conditions well, with low wait times and friendly staff."
+     }
+    ],
+    "services": [
+     "Cataract surgery",
+     "Intraocular lens implant",
+     "Glaucoma care",
+     "Macular degeneration care",
+     "Posterior capsule opacity treatment"
+    ],
+    "website": "https://www.eyenm.com/",
+    "why_it_ranks": "4.4 stars across 26 Healthgrades ratings, and rated Distinguished in cataract care by MediFind."
+   },
+   {
+    "address": "8220 San Pedro Dr NE Ste 220, Albuquerque, NM 87113",
+    "hours": "Monday to Thursday, 8 in the morning to 5 in the afternoon; Friday, 8 in the morning to 1 in the afternoon",
+    "image_url": null,
+    "name": "Dr. Jason Leng, MD",
+    "phone": "(505) 797-4466",
+    "price_range": null,
+    "rank": 8,
+    "rating": 4.0,
+    "review_count": 2,
+    "reviews": [
+     {
+      "source": "WebMD",
+      "summary": true,
+      "text": "A patient says Dr. Leng performed cataract surgery, explained the surgery well, and was thoughtful and caring."
+     },
+     {
+      "source": "Healthgrades",
+      "summary": true,
+      "text": "Another patient says Dr. Leng did not rush, made sure they were comfortable, and that the results are great."
+     }
+    ],
+    "services": [
+     "Cataract surgery",
+     "Intraocular lens implant",
+     "Pterygium treatment",
+     "Glaucoma care"
+    ],
+    "website": "https://www.pcli.com/albuquerque.html",
+    "why_it_ranks": "4.0 stars across 2 WebMD ratings, and rated Distinguished in cataract care by MediFind."
+   },
+   {
+    "address": "8220 San Pedro Dr NE Ste 220, Albuquerque, NM 87113",
+    "hours": "Monday to Thursday, 8 in the morning to 5 in the afternoon; Friday, 8 in the morning to 1 in the afternoon",
+    "image_url": null,
+    "name": "Dr. Robert Ford, MD",
+    "phone": "(505) 797-4466",
+    "price_range": null,
+    "rank": 9,
+    "rating": 3.0,
+    "review_count": 8,
+    "reviews": [
+     {
+      "source": "Healthgrades",
+      "summary": true,
+      "text": "Patient feedback on Healthgrades is mixed, with half of the 8 ratings at five stars and half at one star."
+     },
+     {
+      "source": "Healthgrades",
+      "summary": true,
+      "text": "Reviewers note Dr. Ford has more than 50 years of experience and treats cataracts far more often than similar providers."
+     }
+    ],
+    "services": [
+     "Cataract surgery",
+     "Intraocular lens implant",
+     "YAG laser capsulotomy",
+     "Pterygium treatment"
+    ],
+    "website": "https://www.pcli.com/albuquerque.html",
+    "why_it_ranks": "3.0 stars across 8 Healthgrades ratings, and rated Distinguished in cataract care by MediFind, with more than 50 years of experience."
+   },
+   {
+    "address": "8220 San Pedro Dr NE Ste 220, Albuquerque, NM 87113",
+    "hours": "Monday to Thursday, 8 in the morning to 5 in the afternoon; Friday, 8 in the morning to 1 in the afternoon",
+    "image_url": null,
+    "name": "Dr. Grace Mellgren, MD",
+    "phone": "(505) 797-4466",
+    "price_range": null,
+    "rank": 10,
+    "rating": 3.0,
+    "review_count": 2,
+    "reviews": [
+     {
+      "source": "WebMD",
+      "summary": true,
+      "text": "One WebMD reviewer titled their review Problems with surgery, so patient feedback is limited and mixed."
+     },
+     {
+      "source": "WebMD",
+      "summary": true,
+      "text": "MediFind rates Dr. Mellgren as Distinguished in cataract care, while WebMD shows only 2 patient ratings in total."
+     }
+    ],
+    "services": [
+     "Cataract surgery",
+     "Intraocular lens implant",
+     "Glaucoma care",
+     "Dry eye care"
+    ],
+    "website": "https://www.pcli.com/albuquerque.html",
+    "why_it_ranks": "3.0 stars across 2 WebMD ratings, and rated Distinguished in cataract care by MediFind, with 43 years of experience."
+   }
+  ],
+  "keyword": "best cataract surgeon in albuquerque"
+ }
+]
