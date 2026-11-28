@@ -138,8 +138,8 @@
     "keyword": "best breast augmentation surgeons in albuquerque",
     "slug": "best-breast-augmentation-surgeons-in-albuquerque",
     "aliases": [],
-    "status": "queued",
-    "batch": null
+    "status": "done",
+    "batch": "l"
    },
    {
     "keyword": "best breast surgeon in albuquerque",
@@ -147,8 +147,8 @@
     "aliases": [
      "best breast surgeons albuquerque"
     ],
-    "status": "queued",
-    "batch": null
+    "status": "done",
+    "batch": "l"
    },
    {
     "keyword": "best cataract surgeon in albuquerque",
@@ -7470,7 +7470,7 @@
   ]
  },
  "summary": {
-  "done": 22,
-  "queued": 792
+  "done": 24,
+  "queued": 790
  }
 }
