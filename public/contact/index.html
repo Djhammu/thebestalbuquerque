@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Contact | The Best Albuquerque</title>
+<meta name="description" content="Contact The Best Albuquerque. Send a question, a correction, or suggest a business for a top 10 list.">
+<link rel="canonical" href="https://thebestalbuquerque.com/contact/">
+<link rel="stylesheet" href="/assets/style.css">
+<script>
+function sendContact(e) {
+  e.preventDefault();
+  var f = document.getElementById('contact-form');
+  var name = f.elements['name'].value.trim();
+  var email = f.elements['email'].value.trim();
+  var subject = f.elements['subject'].value.trim();
+  var message = f.elements['message'].value.trim();
+  var body = 'Name: ' + name + '\nEmail: ' + email + '\n\n' + message;
+  window.location.href = 'mailto:meetdjhammu@gmail.com?subject='
+    + encodeURIComponent(subject) + '&body=' + encodeURIComponent(body);
+  document.getElementById('form-success').style.display = 'block';
+  return false;
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "ContactPage",
+  "name": "Contact | The Best Albuquerque",
+  "url": "https://thebestalbuquerque.com/contact/"
+}
+</script></head>
+<body>
+<header class="site-nav"><div class="nav-inner">
+<a class="brand" href="/">The Best <span>Albuquerque</span></a>
+<nav class="nav-links">
+<a href="/categories/">Categories</a>
+<a href="/how-we-rank/">How We Rank</a>
+<a href="/about/">About</a>
+<a href="/contact/">Contact</a>
+</nav>
+</div></header>
+<main>
+<div class="wrap-narrow"><div class="page-head prose">
+<p class="crumbs"><a href="/">Home</a> &rsaquo; Contact</p>
+<h1>Contact Us</h1>
+<p class="lede">Questions, corrections, or a business you think belongs on a list? We would love to hear from you.</p>
+<p>You can email us directly at <a href="mailto:meetdjhammu@gmail.com">meetdjhammu@gmail.com</a>, or use the form below. The form opens your own email app with the message addressed to us, so nothing you write is stored on this site.</p>
+<form class="contact-form" id="contact-form" onsubmit="return sendContact(event)">
+<label>Your name
+<input type="text" name="name" required autocomplete="name"></label>
+<label>Your email
+<input type="email" name="email" required autocomplete="email"></label>
+<label>Subject
+<input type="text" name="subject" required></label>
+<label>Message
+<textarea name="message" rows="6" required></textarea></label>
+<button type="submit">Send email</button>
+<p class="form-note">This opens your email app with the message addressed to meetdjhammu@gmail.com. If your email app does not open, just send an email to that address directly.</p>
+<p class="form-success" id="form-success">Your email app should have opened with the message ready to send. Thanks for writing to us.</p>
+</form>
+</div></div>
+</main>
+<footer class="site-footer">
+<div class="footer-inner">
+<div>
+<h3>The Best Albuquerque</h3>
+<p>Honest, review based rankings of the top 10 businesses in Albuquerque, New Mexico. Real ratings, real customer reviews, real photos. No paid placement, ever.</p>
+<p>Questions or a business to suggest? Email us at <a href="mailto:meetdjhammu@gmail.com">meetdjhammu@gmail.com</a></p>
+</div>
+<div>
+<h3>Categories</h3>
+<ul><li><a href="/categories/cars-and-dealerships/">Cars and Dealerships</a></li><li><a href="/categories/trucks-and-commercial-vehicles/">Trucks and Commercial Vehicles</a></li><li><a href="/categories/doctors-and-health/">Doctors and Health</a></li><li><a href="/categories/home-services/">Home Services</a></li><li><a href="/categories/restaurants-and-hotels/">Restaurants and Hotels</a></li><li><a href="/categories/legal-services/">Legal Services</a></li><li><a href="/categories/shopping-and-gifts/">Shopping and Gifts</a></li></ul>
+</div>
+<div>
+<h3>About the site</h3>
+<ul>
+<li><a href="/about/">About</a></li>
+<li><a href="/how-we-rank/">How We Rank</a></li>
+<li><a href="/contact/">Contact</a></li>
+<li><a href="/privacy-policy/">Privacy Policy</a></li>
+<li><a href="/terms-of-service/">Terms of Service</a></li>
+</ul>
+</div>
+</div>
+<div class="footer-bottom">
+<p>Made with care in Albuquerque, New Mexico. Data from Google, Yelp and other review sites. Last updated November 2026.</p>
+<p><a href="/">Home</a> &middot; <a href="/categories/">All categories</a> &middot; <a href="/#all-lists">All top 10 lists</a></p>
+</div>
+</footer>
+</body>
+</html>

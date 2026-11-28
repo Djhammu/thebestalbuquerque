@@ -1,0 +1,112 @@
+[
+  {
+    "businesses": [
+      {
+        "email": "roi@nmortho.net",
+        "name": "Dr. Keith Kotecki, DO",
+        "source": "https://nmortho.com/services/medical-records/"
+      },
+      {
+        "email": "dwascher@unm.edu",
+        "name": "Dr. Daniel Wascher, MD",
+        "source": "https://questionsmedicales.fr/article/36096362"
+      },
+      {
+        "email": "roi@nmortho.net",
+        "name": "Dr. Krishna Tripuraneni, MD",
+        "source": "https://nmortho.com/services/medical-records/"
+      },
+      {
+        "email": null,
+        "name": "Dr. Mark Werner, MD",
+        "source": null
+      },
+      {
+        "email": "roi@nmortho.net",
+        "name": "New Mexico Orthopaedics",
+        "source": "https://nmortho.com/services/medical-records/"
+      },
+      {
+        "email": null,
+        "name": "Dr. Alberto Bolanos, MD",
+        "source": null
+      },
+      {
+        "email": "roi@nmortho.net",
+        "name": "Dr. Patrick Mulkey, MD",
+        "source": "https://nmortho.com/services/medical-records/"
+      },
+      {
+        "email": "roi@nmortho.net",
+        "name": "Dr. Ernesto Otero-Lopez, MD",
+        "source": "https://nmortho.com/services/medical-records/"
+      },
+      {
+        "email": "gtreme@salud.unm.edu",
+        "name": "Dr. Gehron Treme, MD",
+        "source": "https://golobos.com/staff-directory/department/training-room-team-doctors"
+      },
+      {
+        "email": "dmercer@salud.unm.edu",
+        "name": "Dr. Deana Mercer, MD",
+        "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4492137/"
+      }
+    ],
+    "keyword": "best orthopedic doctors in albuquerque"
+  },
+  {
+    "businesses": [
+      {
+        "email": null,
+        "name": "Albuquerque Hearing and Balance, Westside",
+        "source": null
+      },
+      {
+        "email": "reception@peiabq.org",
+        "name": "Presbyterian Ear Institute",
+        "source": "https://sharenm.org/presbyterian-ear-institute/oral-school"
+      },
+      {
+        "email": "info@LHAC.com",
+        "name": "Livingston Hearing Aid Center, San Mateo",
+        "source": "https://lhac.com/contact"
+      },
+      {
+        "email": "inquiries@aslhc.org",
+        "name": "Albuquerque Speech Language Hearing Center",
+        "source": "https://www.aslhc.org/"
+      },
+      {
+        "email": null,
+        "name": "McCurley Hearing Design",
+        "source": null
+      },
+      {
+        "email": null,
+        "name": "Miracle-Ear, Menaul Blvd",
+        "source": null
+      },
+      {
+        "email": null,
+        "name": "National Hearing and Balance",
+        "source": null
+      },
+      {
+        "email": null,
+        "name": "Better Hearing Audiology",
+        "source": null
+      },
+      {
+        "email": "worthhearingcenter@worthhearing.com",
+        "name": "Tinnitus Specialists of New Mexico",
+        "source": "https://www.tinnitusnm.com/privacy-policy/"
+      },
+      {
+        "email": null,
+        "name": "Albuquerque Hearing and Balance, Eastside",
+        "source": null
+      }
+    ],
+    "keyword": "best audiologists in albuquerque nm"
+  }
+]

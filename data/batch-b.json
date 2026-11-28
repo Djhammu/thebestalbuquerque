@@ -1,0 +1,677 @@
+[
+  {
+    "businesses": [
+      {
+        "address": "8316 Kaseman Ct NE, Albuquerque, NM 87110",
+        "hours": "Mon–Fri 7:00 AM–5:30 PM",
+        "image_url": "https://www.epiphanydermatology.com/wp-content/uploads/2017/03/MSH00889-1024x684.jpg",
+        "name": "Epiphany Dermatology",
+        "phone": "(505) 292-5850",
+        "rank": 1,
+        "rating": 4.7,
+        "review_count": 2000,
+        "reviews": [
+          {
+            "source": "Google",
+            "text": "I have been going to Epiphany, Kaseman recently after developing two different skin cancers. I have always received excellent care here. I am always greeted in a friendly and professional manner at the front desk."
+          },
+          {
+            "source": "Birdeye",
+            "text": "First visit. Process was well explained and didn't wait long for check up. Clean office, lobby, and room with friendly staff. Glad I booked appointment there."
+          },
+          {
+            "source": "Birdeye",
+            "text": "Rachel Van Wettering has been amazing. She always treats my skin conditions. I am so thankful for all the help she has provided me on my skin healing journey."
+          }
+        ],
+        "services": [
+          "General dermatology",
+          "Skin cancer care",
+          "Mohs surgery",
+          "Cosmetic dermatology",
+          "Botox",
+          "Chemical peels",
+          "Microneedling",
+          "PRP"
+        ],
+        "website": "https://www.epiphanydermatology.com/location/albuquerque-kaseman/",
+        "why_it_ranks": "Largest verified Google review base in Albuquerque for dermatology: 4.7 stars across 2,000 Google reviews, with a full team covering general, skin-cancer and cosmetic dermatology."
+      },
+      {
+        "address": "4505 Alameda Blvd NE, Albuquerque, NM 87113",
+        "hours": "Mon 7:30 AM–7:00 PM, Tue–Fri 7:30 AM–4:00 PM",
+        "image_url": "https://crexi.com/images/format=auto,width=620,height=400,fit=cover/lease-assets/1240400/247caac61f674788b2f74b8c0ca72159.jpg",
+        "name": "Rio Grande Dermatology",
+        "phone": "(505) 896-2900",
+        "rank": 2,
+        "rating": 4.8,
+        "review_count": 611,
+        "reviews": [
+          {
+            "source": "Loc8NearMe",
+            "text": "The clinic is always very knowledgeable, friendly, and efficient. Caitlyn McCue is a gem"
+          },
+          {
+            "source": "Loc8NearMe",
+            "text": "Courteous, skilled, on time and professional. I trust them and am always happy to recommend them."
+          },
+          {
+            "source": "Groupon",
+            "text": "Very friendly staff! You're in and out so fast, I love it!"
+          }
+        ],
+        "services": [
+          "Medical dermatology",
+          "Skin cancer diagnosis and treatment",
+          "Mohs surgery",
+          "Acne",
+          "Inflammatory skin disorders",
+          "Mole evaluation"
+        ],
+        "website": "https://www.riograndedermatology.com",
+        "why_it_ranks": "Highest Google rating among the high-volume practices at 4.8 stars across 611 Google reviews, with 93% five-star reviews, focused on routine skin checks and medical dermatology."
+      },
+      {
+        "address": "5600 Eubank Blvd NE Ste 110, Albuquerque, NM 87111",
+        "hours": "Mon–Thu 8:00 AM–5:00 PM",
+        "image_url": "https://www.epiphanydermatology.com/wp-content/uploads/2017/03/MSH00869-1024x684.jpg",
+        "name": "Epiphany Dermatology (Eubank)",
+        "phone": "(505) 880-1920",
+        "rank": 3,
+        "rating": 4.7,
+        "review_count": 1786,
+        "reviews": [
+          {
+            "source": "Birdeye",
+            "text": "Everyone was very nice. The wait time was short PA Poonah Newton was knowledgeable, gentle, explained everything. In and out quickly and without the huge bump on my nose. Very happy!"
+          },
+          {
+            "source": "BestProsInTown",
+            "text": "Excellent professionals and staff whom really care about me and my health over many years. Many thanks for being so amazing. I really appreciate you Poonay and staff."
+          }
+        ],
+        "services": [
+          "General dermatology",
+          "Skin cancer care",
+          "Mohs surgery",
+          "Cosmetic dermatology",
+          "Acne",
+          "Psoriasis"
+        ],
+        "website": "https://www.epiphanydermatology.com/",
+        "why_it_ranks": "Second Epiphany location with a 4.7-star rating and a very large review base (1,786 reviews on Birdeye), offering the same full-service general, skin-cancer and cosmetic dermatology as the Kaseman office."
+      },
+      {
+        "address": "8210 Louisiana Blvd NE Ste A, Albuquerque, NM 87113",
+        "hours": "Mon–Fri 8:00 AM–5:00 PM; Sat & Sun by appointment",
+        "image_url": "https://sandiaderm.com/wp-content/uploads/2023/12/IMG_1930-2-1024x593.jpeg",
+        "name": "Sandia Dermatology",
+        "phone": "(505) 588-7546",
+        "rank": 4,
+        "rating": 4.7,
+        "review_count": 59,
+        "reviews": [
+          {
+            "source": "Birdeye",
+            "text": "Sandia Dermatology is an outstanding practice. The office is run incredibly efficiently and is very comfortable. Dr. Singh is such a kind and caring professional who explains everything thoroughly and he is very invested in patient outcomes, patient education and comfort."
+          },
+          {
+            "source": "Birdeye",
+            "text": "Dr. Singh is by far the best and most caring doctor I've ever had. He doesn't just treat dermatological issues—he truly sees and cares for the whole person."
+          },
+          {
+            "source": "Birdeye",
+            "text": "Exceptional Dermatologist - Highly Recommended! I recently had a fantastic experience with Dr. Deeptej (Deep) Singh of Sandia Dermatology and wanted to share my positive feedback."
+          }
+        ],
+        "services": [
+          "Medical dermatology",
+          "Surgical dermatology",
+          "Cosmetic dermatology",
+          "Mohs surgery",
+          "Skin cancer screening",
+          "Acne",
+          "Botox, Dysport and Xeomin",
+          "Dermal fillers",
+          "Chemical peels",
+          "PRP",
+          "Microneedling",
+          "Laser treatments"
+        ],
+        "website": "https://sandiaderm.com",
+        "why_it_ranks": "4.7 stars across 59 reviews, led by board-certified dermatologist and Mohs surgeon Dr. Deeptej Singh, with consistently praised thoroughness and a full medical, surgical and cosmetic menu."
+      },
+      {
+        "address": "12241 Academy Rd NE Ste 204, Albuquerque, NM 87111",
+        "hours": "Mon–Fri 7:30 AM–4:00 PM, Sat 9:00 AM–2:00 PM",
+        "image_url": "https://highdesertdermatology.com/wp-content/uploads/2018/02/High-Desert-Dermatology_0318-1024x621.jpg",
+        "name": "High Desert Dermatology",
+        "phone": "(505) 938-4214",
+        "rank": 5,
+        "rating": 4.0,
+        "review_count": 159,
+        "reviews": [
+          {
+            "source": "Birdeye",
+            "text": "Dr. Carey has been my dermatologist, as well as my husband's for years. He removed a Squamous Cell growth on my hand with no issue."
+          },
+          {
+            "source": "BestProsInTown",
+            "text": "My cyst was the size of a marble, on my cheek bone, close to my right eye. Dr. Carey skillfully removed the cyst. He and his staff were awesome."
+          },
+          {
+            "source": "BestProsInTown",
+            "text": "Amanda M. is awesome! She has done Laser hair removal for me she is friendly and knowledgeable. Thank you Amanda M."
+          }
+        ],
+        "services": [
+          "Medical dermatology",
+          "Acne",
+          "Eczema",
+          "Psoriasis",
+          "Rosacea",
+          "Skin cancer care",
+          "Biopsies",
+          "Mole removal",
+          "Botox",
+          "Dermal fillers",
+          "Fraxel laser",
+          "Laser hair removal"
+        ],
+        "website": "https://highdesertdermatology.com/",
+        "why_it_ranks": "4.0 stars across 159 Google reviews, with warm recent feedback focused on Dr. David Carey, and Saturday appointments that the other top practices do not offer."
+      },
+      {
+        "address": "5120 Masthead St NE, Albuquerque, NM 87109",
+        "hours": "Mon–Fri 8:00 AM–12:00 PM, 1:00 PM–5:00 PM",
+        "image_url": "https://www.nmdermcenter.com/uploads/1/0/5/4/105454767/0325-successstories-dsccnm_orig.jpg",
+        "name": "Dermatology & Skin Cancer Center of New Mexico",
+        "phone": "(505) 243-7546",
+        "rank": 6,
+        "rating": 3.6,
+        "review_count": 1777,
+        "reviews": [
+          {
+            "source": "BestProsInTown",
+            "text": "I'm not good about remembering names - but - every single person that we had an interaction with yesterday could not have been more friendly, professional, and reassuring."
+          },
+          {
+            "source": "BestProsInTown",
+            "text": "This is one of the best clinics I have ever been to. Very clean, the staff very professional, the entire environment made me feel comfortable."
+          },
+          {
+            "source": "Dermatology & Skin Cancer Center of New Mexico",
+            "text": "Dr. Davis is kind, patient, willing to go the extra mile, & extremely skilled at diagnosing & performing surgery & closing the wound for optimal healing. I would trust him with anything."
+          }
+        ],
+        "services": [
+          "Skin cancer screening",
+          "Skin cancer detection and treatment",
+          "Mohs surgery",
+          "General dermatology",
+          "Mole and wart removal",
+          "Photodynamic therapy"
+        ],
+        "website": "https://www.nmdermcenter.com/",
+        "why_it_ranks": "Very large review base of 1,777 reviews, but a lower 3.6-star average; New Mexico's highest concentration of fellowship-trained Mohs surgeons, performing more than 5,000 Mohs surgeries a year."
+      },
+      {
+        "address": "8016 Constitution Pl NE, Albuquerque, NM 87110",
+        "hours": "Mon–Thu 8:30 AM–5:00 PM (closed 12:00–1:30 PM), Fri 8:30 AM–12:00 PM",
+        "image_url": "https://cdn.businessyab.com/assets/uploads/207c3a5634453465c718b04bcc7e8aa3_-united-states-new-mexico-bernalillo-county-albuquerque-snow-heights-constitution-place-northeast-8016-uptown-dermatology-ran-h-bang-md-505-508-4309.jpg",
+        "name": "Uptown Dermatology (Dr. Ran Bang, MD)",
+        "phone": "(505) 508-4309",
+        "rank": 7,
+        "rating": null,
+        "review_count": null,
+        "reviews": [
+          {
+            "source": "ThreeBestRated",
+            "text": "Dr. Bang is one of the kindest and most helpful doctors I think I have ever encountered! He is knowledgeable and professional, and is genuinely concerned and empathetic with our questions and concerns."
+          },
+          {
+            "source": "ThreeBestRated",
+            "text": "Today was my first visit with Dr Bang. From the moment I entered the office I was welcomed warmly by Celeste and Ilisha. Upon meeting Dr Bang, he was so pleasant and genuine."
+          },
+          {
+            "source": "Healthgrades",
+            "text": "Dr. Ran Bang and his staff at Uptown Dermatology, provided me with an exceptional level of care. Dr. Bang also went above and beyond, with detailed explanations regarding my medical condition."
+          }
+        ],
+        "services": [
+          "Clinical dermatology",
+          "Skin cancer and precancerous lesions",
+          "Botox",
+          "Skin tag and mole removal",
+          "Acne",
+          "Psoriasis",
+          "Rosacea",
+          "Dermatitis"
+        ],
+        "website": "https://www.uptowndermabq.com/",
+        "why_it_ranks": "No verifiable Google rating was found, so rating and review count are null; ranks on strong provider-level scores instead — 5.0 on WebMD from 24 ratings and 4.8 on Healthgrades — plus a ThreeBestRated top-3 selection in Albuquerque."
+      },
+      {
+        "address": "612 Encino Pl NE, Albuquerque, NM 87102",
+        "hours": "Mon–Fri 8:00 AM–5:00 PM, Sat 8:00 AM–12:00 PM (one Saturday a month)",
+        "image_url": null,
+        "name": "Calyx Dermatology",
+        "phone": "(505) 273-8007",
+        "rank": 8,
+        "rating": null,
+        "review_count": null,
+        "reviews": [
+          {
+            "source": "MapQuest",
+            "text": "Excellent from the time I walked in. The doctor is knowledgeable and was thorough in her explanation of what needs to be done."
+          },
+          {
+            "source": "MapQuest",
+            "text": "My first visit here for a routine annual exam and I was extremely happy with the professional and personable staff, and quality of care."
+          },
+          {
+            "source": "WebMD",
+            "text": "Very knowledgeable and explains everything well. She is friendly and gentle also."
+          }
+        ],
+        "services": [
+          "Medical dermatology",
+          "Pediatric dermatology",
+          "Surgical dermatology",
+          "Mohs micrographic surgery",
+          "Aesthetic services",
+          "Skin and laser services",
+          "Teledermatology"
+        ],
+        "website": "https://www.calyxdermatology.com/",
+        "why_it_ranks": "No verifiable Google rating was found, so rating and review count are null; ranks on a double board-certified dermatologist and Mohs surgeon (Dr. Catherine Tchanqué-Fossuo), Yelp's #1-ranked Albuquerque dermatologist, and uniformly positive early patient feedback."
+      },
+      {
+        "address": "7520 Montgomery Blvd NE Bldg D4, Albuquerque, NM 87109",
+        "hours": "Mon–Thu 8:30 AM–4:30 PM, Fri 8:30 AM–1:00 PM",
+        "image_url": null,
+        "name": "Dr. Heidi Fleischmann, MD (New Mexico Dermatology Associates)",
+        "phone": "(505) 884-7070",
+        "rank": 9,
+        "rating": null,
+        "review_count": null,
+        "reviews": [
+          {
+            "source": "Healthgrades",
+            "text": "Dr Fleischmann always has taken whatever time is needed to treat the patient. Highly competent."
+          },
+          {
+            "source": "WebMD",
+            "text": "I have been going to her for years. She THE BEST!"
+          },
+          {
+            "source": "Wellness.com",
+            "text": "Wonderful dermatologist"
+          }
+        ],
+        "services": [
+          "General dermatology",
+          "Skin cancer screening",
+          "Actinic keratosis",
+          "Epidermoid cysts",
+          "Rashes and skin conditions"
+        ],
+        "website": null,
+        "why_it_ranks": "No verifiable Google rating was found, so rating and review count are null; ranks on 46 years of experience and consistent provider-level scores of 4.6 on Vitals (31 reviews) and Healthgrades (29 ratings), plus 5.0 on WebMD (33 ratings)."
+      },
+      {
+        "address": "2211 Lomas Blvd NE, Albuquerque, NM 87106",
+        "hours": "Mon–Fri 8:00 AM–5:00 PM",
+        "image_url": null,
+        "name": "Dr. Michael Chang, MD (UNM Health Dermatology)",
+        "phone": "(505) 272-2111",
+        "rank": 10,
+        "rating": null,
+        "review_count": null,
+        "reviews": [
+          {
+            "source": "WebMD",
+            "text": "Dr. Chang is an excellent doctor. He is a skilled dermatologist and I would highly recommend him."
+          },
+          {
+            "source": "Healthgrades",
+            "summary": true,
+            "text": "Reviewers consistently praise Dr. Chang's Mohs surgery skill and thorough, unhurried skin exams, with patients reporting near-painless procedures and clear explanations."
+          }
+        ],
+        "services": [
+          "Mohs surgery",
+          "Skin cancer treatment",
+          "Actinic keratosis",
+          "Seborrheic keratosis",
+          "Warts",
+          "Skin lesion removal"
+        ],
+        "website": null,
+        "why_it_ranks": "No verifiable Google rating was found, so rating and review count are null; ranks on a 4.8 Vitals rating (20 reviews), board certification in dermatology and micrographic dermatologic surgery, and a Mayo Clinic Mohs fellowship."
+      }
+    ],
+    "keyword": "best dermatologist in albuquerque"
+  },
+  {
+    "businesses": [
+      {
+        "address": "502 Elm St NE, Albuquerque, NM 87102",
+        "hours": "Tue–Sat 8:00 AM–5:00 PM; Mon, Sun closed",
+        "image_url": "https://studiohilldesign.com/wp-content/themes/shd_custom_2016_2/images/nmhi/nmhi_building_sign.jpg",
+        "name": "New Mexico Heart Institute / Lovelace Medical Group",
+        "phone": "(505) 841-1000",
+        "rank": 1,
+        "rating": 4.8,
+        "review_count": 241,
+        "reviews": [
+          {
+            "source": "Birdeye",
+            "text": "The visit was on time an quick"
+          },
+          {
+            "source": "Birdeye",
+            "text": "Friendly, on time, knowledgeable"
+          },
+          {
+            "source": "Birdeye",
+            "summary": true,
+            "text": "Reviewers commonly praise on-time visits and knowledgeable, friendly staff."
+          }
+        ],
+        "services": [
+          "Cardiology",
+          "Interventional Cardiology",
+          "Electrophysiology",
+          "Cardiac Imaging",
+          "Vascular Surgery",
+          "Preventive Cardiovascular Care"
+        ],
+        "website": "https://www.lovelace.com",
+        "why_it_ranks": "Highest-rated cardiology practice found in Albuquerque at 4.8 stars across 241 reviews (Birdeye), and described as the largest private cardiology practice in New Mexico."
+      },
+      {
+        "address": "601 Lomas Blvd NE, Albuquerque, NM 87102",
+        "hours": "Mon, Wed, Fri 8:00 AM–5:00 PM; Tue, Thu 6:30 AM–6:00 PM; Sat 7:00 AM–1:00 PM; Sun closed",
+        "image_url": "https://newheartnm.com/wp-content/uploads/2023/07/entrance-600.jpg",
+        "name": "New Heart Inc. — New Heart Fitness and Health",
+        "phone": "(505) 881-8195",
+        "rank": 2,
+        "rating": 4.6,
+        "review_count": 139,
+        "reviews": [
+          {
+            "source": "Birdeye",
+            "text": "I believe this place has the equipment and expertise for assisting others in a safe, progressive rehabilitation."
+          },
+          {
+            "source": "Birdeye",
+            "text": "Knowledgeable staff. Very helpful and clear direction."
+          },
+          {
+            "source": "Birdeye",
+            "text": "Busy and clean. Helpful techs."
+          }
+        ],
+        "services": [
+          "Cardiac Rehabilitation",
+          "Pulmonary Rehabilitation",
+          "Medical Fitness",
+          "Supervised Exercise Programs",
+          "Dysautonomia / POTS Rehabilitation"
+        ],
+        "website": "https://newheartnm.com/",
+        "why_it_ranks": "4.6 stars across 139 Google reviews (SWIQ; 147 on Birdeye) for cardiologist-supervised cardiac and pulmonary rehabilitation, led by Dr. Barry Ramo."
+      },
+      {
+        "address": "504 Elm St NE, Albuquerque, NM 87102",
+        "hours": "Open 24 hours",
+        "image_url": "https://www.philips.com/content/dam/corporate/newscenter/global/case-studies/2026/heart-hospital-of-new-mexico-hero.jpg",
+        "name": "Heart Hospital of New Mexico at Lovelace Medical Center",
+        "phone": "(505) 727-1100",
+        "rank": 3,
+        "rating": 4.3,
+        "review_count": 758,
+        "reviews": [
+          {
+            "source": "Birdeye",
+            "text": "The doctors here are wonderful. I feel they saved my life."
+          },
+          {
+            "source": "Birdeye",
+            "text": "Great place-excellent care. Would go back if needed."
+          },
+          {
+            "source": "Birdeye",
+            "text": "Dr's and staff are all friendly and experts in their fields. Good service - we rarely wait more than 20 mins for appointments!"
+          }
+        ],
+        "services": [
+          "Cardiology",
+          "Interventional Cardiology",
+          "Electrophysiology / Ablation",
+          "Pacemaker Implantation",
+          "Cardiac Surgery",
+          "Emergency Cardiac Care"
+        ],
+        "website": "https://www.lovelace.com",
+        "why_it_ranks": "4.3 stars across 758 Google reviews (SWIQ; 776 on Birdeye), the highest-rated hospital-based heart facility in Albuquerque, with 55 beds dedicated to cardiac care."
+      },
+      {
+        "address": "10501 Golf Course Rd NW, Albuquerque, NM 87114",
+        "hours": "Open 24 hours",
+        "image_url": "https://legacytreecompany.com/wp-content/uploads/2023/03/lovelace-westside-hospital-in-cottonwood-heights-albuquerque.jpg",
+        "name": "Lovelace Westside Hospital",
+        "phone": "(505) 727-2000",
+        "rank": 4,
+        "rating": 4.0,
+        "review_count": 1220,
+        "reviews": [
+          {
+            "source": "Birdeye",
+            "text": "Great doctors, never a bad experience at Dr visit or hospital!"
+          },
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "Reviewers commonly praise the doctors and staff, while others report long waits and poor communication about appointments."
+          }
+        ],
+        "services": [
+          "Cardiology",
+          "Cardiac Electrophysiology",
+          "Interventional Cardiology",
+          "Emergency Care",
+          "Imaging"
+        ],
+        "website": "https://www.lovelace.com",
+        "why_it_ranks": "4.0 stars across 1,220 reviews (Birdeye) and a 4-star CMS overall rating, with cardiology, cardiac electrophysiology and interventional cardiology among its listed specialties."
+      },
+      {
+        "address": "601 Dr Martin Luther King Jr Ave NE, Albuquerque, NM 87102",
+        "hours": "Open 24 hours",
+        "image_url": "https://media.healthecareers.com/wp-content/uploads/2023/01/03223549/lovelace-banner.png.webp",
+        "name": "Lovelace Medical Center",
+        "phone": "(505) 727-8000",
+        "rank": 5,
+        "rating": 3.8,
+        "review_count": 1905,
+        "reviews": [
+          {
+            "source": "Google",
+            "text": "I spent several days in Lovelace ER and hosp downtown. Altho they were very crowded and busy I was amazed at the courtesy, kindness, efficiency of all the staff."
+          },
+          {
+            "source": "Google",
+            "text": "I want to give praise to some amazing peeps on floor 9. Ryan, night nurse. Jennifer, day nurse and Jorge from the cafeteria. You and many more are so amazing!"
+          },
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "Reviews are mixed: many praise kind, efficient staff, while others complain about waits, cleanliness and communication."
+          }
+        ],
+        "services": [
+          "Cardiology",
+          "Heart Hospital of New Mexico",
+          "Emergency Care",
+          "Cardiac Surgery",
+          "Vascular Care"
+        ],
+        "website": "https://www.lovelace.com",
+        "why_it_ranks": "3.8 stars across 1,905 Google reviews (SWIQ), the largest review volume of any Lovelace facility in Albuquerque and home to the Heart Hospital of New Mexico."
+      },
+      {
+        "address": "502 Elm St NE, Albuquerque, NM 87102",
+        "hours": "",
+        "image_url": null,
+        "name": "Dr. Michael Adjei-Poku, MD",
+        "phone": "(505) 841-1000",
+        "rank": 6,
+        "rating": 5.0,
+        "review_count": 39,
+        "reviews": [
+          {
+            "source": "WebMD",
+            "text": "Dr. Poku was very thorough and helpful. He answered my questions and explained the issues I'm potentially having. He made me feel at ease and relieved that there is a plan of action."
+          },
+          {
+            "source": "WebMD",
+            "text": "Dr. Poku is OUTSTANDING and his assistant was superb as well. Very lucky to have Dr. Poku as my cardiologist."
+          },
+          {
+            "source": "WebMD",
+            "text": "He was great. When I talked he listend to me. He asked lots of questions getting to know me and my problem. He even caught a problem I had but was not seeing him for."
+          }
+        ],
+        "services": [
+          "Cardiovascular Disease",
+          "Cardiology",
+          "Heart Disease Prevention"
+        ],
+        "website": "https://doctor.webmd.com/doctor/michael-adjei-poku-2ffe6e4b-68b6-4206-9b1b-eb8c34b041c9-overview",
+        "why_it_ranks": "WebMD 5.0 stars from 39 reviews and a WebMD Patients' Choice Award; reviewers repeatedly call him thorough and a good listener. Rating is WebMD, not Google — no separate Google listing for the doctor was found."
+      },
+      {
+        "address": "502 Elm St NE, Albuquerque, NM 87102",
+        "hours": "",
+        "image_url": null,
+        "name": "Dr. Mark Bieniarz, MD, FACC, FSCAI",
+        "phone": "(505) 841-1000",
+        "rank": 7,
+        "rating": 4.8,
+        "review_count": 57,
+        "reviews": [
+          {
+            "source": "Healthgrades",
+            "text": "Dr. Bieniarz is always thorough and compassionate."
+          },
+          {
+            "source": "RateMDs",
+            "text": "Dr Bieniarz is knowledgeable takes time to answer all questions very personable staff are great as well."
+          },
+          {
+            "source": "Healthgrades",
+            "summary": true,
+            "text": "Reviewers commonly praise his thoroughness, clear explanations and unhurried appointments."
+          }
+        ],
+        "services": [
+          "Interventional Cardiology",
+          "Cardiac Rehabilitation",
+          "Coronary Intervention",
+          "Cardiovascular Disease"
+        ],
+        "website": "https://www.healthgrades.com/physician/dr-mark-bieniarz-35ygh",
+        "why_it_ranks": "Healthgrades 4.8 from 57 ratings, a WebMD Patients' Choice Award and a 2025 Coronary Intervention Excellence Award for interventional cardiology. Rating is Healthgrades, not Google."
+      },
+      {
+        "address": "201 Cedar St SE Ste 7600, Albuquerque, NM 87106",
+        "hours": "Mon–Fri 8:00 AM–5:00 PM",
+        "image_url": "https://images.squarespace-cdn.com/content/65e9bc4e47e59917b40fcb59/1744752712452-UTK4005W3QQLZC8M81YS/IMG_6524.jpeg?content-type=image%2Fjpeg",
+        "name": "Presbyterian Heart Group",
+        "phone": "(505) 563-2500",
+        "rank": 8,
+        "rating": null,
+        "review_count": null,
+        "reviews": [
+          {
+            "source": "WebMD",
+            "summary": true,
+            "text": "No patient reviews were found for the practice itself on WebMD or Vitals (0 reviews); its cardiologists are reviewed individually."
+          }
+        ],
+        "services": [
+          "Cardiology",
+          "Interventional Cardiology",
+          "Electrophysiology",
+          "Cardiothoracic Surgery",
+          "Vascular Medicine and Surgery"
+        ],
+        "website": "https://www.phs.org/doctors-services/heart-health/cardiology/presbyterian",
+        "why_it_ranks": "Presbyterian's main cardiology practice, with 36 providers across 9 specialties, but no verifiable Google rating or practice-level reviews were found, so it ranks below rated competitors."
+      },
+      {
+        "address": "1100 Central Ave SE, Albuquerque, NM 87106",
+        "hours": "Open 24 hours",
+        "image_url": "https://www.statnews.com/wp-content/uploads/2023/03/PH_Facility-768x432.jpg",
+        "name": "Presbyterian Hospital",
+        "phone": "(505) 841-1234",
+        "rank": 9,
+        "rating": 2.8,
+        "review_count": 853,
+        "reviews": [
+          {
+            "source": "Birdeye",
+            "text": "Modern, clean, and very professional and caring staff! We had great care here when my Mom was brought here for emergency procedure."
+          },
+          {
+            "source": "Birdeye",
+            "text": "Professionalism in patient care"
+          },
+          {
+            "source": "Birdeye",
+            "text": "Great nursing staff"
+          }
+        ],
+        "services": [
+          "Cardiology",
+          "Heart Attack Care",
+          "Heart Failure Care",
+          "Emergency Care",
+          "Cardiothoracic Surgery"
+        ],
+        "website": "https://www.phs.org",
+        "why_it_ranks": "2.8 stars across 853 Google reviews (SWIQ; 2.7 across 1,126 on Birdeye); a major cardiology provider despite a low hospital-wide Google rating, named High Performing in heart attack and heart failure by U.S. News."
+      },
+      {
+        "address": "2211 Lomas Blvd NE, Albuquerque, NM 87106",
+        "hours": "Mon–Fri 8:00 AM–5:00 PM",
+        "image_url": "https://d.medicaldaily.co.uk/en/full/1773204/university-new-mexico-hospital.png",
+        "name": "UNM Hospital — UNM Heart & Vascular Center",
+        "phone": "(505) 272-2273",
+        "rank": 10,
+        "rating": 2.7,
+        "review_count": 951,
+        "reviews": [
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "Google reviewers are mixed: many praise dedicated, compassionate staff in critical situations, while others report long waits and poor communication."
+          }
+        ],
+        "services": [
+          "Cardiology",
+          "Heart Failure Clinic",
+          "Cardiac Catheterization",
+          "Cardiac Rehabilitation",
+          "Echocardiography",
+          "Vascular Care"
+        ],
+        "website": "https://unmhealth.org/services/heart-vascular/locations.html",
+        "why_it_ranks": "2.7 stars across 951 Google reviews (SWIQ); the state's academic medical center and teaching hospital for heart and vascular care, despite a low Google rating."
+      }
+    ],
+    "keyword": "best cardiologist in albuquerque nm"
+  }
+]
