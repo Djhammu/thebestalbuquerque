@@ -1,6 +1,6 @@
 # The Best Albuquerque
 
-> The Best Albuquerque is an independent directory of the best businesses in Albuquerque, New Mexico. It publishes hand researched top 10 lists built from real ratings and real customer reviews, with one real photo per business. No ads, no paid placements. 61 top 10 lists, 591 businesses reviewed. Updated November 2026.
+> The Best Albuquerque is an independent directory of the best businesses in Albuquerque, New Mexico. It publishes hand researched top 10 lists built from real ratings and real customer reviews, with one real photo per business. No ads, no paid placements. 63 top 10 lists, 611 businesses reviewed. Updated November 2026.
 
 Every list is ranked by one formula: rating times log10 of review count plus one. Businesses with under 20 reviews are flagged Limited reviews, never excluded. Rankings reflect public reviews, not professional endorsement.
 
@@ -70,6 +70,8 @@ Every list is ranked by one formula: rating times log10 of review count plus one
 ## Restaurants and Hotels
 - [Best Restaurants in Albuquerque](https://thebestalbuquerque.com/best-restaurants-in-albuquerque/): Top 10. Highest ranked: Frontier Restaurant (4.5, 11824 reviews).
 - [Best Hotels in Albuquerque](https://thebestalbuquerque.com/best-hotels-in-albuquerque/): Top 10. Highest ranked: Sandia Resort & Casino (4.2, 17642 reviews).
+- [Best Tacos in Albuquerque](https://thebestalbuquerque.com/best-tacos-in-albuquerque/): Top 10. Highest ranked: El Modelo Mexican Foods (4.5, 6868 reviews).
+- [Best Breakfast Burrito Albuquerque](https://thebestalbuquerque.com/best-breakfast-burrito-albuquerque/): Top 10. Highest ranked: Frontier Restaurant (4.5, 11075 reviews).
 
 ## Legal Services
 - [Best Lawyers in Albuquerque](https://thebestalbuquerque.com/best-lawyers-in-albuquerque/): Top 10. Highest ranked: Glenn Smith Valdez (5.0, 2594 reviews).
