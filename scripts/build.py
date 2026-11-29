@@ -13,6 +13,7 @@ import sys
 import html as htmlmod
 from datetime import date, datetime
 from pathlib import Path
+import hashlib
 
 try:
     from zoneinfo import ZoneInfo
@@ -836,6 +837,10 @@ footer.site-footer {
   .jump-bar { top: 56px; }
 }
 """.replace("__HERO_PHOTO__", HERO_PHOTO)
+# Cache-buster for the stylesheet: the hash changes whenever the CSS
+# changes, so browsers and CDNs fetch the new file instead of serving a
+# stale cached copy (that is what hid the photo fix from users).
+CSS_HASH = hashlib.md5(CSS.encode("utf-8")).hexdigest()[:8]
 
 # ---------------------------------------------------------------- JS
 JS = """// Homepage keyword filter for thebestalbuquerque.com
@@ -929,7 +934,7 @@ def page_shell(title, description, slug_path, body_html, extra_head=""):
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/assets/style.css">
+<link rel="stylesheet" href="/assets/style.css?v={CSS_HASH}">
 {extra_head}</head>
 <body>
 {nav()}
