@@ -1,0 +1,601 @@
+[
+  {
+    "businesses": [
+      {
+        "address": "7101 Eubank Blvd NE, Albuquerque, NM 87122",
+        "best_for": "Most Google reviews",
+        "doctor": null,
+        "hours": "Monday to Friday 9:00 AM to 5:00 PM",
+        "image_url": "https://moradaquintessencealbuquerque.seniorlivingnearme.com/hs-fs/hubfs/MQ_entrance%20Large.jpeg?width=1280&height=853&name=MQ_entrance%20Large.jpeg",
+        "insurance_accepted": null,
+        "languages": null,
+        "license_warning": null,
+        "limited_reviews": false,
+        "name": "Morada Quintessence",
+        "phone": "(505) 797-8600",
+        "price_range": "From $4,315/month",
+        "rank": 1,
+        "rating": 4.6,
+        "review_count": 123,
+        "review_source": "Google",
+        "reviews": [
+          {
+            "source": "Google",
+            "summary": false,
+            "text": "Very clean facility, the staff is friendly & provide excellent care for the residents. I recently attended a car show honoring their veterans, the event & the food, petting zoo was awesome! The residents had such a good time"
+          },
+          {
+            "source": "Google",
+            "summary": false,
+            "text": "I highly recommend this assisted living community to anyone looking for compassionate and quality care for a loved one"
+          }
+        ],
+        "services": [
+          "Assisted living",
+          "Medication management",
+          "Memory care programming",
+          "Physical therapy",
+          "Speech therapy",
+          "Housekeeping and laundry",
+          "Restaurant style dining",
+          "Salon and barber shop"
+        ],
+        "specialty": "Assisted Living",
+        "website": "https://moradaquintessencealbuquerque.seniorlivingnearme.com/",
+        "why_it_ranks": "4.6 stars across 123 Google ratings, the most reviewed assisted living community in Albuquerque and the highest score on this list.",
+        "years_experience": null
+      },
+      {
+        "address": "9100 Holly Ave NE, Albuquerque, NM 87122",
+        "best_for": "Intergenerational Montessori care",
+        "doctor": null,
+        "hours": null,
+        "image_url": "https://www.amaranseniorliving.com/wp-content/uploads/brizy/imgs/amaran_firepit_high_quality_125kb-1214x918x0x0x1214x918x1792431890.webp",
+        "insurance_accepted": null,
+        "languages": null,
+        "license_warning": null,
+        "limited_reviews": false,
+        "name": "Amaran Senior Living",
+        "phone": "(505) 436-1271",
+        "price_range": null,
+        "rank": 2,
+        "rating": 4.8,
+        "review_count": 91,
+        "review_source": "Google",
+        "reviews": [
+          {
+            "source": "Google",
+            "summary": false,
+            "text": "Amaran is a great community. Everytime I go in the staff is super friendly. Lainy and Carolyn are great"
+          },
+          {
+            "source": "Google",
+            "summary": false,
+            "text": "Every time I visit, the facility is clean and staff are friendly. My patients report how attentive the staff are and how much they love it. Highly recommend."
+          }
+        ],
+        "services": [
+          "Assisted living",
+          "Memory care",
+          "Montessori based care",
+          "Restaurant style dining",
+          "Housekeeping and laundry",
+          "Transportation",
+          "Salon and spa",
+          "Social activities"
+        ],
+        "specialty": "Assisted Living",
+        "website": "https://www.amaranseniorliving.com/",
+        "why_it_ranks": "4.8 stars across 91 Google ratings, the second highest score on this list.",
+        "years_experience": null
+      },
+      {
+        "address": "6901 San Vicente Ave NE, Albuquerque, NM 87109",
+        "best_for": "Resort style living",
+        "doctor": null,
+        "hours": null,
+        "image_url": "https://api.careopenly.com/api/v1/assets/community-images/r36t0l16xx3sz8u8kj2qr8bg",
+        "insurance_accepted": null,
+        "languages": null,
+        "license_warning": null,
+        "limited_reviews": false,
+        "name": "The Watermark at Cherry Hills",
+        "phone": "(505) 445-9200",
+        "price_range": "From $6,100/month",
+        "rank": 3,
+        "rating": 4.5,
+        "review_count": 111,
+        "review_source": "Google",
+        "reviews": [
+          {
+            "source": "Google",
+            "summary": false,
+            "text": "Moved my dad into here and absolutely love this place! Staff is very attentive and notify me of any issues."
+          },
+          {
+            "source": "Google",
+            "summary": false,
+            "text": "The Watermark is a fabulous community with amazing staff and filled with fun activities! My Mom has had the best experience there and is extremely happy! I'd highly recommend!!"
+          }
+        ],
+        "services": [
+          "Assisted living",
+          "Memory care",
+          "Respite care",
+          "Medication management",
+          "Restaurant style dining",
+          "Social activities and outings",
+          "Housekeeping",
+          "Transportation"
+        ],
+        "specialty": "Assisted Living",
+        "website": "https://www.watermarkcommunities.com/our-communities/new-mexico/albuquerque/the-watermark-at-cherry-hills/lifestyle/assisted-living/",
+        "why_it_ranks": "4.5 stars across 111 Google ratings.",
+        "years_experience": null
+      },
+      {
+        "address": "10500 Academy Rd NE, Albuquerque, NM 87111",
+        "best_for": "Continuing care campus",
+        "doctor": null,
+        "hours": null,
+        "image_url": "https://cdn.assistedlivingmagazine.com/wp-content/uploads/2024/01/The-Montebello-Academy-jpg.webp",
+        "insurance_accepted": null,
+        "languages": null,
+        "license_warning": null,
+        "limited_reviews": false,
+        "name": "The Montebello on Academy",
+        "phone": "(505) 294-9944",
+        "price_range": "From $3,900/month",
+        "rank": 4,
+        "rating": 4.4,
+        "review_count": 107,
+        "review_source": "Google",
+        "reviews": [
+          {
+            "source": "Google",
+            "summary": false,
+            "text": "I moved my sister into the Montebello and The team has been wonderful in helping me establish her with a new primary care doctor and getting her some home care."
+          },
+          {
+            "source": "Google",
+            "summary": false,
+            "text": "Montebello is a beautiful place to live. The staff is amazing and it is clear they all really enjoy working together."
+          }
+        ],
+        "services": [
+          "Assisted living",
+          "Independent living",
+          "Skilled nursing",
+          "Rehabilitation therapy",
+          "Restaurant style dining",
+          "Fitness classes",
+          "Social activities",
+          "Transportation"
+        ],
+        "specialty": "Assisted Living",
+        "website": "https://stellarliving.com/communities/the-montebello-on-academy-senior-assisted-living-albuquerque-nm/",
+        "why_it_ranks": "4.4 stars across 107 Google ratings.",
+        "years_experience": null
+      },
+      {
+        "address": "1620 Indian School Rd NE, Albuquerque, NM 87102",
+        "best_for": "Central location",
+        "doctor": null,
+        "hours": "Monday to Sunday 9:00 AM to 6:00 PM",
+        "image_url": "https://moradaalbuquerque.seniorlivingnearme.com/hs-fs/hubfs/Morada_Albuquerque_Real_Estate_Photography_Dallas_6.jpg?width=1000&height=667&name=Morada_Albuquerque_Real_Estate_Photography_Dallas_6.jpg",
+        "insurance_accepted": null,
+        "languages": null,
+        "license_warning": null,
+        "limited_reviews": false,
+        "name": "Morada Albuquerque",
+        "phone": "(505) 242-3370",
+        "price_range": "From $2,955/month",
+        "rank": 5,
+        "rating": 4.1,
+        "review_count": 104,
+        "review_source": "Google",
+        "reviews": [
+          {
+            "source": "Google",
+            "summary": false,
+            "text": "Suzy and the entire staff are truly wonderful. They are friendly, caring and always treat residents with kindness and respect. They take the time to communicate with families, making everyone feel informed and supported."
+          },
+          {
+            "source": "Google",
+            "summary": false,
+            "text": "The community is clean, welcoming, and has a warm atmosphere from the moment you walk in."
+          }
+        ],
+        "services": [
+          "Assisted living",
+          "Memory care",
+          "Medication management",
+          "Restaurant style dining",
+          "Housekeeping",
+          "Social activities",
+          "Outdoor courtyards",
+          "Theater"
+        ],
+        "specialty": "Assisted Living",
+        "website": "https://moradaalbuquerque.seniorlivingnearme.com/",
+        "why_it_ranks": "4.1 stars across 104 Google ratings.",
+        "years_experience": null
+      },
+      {
+        "address": "3920 Juan Tabo Blvd NE, Albuquerque, NM 87111",
+        "best_for": "Memory care",
+        "doctor": null,
+        "hours": null,
+        "image_url": "https://avistaseniorliving.com/wp-content/uploads/2021/02/Albuquerque-Gallery8.webp",
+        "insurance_accepted": null,
+        "languages": null,
+        "license_warning": null,
+        "limited_reviews": false,
+        "name": "Avista Senior Living Albuquerque",
+        "phone": "(505) 209-3281",
+        "price_range": null,
+        "rank": 6,
+        "rating": 4.7,
+        "review_count": 56,
+        "review_source": "Google",
+        "reviews": [
+          {
+            "source": "Google",
+            "summary": false,
+            "text": "Great place for your loved one. It is clean. The caregivers are caring and engaging with the residents. The maintenance man keeps everything running and always willing to help out. The upper management is friendly with an open door policy to welcome you"
+          },
+          {
+            "source": "Google",
+            "summary": false,
+            "text": "Staff are professional and kind. Clients are well taken care of. Staff often have activities for the clients. Grounds are immaculate and the courtyard is beautiful."
+          }
+        ],
+        "services": [
+          "Assisted living",
+          "Memory care",
+          "Medication management",
+          "Restaurant style dining",
+          "Housekeeping",
+          "Social activities",
+          "Outdoor courtyard",
+          "Transportation"
+        ],
+        "specialty": "Assisted Living",
+        "website": "https://avistaseniorliving.com/albuquerque/",
+        "why_it_ranks": "4.7 stars across 56 Google ratings.",
+        "years_experience": null
+      },
+      {
+        "address": "8051 Palomas Ave NE, Albuquerque, NM 87109",
+        "best_for": "Beautiful newer building",
+        "doctor": null,
+        "hours": null,
+        "image_url": "https://www.bradburystamm.com/images/project/residential/_overview/1-MorningStar_of_Albuquerque.jpg",
+        "insurance_accepted": null,
+        "languages": null,
+        "license_warning": null,
+        "limited_reviews": false,
+        "name": "MorningStar of Albuquerque",
+        "phone": "(505) 552-4371",
+        "price_range": "From $6,525/month",
+        "rank": 7,
+        "rating": 4.4,
+        "review_count": 52,
+        "review_source": "Google",
+        "reviews": [
+          {
+            "source": "Google",
+            "summary": false,
+            "text": "My mother was a resident of Morningstar's Reflection unit for 3 years and received excellent care from the staff as she transitioned from more independence to needing hospice care."
+          },
+          {
+            "source": "Google",
+            "summary": false,
+            "text": "Morning Star of Albuquerque is a beautiful facility with a caring, friendly and professional staff."
+          }
+        ],
+        "services": [
+          "Assisted living",
+          "Memory care",
+          "Respite care",
+          "Medication management",
+          "Restaurant style dining",
+          "Salon and barber",
+          "Fitness programs",
+          "Social activities"
+        ],
+        "specialty": "Assisted Living",
+        "website": "https://www.morningstarseniorliving.com/communities/assisted-living-albuquerque/",
+        "why_it_ranks": "4.4 stars across 52 Google ratings.",
+        "years_experience": null
+      },
+      {
+        "address": "7201 Prospect Pl NE, Albuquerque, NM 87110",
+        "best_for": "Uptown location",
+        "doctor": null,
+        "hours": null,
+        "image_url": "https://www.seniorlifestyle.com/wp-content/uploads/2019/08/0-2-27.webp",
+        "insurance_accepted": null,
+        "languages": null,
+        "license_warning": null,
+        "limited_reviews": false,
+        "name": "The Woodmark at Uptown",
+        "phone": "(505) 881-0120",
+        "price_range": "From $5,085/month",
+        "rank": 8,
+        "rating": 4.0,
+        "review_count": 69,
+        "review_source": "Google",
+        "reviews": [
+          {
+            "source": "Google",
+            "summary": false,
+            "text": "The employees of Woodmark give their time and care to the families they serve like they were their own. The food, the cleanliness, the willingness to answer any questions or accommodate my family's special concerns has really made all the difference!"
+          },
+          {
+            "source": "Google",
+            "summary": false,
+            "text": "Woodmarks staff is extremely professional and caring."
+          }
+        ],
+        "services": [
+          "Assisted living",
+          "Memory care",
+          "Medication management",
+          "Restaurant style dining",
+          "Theater",
+          "Fitness room",
+          "Swimming pool",
+          "Social activities"
+        ],
+        "specialty": "Assisted Living",
+        "website": "https://www.seniorlifestyle.com/property/new-mexico/the-woodmark-at-uptown/",
+        "why_it_ranks": "4.0 stars across 69 Google ratings.",
+        "years_experience": null
+      },
+      {
+        "address": "10301 Golf Course Rd NW, Albuquerque, NM 87114",
+        "best_for": "Lowest starting price",
+        "doctor": null,
+        "hours": null,
+        "image_url": "https://d13iq96prksfh0.cloudfront.net/cdn/photos/102975",
+        "insurance_accepted": null,
+        "languages": null,
+        "license_warning": null,
+        "limited_reviews": false,
+        "name": "Palmilla Senior Living",
+        "phone": "(505) 431-1414",
+        "price_range": "From $2,885/month",
+        "rank": 9,
+        "rating": 4.1,
+        "review_count": 59,
+        "review_source": "Google",
+        "reviews": [
+          {
+            "source": "Google",
+            "summary": false,
+            "text": "My moms loves living at Palmilla, she was lonely in her home and now her days are filled friendship and laughter"
+          },
+          {
+            "source": "Google",
+            "summary": false,
+            "text": "Palmilla has provided my sister with professional and friendly care, I could not be more happy with the staff, services and always appreciate the cleanliness throughout the community, Thank you all!"
+          }
+        ],
+        "services": [
+          "Assisted living",
+          "Independent living",
+          "Memory care",
+          "Medication management",
+          "Restaurant style dining",
+          "Housekeeping",
+          "Social activities",
+          "Exercise classes"
+        ],
+        "specialty": "Assisted Living",
+        "website": null,
+        "why_it_ranks": "4.1 stars across 59 Google ratings.",
+        "years_experience": null
+      },
+      {
+        "address": "6230 Montaño Rd NW, Albuquerque, NM 87120",
+        "best_for": "Small home like care",
+        "doctor": null,
+        "hours": "Monday to Sunday 10:00 AM to 7:00 PM",
+        "image_url": "https://beehivehomes.com/root/clientImages/BEE9999/locations/BEE0131/Happy-Assisted-Living-Volcano-Cliffs-New-Mexico.webp?1788214746931",
+        "insurance_accepted": null,
+        "languages": null,
+        "license_warning": null,
+        "limited_reviews": false,
+        "name": "Bee Hive Homes of Volcano Cliffs",
+        "phone": "(505) 302-1919",
+        "price_range": "From $7,100/month",
+        "rank": 10,
+        "rating": 5.0,
+        "review_count": 22,
+        "review_source": "Google",
+        "reviews": [
+          {
+            "source": "Google",
+            "summary": false,
+            "text": "The Beehive homes volcano cliffs is a great environment for its residents. Michelle and staff are wonderful. The home is very clean and well managed."
+          },
+          {
+            "source": "Google",
+            "summary": false,
+            "text": "My grandma was here at Volcano Cliffs. Barbara Hallock was the greatest and most caring person. Very thankful for her and her care! Michelle and Jolene were great as well."
+          }
+        ],
+        "services": [
+          "Assisted living",
+          "Memory care",
+          "Respite care",
+          "Medication management",
+          "Home cooked meals",
+          "Private bedrooms",
+          "Social activities",
+          "Pet friendly"
+        ],
+        "specialty": "Assisted Living",
+        "website": "https://beehivehomes.com/locations/volcano-cliffs/",
+        "why_it_ranks": "5.0 stars across 22 Google ratings, a perfect score from families.",
+        "years_experience": null
+      }
+    ],
+    "keyword": "best assisted living in albuquerque",
+    "ratings_pulled": "2026-11-29",
+    "slug": "best-assisted-living-in-albuquerque"
+  },
+  {
+    "businesses": [
+      {
+        "address": "4901 Lang Ave NE, Albuquerque, NM 87109",
+        "best_for": "Highest rated cancer care",
+        "doctor": null,
+        "hours": "Monday to Friday 8:00 AM to 5:00 PM; Saturday 1:00 PM to 4:00 PM; Sunday 1:00 PM to 2:00 PM",
+        "image_url": "https://nmcancercenter.org/wp-content/uploads/2023/11/building.jpg",
+        "insurance_accepted": null,
+        "languages": null,
+        "license_warning": null,
+        "limited_reviews": false,
+        "name": "New Mexico Cancer Center",
+        "phone": "(505) 842-8171",
+        "price_range": null,
+        "rank": 1,
+        "rating": 4.9,
+        "review_count": 58,
+        "review_source": "Google",
+        "reviews": [
+          {
+            "source": "Facebook",
+            "summary": true,
+            "text": "Patients and families describe long term relationships with the center, praise doctors like Dr. Katherine Sanchez and Dr. Amyn Alidina, and say the care saved lives."
+          }
+        ],
+        "services": [
+          "Medical oncology",
+          "Radiation oncology",
+          "Surgical oncology",
+          "Pediatric oncology",
+          "Chemotherapy",
+          "Clinical trials"
+        ],
+        "specialty": "Cancer Center",
+        "website": "https://nmcancercenter.org/",
+        "why_it_ranks": "4.9 stars across 58 Google ratings, the highest rated cancer center in Albuquerque.",
+        "years_experience": null
+      },
+      {
+        "address": "8300 Constitution Ave NE, Albuquerque, NM 87110",
+        "best_for": "Hospital based cancer care",
+        "doctor": null,
+        "hours": null,
+        "image_url": "https://images.ctfassets.net/ur6wos4mo6ci/3ahy6NADVWVvQc6BiurWCf/0f306d1f5dd06102f25fb2d5cb100b1e/kaseman-hospital.jpg?fm=jpg&fl=progressive",
+        "insurance_accepted": null,
+        "languages": null,
+        "license_warning": null,
+        "limited_reviews": false,
+        "name": "Presbyterian Kaseman Hospital",
+        "phone": "(505) 291-2000",
+        "price_range": null,
+        "rank": 2,
+        "rating": 3.2,
+        "review_count": 62,
+        "review_source": "Google",
+        "reviews": [
+          {
+            "source": "Google",
+            "summary": false,
+            "text": "I had to go to the ER which of course is always a hard and long thing to do. I waited for 4 hours, but I can see its because the staff actually really care to check whats wrong with the people who come into the ER and deal with extremely limited beds."
+          },
+          {
+            "source": "Google",
+            "summary": false,
+            "text": "In my book, this is the best inpatient facility in Albuquerque. This is a great place to seek help if you are trans. My pronouns were respected and no one mis-gendered me. My treatment was affirming."
+          }
+        ],
+        "services": [
+          "Hematology and oncology",
+          "Cancer care",
+          "Emergency care",
+          "Inpatient behavioral health",
+          "Surgical services",
+          "Rehabilitation"
+        ],
+        "specialty": "Cancer Center",
+        "website": "https://www.phs.org/kaseman-hospital",
+        "why_it_ranks": "3.2 stars across 62 Google ratings.",
+        "years_experience": null
+      },
+      {
+        "address": "4650 Jefferson Ln NE, Albuquerque, NM 87109",
+        "best_for": "Radiation oncology",
+        "doctor": null,
+        "hours": "Monday to Friday 8:00 AM to 5:00 PM",
+        "image_url": "https://mealtrainv2.blob.core.windows.net/trains/zm6lqy/updates/a4749b29-b0b4-419e-8ee7-fa29906d78fb.jpg",
+        "insurance_accepted": null,
+        "languages": null,
+        "license_warning": null,
+        "limited_reviews": false,
+        "name": "Lovelace Cancer Center",
+        "phone": "(505) 727-7900",
+        "price_range": null,
+        "rank": 3,
+        "rating": null,
+        "review_count": null,
+        "review_source": null,
+        "reviews": [],
+        "services": [
+          "Radiation oncology",
+          "Medical oncology",
+          "Surgical oncology",
+          "Leukemia, lymphoma and myeloma care"
+        ],
+        "specialty": "Cancer Center",
+        "website": "https://lovelace.com/location/entity522/",
+        "why_it_ranks": "No public Google rating was available. High Performing for leukemia, lymphoma and myeloma and ranked No. 2 overall in New Mexico for 2026 to 2027 by U.S. News.",
+        "years_experience": null
+      },
+      {
+        "address": "1201 Camino de Salud NE, Albuquerque, NM 87102",
+        "best_for": "NCI designated care",
+        "doctor": null,
+        "hours": "Monday to Friday 8:00 AM to 5:00 PM",
+        "image_url": "https://unmhealth.org/cancer/assets/img/home-page/image-contact-callout-unmccc-5991-edit-712-infusion-suite.jpg",
+        "insurance_accepted": null,
+        "languages": null,
+        "license_warning": null,
+        "limited_reviews": false,
+        "name": "UNM Comprehensive Cancer Center",
+        "phone": "(505) 272-4946",
+        "price_range": null,
+        "rank": 4,
+        "rating": null,
+        "review_count": null,
+        "review_source": null,
+        "reviews": [
+          {
+            "source": "Facebook",
+            "summary": true,
+            "text": "A family describes care for a late husband with leukemia as superior in care and compassion to two nationally renowned cancer centers."
+          }
+        ],
+        "services": [
+          "Medical oncology",
+          "Radiation oncology",
+          "Surgical oncology",
+          "Bone marrow and stem cell transplant",
+          "Clinical trials",
+          "Pediatric cancer care"
+        ],
+        "specialty": "Cancer Center",
+        "website": "https://unmhealth.org/cancer/",
+        "why_it_ranks": "No public Google rating was available. New Mexico's only NCI designated Comprehensive Cancer Center.",
+        "years_experience": null
+      }
+    ],
+    "keyword": "best cancer hospital in albuquerque",
+    "ratings_pulled": "2026-11-29",
+    "slug": "best-cancer-hospital-in-albuquerque"
+  }
+]

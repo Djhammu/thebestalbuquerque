@@ -440,7 +440,7 @@
         "aliases": [],
         "status": "skipped",
         "batch": null,
-        "note": "No pharmacy in Albuquerque is verifiably open 24 hours (CVS closes by 10 PM, Walgreens pharmacy by 9 PM, Walmart 9 AM-7 PM, UNM outpatient 8 AM-6 PM, Albertsons 9 AM-7 PM; only 12 AM-12 AM CVS stores are in Las Cruces and Rio Rancho, out of city) \u2014 verified 2026-11-29, batch AC"
+        "note": "No pharmacy in Albuquerque is verifiably open 24 hours (CVS closes by 10 PM, Walgreens pharmacy by 9 PM, Walmart 9 AM-7 PM, UNM outpatient 8 AM-6 PM, Albertsons 9 AM-7 PM; only 12 AM-12 AM CVS stores are in Las Cruces and Rio Rancho, out of city) — verified 2026-11-29, batch AC"
       },
       {
         "keyword": "best aba therapy provider in albuquerque",
@@ -476,15 +476,15 @@
           "best assisted living albuquerque",
           "best assisted living in albuquerque nm"
         ],
-        "status": "queued",
-        "batch": null
+        "status": "done",
+        "batch": "ag"
       },
       {
         "keyword": "best cancer hospital in albuquerque",
         "slug": "best-cancer-hospital-in-albuquerque",
         "aliases": [],
-        "status": "queued",
-        "batch": null
+        "status": "done",
+        "batch": "ag"
       },
       {
         "keyword": "best clinical psychologists in albuquerque",
@@ -7485,8 +7485,8 @@
     ]
   },
   "summary": {
-    "done": 59,
-    "queued": 752,
+    "done": 61,
+    "queued": 750,
     "skipped": 3
   }
 }
