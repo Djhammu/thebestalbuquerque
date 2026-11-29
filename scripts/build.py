@@ -25,7 +25,7 @@ BUILD_DATE_STR = _BUILD_TODAY.strftime("%B %d, %Y").replace(" 0", " ")
 ROOT = Path(__file__).resolve().parent.parent
 DATA_DIR = ROOT / "data"
 OUT = ROOT / "public"
-BATCHES = ["batch-%s" % c for c in "abcdefghijklmnopqrstuvwxyz"] + ["batch-aa", "batch-ab", "batch-ac", "batch-ad"]
+BATCHES = ["batch-%s" % c for c in "abcdefghijklmnopqrstuvwxyz"] + ["batch-aa", "batch-ab", "batch-ac", "batch-ad", "batch-ae"]
 SITE_NAME = "The Best Albuquerque"
 DOMAIN = "https://thebestalbuquerque.com"
 UPDATED = "November 2026"
@@ -95,7 +95,9 @@ CATEGORIES = [
                   "best spine surgeon in albuquerque",
                   "best vascular surgeons in albuquerque",
                   "best ways to find heart doctors in albuquerque",
-                  "best aba therapy provider in albuquerque"]},
+                  "best aba therapy provider in albuquerque",
+                  "best acupuncture in albuquerque",
+                  "best allergists in albuquerque"]},
     {"slug": "home-services", "name": "Home Services",
      "tag": "Pros who show up and do it right",
      "desc": ("When something breaks at home, you want someone who shows up "
@@ -117,6 +119,16 @@ CATEGORIES = [
      "desc": ("Flowers and thoughtful gifts from local shops. Small "
               "businesses, real reviews, easy choices."),
      "keywords": ["best florist in albuquerque"]},
+    {"slug": "beauty-and-wellness", "name": "Beauty and Wellness",
+     "tag": "Look good, feel good",
+     "desc": ("Salons, spas, barbers and wellness studios, ranked by what "
+              "real customers say. The best places in Albuquerque to look and feel good."),
+     "keywords": []},
+    {"slug": "real-estate", "name": "Real Estate",
+     "tag": "Find your place in Albuquerque",
+     "desc": ("Real estate agents and agencies, ranked by real client reviews. "
+              "Find someone you can trust with your next move."),
+     "keywords": []},
 ]
 
 FEATURED_KEYWORDS = ["best restaurants in albuquerque",
@@ -167,7 +179,9 @@ LATEST_KEYWORDS = ["best commercial truck dealerships albuquerque",
                    "best spine surgeon in albuquerque",
                    "best vascular surgeons in albuquerque",
                    "best ways to find heart doctors in albuquerque",
-                   "best aba therapy provider in albuquerque"]
+                   "best aba therapy provider in albuquerque",
+                   "best acupuncture in albuquerque",
+                   "best allergists in albuquerque"]
 
 # ---------------------------------------------------------------- helpers
 def slugify(keyword: str) -> str:
@@ -1463,10 +1477,11 @@ def category_card(cat):
         photo_html = (f'<div class="cat-photo"><img src="{esc(img)}" '
                       f'alt="Photo of {esc(img_name)} in Albuquerque" loading="lazy" '
                       f'referrerpolicy="no-referrer"></div>')
+    badge = "Coming soon" if n_lists == 0 else f"{n_lists} top 10 {'list' if n_lists == 1 else 'lists'}"
     return f"""<article class="cat-card">
 {photo_html}
 <div class="cat-body">
-<span class="count-badge">{n_lists} top 10 {'list' if n_lists == 1 else 'lists'}</span>
+<span class="count-badge">{badge}</span>
 <h3><a href="/categories/{cat["slug"]}/">{esc(cat["name"])}</a></h3>
 <p class="cat-tag">{esc(cat["tag"])}</p>
 {top_line}
@@ -1622,7 +1637,7 @@ def category_hub_page(cat):
 <h1>{esc(cat["name"])}</h1>
 <p class="intro">{esc(cat["desc"])}</p>
 </div>
-<div class="grid" style="margin-top:1.5rem">{"".join(cards)}</div>
+<div class="grid" style="margin-top:1.5rem">{"".join(cards) if cards else '<p class="intro">Top 10 lists for this category are coming soon. We are researching the best rated businesses now.</p>'}</div>
 <section class="more-lists"><h2>Browse other categories</h2>
 <ul>{other_cats}</ul></section>
 </div>"""

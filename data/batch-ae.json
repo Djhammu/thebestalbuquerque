@@ -1,0 +1,818 @@
+[
+  {
+    "businesses": [
+      {
+        "name": "Dr. Ronald John Rosandich, MD",
+        "rank": 1,
+        "rating": 5.0,
+        "review_count": 13,
+        "review_source": "WebMD",
+        "address": "8010 Mountain Rd NE Ste 1, Albuquerque, NM 87110",
+        "phone": "(505) 268-2481",
+        "website": null,
+        "hours": null,
+        "services": [
+          "Internal medicine",
+          "Allergy and immunology",
+          "Primary care"
+        ],
+        "image_url": null,
+        "price_range": null,
+        "specialty": "Allergy & Immunology",
+        "doctor": "Dr. Ronald John Rosandich, MD",
+        "years_experience": 67,
+        "languages": [
+          "English"
+        ],
+        "insurance_accepted": [
+          "Medicare",
+          "Medicaid"
+        ],
+        "license_warning": "WebMD lists Dr. Rosandich's New Mexico medical license as inactive as of 2025. Confirm his current license before booking.",
+        "limited_reviews": true,
+        "best_for": "Allergy and internal medicine care",
+        "reviews": [
+          {
+            "source": "WebMD",
+            "summary": true,
+            "text": "WebMD reviewers give Dr. Rosandich 5.0 stars across 13 ratings."
+          }
+        ],
+        "why_it_ranks": "5.0 stars across 13 WebMD ratings, the highest score on this list, with 67 years in internal medicine and allergy and immunology, the longest career here. Warning: WebMD lists his New Mexico medical license as inactive as of 2025, so confirm his current license before booking."
+      },
+      {
+        "name": "Dr. Valerie Sargent Tausch, MD",
+        "rank": 2,
+        "rating": 3.5,
+        "review_count": 39,
+        "review_source": "WebMD",
+        "address": "8205 Spain Rd NE Ste 101, Albuquerque, NM 87109",
+        "phone": "(505) 255-1512",
+        "website": "https://www.allergyandasthmacenterabq.org/",
+        "hours": "Monday 8:00 AM to 5:00 PM; Tuesday 8:00 AM to 5:00 PM; Wednesday 8:00 AM to 7:00 PM; Thursday 8:00 AM to 7:00 PM; Friday 8:00 AM to 5:00 PM; Saturday Closed; Sunday Closed",
+        "services": [
+          "Allergy testing",
+          "Allergy shots",
+          "Patch testing",
+          "Asthma treatment"
+        ],
+        "image_url": null,
+        "price_range": null,
+        "specialty": "Allergy & Immunology",
+        "doctor": "Dr. Valerie Sargent Tausch, MD",
+        "years_experience": 33,
+        "languages": null,
+        "insurance_accepted": null,
+        "license_warning": null,
+        "limited_reviews": false,
+        "best_for": "Families dealing with allergy and asthma",
+        "reviews": [
+          {
+            "source": "WebMD",
+            "summary": false,
+            "text": "Dr Tausch is amazing. She makes her patient feel like there's a doctor who actually is and understands where they are. She'll kept working from different angles or meds until things actually took a turn. Since 5 he struggled... and at 17 we found her and his life, skin, stomach, sinuses and sleep changed. Totally amazed!!!!"
+          },
+          {
+            "source": "WebMD",
+            "summary": false,
+            "text": "Dependable & knowledgeable. I feel much better after treatment!"
+          }
+        ],
+        "why_it_ranks": "3.5 stars across 39 WebMD ratings, the most ratings of any allergist on this list, with 33 years of experience at the Allergy and Asthma Center and an affiliation with Presbyterian Hospital."
+      },
+      {
+        "name": "Dr. Richard Alan Wachs, MD",
+        "rank": 3,
+        "rating": 4.0,
+        "review_count": 20,
+        "review_source": "WebMD",
+        "address": "4901 Lang Ave NE Ste 100, Albuquerque, NM 87109",
+        "phone": "(505) 883-2574",
+        "website": "https://www.aspireallergy.com/doctors/richard-wachs",
+        "hours": "Monday 7:30 AM to 5:00 PM; Tuesday 7:30 AM to 5:00 PM; Wednesday 7:30 AM to 5:00 PM; Thursday 7:30 AM to 5:00 PM; Friday 7:30 AM to 4:00 PM; Saturday Closed; Sunday Closed",
+        "services": [
+          "Allergy testing",
+          "Food allergy testing",
+          "Oral Immunotherapy",
+          "ExACT Immunoplasty",
+          "Sinus care",
+          "Asthma treatment"
+        ],
+        "image_url": "https://mdxvitals-res.cloudinary.com/private_images/h_150,w_150,c_fill,g_face,f_auto,dpr_auto/professionals/1918995/photo.jpg",
+        "price_range": null,
+        "specialty": "Allergy & Immunology",
+        "doctor": "Dr. Richard Alan Wachs, MD",
+        "years_experience": 31,
+        "languages": null,
+        "insurance_accepted": null,
+        "license_warning": null,
+        "limited_reviews": false,
+        "best_for": "Food allergies and children's allergy care",
+        "reviews": [
+          {
+            "source": "WebMD",
+            "summary": false,
+            "text": "Visit is always quick and on time. I've been treated by Dr Wachs now for about a year and a half and the treatment has really helped when all other treatments have failed."
+          }
+        ],
+        "why_it_ranks": "4.0 stars across 20 WebMD ratings. Board certified in allergy, immunology and pediatrics, with a background as an Air Force pediatrician and founder of a food allergy support group, offering oral immunotherapy and food allergy testing."
+      },
+      {
+        "name": "Dr. Steven Gary Tolber, MD",
+        "rank": 4,
+        "rating": 4.0,
+        "review_count": 13,
+        "review_source": "WebMD",
+        "address": "5310 Homestead Rd NE Ste 201, Albuquerque, NM 87110",
+        "phone": "(505) 237-2574",
+        "website": "https://allergynm.com/",
+        "hours": "Monday 8:00 AM to 5:00 PM; Tuesday 8:00 AM to 5:00 PM; Wednesday 8:00 AM to 5:00 PM; Thursday 8:00 AM to 5:00 PM; Friday 8:00 AM to 3:00 PM; Saturday Closed; Sunday Closed",
+        "services": [
+          "Allergy shots",
+          "Allergy skin tests",
+          "Sublingual immunotherapy",
+          "Infusion clinic"
+        ],
+        "image_url": null,
+        "price_range": null,
+        "specialty": "Allergy & Immunology",
+        "doctor": "Dr. Steven Gary Tolber, MD",
+        "years_experience": 56,
+        "languages": [
+          "English",
+          "Spanish"
+        ],
+        "insurance_accepted": [
+          "Medicare",
+          "Medicaid"
+        ],
+        "license_warning": "WebMD lists Dr. Tolber's New Mexico medical license as expired in 2026. Confirm his current license before booking.",
+        "limited_reviews": true,
+        "best_for": "Long term allergy shots and allergy care",
+        "reviews": [
+          {
+            "source": "WebMD",
+            "summary": true,
+            "text": "WebMD reviewers give Dr. Tolber 4.0 stars across 13 ratings."
+          }
+        ],
+        "why_it_ranks": "4.0 stars across 13 WebMD ratings, with 56 years of experience and board certification in allergy and immunology. Warning: WebMD lists his New Mexico medical license as expired in 2026, so confirm his current license before booking."
+      },
+      {
+        "name": "Dr. Katherine Abernathy-Carver, MD",
+        "rank": 5,
+        "rating": 4.5,
+        "review_count": 7,
+        "review_source": "WebMD",
+        "address": "2509 Virginia St NE Ste B, Albuquerque, NM 87110",
+        "phone": "(505) 294-1471",
+        "website": null,
+        "hours": null,
+        "services": [
+          "Allergy testing",
+          "Allergy shots",
+          "Asthma care"
+        ],
+        "image_url": null,
+        "price_range": null,
+        "specialty": "Allergy & Immunology",
+        "doctor": "Dr. Katherine Abernathy-Carver, MD",
+        "years_experience": 37,
+        "languages": null,
+        "insurance_accepted": null,
+        "license_warning": null,
+        "limited_reviews": true,
+        "best_for": "Personal allergy care and shot therapy",
+        "reviews": [
+          {
+            "source": "WebMD",
+            "summary": false,
+            "text": "Dr. A-C is a calm, competent provider with a great staff that give you personalized attention."
+          }
+        ],
+        "why_it_ranks": "4.5 stars across 7 WebMD ratings, with 37 years of experience at a small clinic where patients praise the personalized attention."
+      },
+      {
+        "name": "Dr. Pamela Jean Daffern, MD",
+        "rank": 6,
+        "rating": 4.5,
+        "review_count": 6,
+        "review_source": "WebMD",
+        "address": "1020 Tijeras Ave NE Ste 22, Albuquerque, NM 87106",
+        "phone": "(505) 848-3124",
+        "website": null,
+        "hours": null,
+        "services": [
+          "Grass allergy",
+          "Allergic rhinitis",
+          "Sinusitis",
+          "Hives"
+        ],
+        "image_url": null,
+        "price_range": null,
+        "specialty": "Allergy & Immunology",
+        "doctor": "Dr. Pamela Jean Daffern, MD",
+        "years_experience": 41,
+        "languages": null,
+        "insurance_accepted": null,
+        "license_warning": null,
+        "limited_reviews": true,
+        "best_for": "Sinus trouble, hay fever and hives",
+        "reviews": [
+          {
+            "source": "WebMD",
+            "summary": true,
+            "text": "WebMD reviewers give Dr. Daffern 4.5 stars across 6 ratings."
+          }
+        ],
+        "why_it_ranks": "4.5 stars across 6 WebMD ratings, with 41 years of experience focused on grass allergy, allergic rhinitis, sinusitis and hives, and an active New Mexico license."
+      },
+      {
+        "name": "Dr. Shanze 'sam' Wang, MD, PhD",
+        "rank": 7,
+        "rating": 3.5,
+        "review_count": 10,
+        "review_source": "WebMD",
+        "address": "7001 Signal Ave NE, Albuquerque, NM 87113",
+        "phone": "(505) 856-2735",
+        "website": "https://www.allergypartners.com/providers/shanze-sam-wang-m-d-phd/",
+        "hours": "Monday 8:00 AM to 6:00 PM; Tuesday 7:30 AM to 6:00 PM; Wednesday 8:00 AM to 6:30 PM; Thursday 7:30 AM to 5:30 PM; Friday Closed; Saturday Closed; Sunday Closed",
+        "services": [
+          "Allergy shots",
+          "Sublingual immunotherapy",
+          "Allergy skin tests"
+        ],
+        "image_url": "https://www.allergypartners.com/wp-content/uploads/2024/04/Shanze-Sam-Wang.jpeg",
+        "price_range": null,
+        "specialty": "Allergy & Immunology",
+        "doctor": "Dr. Shanze 'sam' Wang, MD, PhD",
+        "years_experience": 42,
+        "languages": [
+          "English",
+          "Spanish"
+        ],
+        "insurance_accepted": [
+          "Most insurances accepted"
+        ],
+        "license_warning": null,
+        "limited_reviews": true,
+        "best_for": "Allergy shots and rhinitis care",
+        "reviews": [
+          {
+            "source": "WebMD",
+            "summary": false,
+            "text": "The worst doctor I've ever seen in my life. His incompetence sent my brother into anaphylactic shock in the office in which he was panicked and immediately questioned and blamed US by asking what he was given to eat AFTER he delivered a serum-- A sandwich and a Gatorade that he always ate. The serum of shot you just delivered had nothing to do with an allergic reaction?? what a joke. He brought my brother to the office bathroom, left the door open so everyone there could hear him vomiting. But this is no joking matter, could have literally killed my brother. This \"doctor\" is incompetent and dangerous and should not be practicing medicine. This happened during a weekly routine shot that was delivered in the Allergy Partners office. Dr. Shanze \"Sam\" Wang is callous and inept above all else, do not trust."
+          },
+          {
+            "source": "WebMD",
+            "summary": false,
+            "text": "I am a Disabled Veteran and my insurance is Medicare & Tricare. I was referred to them. Any Doctor that works for this company Are only seeing 1 Medicare Patient Per Day! Per COMPANY POLICY! In no uncertain Terms this says Elderly & Disabled are Not Valued! I know first hand because I was told when they called to schedule me. I would not be seen until Late June or July! If you ask questions about this policy, you are treated Rudly and Hung up on!"
+          }
+        ],
+        "why_it_ranks": "3.5 stars across 10 WebMD ratings, with 42 years of experience and board certification in allergy and immunology at Allergy Partners of Albuquerque, and an active New Mexico license through 2027."
+      },
+      {
+        "name": "Dr. Mark Robert Schuyler, MD",
+        "rank": 8,
+        "rating": 3.0,
+        "review_count": 8,
+        "review_source": "WebMD",
+        "address": "4808 McMahon Blvd NW, Albuquerque, NM 87114",
+        "phone": "(505) 272-2900",
+        "website": null,
+        "hours": "Monday 8:00 AM to 5:00 PM; Tuesday 8:00 AM to 5:00 PM; Wednesday 8:00 AM to 5:00 PM; Thursday 8:00 AM to 5:00 PM; Friday 8:00 AM to 5:00 PM; Saturday Closed; Sunday Closed",
+        "services": [
+          "Allergy and immunology",
+          "Internal medicine",
+          "Pulmonology"
+        ],
+        "image_url": "https://mdxvitals-res.cloudinary.com/private_images/h_150,w_150,c_fill,g_face,f_auto,dpr_auto/professionals/1971934/photo.jpg",
+        "price_range": null,
+        "specialty": "Allergy & Immunology",
+        "doctor": "Dr. Mark Robert Schuyler, MD",
+        "years_experience": 58,
+        "languages": [
+          "English",
+          "Spanish"
+        ],
+        "insurance_accepted": [
+          "Medicare",
+          "Medicaid"
+        ],
+        "license_warning": "WebMD lists Dr. Schuyler's New Mexico medical license as expired in 2026. Confirm his current license before booking.",
+        "limited_reviews": true,
+        "best_for": "Allergy and lung care inside the UNM system",
+        "reviews": [
+          {
+            "source": "WebMD",
+            "summary": false,
+            "text": "He was kind at face value but smug and dismissive. He should just retire. I could tell most of his thinking is very 1970. He's way behind the times."
+          },
+          {
+            "source": "WebMD",
+            "summary": false,
+            "text": "This Doctor is very rude and very disrespectful, he was insulting and refused to help me, this was the worst experience I have ever had."
+          }
+        ],
+        "why_it_ranks": "3.0 stars across 8 WebMD ratings, with 58 years of experience in allergy, internal medicine and pulmonology at the UNM Family Health Clinic. Warning: WebMD lists his New Mexico medical license as expired in 2026, so confirm his current license before booking."
+      },
+      {
+        "name": "Amanda Grippen Goddard, DO",
+        "rank": 9,
+        "rating": 4.0,
+        "review_count": 3,
+        "review_source": "WebMD",
+        "address": "7001 Signal Ave NE, Albuquerque, NM 87113",
+        "phone": "(505) 856-2735",
+        "website": null,
+        "hours": "Monday 7:30 AM to 5:30 PM; Tuesday 8:00 AM to 6:30 PM; Wednesday 7:30 AM to 6:30 PM; Thursday 8:00 AM to 6:00 PM; Friday Closed; Saturday Closed; Sunday Closed",
+        "services": [
+          "Allergy shots",
+          "Sublingual immunotherapy",
+          "Allergy skin tests"
+        ],
+        "image_url": "https://img.lb.wbmdstatic.com/lhd/provider/1258408_fca47d8e-bf2a-414a-9e32-30e6ec1f7bbb.jpg",
+        "price_range": null,
+        "specialty": "Allergy & Immunology",
+        "doctor": "Amanda Grippen Goddard, DO",
+        "years_experience": 12,
+        "languages": null,
+        "insurance_accepted": [
+          "Most insurances accepted"
+        ],
+        "license_warning": null,
+        "limited_reviews": true,
+        "best_for": "Unhurried allergy care with time to listen",
+        "reviews": [
+          {
+            "source": "WebMD",
+            "summary": false,
+            "text": "Dr. Goddard was very attentive, intelligent, and professional. I really appreciated my experience with her. Great listening. Very deep and thorough knowledge. Thank you!!!"
+          },
+          {
+            "source": "WebMD",
+            "summary": false,
+            "text": "This woman literally lies and makes exaggerated claims in medical records to upsell services and products. It was a despicable experience. Patients beware."
+          }
+        ],
+        "why_it_ranks": "4.0 stars across 3 WebMD ratings, with 12 years of experience at Allergy Partners of Albuquerque, where patients praise her listening and thorough explanations, and an active New Mexico license through 2028."
+      },
+      {
+        "name": "Dr. Jack Ghably, MD",
+        "rank": 10,
+        "rating": 5.0,
+        "review_count": 1,
+        "review_source": "WebMD",
+        "address": "7001 Signal Ave NE, Albuquerque, NM 87113",
+        "phone": "(505) 856-2735",
+        "website": "https://www.allergypartners.com/providers/jack-ghably-m-d-/",
+        "hours": "Monday 8:00 AM to 6:00 PM; Tuesday 7:30 AM to 6:00 PM; Wednesday 8:00 AM to 6:30 PM; Thursday 7:30 AM to 5:30 PM; Friday Closed; Saturday Closed; Sunday Closed",
+        "services": [
+          "Allergy shots",
+          "Sublingual immunotherapy",
+          "Allergy skin tests"
+        ],
+        "image_url": "https://www.allergypartners.com/wp-content/uploads/2024/03/Jack-Ghably.jpeg",
+        "price_range": null,
+        "specialty": "Allergy & Immunology",
+        "doctor": "Dr. Jack Ghably, MD",
+        "years_experience": 14,
+        "languages": [
+          "English",
+          "Spanish"
+        ],
+        "insurance_accepted": null,
+        "license_warning": "WebMD lists Dr. Ghably's New Mexico medical license as expired in 2026. Confirm his current license before booking.",
+        "limited_reviews": true,
+        "best_for": "Allergy and sinus care",
+        "reviews": [
+          {
+            "source": "WebMD",
+            "summary": true,
+            "text": "WebMD reviewers give Dr. Ghably 5.0 stars across 1 rating."
+          }
+        ],
+        "why_it_ranks": "5.0 stars across a single WebMD rating, with 14 years of experience in allergy and immunology and ear, nose and throat care at Allergy Partners of Albuquerque. Warning: WebMD lists his New Mexico medical license as expired in 2026, so confirm his current license before booking."
+      }
+    ],
+    "keyword": "best allergists in albuquerque",
+    "slug": "best-allergists-in-albuquerque"
+  },
+  {
+    "businesses": [
+      {
+        "name": "Albuquerque Acupuncture & Integrative Medicine",
+        "rank": 1,
+        "rating": 4.8,
+        "review_count": 47,
+        "review_source": "Google",
+        "address": "10400 Academy Rd NE Ste 210, Floor 2, Albuquerque, NM 87111",
+        "phone": "(505) 355-1984",
+        "website": "https://aaim-abq.com/",
+        "hours": "Monday 9:00 AM to 5:00 PM; Tuesday 9:00 AM to 5:00 PM; Wednesday 9:00 AM to 5:00 PM; Thursday 9:00 AM to 5:00 PM; Friday Closed; Saturday Closed; Sunday Closed",
+        "services": [
+          "Acupuncture",
+          "Neuropathy treatment",
+          "Infertility treatment"
+        ],
+        "image_url": "https://static.wixstatic.com/media/11062b_81ddb63f999d433f9ae33eb30d517012~mv2.jpg",
+        "price_range": null,
+        "specialty": "Acupuncture",
+        "doctor": null,
+        "years_experience": null,
+        "languages": [
+          "English"
+        ],
+        "insurance_accepted": null,
+        "license_warning": null,
+        "limited_reviews": false,
+        "best_for": "Neuropathy and infertility care",
+        "reviews": [
+          {
+            "source": "Google",
+            "summary": false,
+            "text": "Andrea and her staff are amazing. I have Achilles Tendonitis and after 2 visits, I have 80 percent less pain. Amazing! If I could give more than 5 stars I would. Thank you, my life is returning back to normal."
+          },
+          {
+            "source": "Google",
+            "summary": false,
+            "text": "I have spinal stenosis and have tried all options with no results. Since starting acupuncture things are getting better every day. Thanks to the Dr and staff"
+          }
+        ],
+        "why_it_ranks": "4.8 stars across 47 Google ratings, among the most reviews on this list, with a focus on neuropathy and infertility treatment."
+      },
+      {
+        "name": "Nob Hill Community Acupuncture",
+        "rank": 2,
+        "rating": 4.9,
+        "review_count": 40,
+        "review_source": "Google",
+        "address": "4118-A Central Ave SE, Albuquerque, NM 87108",
+        "phone": "(505) 232-2870",
+        "website": "https://nobhillca.com/",
+        "hours": "Monday 9:00 AM to 7:00 PM; Tuesday 9:00 AM to 7:00 PM; Wednesday 9:00 AM to 7:00 PM; Thursday 9:00 AM to 7:00 PM; Friday Closed; Saturday Closed; Sunday Closed",
+        "services": [
+          "Community acupuncture",
+          "Chinese herbology",
+          "Shiatsu",
+          "Tui na",
+          "Reflexology"
+        ],
+        "image_url": "https://nobhillca.com/images/eric2.jpg",
+        "price_range": null,
+        "specialty": "Acupuncture",
+        "doctor": null,
+        "years_experience": null,
+        "languages": [
+          "English"
+        ],
+        "insurance_accepted": null,
+        "license_warning": null,
+        "limited_reviews": false,
+        "best_for": "Affordable community acupuncture",
+        "reviews": [
+          {
+            "source": "Yelp",
+            "summary": false,
+            "text": "I have been to numerous acupuncturists all over the globe and Eric is certainly one of the best I have seen."
+          },
+          {
+            "source": "ThreeBestRated",
+            "summary": false,
+            "text": "Low-key and fabulous acupuncture in the community setting. Eric is incredibly professional, compassionate, knowledgeable and dedicated to his clients."
+          }
+        ],
+        "why_it_ranks": "4.9 stars across 40 Google ratings, with sliding scale community acupuncture in Nob Hill since 2011, ranked second in the city by ThreeBestRated."
+      },
+      {
+        "name": "Community Acupuncture Albuquerque",
+        "rank": 3,
+        "rating": 4.7,
+        "review_count": 47,
+        "review_source": "Google",
+        "address": "2509 Vermont St NE Ste A2, Albuquerque, NM 87110",
+        "phone": "(505) 266-2606",
+        "website": "https://commacupabq.org/",
+        "hours": "Monday Closed; Tuesday 2:00 PM to 6:00 PM; Wednesday Closed; Thursday 10:00 AM to 2:00 PM; Friday Closed; Saturday 10:00 AM to 2:00 PM; Sunday Closed",
+        "services": [
+          "Community acupuncture",
+          "Acudetox",
+          "Zero gravity chairs"
+        ],
+        "image_url": null,
+        "price_range": null,
+        "specialty": "Acupuncture",
+        "doctor": null,
+        "years_experience": null,
+        "languages": [
+          "English"
+        ],
+        "insurance_accepted": null,
+        "license_warning": null,
+        "limited_reviews": false,
+        "best_for": "Low cost community acupuncture",
+        "reviews": [
+          {
+            "source": "Google",
+            "summary": false,
+            "text": "Highly recommended, Dr Cindy very knowledgeable and helpful, it was my first time, and I can honestly say, I been sleeping better and my pain has been reducing!!!"
+          },
+          {
+            "source": "Google",
+            "summary": false,
+            "text": "They make me feel so at ease I leave there practically floating. It's the best acupuncturist place you could go to visit, they treat you like family."
+          }
+        ],
+        "why_it_ranks": "4.7 stars across 47 Google ratings, among the most reviews on this list, with sliding scale community acupuncture from 20 to 50 dollars."
+      },
+      {
+        "name": "Westside Family Acupuncture",
+        "rank": 4,
+        "rating": 5.0,
+        "review_count": 32,
+        "review_source": "Google",
+        "address": "5115 Coors Blvd NW Ste E, Albuquerque, NM 87120",
+        "phone": "(505) 897-6560",
+        "website": "https://abqacu.com/",
+        "hours": "Monday 9:00 AM to 6:30 PM; Tuesday 9:00 AM to 5:00 PM; Wednesday 9:00 AM to 5:00 PM; Thursday 9:00 AM to 6:30 PM; Friday 9:00 AM to 5:00 PM; Saturday 9:00 AM to 3:00 PM; Sunday Closed",
+        "services": [
+          "Acupuncture",
+          "Cupping",
+          "Ultrasound therapy",
+          "B12 injections",
+          "Massage therapy"
+        ],
+        "image_url": "https://abqacu.com/wp-content/uploads/2024/03/NPG_7082.jpg",
+        "price_range": null,
+        "specialty": "Acupuncture",
+        "doctor": null,
+        "years_experience": null,
+        "languages": [
+          "English"
+        ],
+        "insurance_accepted": [
+          "Most insurances accepted"
+        ],
+        "license_warning": null,
+        "limited_reviews": false,
+        "best_for": "Private room acupuncture and pain relief",
+        "reviews": [
+          {
+            "source": "ThreeBestRated",
+            "summary": false,
+            "text": "Dr. Paul is very kind, considerate and easy to talk to, very good at finding the points on the body that is causing the pain."
+          },
+          {
+            "source": "ThreeBestRated",
+            "summary": false,
+            "text": "If you are looking for an exceptional acupuncturist choose Dr Michael Finnegan at Westside Family Acupuncture."
+          }
+        ],
+        "why_it_ranks": "5.0 stars across 32 Google ratings, the highest rated clinic with more than 30 reviews here, founded in 2007 with six private treatment rooms and a free phone consultation."
+      },
+      {
+        "name": "House of Sanjevani Integrative Medicine Health and Lifestyle Center",
+        "rank": 5,
+        "rating": 5.0,
+        "review_count": 22,
+        "review_source": "Google",
+        "address": "9001 Holly Ave NE Ste B, Albuquerque, NM 87122",
+        "phone": "(505) 821-6300",
+        "website": "https://sanjevani.net/",
+        "hours": "Monday 9:00 AM to 5:00 PM; Tuesday 9:00 AM to 5:00 PM; Wednesday 9:00 AM to 5:00 PM; Thursday 9:00 AM to 5:00 PM; Friday 9:00 AM to 5:00 PM; Saturday Closed; Sunday Closed",
+        "services": [
+          "Acupuncture",
+          "Ayurveda",
+          "Panchakarma",
+          "Functional medicine",
+          "Massage",
+          "Yoga",
+          "Flotation therapy"
+        ],
+        "image_url": "https://assets.cdn.filesafe.space/SzWQuc7yuuYky9bHWt1N/media/69b04fdc17209d5c101ae58a.png",
+        "price_range": "$$",
+        "specialty": "Acupuncture",
+        "doctor": null,
+        "years_experience": null,
+        "languages": [
+          "English"
+        ],
+        "insurance_accepted": null,
+        "license_warning": null,
+        "limited_reviews": false,
+        "best_for": "Whole person integrative care",
+        "reviews": [
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "Google reviewers give the House of Sanjevani 5.0 stars across 22 ratings."
+          }
+        ],
+        "why_it_ranks": "5.0 stars across 22 Google ratings, from a center founded more than 20 years ago that blends acupuncture with Ayurveda, Panchakarma and functional medicine."
+      },
+      {
+        "name": "Red Root Acupuncture and Herbs",
+        "rank": 6,
+        "rating": 5.0,
+        "review_count": 17,
+        "review_source": "Google",
+        "address": "2400 Rio Grande Blvd NW Ste D & E, Albuquerque, NM 87104",
+        "phone": "(505) 242-2032",
+        "website": "https://redrootacupunctureandherbs.square.site/",
+        "hours": "Monday 10:00 AM to 5:00 PM; Tuesday 10:00 AM to 5:00 PM; Wednesday 10:00 AM to 5:00 PM; Thursday 10:00 AM to 5:00 PM; Friday 10:00 AM to 5:00 PM; Saturday 11:00 AM to 4:00 PM; Sunday Closed",
+        "services": [
+          "Acupuncture",
+          "Herbal medicine",
+          "Sobadora"
+        ],
+        "image_url": null,
+        "price_range": null,
+        "specialty": "Acupuncture",
+        "doctor": null,
+        "years_experience": null,
+        "languages": [
+          "English"
+        ],
+        "insurance_accepted": null,
+        "license_warning": null,
+        "limited_reviews": true,
+        "best_for": "Herbs and community acupuncture",
+        "reviews": [
+          {
+            "source": "Instagram",
+            "summary": false,
+            "text": "The herbal shop was incredible! The acupuncture was fantastic!"
+          }
+        ],
+        "why_it_ranks": "5.0 stars across 17 Google ratings, pairing acupuncture with a mostly organic herb store and sliding scale community sessions plus free care for Indigenous elders."
+      },
+      {
+        "name": "Attune Acupuncture & Wellness",
+        "rank": 7,
+        "rating": 5.0,
+        "review_count": 14,
+        "review_source": "Yelp",
+        "address": "4201 Carlisle Blvd NE, Albuquerque, NM 87107",
+        "phone": "(505) 730-0918",
+        "website": "https://attuneabq.com/",
+        "hours": "Monday 9:00 AM to 5:00 PM; Tuesday 9:00 AM to 5:00 PM; Wednesday 9:00 AM to 5:00 PM; Thursday 9:00 AM to 5:00 PM; Friday Closed; Saturday Closed; Sunday Closed",
+        "services": [
+          "Acupuncture",
+          "Massage",
+          "Herbs",
+          "Cupping",
+          "Gua sha",
+          "Tui na"
+        ],
+        "image_url": "https://attuneabq.com/images/dr_tracey_portrait-400w.webp",
+        "price_range": "$$",
+        "specialty": "Acupuncture",
+        "doctor": null,
+        "years_experience": null,
+        "languages": [
+          "English"
+        ],
+        "insurance_accepted": null,
+        "license_warning": null,
+        "limited_reviews": true,
+        "best_for": "One on one acupuncture for pain",
+        "reviews": [
+          {
+            "source": "Yelp",
+            "summary": false,
+            "text": "After dealing with the pain of plantar fasciitis and visiting a couple of doctors as well as another acupuncturist, I found Dr. Baca, and she completely changed everything. I couldn't walk more than a few feet..."
+          }
+        ],
+        "why_it_ranks": "5.0 stars across 14 Yelp ratings, from Dr. Tracey Baca, who has provided acupuncture care in Albuquerque for more than 30 years."
+      },
+      {
+        "name": "Natural Life Acupuncture and Wellness",
+        "rank": 8,
+        "rating": 5.0,
+        "review_count": 8,
+        "review_source": "Google",
+        "address": "1012 Eubank Blvd NE, Albuquerque, NM 87112",
+        "phone": "(505) 298-4325",
+        "website": "https://naturallifeacupuncture.com/",
+        "hours": "Monday Closed; Tuesday 9:00 AM to 6:00 PM; Wednesday 12:00 PM to 6:00 PM; Thursday 9:00 AM to 6:00 PM; Friday 9:00 AM to 3:30 PM; Saturday Closed; Sunday Closed",
+        "services": [
+          "Acupuncture",
+          "Kinesiology",
+          "Pain relief",
+          "Weight loss",
+          "Fertility support"
+        ],
+        "image_url": "https://naturallifeacupuncture.com/wp-content/uploads/2025/07/firstttt.webp",
+        "price_range": null,
+        "specialty": "Acupuncture",
+        "doctor": null,
+        "years_experience": null,
+        "languages": [
+          "English"
+        ],
+        "insurance_accepted": null,
+        "license_warning": null,
+        "limited_reviews": true,
+        "best_for": "Acupuncture with kinesiology",
+        "reviews": [
+          {
+            "source": "ThreeBestRated",
+            "summary": false,
+            "text": "Life changer for the positive! I do kinesiology with Jill and it has been the best decision I've made for self care."
+          }
+        ],
+        "why_it_ranks": "5.0 stars across 8 Google ratings, and one of the three best acupuncture clinics in the city in the 2026 ThreeBestRated list."
+      },
+      {
+        "name": "Dr. Hong Lu, MD",
+        "rank": 9,
+        "rating": 5.0,
+        "review_count": 8,
+        "review_source": "WebMD",
+        "address": "9204 Montgomery Blvd NE Ste B, Albuquerque, NM 87111",
+        "phone": "(505) 293-6888",
+        "website": null,
+        "hours": "Monday 8:30 AM to 6:30 PM; Tuesday 8:30 AM to 6:30 PM; Wednesday 8:30 AM to 6:30 PM; Thursday 8:30 AM to 6:30 PM; Friday 8:30 AM to 6:30 PM; Saturday 9:00 AM to 1:00 PM; Sunday Closed",
+        "services": [
+          "Acupuncture",
+          "Heat therapy",
+          "Massage therapy",
+          "Herbal medicine"
+        ],
+        "image_url": null,
+        "price_range": null,
+        "specialty": "Acupuncture",
+        "doctor": "Dr. Hong Lu, MD",
+        "years_experience": null,
+        "languages": [
+          "Chinese",
+          "English"
+        ],
+        "insurance_accepted": [
+          "Medicare",
+          "Medicaid",
+          "Aetna",
+          "Blue Cross Blue Shield of New Mexico",
+          "Cigna",
+          "Humana",
+          "Presbyterian Health Plan",
+          "UnitedHealthcare"
+        ],
+        "license_warning": null,
+        "limited_reviews": true,
+        "best_for": "Gentle acupuncture for pain and stress",
+        "reviews": [
+          {
+            "source": "WebMD",
+            "summary": false,
+            "text": "Doctor Lu did great job for during my treatment, very nice asking the any questions and professional care."
+          },
+          {
+            "source": "WebMD",
+            "summary": false,
+            "text": "Dr. Lu is an exceptional and knowledgable doctor. She has treated me for various ailments and pain, to include a level 4 laceration that has left me with neorophathy and pain. Her treatment plan has afforded me the ability to manage the pain and provided relief from the inflammation that western medicine could not. She is kind and caring. I trust her completely with all of my health issues."
+          }
+        ],
+        "why_it_ranks": "5.0 stars across 8 WebMD ratings, from a practitioner with more than 30 years of experience at Rainbow Chinese Medicine Clinic, now in its 25th year."
+      },
+      {
+        "name": "Anshin Japanese Acupuncture",
+        "rank": 10,
+        "rating": 5.0,
+        "review_count": 5,
+        "review_source": "Google",
+        "address": "5800 McLeod Rd NE Ste C, Albuquerque, NM 87109",
+        "phone": "(505) 750-2764",
+        "website": "https://www.anshinacupuncture.com/",
+        "hours": "Monday 10:00 AM to 6:00 PM; Tuesday 10:00 AM to 6:00 PM; Wednesday 10:00 AM to 6:00 PM; Thursday Closed; Friday 10:00 AM to 6:00 PM; Saturday Closed; Sunday Closed",
+        "services": [
+          "Japanese acupuncture",
+          "Bodywork",
+          "Herbalism"
+        ],
+        "image_url": "https://static.wixstatic.com/media/b2af03_a8fbb32d50aa45608eaae4925b57a258~mv2_d_6000_4000_s_4_2.jpg",
+        "price_range": "$",
+        "specialty": "Acupuncture",
+        "doctor": "Dr. Eric Michaelsen, DOM",
+        "years_experience": null,
+        "languages": [
+          "English"
+        ],
+        "insurance_accepted": null,
+        "license_warning": null,
+        "limited_reviews": true,
+        "best_for": "Gentle Japanese acupuncture",
+        "reviews": [
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "Google reviewers give Anshin Japanese Acupuncture 5.0 stars across 5 ratings."
+          }
+        ],
+        "why_it_ranks": "5.0 stars across 5 Google ratings, offering gentle Japanese meridian therapy from Dr. Eric Michaelsen."
+      }
+    ],
+    "keyword": "best acupuncture in albuquerque",
+    "slug": "best-acupuncture-in-albuquerque"
+  }
+]
