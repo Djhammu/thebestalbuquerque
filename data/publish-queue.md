@@ -2,15 +2,15 @@
 
 - Raw keywords in the list: **2060** (matches the user's Google Sheet albuquerque_refined_keywords, verified 2026-11-29 — identical lists)
 - Canonical pages after dedup: **814**
-- Already published (done): **61**
-- Still to publish (queued): **750**
+- Already published (done): **63**
+- Still to publish (queued): **748**
 - Skipped: **3**
 
 ## Pages per category
 
 | Category | Total | Done | Queued |
 |---|---:|---:|---:|
-| Restaurants and Hotels | 291 | 2 | 289 |
+| Restaurants and Hotels | 291 | 4 | 287 |
 | Doctors and Health | 110 | 49 | 58 |
 | Home Services | 92 | 1 | 91 |
 | Beauty and Wellness | 61 | 1 | 60 |
@@ -46,3 +46,4 @@
 - The 20 done pages keep their existing live slugs (two keep a `reviews` suffix and two keep an `nm` suffix from the original build). Queued pages use clean slugs with no `reviews`, year, or trailing `nm`.
 - Order inside each category: published pages first, then high-intent queued pages (doctors, lawyers, dentists, plumbers, dealers, roofers, electricians), then the rest alphabetically.
 - "best dentist albuquerque journal" stays queued pending the user's GS Dental merge decision — do NOT research it as a standalone page.
+- Publishing order is now LOWEST KD FIRST (user instruction 2026-11-29): the ranked order lives in data/low-kd-order.json (191 queued pages with KD from the sheet; 559 queued pages have no KD data and follow after).

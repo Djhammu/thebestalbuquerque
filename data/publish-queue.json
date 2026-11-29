@@ -2946,8 +2946,8 @@
           "best breakfast burritos albuquerque",
           "best breakfast burritos in albuquerque"
         ],
-        "status": "queued",
-        "batch": null
+        "status": "done",
+        "batch": "ah"
       },
       {
         "keyword": "best breakfast in albuquerque old town",
@@ -5281,8 +5281,8 @@
           "best tacos in albuquerque new mexico",
           "best tacos in albuquerque nm"
         ],
-        "status": "queued",
-        "batch": null
+        "status": "done",
+        "batch": "ah"
       },
       {
         "keyword": "best take out food albuquerque",
@@ -7485,8 +7485,8 @@
     ]
   },
   "summary": {
-    "done": 61,
-    "queued": 750,
+    "done": 63,
+    "queued": 748,
     "skipped": 3
   }
 }

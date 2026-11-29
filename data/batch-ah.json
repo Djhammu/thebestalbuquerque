@@ -1,0 +1,890 @@
+[
+  {
+    "keyword": "best tacos in albuquerque",
+    "slug": "best-tacos-in-albuquerque",
+    "ratings_pulled": "2026-11-29",
+    "businesses": [
+      {
+        "address": "1715 2nd St SW, Albuquerque, NM 87102",
+        "best_for": "Carne adovada tacos",
+        "doctor": null,
+        "hours": "Monday to Sunday 7:00 AM to 7:00 PM",
+        "image_url": "https://irp.cdn-website.com//1e3c0fd47a1f4b038c0f25d886f7848a/dms3rep/multi/opt/tacos2-1920w.jpg",
+        "insurance_accepted": null,
+        "languages": null,
+        "license_warning": null,
+        "limited_reviews": false,
+        "name": "El Modelo Mexican Foods",
+        "phone": "(505) 242-1843",
+        "price_range": "$10 to $20",
+        "rank": 1,
+        "rating": 4.5,
+        "review_count": 6868,
+        "review_source": "Google",
+        "reviews": [
+          {
+            "source": "Google",
+            "summary": false,
+            "text": "Wow!!! Talk about absolute perfection! From the service to the outstanding food. We were in Albuquerque for 4 days and we went here for breakfast three of the four days and lunch on our way to the airport."
+          },
+          {
+            "source": "Google",
+            "summary": false,
+            "text": "Good customer service and great atmosphere. Fresh tasting food and red chili. The Mexican plate was more than enough food"
+          }
+        ],
+        "services": [
+          "Carne adovada tacos",
+          "Beef tacos",
+          "Chicken tacos",
+          "Tamales",
+          "Stuffed sopapillas",
+          "Chile rellenos",
+          "Breakfast burritos",
+          "Enchiladas"
+        ],
+        "specialty": "Mexican Restaurant",
+        "website": "https://www.elmodelomexicanfood.com/",
+        "why_it_ranks": "4.5 stars across 6,868 Google ratings, the most reviewed taco spot in Albuquerque and the highest score on this list.",
+        "years_experience": null
+      },
+      {
+        "address": "816 Old Coors Dr SW, Albuquerque, NM 87121",
+        "best_for": "Birria tacos and mole",
+        "doctor": null,
+        "hours": "Sunday 10:00 AM to 9:00 PM; Monday to Friday 11:00 AM to 10:00 PM; Saturday 10:00 AM to 10:00 PM",
+        "image_url": "https://cdn.placejoys.com/595-oy-photo-5.jpg",
+        "insurance_accepted": null,
+        "languages": null,
+        "license_warning": null,
+        "limited_reviews": false,
+        "name": "La Guelaguetza",
+        "phone": "(505) 916-0095",
+        "price_range": "$",
+        "rank": 2,
+        "rating": 4.8,
+        "review_count": 2308,
+        "review_source": "Google",
+        "reviews": [
+          {
+            "source": "Google",
+            "summary": false,
+            "text": "The mole was incredible, we got it with all 3 mole so we could try them all. So rich and complex, absolutely loved it! We also got the birria tacos, perfectly executed, no notes!"
+          },
+          {
+            "source": "Google",
+            "summary": false,
+            "text": "The black chicken mole and pizza birria were delicious! Perfect spot for lunch! The prices were reasonable too!"
+          }
+        ],
+        "services": [
+          "Birria tacos",
+          "Quesabirria tacos",
+          "Birria pizza",
+          "Mole enchiladas",
+          "Tamales",
+          "Tacos de chorizo",
+          "Tacos de lengua",
+          "Tacos dorados"
+        ],
+        "specialty": "Mexican Restaurant",
+        "website": "https://laguelaguetza.shop/",
+        "why_it_ranks": "4.8 stars across 2,308 Google ratings, the second highest score on this list.",
+        "years_experience": null
+      },
+      {
+        "address": "820 Bridge Blvd SW, Albuquerque, NM 87105",
+        "best_for": "Al pastor tacos",
+        "doctor": null,
+        "hours": "Monday to Thursday 8:00 AM to 10:00 PM; Friday to Saturday 8:00 AM to 11:00 PM; Sunday 8:00 AM to 10:00 PM",
+        "image_url": "https://cdn.restaurants-info.com/elpaisataqueria/22240-albums-4.jpg",
+        "insurance_accepted": null,
+        "languages": null,
+        "license_warning": null,
+        "limited_reviews": false,
+        "name": "El Paisa Taqueria",
+        "phone": "(505) 452-8997",
+        "price_range": "$",
+        "rank": 3,
+        "rating": 4.4,
+        "review_count": 3509,
+        "review_source": "Google",
+        "reviews": [
+          {
+            "source": "Google",
+            "summary": false,
+            "text": "Authentic tacos and salsas. Cash only! Clean and comfortable covered patio seating. It doesn't get any better than this."
+          },
+          {
+            "source": "Google",
+            "summary": false,
+            "text": "Super authentic. Affordable, burritos are full and filling. Atmosphere is authentic mexico, not fancy, locals frequent this place. We felt right at home and loved it. Value was great. Glad we came. Walk up window with picnic style seating."
+          }
+        ],
+        "services": [
+          "Al pastor tacos",
+          "Carne asada tacos",
+          "Lengua tacos",
+          "Barbacoa tacos",
+          "Gorditas",
+          "Tortas",
+          "Burritos",
+          "Aguas frescas"
+        ],
+        "specialty": "Tacos",
+        "website": "https://elpaisataqueria.shop/",
+        "why_it_ranks": "4.4 stars across 3,509 Google ratings.",
+        "years_experience": null
+      },
+      {
+        "address": "300 Menaul Blvd NW, Albuquerque, NM 87107",
+        "best_for": "Al pastor tacos",
+        "doctor": null,
+        "hours": "Monday to Saturday 7:00 AM to 7:00 PM; Sunday Closed",
+        "image_url": "https://tacotuesday.com/wp-content/uploads/2022/12/rsw_1280-2-21.webp",
+        "insurance_accepted": null,
+        "languages": null,
+        "license_warning": null,
+        "limited_reviews": false,
+        "name": "Taqueria Mexico",
+        "phone": "(505) 242-3445",
+        "price_range": "$",
+        "rank": 4,
+        "rating": 4.6,
+        "review_count": 2255,
+        "review_source": "Google",
+        "reviews": [
+          {
+            "source": "Google",
+            "summary": false,
+            "text": "The quality of food at this place and service is simply some of the best around. Everything they serve is phenomenal and filling."
+          },
+          {
+            "source": "Google",
+            "summary": false,
+            "text": "Great food, tasty and reasonably priced. Attentive service, especially for our large party."
+          }
+        ],
+        "services": [
+          "Al pastor tacos",
+          "Barbacoa tacos",
+          "Carnitas tacos",
+          "Carne asada tacos",
+          "Shrimp tacos",
+          "Lengua tacos",
+          "Combination plates",
+          "Posole"
+        ],
+        "specialty": "Tacos",
+        "website": "http://www.taqueriamexicoabq.com/",
+        "why_it_ranks": "4.6 stars across 2,255 Google ratings.",
+        "years_experience": null
+      },
+      {
+        "address": "8900 San Mateo Blvd NE Ste I, Albuquerque, NM 87113",
+        "best_for": "Mexico City street tacos",
+        "doctor": null,
+        "hours": "Monday to Thursday 11:00 AM to 9:00 PM; Friday to Saturday 11:00 AM to 10:00 PM; Sunday 11:00 AM to 9:00 PM",
+        "image_url": "https://nmdarksidebrewcrew.com/wp-content/uploads/2020/03/lareformatacotuesday.jpg?w=630&h=840&crop=1",
+        "insurance_accepted": null,
+        "languages": null,
+        "license_warning": null,
+        "limited_reviews": false,
+        "name": "La Reforma Brewery",
+        "phone": "(505) 717-1361",
+        "price_range": "$$",
+        "rank": 5,
+        "rating": 4.7,
+        "review_count": 1551,
+        "review_source": "Google",
+        "reviews": [
+          {
+            "source": "Google",
+            "summary": false,
+            "text": "We had the carne asada tacos, carne asada fries, and chicken flautas, and every dish was packed with flavor! The carne asada was tender, juicy, and perfectly seasoned. The tacos were simple yet delicious, letting the quality of the meat shine."
+          },
+          {
+            "source": "Google",
+            "summary": false,
+            "text": "The Mexican street tacos are the best we've found so far, the corn tortillas are handmade!"
+          }
+        ],
+        "services": [
+          "Carne asada tacos",
+          "Al pastor tacos",
+          "House made tortillas",
+          "Pozole",
+          "Quesadillas",
+          "Nachos",
+          "Churros",
+          "Craft beer"
+        ],
+        "specialty": "Tacos",
+        "website": "http://lareforma.net/",
+        "why_it_ranks": "4.7 stars across 1,551 Google ratings.",
+        "years_experience": null
+      },
+      {
+        "address": "1950 Juan Tabo Blvd NE Ste H, Albuquerque, NM 87112",
+        "best_for": "Taco Tuesday deal",
+        "doctor": null,
+        "hours": "Tuesday to Saturday 11:00 AM to 8:00 PM; Sunday and Monday Closed",
+        "image_url": "https://media-cdn.grubhub.com/image/upload/d_search:browse-images:default.jpg/w_1200,q_auto,fl_lossy,dpr_auto,c_fill,f_auto,h_800,g_center/ga42zpfiz12y98trwzpu",
+        "insurance_accepted": null,
+        "languages": null,
+        "license_warning": null,
+        "limited_reviews": false,
+        "name": "La Salita Restaurant",
+        "phone": "(505) 299-9968",
+        "price_range": null,
+        "rank": 6,
+        "rating": 4.3,
+        "review_count": 1894,
+        "review_source": "Google",
+        "reviews": [
+          {
+            "source": "Google",
+            "summary": false,
+            "text": "Great food. Nice atmosphere. Good service. They have a nice variety of options."
+          },
+          {
+            "source": "Google",
+            "summary": false,
+            "text": "this place is amazing. i mean amazing. top quality food, wait staff is extremely attentive, music, paintings, all of it is just amazing. i'd give 6 stars, but sadly google is very rude and won't let me go above the limit"
+          }
+        ],
+        "services": [
+          "Beef tacos",
+          "Chicken tacos",
+          "Green chile pork tacos",
+          "Vegan tacos",
+          "Chiles rellenos",
+          "Enchiladas",
+          "Sopapillas",
+          "Taco Tuesday special"
+        ],
+        "specialty": "Mexican Restaurant",
+        "website": "http://lasalita.com/",
+        "why_it_ranks": "4.3 stars across 1,894 Google ratings.",
+        "years_experience": null
+      },
+      {
+        "address": "4545 Alameda Blvd NE, Albuquerque, NM 87113",
+        "best_for": "QuesaBirria tacos",
+        "doctor": null,
+        "hours": "Monday to Friday 7:00 AM to 8:00 PM; Saturday 8:30 AM to 8:00 PM; Sunday Closed",
+        "image_url": "https://images.squarespace-cdn.com/content/v1/64d99ec1391a2520151054a5/1750117320357-OJJJYNUZO2G7WFFOIUQO/Rio_Tacos.JPEG?format=1500w",
+        "insurance_accepted": null,
+        "languages": null,
+        "license_warning": null,
+        "limited_reviews": false,
+        "name": "RioTacos Co",
+        "phone": "(505) 357-1408",
+        "price_range": "$",
+        "rank": 7,
+        "rating": 4.7,
+        "review_count": 586,
+        "review_source": "Google",
+        "reviews": [
+          {
+            "source": "Google",
+            "summary": false,
+            "text": "Wow, every time we come here, we are never disappointed. The service is excellent, friendly and welcoming. It's always so clean. But best of all THE FOOD! Everything we have tried is so good but my favorite is the Rio Grande Quesadilla with barbacoa."
+          },
+          {
+            "source": "Google",
+            "summary": false,
+            "text": "I drive 20 minutes for the QuesaBirria and the Rio Grande Quesadilla."
+          }
+        ],
+        "services": [
+          "QuesaBirria tacos",
+          "Carne asada tacos",
+          "Al pastor tacos",
+          "Barbacoa tacos",
+          "Rio Grande quesadilla",
+          "Burritos",
+          "Chilaquiles",
+          "Breakfast tacos"
+        ],
+        "specialty": "Tacos",
+        "website": "https://riotacosco.com/",
+        "why_it_ranks": "4.7 stars across 586 Google ratings.",
+        "years_experience": null
+      },
+      {
+        "address": "3925 Las Estancias Way, Albuquerque, NM 87121",
+        "best_for": "Carne asada tacos and micheladas",
+        "doctor": null,
+        "hours": "Monday to Saturday 11:00 AM to 8:00 PM; Sunday Closed",
+        "image_url": "https://d1w7312wesee68.cloudfront.net/Dg_4UaEBDfRMy3CoKWHplHiAF5UmhTYCkqnVz2PLE38/resize:fit:720:720/plain/s3://toasttab/restaurants/restaurant-217838000000000000/menu/items/5/item-1200000000531710045_1731443399.jpg",
+        "insurance_accepted": null,
+        "languages": null,
+        "license_warning": null,
+        "limited_reviews": false,
+        "name": "Miches",
+        "phone": "(505) 407-2058",
+        "price_range": "$$",
+        "rank": 8,
+        "rating": 4.9,
+        "review_count": 440,
+        "review_source": "Google",
+        "reviews": [
+          {
+            "source": "Google",
+            "summary": false,
+            "text": "Miches did not disappoint! The micheladas were next-level, so flavorful and refreshing. I tried a few, but the pepino michelada was hands down my favorite, super crisp and perfectly balanced. The carne asada fries were amazing, loaded, and packed with flavor in every bite."
+          },
+          {
+            "source": "Google",
+            "summary": false,
+            "text": "If you're looking for amazing food, great vibes, and top-tier micheladas, Miches in the South Valley is a must-visit! My friend Sara and I stopped by and tried the tacos, fries, nachos, and the michelada flight, and let me tell you, 10/10 on the food and 100/10 on the experience!"
+          }
+        ],
+        "services": [
+          "Carne asada tacos",
+          "Al pastor tacos",
+          "Ceviche nachos",
+          "Michelada flight",
+          "Loaded fries",
+          "Quesadillas",
+          "Shrimp cocktail",
+          "Aguachiles"
+        ],
+        "specialty": "Mexican Restaurant",
+        "website": null,
+        "why_it_ranks": "4.9 stars across 440 Google ratings, the highest rating on this list.",
+        "years_experience": null
+      },
+      {
+        "address": "7319 4th St NW UNIT 1, Los Ranchos De Albuquerque, NM 87107",
+        "best_for": "Birria tacos",
+        "doctor": null,
+        "hours": "Tuesday to Saturday 10:00 AM to 7:00 PM; Sunday 10:00 AM to 4:00 PM; Monday Closed",
+        "image_url": "https://assets.sagemenu.com/don-choche-tacos-y-cerveza-albuquerque/gallery/gallery03-2.webp",
+        "insurance_accepted": null,
+        "languages": null,
+        "license_warning": null,
+        "limited_reviews": false,
+        "name": "Don Choche Tacos Y Cerveza",
+        "phone": "(505) 433-2242",
+        "price_range": "$",
+        "rank": 9,
+        "rating": 4.4,
+        "review_count": 810,
+        "review_source": "Google",
+        "reviews": [
+          {
+            "source": "Google",
+            "summary": false,
+            "text": "This place was highly suggested to me by multiple locals, and it does not disappoint! I thoroughly enjoyed the birria tacos, the consomé was the best I've ever had, and if I am ever driving through New Mexico again, I will come here specifically for the birria tacos, hands down."
+          },
+          {
+            "source": "Google",
+            "summary": false,
+            "text": "Been coming to this location for years. The food is absolutely amazing everytime and the different salsas to choose from is such a treat."
+          }
+        ],
+        "services": [
+          "Birria tacos",
+          "Carne asada tacos",
+          "Al pastor tacos",
+          "Carnitas tacos",
+          "Green chile brisket tacos",
+          "Molcajetes",
+          "Menudo",
+          "Salsa bar"
+        ],
+        "specialty": "Tacos",
+        "website": "http://www.donchochetacosycerveza.com/",
+        "why_it_ranks": "4.4 stars across 810 Google ratings.",
+        "years_experience": null
+      },
+      {
+        "address": "5400 Central Ave SE a101, Albuquerque, NM 87108",
+        "best_for": "Birria tacos",
+        "doctor": null,
+        "hours": "Monday to Sunday 10:00 AM to 10:00 PM",
+        "image_url": "https://images.biterapp.com/08ec62fb-da74-443b-9299-a9e0869ab352.jpg",
+        "insurance_accepted": null,
+        "languages": null,
+        "license_warning": null,
+        "limited_reviews": false,
+        "name": "Torres Birria & Taco Shop",
+        "phone": "(505) 480-0217",
+        "price_range": "$",
+        "rank": 10,
+        "rating": 4.6,
+        "review_count": 351,
+        "review_source": "Google",
+        "reviews": [
+          {
+            "source": "Google",
+            "summary": false,
+            "text": "Some of the best birria in the city. I've tried many other places and this place is ALWAYS great! Flavor is amazing, prices for the combo are great. I love that I can get some tacos and sides for under $15. The service is always great and the quality and service is consistent! Everything is good, the Birria, the rice, beans, and the salsa is spicy and flavorful. I will keep coming back!"
+          },
+          {
+            "source": "Google",
+            "summary": false,
+            "text": "Holy moly! We tried this place for the first time and got lucky enough to notice their Thursday special, which was an absolutely bargain. We had two Birria tacos, a drink, and a HUGE bowl of birria ramen for $10 each. We came starving and, while we got close, still couldn't quite finish our bowls."
+          }
+        ],
+        "services": [
+          "Birria tacos",
+          "QuesaBirria quesadilla",
+          "Birria pizza",
+          "Birria ramen",
+          "Al pastor tacos",
+          "Carne asada tacos",
+          "Barbacoa",
+          "Horchata"
+        ],
+        "specialty": "Taco Shop",
+        "website": "https://torresbirriatacoshop.dine.online/",
+        "why_it_ranks": "4.6 stars across 351 Google ratings.",
+        "years_experience": null
+      }
+    ]
+  },
+  {
+    "businesses": [
+      {
+        "address": "2400 Central Ave SE, Albuquerque, NM 87106",
+        "best_for": "The classic UNM burrito",
+        "doctor": null,
+        "hours": "Monday to Sunday 5:00 AM to 12:00 AM",
+        "image_url": "http://travelawaits.com/wp-content/uploads/2023/06/frontier-breakfast-burrito.jpg",
+        "insurance_accepted": null,
+        "languages": null,
+        "license_warning": null,
+        "limited_reviews": false,
+        "name": "Frontier Restaurant",
+        "phone": "(505) 266-0550",
+        "price_range": "$",
+        "rank": 1,
+        "rating": 4.5,
+        "review_count": 11075,
+        "review_source": "Google",
+        "reviews": [
+          {
+            "source": "Google",
+            "summary": false,
+            "text": "This restaurant has the most amazing cinnammon rolls! They don't have nuts nor are they covered in glaze like in other states. Instead the sweet rolls are smothered in warm melted butter and you will need a knife and fork to eat it! The western hash browns with red and green chiles is both spicy and delicious. But best of all is the coffee which is served in to-go cups."
+          },
+          {
+            "source": "Google",
+            "summary": false,
+            "text": "The Frontier is an old Alburqueque institution, serving up heaping portions of old American and New Mexican standbys cafeteria style. The green chile stew is probably the single best item on the large menu and thankfully it can be added to just about any dish. Every city should have a place like this, where you can go any hour of the day for a home cooked hot meal at a good price. The Frontier Burrito smothered with the green stuff is best item on the menu and consistently excellent."
+          }
+        ],
+        "services": [
+          "Breakfast burritos",
+          "Green chile stew",
+          "Carne adovada",
+          "Handmade flour tortillas",
+          "Fresh squeezed orange juice",
+          "Sweet rolls",
+          "Green chile cheeseburgers",
+          "Takeout"
+        ],
+        "specialty": "Breakfast Burritos",
+        "website": "https://www.frontierrestaurant.com/",
+        "why_it_ranks": "4.5 stars across 11,075 Google ratings, the most reviewed restaurant on this list and the highest score.",
+        "years_experience": null
+      },
+      {
+        "address": "1715 2nd St SW, Albuquerque, NM 87102",
+        "best_for": "Takeout burritos since 1929",
+        "doctor": null,
+        "hours": "Monday to Sunday 7:00 AM to 7:00 PM",
+        "image_url": "https://irp.cdn-website.com//1e3c0fd47a1f4b038c0f25d886f7848a/dms3rep/multi/opt/tacos2-1920w.jpg",
+        "insurance_accepted": null,
+        "languages": null,
+        "license_warning": null,
+        "limited_reviews": false,
+        "name": "El Modelo Mexican Foods",
+        "phone": "(505) 242-1843",
+        "price_range": "$",
+        "rank": 2,
+        "rating": 4.5,
+        "review_count": 6868,
+        "review_source": "Google",
+        "reviews": [
+          {
+            "source": "Google",
+            "summary": false,
+            "text": "Unique establishment with incredible New Mexican food. Some of the best carne adovada I have ever had and the tortillas are delicious. The brisket was also wonderful- tender and flavorful. I would imagine everything here is great. A true gem."
+          },
+          {
+            "source": "Google",
+            "summary": false,
+            "text": "This is carryout only, but we'll worth it. Some local patrons suggested the sopapilla & they were right on. I added some bacon and recommend this for meat eaters."
+          }
+        ],
+        "services": [
+          "Breakfast burritos",
+          "Carne adovada burritos",
+          "Tamales",
+          "Handmade tortillas",
+          "Sopapillas",
+          "Huevos rancheros",
+          "Red chile",
+          "Green chile"
+        ],
+        "specialty": "Breakfast Burritos",
+        "website": "https://www.elmodelomexicanfood.com/",
+        "why_it_ranks": "4.5 stars across 6,868 Google ratings, the second highest score on this list.",
+        "years_experience": null
+      },
+      {
+        "address": "6230 4th St NW, Los Ranchos De Albuquerque, NM 87107",
+        "best_for": "Handheld breakfast burrito",
+        "doctor": null,
+        "hours": "Monday to Thursday 11:00 AM to 9:00 PM; Friday to Saturday 11:00 AM to 10:00 PM; Sunday 10:00 AM to 9:00 PM",
+        "image_url": "https://www.findingtheuniverse.com/wp-content/uploads/2017/01/Sadie2527s2BRestaurant2BAlbuquerque2BNew2BMexico2Bby2BLaurence2BNorah.jpg",
+        "insurance_accepted": null,
+        "languages": null,
+        "license_warning": null,
+        "limited_reviews": false,
+        "name": "Sadie's of New Mexico",
+        "phone": "(505) 345-5339",
+        "price_range": "$$",
+        "rank": 3,
+        "rating": 4.3,
+        "review_count": 7282,
+        "review_source": "Google",
+        "reviews": [
+          {
+            "source": "Google",
+            "summary": false,
+            "text": "This really has the feel of a family owned restaurant. As you enter you go through a gallery of the original owners into a wide open space with a very cool mural, really giving you the feel of old New Mexico. What I liked about their menu was that they gave you a choice of small, medium, and large on some of the combos. I've been noticing lately that I have a hard time finishing a full meal. So, I ordered one tamale with beans over potatoes. Not a big fan of beans with potatoes,, but the tamale was very tasty. and the salsa on point."
+          },
+          {
+            "source": "Google",
+            "summary": false,
+            "text": "This was a great dining experience. The staff was friendly, professional, and attentive. The restaurant was clean, inviting, and we'll kept. The food was delicious with very large portions. We easily could have shared a plate and had leftovers as well. I will definitely eat here again."
+          }
+        ],
+        "services": [
+          "Breakfast burritos",
+          "Handheld breakfast burritos",
+          "Huevos rancheros",
+          "Carne adovada",
+          "Salsa and sopapillas",
+          "Green chile stew",
+          "Enchiladas",
+          "Margaritas"
+        ],
+        "specialty": "Breakfast Burritos",
+        "website": "https://www.sadiesofnewmexico.com/",
+        "why_it_ranks": "4.3 stars across 7,282 Google ratings, the third highest score on this list.",
+        "years_experience": null
+      },
+      {
+        "address": "1134 Mountain Rd NW, Albuquerque, NM 87102",
+        "best_for": "Blue corn breakfast burrito",
+        "doctor": null,
+        "hours": "Monday to Sunday 7:00 AM to 8:00 PM",
+        "image_url": "https://fastfoodclub.com/wp-content/uploads/2026/01/The-ORIGINAL-Cocina-Azul-at-12th-amp-Mountain-Rd-Albuquerque-New-Mexico-1.jpg",
+        "insurance_accepted": null,
+        "languages": null,
+        "license_warning": null,
+        "limited_reviews": false,
+        "name": "The ORIGINAL Cocina Azul at 12th & Mountain Rd",
+        "phone": "(505) 831-2500",
+        "price_range": "$",
+        "rank": 4,
+        "rating": 4.5,
+        "review_count": 4613,
+        "review_source": "Google",
+        "reviews": [
+          {
+            "source": "Google",
+            "summary": false,
+            "text": "Queso in the tortilla bowl with green chiles was excellent. My wife said they were the best chicken tacos she's ever had and the guacamole was fabulous."
+          },
+          {
+            "source": "Google",
+            "summary": false,
+            "text": "We had a pre Valentine's Day breakfast and it was amazing! Felt like we were dining in a different city! Impeccable service and the food was delicious! Can't wait to go back and try more dishes! The Red Velvet waffles were so aromatic and tangy with the fresh berries!"
+          }
+        ],
+        "services": [
+          "Burrito Azul",
+          "Blue corn tortillas",
+          "Carne adovada",
+          "Huevos rancheros",
+          "Green chile stew",
+          "Sopapillas",
+          "Red chile",
+          "Green chile"
+        ],
+        "specialty": "Breakfast Burritos",
+        "website": "https://cocinaazul.com/",
+        "why_it_ranks": "4.5 stars across 4,613 Google ratings.",
+        "years_experience": null
+      },
+      {
+        "address": "1830 Lomas Blvd NE, Albuquerque, NM 87106",
+        "best_for": "All day breakfast burritos",
+        "doctor": null,
+        "hours": "Monday to Saturday 6:00 AM to 8:00 PM; Sunday 7:00 AM to 8:00 PM",
+        "image_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgjHfB3wXqtx6nAWCcMwKr7EN6UaFXkpDZ7sc__KuJdbWjid11OtE7SF6PrvM-0aRQIUo4-nuM_s6M-arcQEwxKAb6Y1sCuyE4UWAX-PG3NzKGKbo99DnTBdR4me0k2dehKtfaRufD-5KI7/s400/golden-pride.jpg",
+        "insurance_accepted": null,
+        "languages": null,
+        "license_warning": null,
+        "limited_reviews": false,
+        "name": "Golden Pride",
+        "phone": "(505) 242-2181",
+        "price_range": "$",
+        "rank": 5,
+        "rating": 4.4,
+        "review_count": 4427,
+        "review_source": "Google",
+        "reviews": [
+          {
+            "source": "Google",
+            "summary": false,
+            "text": "One of the best breakfast burritos in town. They don't overstuff them like other places."
+          },
+          {
+            "source": "Google",
+            "summary": false,
+            "text": "Wanted to call in my order and they didn't answer. No worries though, they're dialed in! ! Had 3 cars ahead of me and was out of there with Super super good food within about 15min or less. Staff was friendly! Ordered 2lbs of Rib and didn't even touch the sauce (only tasted it). Dinner Salad was solid and Mac'N Cheese was nice and hearty. We will be back !"
+          }
+        ],
+        "services": [
+          "Breakfast burritos",
+          "BBQ chicken",
+          "Smoked ribs",
+          "Sweet rolls",
+          "Green chile stew",
+          "Carne adovada burritos",
+          "Handmade flour tortillas",
+          "Drive thru"
+        ],
+        "specialty": "Breakfast Burritos",
+        "website": "https://goldenpride.com/",
+        "why_it_ranks": "4.4 stars across 4,427 Google ratings.",
+        "years_experience": null
+      },
+      {
+        "address": "1502 4th St SW, Albuquerque, NM 87102",
+        "best_for": "Smothered breakfast burrito",
+        "doctor": null,
+        "hours": "Monday to Friday 7:30 AM to 3:00 PM; Saturday 7:30 AM to 2:30 PM; Sunday Closed",
+        "image_url": "https://newmexiconomad.com/wp-content/uploads/2024/01/Barelas-Coffee-House-breakfast-burrito-green.jpg",
+        "insurance_accepted": null,
+        "languages": null,
+        "license_warning": null,
+        "limited_reviews": false,
+        "name": "Barelas Coffee House",
+        "phone": "(505) 843-7577",
+        "price_range": "$$",
+        "rank": 6,
+        "rating": 4.6,
+        "review_count": 2198,
+        "review_source": "Google",
+        "reviews": [
+          {
+            "source": "Google",
+            "summary": false,
+            "text": "Barelas Coffee House isn't just a breakfast spot—it's a living artifact of New Mexico."
+          },
+          {
+            "source": "Google",
+            "summary": false,
+            "text": "An epic breakfast. Barelas is a cultural icon and they should be considering it for a World Heritage Site."
+          }
+        ],
+        "services": [
+          "Breakfast burritos",
+          "Huevos rancheros",
+          "Carne adovada enchiladas",
+          "Posole",
+          "Menudo",
+          "Homemade tortillas",
+          "Red chile",
+          "Green chile"
+        ],
+        "specialty": "Breakfast Burritos",
+        "website": "https://barelas-coffee-house.site/",
+        "why_it_ranks": "4.6 stars across 2,198 Google ratings.",
+        "years_experience": null
+      },
+      {
+        "address": "1025 4th St NW, Albuquerque, NM 87102",
+        "best_for": "Breakfast burrito and sopapillas",
+        "doctor": null,
+        "hours": "Monday to Tuesday 10:00 AM to 8:00 PM; Wednesday Closed; Thursday to Saturday 10:00 AM to 8:00 PM; Sunday 9:00 AM to 8:00 PM",
+        "image_url": "https://monroeschile.com/images/design/slide1.webp",
+        "insurance_accepted": null,
+        "languages": null,
+        "license_warning": null,
+        "limited_reviews": false,
+        "name": "Monroe's Restaurant",
+        "phone": "(505) 242-1111",
+        "price_range": "$",
+        "rank": 7,
+        "rating": 4.4,
+        "review_count": 2977,
+        "review_source": "Google",
+        "reviews": [
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "Reviewers praise the green enchiladas, the friendly team service and the airy dining room, and many describe Monroe's as a longtime family favorite."
+          }
+        ],
+        "services": [
+          "Breakfast burritos",
+          "Huevos rancheros",
+          "Green chile cheeseburgers",
+          "Enchiladas",
+          "Sopapillas",
+          "Indian tacos",
+          "Red chile",
+          "Green chile"
+        ],
+        "specialty": "Breakfast Burritos",
+        "website": "https://www.monroeschile.com/",
+        "why_it_ranks": "4.4 stars across 2,977 Google ratings.",
+        "years_experience": null
+      },
+      {
+        "address": "730 Juan Tabo Blvd NE, Albuquerque, NM 87123",
+        "best_for": "Big smothered burritos",
+        "doctor": null,
+        "hours": "Monday to Sunday 6:30 AM to 2:00 PM",
+        "image_url": "https://img.cdn4dd.com/cdn-cgi/image/fit=cover,width=1000,height=300,format=auto,quality=80/https://doordash-static.s3.amazonaws.com/media/store/header/4b28e726-795c-4fcc-b924-8c2bef0e23a7.jpg",
+        "insurance_accepted": null,
+        "languages": null,
+        "license_warning": null,
+        "limited_reviews": false,
+        "name": "Weck's",
+        "phone": "(505) 293-3154",
+        "price_range": "$",
+        "rank": 8,
+        "rating": 4.6,
+        "review_count": 1818,
+        "review_source": "Google",
+        "reviews": [
+          {
+            "source": "Google",
+            "summary": false,
+            "text": "Our go to place for breakfast. Wonderful food and service. Friendly family environment. Had the breakfast burrito smothered in red and green chili, best in town!!! My wife had chicken fried steak breakfast, she loved it!!! Highly recommend."
+          },
+          {
+            "source": "Google",
+            "summary": false,
+            "text": "Best breakfast so far. Their service is excellent too. It is super packed and I still got sat in 8 mins."
+          }
+        ],
+        "services": [
+          "Breakfast burritos",
+          "Chicken fried steak burrito",
+          "Papas plates",
+          "Huevos rancheros",
+          "Breakfast enchiladas",
+          "Red chile",
+          "Green chile",
+          "Pancakes"
+        ],
+        "specialty": "Breakfast Burritos",
+        "website": "https://www.wecksinc.com/",
+        "why_it_ranks": "4.6 stars across 1,818 Google ratings.",
+        "years_experience": null
+      },
+      {
+        "address": "1736 Central Ave SW, Albuquerque, NM 87104",
+        "best_for": "Breakfast all day",
+        "doctor": null,
+        "hours": "Monday to Sunday 8:00 AM to 3:00 PM",
+        "image_url": "https://digitalharvest.io/wp-content/uploads/2025/05/2-1024x682.jpg",
+        "insurance_accepted": null,
+        "languages": null,
+        "license_warning": null,
+        "limited_reviews": false,
+        "name": "Garcia's Kitchen - The Original",
+        "phone": "(505) 842-0273",
+        "price_range": "$",
+        "rank": 9,
+        "rating": 4.3,
+        "review_count": 2889,
+        "review_source": "Google",
+        "reviews": [
+          {
+            "source": "Google",
+            "summary": false,
+            "text": "Wish I would've taken pictures, it was a great place. I had been to Garcia's, but not this one. I love how they have all the different rooms. The food was excellent."
+          },
+          {
+            "source": "Google",
+            "summary": false,
+            "text": "Service was perfect, food was delicious and satisfying! A great stop for out of towners."
+          }
+        ],
+        "services": [
+          "Breakfast burritos",
+          "Carne adovada",
+          "Green chile stew",
+          "Menudo",
+          "Tamales",
+          "Red chile",
+          "Green chile"
+        ],
+        "specialty": "Breakfast Burritos",
+        "website": "https://garciaskitchen.com/",
+        "why_it_ranks": "4.3 stars across 2,889 Google ratings.",
+        "years_experience": null
+      },
+      {
+        "address": "4401 Wyoming Blvd NE, Albuquerque, NM 87111",
+        "best_for": "Giant breakfast burrito",
+        "doctor": null,
+        "hours": "Monday to Sunday 7:30 AM to 3:00 PM",
+        "image_url": "https://s3-media0.fl.yelpcdn.com/bphoto/aoBUnMwhXoHI2aSaheWdYw/348s.jpg",
+        "insurance_accepted": null,
+        "languages": null,
+        "license_warning": null,
+        "limited_reviews": false,
+        "name": "Range Café Wyoming",
+        "phone": "(505) 293-2633",
+        "price_range": "$$",
+        "rank": 10,
+        "rating": 4.3,
+        "review_count": 2870,
+        "review_source": "Google",
+        "reviews": [
+          {
+            "source": "Google",
+            "summary": false,
+            "text": "My son had the chicken fried steak. It was a generous portion and it was delicious! I had bacon and eggs. It was fine. But get the chicken fried steak! You could actually share with someone and have plenty to eat."
+          },
+          {
+            "source": "Google",
+            "summary": false,
+            "text": "Our server, Tyler, did an excellent job. We had 4 people and no less than 12 drinks. He was quite skillful at keeping us topped off. The brunch food was hot, well seasoned and tasty. And dessert is always a 10/10."
+          }
+        ],
+        "services": [
+          "Breakfast burritos",
+          "Handheld breakfast burritos",
+          "Huevos rancheros",
+          "Carne adovada",
+          "Green chile stew",
+          "Blue corn pancakes",
+          "Chicken fried steak",
+          "Fresh baked desserts"
+        ],
+        "specialty": "Breakfast Burritos",
+        "website": "https://rangecafe.com/",
+        "why_it_ranks": "4.3 stars across 2,870 Google ratings.",
+        "years_experience": null
+      }
+    ],
+    "keyword": "best breakfast burrito albuquerque",
+    "ratings_pulled": "2026-11-29",
+    "slug": "best-breakfast-burrito-albuquerque"
+  }
+]

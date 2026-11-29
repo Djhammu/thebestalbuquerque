@@ -25,7 +25,7 @@ BUILD_DATE_STR = _BUILD_TODAY.strftime("%B %d, %Y").replace(" 0", " ")
 ROOT = Path(__file__).resolve().parent.parent
 DATA_DIR = ROOT / "data"
 OUT = ROOT / "public"
-BATCHES = ["batch-%s" % c for c in "abcdefghijklmnopqrstuvwxyz"] + ["batch-aa", "batch-ab", "batch-ac", "batch-ad", "batch-ae", "batch-af", "batch-ag"]
+BATCHES = ["batch-%s" % c for c in "abcdefghijklmnopqrstuvwxyz"] + ["batch-aa", "batch-ab", "batch-ac", "batch-ad", "batch-ae", "batch-af", "batch-ag", "batch-ah"]
 SITE_NAME = "The Best Albuquerque"
 DOMAIN = "https://thebestalbuquerque.com"
 UPDATED = "November 2026"
@@ -114,7 +114,9 @@ CATEGORIES = [
      "desc": ("From green chile breakfasts to date night dinners, and a good "
               "night's sleep after. The places Albuquerque keeps coming back to."),
      "keywords": ["best restaurants in albuquerque",
-                  "best hotels in albuquerque"]},
+                  "best hotels in albuquerque",
+                  "best tacos in albuquerque",
+                  "best breakfast burrito albuquerque"]},
     {"slug": "legal-services", "name": "Legal Services",
      "tag": "Lawyers with strong client reviews",
      "desc": ("When you need a lawyer, you need a good one. These firms have "
@@ -191,7 +193,9 @@ LATEST_KEYWORDS = ["best commercial truck dealerships albuquerque",
                    "best asian massage albuquerque",
                    "best affordable apartments in albuquerque",
                    "best assisted living in albuquerque",
-                   "best cancer hospital in albuquerque"]
+                   "best cancer hospital in albuquerque",
+                   "best tacos in albuquerque",
+                   "best breakfast burrito albuquerque"]
 
 # ---------------------------------------------------------------- helpers
 def slugify(keyword: str) -> str:
@@ -553,13 +557,25 @@ h2 a:hover { color: var(--terra); }
   margin: 0 0 0.9rem; font-size: 2.7rem; line-height: 1.12; letter-spacing: -0.015em;
 }
 .hero p.lede { margin: 0 0 1.6rem; font-size: 1.15rem; line-height: 1.6; color: var(--muted); max-width: 560px; }
-.search-box { max-width: 520px; }
+.search-box { max-width: 520px; position: relative; }
 .search-box input {
   width: 100%; padding: 0.95rem 1.3rem; font-size: 1.05rem;
   border: 1px solid var(--line); border-radius: 999px; outline: none;
   box-shadow: 0 2px 10px rgba(42, 33, 26, 0.08); background: #fff;
 }
 .search-box input:focus { border-color: var(--terra); box-shadow: 0 0 0 3px var(--terra-soft); }
+.search-results {
+  position: absolute; left: 0; right: 0; top: calc(100% + 0.5rem); z-index: 50;
+  background: #fff; border: 1px solid var(--line); border-radius: 14px;
+  box-shadow: 0 12px 32px rgba(42, 33, 26, 0.18); overflow: hidden;
+  max-height: 320px; overflow-y: auto;
+}
+.search-results a {
+  display: block; padding: 0.7rem 1.1rem; color: var(--ink);
+  font-weight: 600; font-size: 0.98rem; text-decoration: none;
+}
+.search-results a:hover, .search-results a.active { background: var(--sand); color: var(--terra); }
+.search-results .search-none { padding: 0.8rem 1.1rem; color: var(--muted); font-size: 0.95rem; }
 .trust-line { font-size: 0.92rem; color: var(--muted); margin: 0.9rem 0 0; }
 .trust-line strong { color: var(--ink); }
 .hero-visual { margin: 0; }
@@ -880,13 +896,43 @@ footer.site-footer {
 CSS_HASH = hashlib.md5(CSS.encode("utf-8")).hexdigest()[:8]
 
 # ---------------------------------------------------------------- JS
-JS = """// Homepage keyword filter for thebestalbuquerque.com
+JS = """// Homepage keyword search for thebestalbuquerque.com
 (function () {
   var input = document.getElementById('kw-search');
   var list = document.getElementById('kw-index');
   var empty = document.getElementById('kw-no-results');
+  var box = document.getElementById('kw-results');
   if (!input || !list) return;
   var items = list.querySelectorAll('li');
+  var links = [];
+  items.forEach(function (li) {
+    var a = li.querySelector('a');
+    if (a) links.push({ text: a.textContent.trim(), href: a.getAttribute('href') });
+  });
+  function hide() { if (box) box.hidden = true; }
+  function render(q) {
+    if (!box) return;
+    box.innerHTML = '';
+    if (!q) { hide(); return; }
+    var found = links.filter(function (l) {
+      return l.text.toLowerCase().indexOf(q) !== -1;
+    }).slice(0, 8);
+    if (!found.length) {
+      var p = document.createElement('p');
+      p.className = 'search-none';
+      p.textContent = 'No lists match that search yet. Try another keyword.';
+      box.appendChild(p);
+    } else {
+      found.forEach(function (l, i) {
+        var a = document.createElement('a');
+        a.href = l.href;
+        a.textContent = l.text;
+        if (i === 0) a.className = 'active';
+        box.appendChild(a);
+      });
+    }
+    box.hidden = false;
+  }
   input.addEventListener('input', function () {
     var q = input.value.trim().toLowerCase();
     var visible = 0;
@@ -896,6 +942,19 @@ JS = """// Homepage keyword filter for thebestalbuquerque.com
       if (match) visible++;
     });
     if (empty) empty.style.display = visible ? 'none' : '';
+    render(q);
+  });
+  input.addEventListener('keydown', function (e) {
+    if (e.key === 'Enter') {
+      var first = box && box.querySelector('a');
+      if (first) { e.preventDefault(); window.location.href = first.href; }
+    } else if (e.key === 'Escape') {
+      hide();
+      input.blur();
+    }
+  });
+  document.addEventListener('click', function (e) {
+    if (box && !box.contains(e.target) && e.target !== input) hide();
   });
 })();
 """
@@ -1562,6 +1621,7 @@ def homepage():
 <div class="search-box">
 <label for="kw-search" class="sr-only" style="position:absolute;left:-9999px">Search lists</label>
 <input type="search" id="kw-search" placeholder="Search, try &lsquo;dentist&rsquo;, &lsquo;plumber&rsquo;, &lsquo;restaurants&rsquo;&hellip;" autocomplete="off">
+<div class="search-results" id="kw-results" hidden></div>
 </div>
 <p class="trust-line"><strong>{len(keywords)} top 10 lists</strong> &middot; <strong>{TOTAL_BUSINESSES} businesses reviewed</strong> &middot; Updated November 2026</p>
 </div>
