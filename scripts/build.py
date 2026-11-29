@@ -1616,7 +1616,7 @@ def homepage():
         "real ratings, customer reviews, addresses and photos. Updated November 2026.",
         "",
         body,
-        extra_head='<link rel="preload" as="image" href="' + HERO_PHOTO + '" fetchpriority="high">\n<meta name="msvalidate.01" content="6F82529CB426F0484D612088516C5AC5" />\n' + json_ld(homepage_schema()),
+        extra_head='<link rel="preload" as="image" href="' + HERO_PHOTO + '" fetchpriority="high">\n<link rel="describedby" href="https://thebestalbuquerque.com/llms.txt">\n<meta name="msvalidate.01" content="6F82529CB426F0484D612088516C5AC5" />\n' + json_ld(homepage_schema()),
     )
 
 # ---------------------------------------------------------------- category hubs
@@ -1817,6 +1817,93 @@ def write_page(rel_path, html_text):
     dest.parent.mkdir(parents=True, exist_ok=True)
     dest.write_text(html_text, encoding="utf-8")
 
+def write_llms_txt():
+    """Write public/llms.txt (llmstxt.org format) on every build.
+
+    PageSpeed's Agentic Browsing audit fetches /llms.txt and fails it when
+    the file loads without an H1, without a link, or under 50 characters.
+    The host used to answer that path with the homepage HTML (200), which
+    failed the audit. A real file, regenerated from the live keyword and
+    category data, fixes it and gives AI agents a proper map of the site.
+    """
+    lines = []
+    lines.append(f"# {SITE_NAME}")
+    lines.append("")
+    lines.append(
+        f"> {SITE_NAME} is an independent directory of the best businesses "
+        f"in Albuquerque, New Mexico. It publishes hand researched top 10 "
+        f"lists built from real ratings and real customer reviews, with one "
+        f"real photo per business. No ads, no paid placements. "
+        f"{len(keywords)} top 10 lists, {TOTAL_BUSINESSES} businesses reviewed. "
+        f"Updated {UPDATED}."
+    )
+    lines.append("")
+    lines.append(
+        "Every list is ranked by one formula: rating times log10 of review "
+        "count plus one. Businesses with under 20 reviews are flagged "
+        "Limited reviews, never excluded. Rankings reflect public reviews, "
+        "not professional endorsement."
+    )
+    lines.append("")
+    covered = set()
+    for cat in CATEGORIES:
+        kws = [k for k in keywords if k["keyword"] in cat["keywords"]]
+        if not kws:
+            continue
+        lines.append(f"## {cat['name']}")
+        for k in kws:
+            covered.add(k["keyword"])
+            top = k["businesses"][0] if k["businesses"] else None
+            note = "Top 10, ranked from real ratings and customer reviews."
+            if top and top.get("rating") is not None:
+                note = (f"Top 10. Highest ranked: {top['name']} "
+                        f"({top['rating']}, {top.get('review_count', 0)} reviews).")
+            lines.append(f"- [{k['title']}]({DOMAIN}/{k['slug']}/): {note}")
+        lines.append("")
+    rest = [k for k in keywords if k["keyword"] not in covered]
+    if rest:
+        lines.append("## More top 10 lists")
+        for k in rest:
+            lines.append(f"- [{k['title']}]({DOMAIN}/{k['slug']}/): Top 10, ranked from real ratings and customer reviews.")
+        lines.append("")
+    lines.append("## About this site")
+    for title, path, note in [
+        ("About", "about/", "What this site is and how it stays independent."),
+        ("How We Rank", "how-we-rank/", "The ranking formula and the research behind every list."),
+        ("Categories", "categories/", "Browse all top 10 lists by category."),
+        ("Contact", "contact/", "Get in touch, suggest a business, or report a mistake."),
+    ]:
+        lines.append(f"- [{title}]({DOMAIN}/{path}): {note}")
+    lines.append("")
+    (OUT / "llms.txt").write_text("\n".join(lines), encoding="utf-8")
+
+
+def write_agent_files():
+    """Write the 404 page and the _redirects rules for agent discovery paths.
+
+    The host answers unknown paths with the homepage HTML (200), so the
+    Agentic Resource Discovery paths /.well-known/ard.json and
+    /.well-known/ai-catalog.json used to return HTML and fail PageSpeed's
+    ARD manifest audit. This site offers no MCP servers, agents or APIs,
+    so there is no manifest to publish; the correct answer for those
+    paths is a clean 404, which makes the audit not applicable. These
+    _redirects rules force that, and the branded 404 page is served.
+    """
+    body = """<div class="wrap-narrow"><div class="page-head prose">
+<p class="crumbs"><a href="/">Home</a> &rsaquo; Page not found</p>
+<h1>That page does not exist</h1>
+<p class="lede">The link you followed may be out of date, or the page may have moved. Try the homepage, or search the lists below.</p>
+<p><a href="/">Back to the homepage &rsaquo;</a></p>
+</div></div>"""
+    write_page("404.html", page_shell(f"Page Not Found | {SITE_NAME}",
+               "The page you were looking for does not exist on The Best Albuquerque.",
+               "", body, extra_head='<meta name="robots" content="noindex">'))
+    (OUT / "_redirects").write_text(
+        "/.well-known/ard.json /404.html 404\n"
+        "/.well-known/ai-catalog.json /404.html 404\n",
+        encoding="utf-8")
+
+
 def main():
     (OUT / "assets").mkdir(parents=True, exist_ok=True)
     (OUT / "assets" / "style.css").write_text(CSS, encoding="utf-8")
@@ -1832,6 +1919,8 @@ def main():
     write_page("privacy-policy/index.html", privacy_page())
     write_page("terms-of-service/index.html", terms_page())
     write_page("how-we-rank/index.html", how_we_rank_page())
+    write_llms_txt()
+    write_agent_files()
     n_articles = sum(len(v) for v in article_by_slug.values())
     print(f"Wrote {len(keywords)} keyword pages, {len(CATEGORIES)} category hubs, "
           f"5 essential pages, homepage")
