@@ -22,6 +22,7 @@ import boto3
 from botocore.config import Config
 
 SRC_DIR = "/home/hatch/workspace/thebestalbuquerque/public/assets/images"
+FONTS_DIR = "/home/hatch/workspace/thebestalbuquerque/public/assets/fonts"
 ACCOUNT_ID = os.environ.get("R2_ACCOUNT_ID", "fe29e36df6a7174f1145a17909b3f3e8")
 BUCKET = os.environ.get("R2_BUCKET", "thebestalbuquerque-images")
 ENDPOINT = f"https://{ACCOUNT_ID}.r2.cloudflarestorage.com"
@@ -31,7 +32,7 @@ CONTENT_TYPES = {
     ".jpg": "image/jpeg",
     ".jpeg": "image/jpeg",
     ".webp": "image/webp",
-    ".png": "image/png",
+    ".png": "image/png",    ".woff2": "font/woff2",
 }
 
 MAX_ATTEMPTS = 3
@@ -54,26 +55,38 @@ def main():
         config=Config(retries={"max_attempts": 5, "mode": "standard"}),
     )
 
-    files = sorted(f for f in os.listdir(SRC_DIR) if os.path.isfile(os.path.join(SRC_DIR, f)))
-    total_bytes = sum(os.path.getsize(os.path.join(SRC_DIR, f)) for f in files)
-    print(f"Uploading {len(files)} files ({total_bytes / 1024 / 1024:.1f} MB) to s3://{BUCKET}/")
-
-    def upload_one(fname):
-        ext = os.path.splitext(fname)[1].lower()
-        ctype = CONTENT_TYPES.get(ext, mimetypes.guess_type(fname)[0] or "application/octet-stream")
+    jobs = []
+    for fname in sorted(os.listdir(SRC_DIR)):
         path = os.path.join(SRC_DIR, fname)
+        if os.path.isfile(path):
+            jobs.append((path, fname))
+    if os.path.isdir(FONTS_DIR):
+        for fname in sorted(os.listdir(FONTS_DIR)):
+            path = os.path.join(FONTS_DIR, fname)
+            if os.path.isfile(path):
+                jobs.append((path, "fonts/" + fname))
+    total_bytes = sum(os.path.getsize(path) for path, _ in jobs)
+    print(f"Uploading {len(jobs)} files ({total_bytes / 1024 / 1024:.1f} MB) to s3://{BUCKET}/")
+
+    def upload_one(job):
+        path, key = job
+        ext = os.path.splitext(key)[1].lower()
+        ctype = CONTENT_TYPES.get(ext, mimetypes.guess_type(key)[0] or "application/octet-stream")
         last_err = None
         for attempt in range(1, MAX_ATTEMPTS + 1):
             try:
-                s3.upload_file(path, BUCKET, fname, ExtraArgs={"ContentType": ctype})
-                return fname, True, None
+                s3.upload_file(path, BUCKET, key, ExtraArgs={
+                    "ContentType": ctype,
+                    "CacheControl": "public, max-age=31536000, immutable",
+                })
+                return key, True, None
             except Exception as e:  # noqa: BLE001 - retry loop, report at end
                 last_err = e
-        return fname, False, str(last_err)
+        return key, False, str(last_err)
 
     ok, failed = 0, []
     with ThreadPoolExecutor(max_workers=WORKERS) as pool:
-        futures = {pool.submit(upload_one, f): f for f in files}
+        futures = {pool.submit(upload_one, job): job for job in jobs}
         for fut in as_completed(futures):
             fname, success, err = fut.result()
             if success:
@@ -81,9 +94,9 @@ def main():
             else:
                 failed.append((fname, err))
             if (ok + len(failed)) % 25 == 0:
-                print(f"  ... {ok + len(failed)}/{len(files)} done ({ok} ok, {len(failed)} failed)")
+                print(f"  ... {ok + len(failed)}/{len(jobs)} done ({ok} ok, {len(failed)} failed)")
 
-    print(f"RESULT: {ok}/{len(files)} uploaded, {len(failed)} failed, {total_bytes} bytes total")
+    print(f"RESULT: {ok}/{len(jobs)} uploaded, {len(failed)} failed, {total_bytes} bytes total")
     if failed:
         for fname, err in failed:
             print(f"  FAILED: {fname}: {err}")

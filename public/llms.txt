@@ -1,6 +1,6 @@
 # The Best Albuquerque
 
-> The Best Albuquerque is an independent directory of the best businesses in Albuquerque, New Mexico. It publishes hand researched top 10 lists built from real ratings and real customer reviews, with one real photo per business. No ads, no paid placements. 57 top 10 lists, 557 businesses reviewed. Updated November 2026.
+> The Best Albuquerque is an independent directory of the best businesses in Albuquerque, New Mexico. It publishes hand researched top 10 lists built from real ratings and real customer reviews, with one real photo per business. No ads, no paid placements. 59 top 10 lists, 577 businesses reviewed. Updated November 2026.
 
 Every list is ranked by one formula: rating times log10 of review count plus one. Businesses with under 20 reviews are flagged Limited reviews, never excluded. Rankings reflect public reviews, not professional endorsement.
 
@@ -74,6 +74,12 @@ Every list is ranked by one formula: rating times log10 of review count plus one
 
 ## Shopping and Gifts
 - [Best Florist in Albuquerque](https://thebestalbuquerque.com/best-florist-in-albuquerque/): Top 10. Highest ranked: Albuquerque Florist (4.6, 62 reviews).
+
+## Beauty and Wellness
+- [Best Asian Massage Albuquerque](https://thebestalbuquerque.com/best-asian-massage-albuquerque/): Top 10. Highest ranked: Oriental Health Spa (4.8, 1027 reviews).
+
+## Real Estate
+- [Best Affordable Apartments in Albuquerque](https://thebestalbuquerque.com/best-affordable-apartments-in-albuquerque/): Top 10. Highest ranked: Eagle Point Apartments (3.8, 387 reviews).
 
 ## About this site
 - [About](https://thebestalbuquerque.com/about/): What this site is and how it stays independent.

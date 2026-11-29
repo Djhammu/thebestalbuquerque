@@ -1,6 +1,15 @@
 /* The Best Albuquerque — shared stylesheet.
    Warm New Mexico desert feel: terracotta and cream, deep teal accent,
    Poppins type throughout, generous whitespace. */
+/* Poppins is self-hosted on R2 (was Google Fonts). The fonts.googleapis.com
+   stylesheet plus the fonts.gstatic.com files were render-blocking
+   third-party requests on every page load. woff2, latin subset only,
+   font-display swap so text never blocks on the font. */
+@font-face{font-family:'Poppins';font-style:normal;font-weight:400;font-display:swap;src:url(https://pub-dc669bd1e6bf4574818b6df3ec05b0b1.r2.dev/fonts/poppins-400.woff2) format('woff2')}
+@font-face{font-family:'Poppins';font-style:normal;font-weight:500;font-display:swap;src:url(https://pub-dc669bd1e6bf4574818b6df3ec05b0b1.r2.dev/fonts/poppins-500.woff2) format('woff2')}
+@font-face{font-family:'Poppins';font-style:normal;font-weight:600;font-display:swap;src:url(https://pub-dc669bd1e6bf4574818b6df3ec05b0b1.r2.dev/fonts/poppins-600.woff2) format('woff2')}
+@font-face{font-family:'Poppins';font-style:normal;font-weight:700;font-display:swap;src:url(https://pub-dc669bd1e6bf4574818b6df3ec05b0b1.r2.dev/fonts/poppins-700.woff2) format('woff2')}
+@font-face{font-family:'Poppins';font-style:normal;font-weight:800;font-display:swap;src:url(https://pub-dc669bd1e6bf4574818b6df3ec05b0b1.r2.dev/fonts/poppins-800.woff2) format('woff2')}
 :root {
   --terra: #b4552d;
   --terra-dark: #8a3d1c;

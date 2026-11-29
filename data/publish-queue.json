@@ -5458,8 +5458,8 @@
         "keyword": "best affordable apartments in albuquerque",
         "slug": "best-affordable-apartments-in-albuquerque",
         "aliases": [],
-        "status": "queued",
-        "batch": null
+        "status": "done",
+        "batch": "af"
       },
       {
         "keyword": "best apartments albuquerque",
@@ -5862,8 +5862,8 @@
         "keyword": "best asian massage albuquerque",
         "slug": "best-asian-massage-albuquerque",
         "aliases": [],
-        "status": "queued",
-        "batch": null
+        "status": "done",
+        "batch": "af"
       },
       {
         "keyword": "best barber in albuquerque",
@@ -7485,8 +7485,8 @@
     ]
   },
   "summary": {
-    "done": 57,
-    "queued": 754,
+    "done": 59,
+    "queued": 752,
     "skipped": 3
   }
 }

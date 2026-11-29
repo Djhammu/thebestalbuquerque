@@ -25,7 +25,7 @@ BUILD_DATE_STR = _BUILD_TODAY.strftime("%B %d, %Y").replace(" 0", " ")
 ROOT = Path(__file__).resolve().parent.parent
 DATA_DIR = ROOT / "data"
 OUT = ROOT / "public"
-BATCHES = ["batch-%s" % c for c in "abcdefghijklmnopqrstuvwxyz"] + ["batch-aa", "batch-ab", "batch-ac", "batch-ad", "batch-ae"]
+BATCHES = ["batch-%s" % c for c in "abcdefghijklmnopqrstuvwxyz"] + ["batch-aa", "batch-ab", "batch-ac", "batch-ad", "batch-ae", "batch-af"]
 SITE_NAME = "The Best Albuquerque"
 DOMAIN = "https://thebestalbuquerque.com"
 UPDATED = "November 2026"
@@ -127,12 +127,12 @@ CATEGORIES = [
      "tag": "Look good, feel good",
      "desc": ("Salons, spas, barbers and wellness studios, ranked by what "
               "real customers say. The best places in Albuquerque to look and feel good."),
-     "keywords": []},
+     "keywords": ["best asian massage albuquerque"]},
     {"slug": "real-estate", "name": "Real Estate",
      "tag": "Find your place in Albuquerque",
      "desc": ("Real estate agents and agencies, ranked by real client reviews. "
               "Find someone you can trust with your next move."),
-     "keywords": []},
+     "keywords": ["best affordable apartments in albuquerque"]},
 ]
 
 FEATURED_KEYWORDS = ["best restaurants in albuquerque",
@@ -185,7 +185,9 @@ LATEST_KEYWORDS = ["best commercial truck dealerships albuquerque",
                    "best ways to find heart doctors in albuquerque",
                    "best aba therapy provider in albuquerque",
                    "best acupuncture in albuquerque",
-                   "best allergists in albuquerque"]
+                   "best allergists in albuquerque",
+                   "best asian massage albuquerque",
+                   "best affordable apartments in albuquerque"]
 
 # ---------------------------------------------------------------- helpers
 def slugify(keyword: str) -> str:
@@ -459,6 +461,15 @@ def top_pick(k):
 CSS = """/* The Best Albuquerque — shared stylesheet.
    Warm New Mexico desert feel: terracotta and cream, deep teal accent,
    Poppins type throughout, generous whitespace. */
+/* Poppins is self-hosted on R2 (was Google Fonts). The fonts.googleapis.com
+   stylesheet plus the fonts.gstatic.com files were render-blocking
+   third-party requests on every page load. woff2, latin subset only,
+   font-display swap so text never blocks on the font. */
+@font-face{font-family:'Poppins';font-style:normal;font-weight:400;font-display:swap;src:url(https://pub-dc669bd1e6bf4574818b6df3ec05b0b1.r2.dev/fonts/poppins-400.woff2) format('woff2')}
+@font-face{font-family:'Poppins';font-style:normal;font-weight:500;font-display:swap;src:url(https://pub-dc669bd1e6bf4574818b6df3ec05b0b1.r2.dev/fonts/poppins-500.woff2) format('woff2')}
+@font-face{font-family:'Poppins';font-style:normal;font-weight:600;font-display:swap;src:url(https://pub-dc669bd1e6bf4574818b6df3ec05b0b1.r2.dev/fonts/poppins-600.woff2) format('woff2')}
+@font-face{font-family:'Poppins';font-style:normal;font-weight:700;font-display:swap;src:url(https://pub-dc669bd1e6bf4574818b6df3ec05b0b1.r2.dev/fonts/poppins-700.woff2) format('woff2')}
+@font-face{font-family:'Poppins';font-style:normal;font-weight:800;font-display:swap;src:url(https://pub-dc669bd1e6bf4574818b6df3ec05b0b1.r2.dev/fonts/poppins-800.woff2) format('woff2')}
 :root {
   --terra: #b4552d;
   --terra-dark: #8a3d1c;
@@ -930,6 +941,9 @@ FOOTER = f"""<footer class="site-footer">
 <p><a href="/">Home</a> &middot; <a href="/categories/">All categories</a> &middot; <a href="/#all-lists">All top 10 lists</a></p>
 </div>
 </footer>"""
+# Cache-buster for search.js, same idea as CSS_HASH: the hash changes when
+# the script changes, so the long cache in _headers never serves stale JS.
+JS_HASH = hashlib.md5(JS.encode("utf-8")).hexdigest()[:8]
 
 REVIEW_DISCLAIMER = ("Rankings on this page are based on public reviews, not professional "
                      "endorsement. Use them as a starting point, and check credentials, "
@@ -953,9 +967,6 @@ def page_shell(title, description, slug_path, body_html, extra_head=""):
 <title>{esc(title)}</title>
 <meta name="description" content="{esc(description)}">
 <link rel="canonical" href="{canon}">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="/assets/style.css?v={CSS_HASH}">
 {extra_head}</head>
 <body>
@@ -1609,7 +1620,7 @@ def homepage():
 <p><a class="btn" href="/categories/">Browse all categories</a></p>
 </section>
 </div>
-<script src="/assets/search.js" defer></script>"""
+<script src="/assets/search.js?v={JS_HASH}" defer></script>"""
     return page_shell(
         f"{SITE_NAME} | Top 10 Businesses in Albuquerque, NM",
         "The Best Albuquerque ranks the top 10 businesses in Albuquerque, NM in every category, "
@@ -1904,6 +1915,23 @@ def write_agent_files():
         encoding="utf-8")
 
 
+def write_headers():
+    """Write public/_headers: long browser cache for versioned assets.
+
+    PageSpeed flags short cache lifetimes. style.css and search.js carry a
+    content hash in their URLs (?v=...), so they are safe to cache for a
+    year as immutable. HTML is left alone: its content changes on every
+    push. R2 images get their Cache-Control from the upload script
+    (r2-upload.py sets it on every object) instead.
+    """
+    (OUT / "_headers").write_text(
+        "/assets/style.css\n"
+        "  Cache-Control: public, max-age=31536000, immutable\n"
+        "/assets/search.js\n"
+        "  Cache-Control: public, max-age=31536000, immutable\n",
+        encoding="utf-8")
+
+
 def main():
     (OUT / "assets").mkdir(parents=True, exist_ok=True)
     (OUT / "assets" / "style.css").write_text(CSS, encoding="utf-8")
@@ -1921,6 +1949,7 @@ def main():
     write_page("how-we-rank/index.html", how_we_rank_page())
     write_llms_txt()
     write_agent_files()
+    write_headers()
     n_articles = sum(len(v) for v in article_by_slug.values())
     print(f"Wrote {len(keywords)} keyword pages, {len(CATEGORIES)} category hubs, "
           f"5 essential pages, homepage")
