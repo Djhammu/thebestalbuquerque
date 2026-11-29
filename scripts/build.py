@@ -1581,7 +1581,7 @@ def homepage():
         "real ratings, customer reviews, addresses and photos. Updated November 2026.",
         "",
         body,
-        extra_head=json_ld(homepage_schema()),
+        extra_head='<meta name="msvalidate.01" content="6F82529CB426F0484D612088516C5AC5" />\n' + json_ld(homepage_schema()),
     )
 
 # ---------------------------------------------------------------- category hubs

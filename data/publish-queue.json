@@ -1901,7 +1901,8 @@
      "best moving companies in albuquerque",
      "best moving companies in albuquerque nm",
      "best rated moving companies in albuquerque",
-     "whats the best albuquerque moving company"
+     "whats the best albuquerque moving company",
+     "what's the best albuquerque moving company"
     ],
     "status": "queued",
     "batch": null
@@ -2238,7 +2239,8 @@
      "best car dealerships in albuquerque",
      "best rated car dealerships albuquerque",
      "best rated car dealerships albuquerque reviews",
-     "whats the best car dealership in albuquerque"
+     "whats the best car dealership in albuquerque",
+     "what's the best car dealership in albuquerque?"
     ],
     "status": "queued",
     "batch": null
@@ -2683,7 +2685,11 @@
      "the 10 best restaurants in albuquerque",
      "the best restaurant in albuquerque",
      "the best restaurants in albuquerque",
-     "what are the best restaurants in albuquerque"
+     "what are the best restaurants in albuquerque",
+     "best mother's day brunch in albuquerque",
+     "best resturants in albuquerque",
+     "best restaurantsin albuquerque",
+     "albuquerque best resturants"
     ],
     "status": "done",
     "batch": null
@@ -4227,7 +4233,9 @@
     "keyword": "best lees chinese albuquerque",
     "slug": "best-lees-chinese-albuquerque",
     "aliases": [
-     "best lees chinese food albuquerque"
+     "best lees chinese food albuquerque",
+     "best lee's chinese food albuquerque",
+     "best lee's chinese albuquerque"
     ],
     "status": "queued",
     "batch": null
@@ -4844,7 +4852,9 @@
    {
     "keyword": "best restaurants in albuquerque valentines day",
     "slug": "best-restaurants-in-albuquerque-valentines-day",
-    "aliases": [],
+    "aliases": [
+     "best restaurants in albuquerque valentine's day"
+    ],
     "status": "queued",
     "batch": null
    },
@@ -6733,7 +6743,9 @@
    {
     "keyword": "best womens fashion stores in albuquerque",
     "slug": "best-womens-fashion-stores-in-albuquerque",
-    "aliases": [],
+    "aliases": [
+     "best women's fashion stores in albuquerque"
+    ],
     "status": "queued",
     "batch": null
    }
