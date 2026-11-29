@@ -25,7 +25,7 @@ BUILD_DATE_STR = _BUILD_TODAY.strftime("%B %d, %Y").replace(" 0", " ")
 ROOT = Path(__file__).resolve().parent.parent
 DATA_DIR = ROOT / "data"
 OUT = ROOT / "public"
-BATCHES = ["batch-%s" % c for c in "abcdefghijklmnopqrstuvwxyz"] + ["batch-aa", "batch-ab", "batch-ac", "batch-ad", "batch-ae", "batch-af", "batch-ag", "batch-ah"]
+BATCHES = ["batch-%s" % c for c in "abcdefghijklmnopqrstuvwxyz"] + ["batch-aa", "batch-ab", "batch-ac", "batch-ad", "batch-ae", "batch-af", "batch-ag", "batch-ah", "batch-ai"]
 SITE_NAME = "The Best Albuquerque"
 DOMAIN = "https://thebestalbuquerque.com"
 UPDATED = "November 2026"
@@ -116,7 +116,9 @@ CATEGORIES = [
      "keywords": ["best restaurants in albuquerque",
                   "best hotels in albuquerque",
                   "best tacos in albuquerque",
-                  "best breakfast burrito albuquerque"]},
+                  "best breakfast burrito albuquerque",
+                  "best donuts in albuquerque",
+                  "best happy hour albuquerque"]},
     {"slug": "legal-services", "name": "Legal Services",
      "tag": "Lawyers with strong client reviews",
      "desc": ("When you need a lawyer, you need a good one. These firms have "
@@ -195,7 +197,9 @@ LATEST_KEYWORDS = ["best commercial truck dealerships albuquerque",
                    "best assisted living in albuquerque",
                    "best cancer hospital in albuquerque",
                    "best tacos in albuquerque",
-                   "best breakfast burrito albuquerque"]
+                   "best breakfast burrito albuquerque",
+                   "best donuts in albuquerque",
+                   "best happy hour albuquerque"]
 
 # ---------------------------------------------------------------- helpers
 def slugify(keyword: str) -> str:
