@@ -450,7 +450,7 @@
      "best aba therapy provider in albuquerque 2026",
      "best aba therapy providers albuquerque 2026"
     ],
-    "status": "queued",
+    "status": "done",
     "batch": null
    },
    {
@@ -7473,8 +7473,8 @@
   ]
  },
  "summary": {
-  "done": 54,
-  "queued": 757,
+  "done": 55,
+  "queued": 756,
   "skipped": 3
  }
 }

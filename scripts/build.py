@@ -25,7 +25,7 @@ BUILD_DATE_STR = _BUILD_TODAY.strftime("%B %d, %Y").replace(" 0", " ")
 ROOT = Path(__file__).resolve().parent.parent
 DATA_DIR = ROOT / "data"
 OUT = ROOT / "public"
-BATCHES = ["batch-%s" % c for c in "abcdefghijklmnopqrstuvwxyz"] + ["batch-aa", "batch-ab", "batch-ac"]
+BATCHES = ["batch-%s" % c for c in "abcdefghijklmnopqrstuvwxyz"] + ["batch-aa", "batch-ab", "batch-ac", "batch-ad"]
 SITE_NAME = "The Best Albuquerque"
 DOMAIN = "https://thebestalbuquerque.com"
 UPDATED = "November 2026"
@@ -94,7 +94,8 @@ CATEGORIES = [
                   "best sedation dentist albuquerque",
                   "best spine surgeon in albuquerque",
                   "best vascular surgeons in albuquerque",
-                  "best ways to find heart doctors in albuquerque"]},
+                  "best ways to find heart doctors in albuquerque",
+                  "best aba therapy provider in albuquerque"]},
     {"slug": "home-services", "name": "Home Services",
      "tag": "Pros who show up and do it right",
      "desc": ("When something breaks at home, you want someone who shows up "
@@ -165,7 +166,8 @@ LATEST_KEYWORDS = ["best commercial truck dealerships albuquerque",
                    "best sedation dentist albuquerque",
                    "best spine surgeon in albuquerque",
                    "best vascular surgeons in albuquerque",
-                   "best ways to find heart doctors in albuquerque"]
+                   "best ways to find heart doctors in albuquerque",
+                   "best aba therapy provider in albuquerque"]
 
 # ---------------------------------------------------------------- helpers
 def slugify(keyword: str) -> str:
