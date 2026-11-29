@@ -13,10 +13,6 @@ import sys
 import html as htmlmod
 from datetime import date, datetime
 from pathlib import Path
-try:
-    from PIL import Image as _PILImage
-except Exception:
-    _PILImage = None
 
 try:
     from zoneinfo import ZoneInfo
@@ -406,26 +402,6 @@ def display_image_abs(b):
         return src
     return DOMAIN + src
 
-def image_is_small(b):
-    """True when the business photo is too small for a full-width banner
-    (under 900px wide). Stretched across the card it would blur badly, so
-    the card renders it sharp at its natural size on a blurred backdrop
-    instead. Falls back to the banner when dimensions cannot be read."""
-    if _PILImage is None:
-        return False
-    src, _alt = display_image(b)
-    if not src:
-        return False
-    if src.startswith("http"):
-        path = OUT / "assets" / "images" / src.rsplit("/", 1)[-1]
-    else:
-        path = OUT / src.lstrip("/")
-    try:
-        with _PILImage.open(path) as im:
-            return im.size[0] < 900
-    except Exception:
-        return False
-
 # ---------------------------------------------------------------- load emails
 # email_by_slug[kw_slug][normalized business name] = public contact email or None
 email_by_slug = {}
@@ -678,15 +654,16 @@ h2 a:hover { color: var(--terra); }
   background: var(--sand-dark); width: 100%; height: 400px; overflow: hidden;
 }
 .biz-photo img { width: 100%; height: 100%; object-fit: cover; object-position: center 20%; display: block; }
-/* Small photos (doctor headshots) stay sharp: shown at natural size,
-   centered, on a blurred copy of themselves filling the banner. */
-.biz-photo--portrait { position: relative; display: flex; align-items: center; justify-content: center; }
-.biz-photo--portrait::before {
+/* Every photo shows whole and uncropped, at its original aspect:
+   sharp at natural size, centered, on a blurred copy of itself
+   filling the banner. Applies to portrait, square and landscape. */
+.biz-photo--full { position: relative; display: flex; align-items: center; justify-content: center; }
+.biz-photo--full::before {
   content: ""; position: absolute; inset: 0;
   background-image: inherit; background-size: cover; background-position: center;
   filter: blur(28px) brightness(0.82); transform: scale(1.15);
 }
-.biz-photo--portrait img {
+.biz-photo--full img {
   position: relative; z-index: 1; width: auto; height: auto;
   max-width: 100%; max-height: 100%; object-fit: contain; margin: 0 auto;
 }
@@ -1156,14 +1133,10 @@ def biz_card(b, kw_slug, rank, biz_id):
     rc = b.get("review_count")
     src, alt = display_image(b)
     if src:
-        if image_is_small(b):
-            photo = (f'<div class="biz-photo biz-photo--portrait" '
-                     f'style="background-image:url(\'{esc(src)}\')">'
-                     f'<img src="{esc(src)}" alt="{esc(alt)}" '
-                     f'loading="lazy"></div>')
-        else:
-            photo = (f'<div class="biz-photo"><img src="{esc(src)}" alt="{esc(alt)}" '
-                     f'loading="lazy"></div>')
+        photo = (f'<div class="biz-photo biz-photo--full" '
+                 f'style="background-image:url(\'{esc(src)}\')">'
+                 f'<img src="{esc(src)}" alt="{esc(alt)}" '
+                 f'loading="lazy"></div>')
     else:
         photo = (f'<div class="biz-photo"><div class="placeholder">'
                  f'<span class="ph-initials">{esc(initials(name))}</span>'
