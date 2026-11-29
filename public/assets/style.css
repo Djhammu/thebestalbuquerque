@@ -64,41 +64,40 @@ h2 a:hover { color: var(--terra); }
   color: var(--terra); margin: 0 0 0.5rem;
 }
 
-/* Hero */
-.hero {
-  position: relative; color: #fff; text-align: center;
-  padding: 5rem 1.25rem 4.5rem;
-  background-color: #5c2a12;
-  background-image: linear-gradient(rgba(60, 22, 6, 0.62), rgba(60, 22, 6, 0.55)), url("https://chaco.new-mexico-hotels.com/data/Pictures/OriginalPhoto/17228/1722829/1722829776/picture-albuquerque-hotel-chaco-10.JPEG");
-  background-size: cover; background-position: center;
+/* Hero: split layout on white, copy left, real photo right. The photo is a
+   plain <img> with fetchpriority (preloaded in <head>), so it paints fast:
+   it is the page's largest element and was the LCP bottleneck. */
+.hero { background: #fff; border-bottom: 1px solid var(--line); }
+.hero-inner {
+  max-width: 1140px; margin: 0 auto; padding: 3.5rem 1.25rem 3rem;
+  display: grid; grid-template-columns: 1.05fr 0.95fr; gap: 3rem; align-items: center;
+}
+.hero-eyebrow {
+  font-size: 0.8rem; font-weight: 800; letter-spacing: 0.12em; text-transform: uppercase;
+  color: var(--terra); margin: 0 0 0.7rem;
 }
 .hero h1 {
-  margin: 0 auto 0.8rem; max-width: 820px;
-  font-size: 3.1rem; line-height: 1.12; letter-spacing: -0.015em;
-  text-shadow: 0 2px 18px rgba(0,0,0,0.35);
+  margin: 0 0 0.9rem; font-size: 2.7rem; line-height: 1.12; letter-spacing: -0.015em;
 }
-.hero p.lede {
-  margin: 0 auto 1.8rem; max-width: 640px; font-size: 1.2rem; line-height: 1.6;
-  text-shadow: 0 1px 10px rgba(0,0,0,0.4);
-}
-.search-box { max-width: 580px; margin: 0 auto; }
+.hero p.lede { margin: 0 0 1.6rem; font-size: 1.15rem; line-height: 1.6; color: var(--muted); max-width: 560px; }
+.search-box { max-width: 520px; }
 .search-box input {
-  width: 100%; padding: 1rem 1.3rem; font-size: 1.08rem;
-  border: none; border-radius: 999px; outline: none;
-  box-shadow: 0 6px 24px rgba(0,0,0,0.35);
+  width: 100%; padding: 0.95rem 1.3rem; font-size: 1.05rem;
+  border: 1px solid var(--line); border-radius: 999px; outline: none;
+  box-shadow: 0 2px 10px rgba(42, 33, 26, 0.08); background: #fff;
 }
-.search-hint { font-size: 0.92rem; opacity: 0.92; margin-top: 0.7rem; text-shadow: 0 1px 8px rgba(0,0,0,0.4); }
+.search-box input:focus { border-color: var(--terra); box-shadow: 0 0 0 3px var(--terra-soft); }
+.trust-line { font-size: 0.92rem; color: var(--muted); margin: 0.9rem 0 0; }
+.trust-line strong { color: var(--ink); }
+.hero-visual { margin: 0; }
+.hero-visual img { width: 100%; height: auto; border-radius: var(--radius); box-shadow: 0 16px 40px rgba(42, 33, 26, 0.16); }
+.hero-visual figcaption { font-size: 0.85rem; color: var(--muted); margin-top: 0.6rem; }
 
-/* Stats band */
-.stats-band {
-  max-width: 1140px; margin: -2.2rem auto 0; padding: 0 1.25rem;
-  position: relative; z-index: 2;
-}
+/* Stats strip: flat, sits under the hero on white, no overlapping card. */
+.stats-band { max-width: 1140px; margin: 0 auto; padding: 0 1.25rem; background: #fff; }
 .stats {
-  background: #fff; border: 1px solid var(--line); border-radius: var(--radius);
-  box-shadow: 0 10px 30px rgba(42, 33, 26, 0.10);
   display: grid; grid-template-columns: repeat(4, 1fr);
-  padding: 1.4rem 0.5rem; text-align: center;
+  padding: 1.3rem 0.5rem; text-align: center;
 }
 .stat strong { display: block; font-family: var(--serif); font-size: 2rem; color: var(--terra); line-height: 1.1; }
 .stat span { font-size: 0.92rem; color: var(--muted); }
@@ -142,6 +141,9 @@ h2 a:hover { color: var(--terra); }
 .guide-body .top-pick strong { color: var(--ink); }
 .guide-body p { margin: 0; }
 
+/* White full-width band (How We Rank) to break up the cream page. */
+.section-band { background: #fff; border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); margin-top: 3rem; }
+
 /* How we rank steps */
 .steps { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.25rem; }
 .step {
@@ -175,7 +177,7 @@ h2 a:hover { color: var(--terra); }
 /* CTA band */
 .cta-band {
   margin-top: 3.5rem; border-radius: var(--radius);
-  background: linear-gradient(120deg, var(--terra-dark), var(--terra) 60%, #c96a2e);
+  background: linear-gradient(120deg, var(--teal-dark), var(--teal) 60%, #1a6b65);
   color: #fff; text-align: center; padding: 2.8rem 1.5rem;
 }
 .cta-band h2 { color: #fff; font-size: 2rem; margin: 0 0 0.5rem; }
@@ -379,7 +381,7 @@ footer.site-footer {
 
 @media (max-width: 820px) {
   .hero h1 { font-size: 2.1rem; }
-  .hero { padding: 3.5rem 1.25rem 3.5rem; }
+  .hero-inner { grid-template-columns: 1fr; gap: 1.5rem; padding: 2.5rem 1.25rem 2rem; }
   .stats { grid-template-columns: repeat(2, 1fr); row-gap: 1rem; }
   .stat:nth-child(3) { border-left: none; }
   .steps { grid-template-columns: 1fr; }

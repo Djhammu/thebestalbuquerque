@@ -30,8 +30,12 @@ SITE_NAME = "The Best Albuquerque"
 DOMAIN = "https://thebestalbuquerque.com"
 UPDATED = "November 2026"
 CONTACT_EMAIL = "meetdjhammu@gmail.com"
-HERO_PHOTO = ("https://chaco.new-mexico-hotels.com/data/Pictures/OriginalPhoto/"
-              "17228/1722829/1722829776/picture-albuquerque-hotel-chaco-10.JPEG")
+# Hero photo: Hotel Chaco, resized to 1600px and hosted on R2. It used to be
+# a 1 MB 3840px hotlink from the hotel's own site, the homepage's slowest
+# element (mobile LCP 9.9s in PageSpeed). Now 217 KB on R2, preloaded.
+HERO_PHOTO = "https://pub-dc669bd1e6bf4574818b6df3ec05b0b1.r2.dev/hero-hotel-chaco.jpg"
+HERO_PHOTO_WIDTH = 1600
+HERO_PHOTO_HEIGHT = 1070
 
 CATEGORIES = [
     {"slug": "cars-and-dealerships", "name": "Cars and Dealerships",
@@ -518,41 +522,40 @@ h2 a:hover { color: var(--terra); }
   color: var(--terra); margin: 0 0 0.5rem;
 }
 
-/* Hero */
-.hero {
-  position: relative; color: #fff; text-align: center;
-  padding: 5rem 1.25rem 4.5rem;
-  background-color: #5c2a12;
-  background-image: linear-gradient(rgba(60, 22, 6, 0.62), rgba(60, 22, 6, 0.55)), url("__HERO_PHOTO__");
-  background-size: cover; background-position: center;
+/* Hero: split layout on white, copy left, real photo right. The photo is a
+   plain <img> with fetchpriority (preloaded in <head>), so it paints fast:
+   it is the page's largest element and was the LCP bottleneck. */
+.hero { background: #fff; border-bottom: 1px solid var(--line); }
+.hero-inner {
+  max-width: 1140px; margin: 0 auto; padding: 3.5rem 1.25rem 3rem;
+  display: grid; grid-template-columns: 1.05fr 0.95fr; gap: 3rem; align-items: center;
+}
+.hero-eyebrow {
+  font-size: 0.8rem; font-weight: 800; letter-spacing: 0.12em; text-transform: uppercase;
+  color: var(--terra); margin: 0 0 0.7rem;
 }
 .hero h1 {
-  margin: 0 auto 0.8rem; max-width: 820px;
-  font-size: 3.1rem; line-height: 1.12; letter-spacing: -0.015em;
-  text-shadow: 0 2px 18px rgba(0,0,0,0.35);
+  margin: 0 0 0.9rem; font-size: 2.7rem; line-height: 1.12; letter-spacing: -0.015em;
 }
-.hero p.lede {
-  margin: 0 auto 1.8rem; max-width: 640px; font-size: 1.2rem; line-height: 1.6;
-  text-shadow: 0 1px 10px rgba(0,0,0,0.4);
-}
-.search-box { max-width: 580px; margin: 0 auto; }
+.hero p.lede { margin: 0 0 1.6rem; font-size: 1.15rem; line-height: 1.6; color: var(--muted); max-width: 560px; }
+.search-box { max-width: 520px; }
 .search-box input {
-  width: 100%; padding: 1rem 1.3rem; font-size: 1.08rem;
-  border: none; border-radius: 999px; outline: none;
-  box-shadow: 0 6px 24px rgba(0,0,0,0.35);
+  width: 100%; padding: 0.95rem 1.3rem; font-size: 1.05rem;
+  border: 1px solid var(--line); border-radius: 999px; outline: none;
+  box-shadow: 0 2px 10px rgba(42, 33, 26, 0.08); background: #fff;
 }
-.search-hint { font-size: 0.92rem; opacity: 0.92; margin-top: 0.7rem; text-shadow: 0 1px 8px rgba(0,0,0,0.4); }
+.search-box input:focus { border-color: var(--terra); box-shadow: 0 0 0 3px var(--terra-soft); }
+.trust-line { font-size: 0.92rem; color: var(--muted); margin: 0.9rem 0 0; }
+.trust-line strong { color: var(--ink); }
+.hero-visual { margin: 0; }
+.hero-visual img { width: 100%; height: auto; border-radius: var(--radius); box-shadow: 0 16px 40px rgba(42, 33, 26, 0.16); }
+.hero-visual figcaption { font-size: 0.85rem; color: var(--muted); margin-top: 0.6rem; }
 
-/* Stats band */
-.stats-band {
-  max-width: 1140px; margin: -2.2rem auto 0; padding: 0 1.25rem;
-  position: relative; z-index: 2;
-}
+/* Stats strip: flat, sits under the hero on white, no overlapping card. */
+.stats-band { max-width: 1140px; margin: 0 auto; padding: 0 1.25rem; background: #fff; }
 .stats {
-  background: #fff; border: 1px solid var(--line); border-radius: var(--radius);
-  box-shadow: 0 10px 30px rgba(42, 33, 26, 0.10);
   display: grid; grid-template-columns: repeat(4, 1fr);
-  padding: 1.4rem 0.5rem; text-align: center;
+  padding: 1.3rem 0.5rem; text-align: center;
 }
 .stat strong { display: block; font-family: var(--serif); font-size: 2rem; color: var(--terra); line-height: 1.1; }
 .stat span { font-size: 0.92rem; color: var(--muted); }
@@ -596,6 +599,9 @@ h2 a:hover { color: var(--terra); }
 .guide-body .top-pick strong { color: var(--ink); }
 .guide-body p { margin: 0; }
 
+/* White full-width band (How We Rank) to break up the cream page. */
+.section-band { background: #fff; border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); margin-top: 3rem; }
+
 /* How we rank steps */
 .steps { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.25rem; }
 .step {
@@ -629,7 +635,7 @@ h2 a:hover { color: var(--terra); }
 /* CTA band */
 .cta-band {
   margin-top: 3.5rem; border-radius: var(--radius);
-  background: linear-gradient(120deg, var(--terra-dark), var(--terra) 60%, #c96a2e);
+  background: linear-gradient(120deg, var(--teal-dark), var(--teal) 60%, #1a6b65);
   color: #fff; text-align: center; padding: 2.8rem 1.5rem;
 }
 .cta-band h2 { color: #fff; font-size: 2rem; margin: 0 0 0.5rem; }
@@ -833,7 +839,7 @@ footer.site-footer {
 
 @media (max-width: 820px) {
   .hero h1 { font-size: 2.1rem; }
-  .hero { padding: 3.5rem 1.25rem 3.5rem; }
+  .hero-inner { grid-template-columns: 1fr; gap: 1.5rem; padding: 2.5rem 1.25rem 2rem; }
   .stats { grid-template-columns: repeat(2, 1fr); row-gap: 1rem; }
   .stat:nth-child(3) { border-left: none; }
   .steps { grid-template-columns: 1fr; }
@@ -852,7 +858,7 @@ footer.site-footer {
   .nav-links { display: none; }
   .jump-bar { top: 56px; }
 }
-""".replace("__HERO_PHOTO__", HERO_PHOTO)
+"""
 # Cache-buster for the stylesheet: the hash changes whenever the CSS
 # changes, so browsers and CDNs fetch the new file instead of serving a
 # stale cached copy (that is what hid the photo fix from users).
@@ -1516,7 +1522,7 @@ def homepage():
     featured = "".join(guide_card(by_slug[slugify(kw)]) for kw in FEATURED_KEYWORDS
                        if slugify(kw) in by_slug)
     latest_items = ""
-    for kw in LATEST_KEYWORDS:
+    for kw in reversed(LATEST_KEYWORDS[-8:]):
         k = by_slug.get(slugify(kw))
         if not k:
             continue
@@ -1533,12 +1539,21 @@ def homepage():
         for k in keywords
     )
     body = f"""<section class="hero">
-<h1>The best of Albuquerque, found the honest way</h1>
-<p class="lede">We read thousands of real customer reviews and rank the top 10 businesses in every category, from dentists to taco spots. No ads. No paid spots. No shortcuts.</p>
+<div class="hero-inner">
+<div class="hero-copy">
+<p class="hero-eyebrow">Albuquerque&rsquo;s independent business directory</p>
+<h1>Find the best businesses in Albuquerque.</h1>
+<p class="lede">Independent top 10 rankings built from real ratings and real customer reviews. Every business is researched by hand. No ads, no paid placements, no shortcuts.</p>
 <div class="search-box">
 <label for="kw-search" class="sr-only" style="position:absolute;left:-9999px">Search lists</label>
 <input type="search" id="kw-search" placeholder="Search, try &lsquo;dentist&rsquo;, &lsquo;plumber&rsquo;, &lsquo;restaurants&rsquo;&hellip;" autocomplete="off">
-<p class="search-hint">{len(keywords)} top 10 lists, {TOTAL_BUSINESSES} businesses reviewed</p>
+</div>
+<p class="trust-line"><strong>{len(keywords)} top 10 lists</strong> &middot; <strong>{TOTAL_BUSINESSES} businesses reviewed</strong> &middot; Updated November 2026</p>
+</div>
+<figure class="hero-visual">
+<img src="{HERO_PHOTO}" alt="Hotel Chaco in Albuquerque" width="{HERO_PHOTO_WIDTH}" height="{HERO_PHOTO_HEIGHT}" fetchpriority="high">
+<figcaption>Hotel Chaco, Albuquerque</figcaption>
+</figure>
 </div>
 </section>
 <div class="stats-band"><div class="stats">
@@ -1560,6 +1575,8 @@ def homepage():
 <p class="section-sub">The lists Albuquerque locals open first, with full write ups on every business.</p>
 <div class="featured-grid">{featured}</div>
 </section>
+</div>
+<section class="section-band"><div class="wrap">
 <section class="section" id="how-we-rank">
 <p class="eyebrow">How we rank</p>
 <h2>Three steps, no shortcuts</h2>
@@ -1570,11 +1587,14 @@ def homepage():
 <div class="step"><span class="step-num">3</span><h3>We rank, and no one can pay to move up</h3><p>The order comes from the data. Businesses cannot pay for a better spot, and we say so plainly when a list is short because the data is thin.</p></div>
 </div>
 </section>
+</div></section>
+<div class="wrap">
 <section class="section" id="latest">
 <p class="eyebrow">Fresh off the list</p>
 <h2>Latest guides</h2>
 <p class="section-sub">New top 10 lists, researched and published this month.</p>
 <ul class="latest-list">{latest_items}</ul>
+<p><a href="#all-lists">View all {len(keywords)} top 10 lists &rsaquo;</a></p>
 </section>
 <section class="section" id="all-lists">
 <p class="eyebrow">Every list on the site</p>
@@ -1596,7 +1616,7 @@ def homepage():
         "real ratings, customer reviews, addresses and photos. Updated November 2026.",
         "",
         body,
-        extra_head='<meta name="msvalidate.01" content="6F82529CB426F0484D612088516C5AC5" />\n' + json_ld(homepage_schema()),
+        extra_head='<link rel="preload" as="image" href="' + HERO_PHOTO + '" fetchpriority="high">\n<meta name="msvalidate.01" content="6F82529CB426F0484D612088516C5AC5" />\n' + json_ld(homepage_schema()),
     )
 
 # ---------------------------------------------------------------- category hubs
