@@ -7,9 +7,9 @@
         "source": "https://nmortho.com/services/medical-records/"
       },
       {
-        "email": "dwascher@unm.edu",
+        "email": null,
         "name": "Dr. Daniel Wascher, MD",
-        "source": "https://questionsmedicales.fr/article/36096362"
+        "source": "null \u2014 no official UNM source publishes an email; prior dwascher@unm.edu came only from questionsmedicales.fr, an unverifiable third-party article site"
       },
       {
         "email": "roi@nmortho.net",
@@ -17,9 +17,9 @@
         "source": "https://nmortho.com/services/medical-records/"
       },
       {
-        "email": null,
+        "email": "whitney.alcantar@lovelace.com",
         "name": "Dr. Mark Werner, MD",
-        "source": null
+        "source": "Lovelace Medical Group (Westside Orthopedics); Lovelace media contact, verified 2026-11-29"
       },
       {
         "email": "roi@nmortho.net",

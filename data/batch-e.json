@@ -1,384 +1,732 @@
 [
-  {
-    "keyword": "best restaurants in albuquerque",
-    "businesses": [
-      {
-        "rank": 1,
-        "name": "The Grove Cafe & Market",
-        "address": "600 Central Ave SE Ste A, Albuquerque, NM 87102",
-        "phone": "(505) 248-9800",
-        "website": "https://www.thegrovecafemarket.com/",
-        "rating": 4.5,
-        "review_count": 2345,
-        "reviews": [
-          {"text": "Outstanding food. Service was okay. Cafeteria style ordering was odd but tolerable and worth it for the quality of food. The atmosphere was great and all the food we tried was beyond our expectation.", "source": "Google"},
-          {"text": "Best breakfast burrito I've ever had!! Extremely friendly staff and amazing food and drinks.", "source": "Google"},
-          {"text": "1st visit to the Grove Cafe and I will say I was pleasantly surprised. It was the weekend so we thought it was going to be crazy busy, to our surprise it wasn't. We ordered and got a table inside right away. First impression is that its very inviting and cozy. Staff was so friendly.", "source": "Google"}
-        ],
-        "services": ["American breakfast, brunch and lunch cafe", "Local and organic ingredients", "Breakfast burritos", "Sweet potato hash", "House-made English muffins", "Freshly baked pastries", "Espresso, wine and mimosas"],
-        "hours": "Tuesday-Sunday 8:00 AM-2:00 PM; Monday closed",
-        "price_range": "$$",
-        "image_url": "https://assets.simpleviewinc.com/simpleview/image/upload/c_fill,h_652,q_75,w_977/v1/clients/albuquerque/_DSC0062_ce75fcaf-0cd5-463c-b981-bf741dd754fa.jpg",
-        "why_it_ranks": "A 4.5-star downtown/EDo breakfast institution since 2006, repeatedly praised for outstanding, locally sourced breakfast food and a bright, inviting atmosphere, with over 2,300 Google reviews."
-      },
-      {
-        "rank": 2,
-        "name": "Frontier Restaurant",
-        "address": "2400 Central Ave SE, Albuquerque, NM 87106",
-        "phone": "(505) 266-0550",
-        "website": "https://www.frontierrestaurant.com/",
-        "rating": 4.5,
-        "review_count": 11824,
-        "reviews": [
-          {"text": "I love going to Frontier every time. They are making fresh tortillas right in front, serving hundreds, and it's clean with plenty of good seating.", "source": "Google"},
-          {"text": "Frontier Restaurant is an Albuquerque institution and a must visit when anywhere near the University of New Mexico.", "source": "Google"},
-          {"text": "Amazing green and red chili. Price was very reasonable.", "source": "Google"}
-        ],
-        "services": ["New Mexican and American diner", "Breakfast burritos", "Green chile stew", "Famous sweet rolls / cinnamon rolls", "Fresh flour tortillas made in-house", "Huevos rancheros", "Green chile cheeseburgers"],
-        "hours": "Daily 5:00 AM-12:00 AM",
-        "price_range": "$",
-        "image_url": "https://images.fineartamerica.com/images/artworkimages/mediumlarge/3/frontier-restaurant-albuquerque-new-mexico-usa-bob-pardue.jpg",
-        "why_it_ranks": "An Albuquerque institution since 1971 across from UNM, with a 4.5-star rating from over 11,000 reviews, praised for huge portions, low prices, fresh tortillas and its legendary sweet rolls."
-      },
-      {
-        "rank": 3,
-        "name": "Sadie's of New Mexico",
-        "address": "6230 4th St NW, Los Ranchos De Albuquerque, NM 87107",
-        "phone": "(505) 345-5339",
-        "website": "https://www.sadiesofnewmexico.com/",
-        "rating": 4.3,
-        "review_count": 7272,
-        "reviews": [
-          {"text": "Food is phenomenal. Staff is fantastic!", "source": "TripAdvisor"},
-          {"text": "So good. Great prices and service. Not everything on the menu is top tier, but the salsa, tacos, and other NM flavors set this place apart.", "source": "Google"},
-          {"text": "Sadie's is a must for us at least every few months.", "source": "Google"}
-        ],
-        "services": ["New Mexican cuisine", "Carne adovada", "Stuffed sopapillas with honey", "Enchiladas and chile rellenos", "Spicy salsa", "Margaritas", "Biscochitos"],
-        "hours": "Monday-Thursday 11:00 AM-9:00 PM; Friday-Saturday 11:00 AM-10:00 PM; Sunday 10:00 AM-9:00 PM",
-        "price_range": "$$",
-        "image_url": "https://www.findingtheuniverse.com/wp-content/uploads/2017/01/Sadie2527s2BRestaurant2BAlbuquerque2BNew2BMexico2Bby2BLaurence2BNorah.jpg",
-        "why_it_ranks": "Family-owned since 1954 and one of Albuquerque's most-reviewed New Mexican restaurants, with 4.3 stars from over 7,200 Google reviews, known for generous portions, fiery salsa and complimentary sopapillas."
-      },
-      {
-        "rank": 4,
-        "name": "El Pinto Restaurant & Cantina",
-        "address": "10500 4th St NW, Albuquerque, NM 87114",
-        "phone": "(505) 898-1771",
-        "website": "https://www.elpinto.com/",
-        "rating": 4.3,
-        "review_count": 8676,
-        "reviews": [
-          {"text": "I asked for a recommendation for a local spot with good food and ambiance and this spot 'hit the spot'. First off, the place is HUGE!! I had the posole and let me tell you, it was fabulous:) the tamal was also super yummy.", "source": "Google"},
-          {"text": "Food was good; green chili was great... chips and Mary's were delicious. Gorgeous outdoor space.", "source": "Google"},
-          {"text": "El Pinto Restaurant & Cantina in Albuquerque is a true New Mexican icon and an absolute must-visit!", "source": "Google"}
-        ],
-        "services": ["New Mexican cuisine", "Posole", "Tamales", "Enchiladas", "Red and green chile ribs", "Margaritas", "Sunday brunch", "Large outdoor patios"],
-        "hours": "Monday-Thursday 11:00 AM-8:00 PM; Friday-Saturday 11:00 AM-9:00 PM; Sunday 10:30 AM-8:00 PM; Sunday brunch 10:30 AM-2:00 PM",
-        "price_range": "$$",
-        "image_url": "https://www.elpinto.com/golf/proto/elpinto/images/gallery/restaurant/gallery22.webp",
-        "why_it_ranks": "A New Mexican culinary icon since 1962 with 4.3 stars from over 8,600 Google reviews, famed for its hacienda setting, multiple patios, margaritas and classic red and green chile dishes."
-      },
-      {
-        "rank": 5,
-        "name": "Mesa Provisions",
-        "address": "3009 Central Ave NE, Albuquerque, NM 87106",
-        "phone": "(505) 494-5264",
-        "website": "https://www.mesaprovisions.com/",
-        "rating": 4.7,
-        "review_count": 492,
-        "reviews": [
-          {"text": "The meal I had here was flawless. The presentation, flavors, service, execution, all of it. The smoked chicken was tender and moist, the squash was some of the best I've ever had, and their deserts were delicious and well balanced.", "source": "Google"},
-          {"text": "The food really was amazing. Such creative flavors. Great waitstaff. Good vibes, good biscuits. What more could you ask for", "source": "Google"},
-          {"text": "Chef Steve Riley is a James Beard semi-finalist this year and for good reason: his plates are incredibly creative (and some playful) but the constant thread though all of them is that they are amazingly delicious.", "source": "TripAdvisor"}
-        ],
-        "services": ["Contemporary American / New American Southwest cuisine", "Seasonal, locally inspired dishes", "Smoked chicken", "Yellowfin tuna crudo", "BBQ beet", "Biscuits", "Creative cocktails"],
-        "hours": "Wednesday-Sunday 5:00 PM-9:00 PM; Monday-Tuesday closed",
-        "price_range": "$$$",
-        "image_url": "https://res.cloudinary.com/the-infatuation/image/upload/c_fill,w_3840,ar_4:3,g_center,f_auto/images/PR_ABQ_Mesa_Provisions_Amanda_Powell_8_khwf06",
-        "why_it_ranks": "Nob Hill's highest-rated fine-dining pick at 4.7 stars, led by James Beard semi-finalist/finalist chef Steve Riley, praised for creative, playful New American Southwest plates and impeccable service."
-      },
-      {
-        "rank": 6,
-        "name": "Antiquity Restaurant",
-        "address": "112 Romero St NW, Albuquerque, NM 87104",
-        "phone": "(505) 247-3545",
-        "website": "http://www.antiquityrestaurant.com/",
-        "rating": 4.6,
-        "review_count": 1169,
-        "reviews": [
-          {"text": "So many people rave about Antiquity we decided to take our daughter there to celebrate. When we walked in, we loved the quaint, quirky ambiance and were warmly greeted by Steve, the manager on duty.", "source": "TripAdvisor"},
-          {"text": "Reviewers consistently praise Antiquity for its intimate, romantic setting in a historic adobe home, attentive service, and perfectly cooked steaks and seafood.", "source": "Google", "summary": true},
-          {"text": "It was the best meal we had in Albuquerque!", "source": "Google"}
-        ],
-        "services": ["Fine dining steakhouse and seafood", "Prime filet mignon", "Henry IV steak", "Chateaubriand for two", "Tenderloin au poivre", "Escargot", "Oysters Rockefeller", "Fresh seafood and continental classics"],
-        "hours": "Tuesday-Thursday 5:00 PM-9:00 PM; Friday-Saturday 5:00 PM-10:00 PM; Sunday-Monday closed",
-        "price_range": "$$$",
-        "image_url": "https://itin-dev.wanderlogstatic.com/freeImage/s4VPbwIPGM6RFnMqB14tXTZcsRE2kKSn",
-        "why_it_ranks": "Old Town's top fine-dining choice at 4.6 stars, set in a historic adobe home and praised for intimate, romantic dining, classic continental cooking and expertly prepared steaks and seafood."
-      },
-      {
-        "rank": 7,
-        "name": "Farina Pizzeria & Wine Bar",
-        "address": "510 Central Ave SE, Albuquerque, NM 87102",
-        "phone": "(505) 243-0130",
-        "website": "https://www.farinapizzeria.com/",
-        "rating": 4.7,
-        "review_count": 1621,
-        "reviews": [
-          {"text": "If you find yourself in Albuquerque and craving pizza, this is the place. Fantastic, thin, crispy, charred pizza with quality ingredients. But also a nice vibe, great menu and super people.", "source": "Google"},
-          {"text": "Staff was extremely friendly and efficient. Pizza was great.", "source": "TripAdvisor"},
-          {"text": "amazing, the food was so good, like so good.", "source": "TripAdvisor"}
-        ],
-        "services": ["Italian pizzeria and wine bar", "Wood-fired thin-crust pizza", "Wild mushroom pizza", "Margherita pizza", "Calzone", "House-made pastas", "Salads", "Gorgonzola dipping sauce", "Wine and beer"],
-        "hours": "Monday-Saturday 11:00 AM-9:00 PM; Sunday closed",
-        "price_range": "$$",
-        "image_url": "https://s6.localdatacdn.com/images/3532976/m_farina_pizzeria_wine_bar_downtown_photo.jpg?q=6a1c7dd2397fb",
-        "why_it_ranks": "Rated 4.7 stars from over 1,600 Google reviews and ranked #1 among Albuquerque pizza restaurants by Google rating in one aggregator, praised as the best pizza in the city with a cozy, convivial wine-bar atmosphere."
-      },
-      {
-        "rank": 8,
-        "name": "Duran Central Pharmacy",
-        "address": "1815 Central Ave NW, Albuquerque, NM 87104",
-        "phone": "(505) 247-4141",
-        "website": "https://duransrx.com/",
-        "rating": 4.4,
-        "review_count": 1094,
-        "reviews": [
-          {"text": "Duran Central Pharmacy has the best New Mexican food in town, and the coolest pharmacy/store in New Mexico.", "source": "Google"},
-          {"text": "Best red chile and homemade tortilla! Service is always awesome", "source": "Google"},
-          {"text": "It was a good Mexican food that you won't regret. Very tasteful yet affordable with list of different choices you can have. I had pork tamales and it was good. What makes it even better was red and green chillies that make beans and tamales better tasteful.", "source": "Google"}
-        ],
-        "services": ["New Mexican diner inside a working pharmacy", "Red and green chile", "Homemade tortillas", "Pork tamales", "Breakfast, lunch and dinner", "Pharmacy and specialty gift shop"],
-        "hours": "Restaurant: Saturday-Tuesday 9:00 AM-4:00 PM; Wednesday-Friday 9:00 AM-7:00 PM",
-        "price_range": null,
-        "image_url": "https://assets.simpleviewinc.com/simpleview/image/upload/c_fill,h_800,q_75,w_1200/v1/clients/albuquerque/E_DRT_DuransPharmacy_ext_2da76a66-c506-4c11-85eb-5e8b6c1fd56e.jpg",
-        "why_it_ranks": "A beloved Route 66 landmark since 1942, rated 4.4 stars, where a full New Mexican diner sits inside a vintage pharmacy and gift shop — reviewers single out its red chile and homemade tortillas."
-      },
-      {
-        "rank": 9,
-        "name": "Indian Pueblo Kitchen",
-        "address": "2401 12th St NW, Albuquerque, NM 87104",
-        "phone": "(505) 724-3510",
-        "website": "https://indianpueblokitchen.org/",
-        "rating": 4.5,
-        "review_count": 2008,
-        "reviews": [
-          {"text": "the service was wonderful and the food was so so good! perfect for the whole family. i had never had indian fry bread before and it was delicious. the blue corn onion rings with the dip are also a must. i got the navajo taco which was filling and scrumptious", "source": "Google"},
-          {"text": "The serving was beyond generous, the service cordial and attentive.", "source": "TripAdvisor"},
-          {"text": "Reviewers praise the Indian tacos, green chile stew, blue corn enchiladas, prime rib fry bread dip and fried Kool-Aid pickles, along with generous portions.", "source": "Google", "summary": true}
-        ],
-        "services": ["Native American / Pueblo cuisine", "Indian tacos / Navajo tacos", "Blue corn enchiladas", "Red chile beef stew", "Elk chili", "Prime rib fry bread dip", "Fried Kool-Aid pickles", "Pueblo bread pudding"],
-        "hours": "Daily 9:00 AM-5:00 PM",
-        "price_range": "$$",
-        "image_url": "https://i.travelapi.com/lodging/3000000/2080000/2078500/2078404/380f979a_z.jpg",
-        "why_it_ranks": "Inside the Indian Pueblo Cultural Center and owned and operated by New Mexico's 19 Pueblos, it holds 4.5 stars from over 2,000 Google reviews for its distinctive Pueblo-inspired menu and generous, family-friendly portions."
-      },
-      {
-        "rank": 10,
-        "name": "Sixty-Six Acres",
-        "address": "2400 12th St NW, Albuquerque, NM 87104",
-        "phone": "(505) 243-2230",
-        "website": "https://www.sixtysixacres.com/",
-        "rating": 4.5,
-        "review_count": 945,
-        "reviews": [
-          {"text": "Everything was exceptionally fresh! Burger was juicy, the green chile bun was so soft, a little bit of crisp on the top. The fries were perfectly cooked. The bahn mi was tasty with a little kick.", "source": "Google"},
-          {"text": "Customers love the fantastic food and service, frequently praising dishes like the calamari, goat cheese dip, and Korean chicken bites.", "source": "Google", "summary": true},
-          {"text": "Reviewers also praise the airy modern space, patio, happy hour, and vegetarian-friendly bowls and salads.", "source": "Google", "summary": true}
-        ],
-        "services": ["Modern bar and grill", "New Mexican and Asian fusion", "Korean chicken bites", "Banh mi", "Green chile cheeseburger", "Calamari", "Goat cheese dip", "Harvest grain bowls", "Craft cocktails and beer"],
-        "hours": "Monday-Saturday 11:00 AM-9:00 PM; Sunday 11:00 AM-8:00 PM; happy hour Monday-Saturday 3:00-5:30 PM",
-        "price_range": "$$",
-        "image_url": "https://s3.us-east-1.amazonaws.com/uploads.thevendry.co/36210/1692125241050_unnamed-%281%29.jpg",
-        "why_it_ranks": "A modern bar and grill in Avanyu Plaza across from the Indian Pueblo Cultural Center, rated 4.5 stars and praised for fresh, creative New Mexican-Asian fusion dishes, strong service and a lively patio."
-      }
-    ]
-  },
-  {
-    "keyword": "best hotels in albuquerque",
-    "businesses": [
-      {
-        "rank": 1,
-        "name": "Hotel Chaco",
-        "address": "2000 Bellamah Ave NW, Albuquerque, NM 87104",
-        "phone": "(505) 246-9989",
-        "website": "https://www.hotelchaco.com/",
-        "rating": 4.5,
-        "review_count": 1428,
-        "reviews": [
-          {"text": "Wonderful staff, beautiful rooms, great amenities, and super comfy beds.", "source": "Google"},
-          {"text": "Reviewers consistently praise the hotel's location near Old Town and the Sawmill District, attentive service, and cleanliness, with the rooftop restaurant and pool area frequently highlighted.", "source": "Google", "summary": true}
-        ],
-        "services": ["Outdoor pool", "Hot tub", "Spa", "Rooftop restaurant (Level 5)", "Bar/lounge", "Fitness center", "Free Wi-Fi", "Pet-friendly", "Room service", "Free valet parking", "24-hour front desk"],
-        "hours": "24-hour front desk",
-        "price_range": "$190-$316/night",
-        "image_url": "https://chaco.new-mexico-hotels.com/data/Pictures/OriginalPhoto/17228/1722829/1722829776/picture-albuquerque-hotel-chaco-10.JPEG",
-        "why_it_ranks": "Albuquerque's highest-rated luxury boutique hotel near Old Town, at 4.5 stars on Google, with Pueblo-inspired design, Native American art, a rooftop restaurant and spa that reviewers consistently praise."
-      },
-      {
-        "rank": 2,
-        "name": "Hotel Albuquerque at Old Town",
-        "address": "800 Rio Grande Blvd NW, Albuquerque, NM 87104",
-        "phone": "(505) 843-6300",
-        "website": "https://www.hotelabq.com/",
-        "rating": 4.3,
-        "review_count": 3080,
-        "reviews": [
-          {"text": "The room service food was of good quality and was delivered quickly.", "source": "Google"},
-          {"text": "Great location in old town. staff was super friendly. room was clean and housekeeping was very efficient.", "source": "Google"}
-        ],
-        "services": ["Outdoor pool", "Hot tub", "Restaurant", "Bar and nightclub", "Room service", "Free parking", "Pet-friendly", "Spa", "Fitness center", "Free Wi-Fi"],
-        "hours": "24-hour front desk",
-        "price_range": "$154-$209/night",
-        "image_url": "https://i.travelapi.com/lodging/1000000/20000/12800/12776/fa880f86_z.jpg",
-        "why_it_ranks": "A long-established Old Town landmark with more than 3,000 Google reviews, praised for its location a block from Old Town Plaza, its Mexican restaurant and its gardens and pool."
-      },
-      {
-        "rank": 3,
-        "name": "Hotel Andaluz Albuquerque, Curio Collection by Hilton",
-        "address": "125 2nd St NW, Albuquerque, NM 87102",
-        "phone": "(505) 242-9090",
-        "website": "https://www.hotelandaluz.com/",
-        "rating": 4.3,
-        "review_count": 2052,
-        "reviews": [
-          {"text": "Absolutely gorgeous hotel. A 5 star atmosphere for a completely reasonable price. Multiple bars, including a rooftop bar and a speakeasy.", "source": "Google"},
-          {"text": "Room was beautiful. The original elevators are so beautifully restored. Smart TVs are great.", "source": "Google"}
-        ],
-        "services": ["Restaurant (Char)", "Rooftop bar", "Speakeasy bar", "Fitness center", "Free Wi-Fi", "Room service", "Valet parking", "Pet-friendly", "Meeting and event space", "24-hour front desk"],
-        "hours": "24-hour front desk",
-        "price_range": "$149-$222/night",
-        "image_url": "https://assets.milestoneinternet.com/cdn-cgi/image/f=auto/legacy-development-management/hotel-andaluz/site-images/our-hotel/exterior-drone-new-hero-image.jpg?width=1440&height=800",
-        "why_it_ranks": "A restored 1939 Conrad Hilton hotel in downtown Albuquerque, valued for its historic Andalusian architecture, rooftop bar and Char restaurant, steps from the Convention Center."
-      },
-      {
-        "rank": 4,
-        "name": "Los Poblanos Historic Inn & Organic Farm",
-        "address": "4803 Rio Grande Blvd NW, Los Ranchos de Albuquerque, NM 87107",
-        "phone": "(505) 985-5000",
-        "website": "https://www.lospoblanos.com/",
-        "rating": 4.7,
-        "review_count": 1766,
-        "reviews": [
-          {"text": "The smell, the scenery, The friendly atmosphere and the food..soooo goood.", "source": "Google"},
-          {"text": "The facility is well cared for, well run, and the staff are very friendly.", "source": "Google"},
-          {"text": "This place is magical. We were only able to stay one night due to travel schedules, but we wished we could stay all week.", "source": "TripAdvisor"}
-        ],
-        "services": ["Farm-to-table restaurant", "Spa (Hacienda Spa)", "Organic farm and lavender fields", "Farm shop", "Free Wi-Fi", "Yoga"],
-        "hours": null,
-        "price_range": "$300-$600/night",
-        "image_url": "https://assets.simpleviewinc.com/simpleview/image/upload/c_fill,h_469,q_75,w_1200/v1/clients/albuquerque/DM_los_poblanos_south_field_rooms_sunrise_lavender_a1a2a2c5-b141-4384-bcfb-b0079405f5f1.jpg",
-        "why_it_ranks": "The highest Google rating in this top 10 at 4.7 stars, and a 2-Michelin-Key inn on a 25-acre organic lavender farm, praised for its grounds, farm-to-table dining and spa."
-      },
-      {
-        "rank": 5,
-        "name": "Hotel Parq Central",
-        "address": "806 Central Ave SE, Albuquerque, NM 87102",
-        "phone": "(505) 242-0040",
-        "website": "https://www.hotelparqcentral.com/",
-        "rating": 4.3,
-        "review_count": 1159,
-        "reviews": [
-          {"text": "The staff were all very sweet. I enjoyed the Apothecary Lounge. The bartenders make a mean old fashioned. The rooms were clean and modern.", "source": "Google"},
-          {"text": "Very nice and what a great staff. We booked this hotel as a rest stop on a road trip out west. We were pleasantly surprised at the overall experience with great rooms with a spacious modern appointed bathroom.", "source": "Google"}
-        ],
-        "services": ["Rooftop Apothecary Lounge", "Spa treatments", "Free continental breakfast", "Hot tub", "24-hour fitness center", "Pet-friendly", "Free Wi-Fi", "Airport shuttle", "Bar"],
-        "hours": null,
-        "price_range": "$100-$188/night",
-        "image_url": "https://i.travelapi.com/lodging/4000000/3970000/3968500/3968406/99e8c066_z.jpg",
-        "why_it_ranks": "A restored 1926 Santa Fe Railroad hospital turned boutique hotel on Route 66, praised for its friendly staff, rooftop Apothecary Lounge and free breakfast, with a 9.2/10 guest score on Hotels.com."
-      },
-      {
-        "rank": 6,
-        "name": "Sandia Resort & Casino",
-        "address": "30 Rainbow Rd NE, Albuquerque, NM 87113",
-        "phone": "(505) 796-7500",
-        "website": "https://www.sandiacasino.com/",
-        "rating": 4.2,
-        "review_count": 17642,
-        "reviews": [
-          {"text": "Free parking Super clean Fast check in Nice rooms Great staff Good food Great.", "source": "Google"},
-          {"text": "Sandia Resort exceeded every expectation. Beautiful hotel, and I'll say this: the main floor doesn't even do the rest of the property justice.", "source": "TripAdvisor"},
-          {"text": "We had a great stay! Amazing service everyone is so friendly. The entire place is very clean and cared for.", "source": "Google"}
-        ],
-        "services": ["Casino", "Outdoor pool", "Spa (Green Reed Spa)", "18-hole golf course", "Restaurants (Council Room, Bien Shur)", "Bars", "Fitness center", "Amphitheater", "Free Wi-Fi", "Room service"],
-        "hours": "24-hour front desk",
-        "price_range": "$177-$235/night",
-        "image_url": "https://www.sandiacasino.com/wp-content/uploads/2018/10/about_sandia_location.jpg",
-        "why_it_ranks": "By far the most-reviewed property in this list at over 17,600 Google reviews, combining a large casino, golf course, spa and mountain views near Balloon Fiesta Park."
-      },
-      {
-        "rank": 7,
-        "name": "El Vado Motel",
-        "address": "2500 Central Ave SW, Albuquerque, NM 87104",
-        "phone": "(505) 361-1667",
-        "website": "https://elvadoabq.com/",
-        "rating": 4.6,
-        "review_count": 1262,
-        "reviews": [
-          {"text": "Super relaxing vibe, friendly staff, beautiful scenery, delicious food", "source": "Google"},
-          {"text": "Awesome place enjoy the food & variety the live music drinks rooms are nice", "source": "Google"}
-        ],
-        "services": ["Outdoor pool", "Taproom", "Restaurant", "Free Wi-Fi", "Free parking"],
-        "hours": null,
-        "price_range": "$115-$152/night",
-        "image_url": "https://dryheatblog.com/wp-content/uploads/2023/03/Merc66-2046-scaled.jpg",
-        "why_it_ranks": "A meticulously restored 1937 Route 66 motel, reopened in 2018, with the second-highest Google rating here at 4.6 stars, praised for its relaxing vibe, food, live music and pool."
-      },
-      {
-        "rank": 8,
-        "name": "The Clyde Hotel (formerly Hyatt Regency Albuquerque)",
-        "address": "330 Tijeras Ave NW, Albuquerque, NM 87102",
-        "phone": "(505) 212-9173",
-        "website": "https://www.clydehotel.com/",
-        "rating": 3.9,
-        "review_count": 607,
-        "reviews": [
-          {"text": "Friendly and responsive staff. Conveniently located. Good value/price.", "source": "TripAdvisor"},
-          {"text": "Guests consistently praise the hotel for its excellent downtown location and high standards of cleanliness, and it holds a TripAdvisor Travellers' Choice 2026 award.", "source": "TripAdvisor", "summary": true}
-        ],
-        "services": ["Rooftop pool", "Hot tub", "Restaurant", "Bar (1922 lobby bar)", "Fitness center", "Pet-friendly", "Free Wi-Fi", "Breakfast (surcharge)", "24-hour front desk"],
-        "hours": "24-hour front desk",
-        "price_range": "$107-$179/night",
-        "image_url": "https://images.cvent.com/csn/0503200e-54e1-48bb-a593-5074881869fa/images/702e60ad23534ef7814b02be0c6d30a1_large!_!260cce5af430de3774b7de380ef6b4ee.jpg?d=1920",
-        "why_it_ranks": "Replacement for Hyatt Regency Albuquerque, which was rebranded as The Clyde Hotel on April 1, 2022. The 20-story downtown landmark, Albuquerque's tallest hotel, is ranked #8 of 152 Albuquerque hotels on TripAdvisor with a rooftop pool and Pueblo Deco decor."
-      },
-      {
-        "rank": 9,
-        "name": "Embassy Suites by Hilton Albuquerque",
-        "address": "1000 Woodward Pl NE, Albuquerque, NM 87102",
-        "phone": "(505) 245-7100",
-        "website": "https://www.hilton.com/en/hotels/abqemes-embassy-suites-albuquerque/",
-        "rating": 4.1,
-        "review_count": 4191,
-        "reviews": [
-          {"text": "This location was very nice. Rooms were clean, spacious, and nice. Even better, the staff was so friendly and accommodating!", "source": "Google"},
-          {"text": "Reviewers frequently praise the hotel's friendly and helpful staff, comfortable beds and cleanliness, and value the free made-to-order breakfast and evening reception.", "source": "Google", "summary": true}
-        ],
-        "services": ["Free made-to-order breakfast", "Complimentary evening reception", "Indoor pool", "Fitness center", "Spa", "Restaurant", "Bar", "Pet-friendly", "Free Wi-Fi", "EV charging", "Room service", "Meeting rooms"],
-        "hours": "24-hour front desk",
-        "price_range": "$110+/night",
-        "image_url": "https://www.hilton.com/im/en/ABQEMES/16631566/abquem-extday.jpg?impolicy=crop&cw=4500&ch=2512&gravity=NorthWest&xposition=0&yposition=488&rw=768&rh=430",
-        "why_it_ranks": "A downtown all-suite hotel with over 4,100 Google reviews, valued for spacious two-room suites, free cooked-to-order breakfast and evening reception, and its location near the Convention Center and University of New Mexico."
-      },
-      {
-        "rank": 10,
-        "name": "The Imperial",
-        "address": "701 Central Ave NE, Albuquerque, NM 87102",
-        "phone": "(505) 460-1950",
-        "website": "https://www.theimperialabq.com/",
-        "rating": 4.2,
-        "review_count": 514,
-        "reviews": [
-          {"text": "My three night stay in mid February, '26 had personable, friendly and exceptionally helpful front desk service.", "source": "Google"},
-          {"text": "The Imperial is wonderfully restored to classic Route 66 chic.", "source": "Google"}
-        ],
-        "services": ["Outdoor pool", "Restaurants", "Bar", "Fitness center", "Free Wi-Fi", "Sun terrace", "Outdoor fireplace"],
-        "hours": null,
-        "price_range": "$76-$131/night",
-        "image_url": "https://assets.simpleviewinc.com/simpleview/image/upload/c_fill,h_652,q_75,w_977/v1/clients/albuquerque/NMTD_Route66_5321_40e947d5-a631-409e-965c-da00e7d275ce.jpg",
-        "why_it_ranks": "A renovated retro Route 66 motel in East Downtown, reopened in March 2024, praised for clean rooms, comfortable beds, helpful staff and its pool area, at the lowest prices in this top 10."
-      }
-    ]
-  }
+ {
+  "keyword": "best restaurants in albuquerque",
+  "businesses": [
+   {
+    "rank": 1,
+    "name": "The Grove Cafe & Market",
+    "address": "600 Central Ave SE Ste A, Albuquerque, NM 87102",
+    "phone": "(505) 248-9800",
+    "website": "https://www.thegrovecafemarket.com/",
+    "rating": 4.5,
+    "review_count": 2345,
+    "reviews": [
+     {
+      "text": "Outstanding food. Service was okay. Cafeteria style ordering was odd but tolerable and worth it for the quality of food. The atmosphere was great and all the food we tried was beyond our expectation.",
+      "source": "Google"
+     },
+     {
+      "text": "Best breakfast burrito I've ever had!! Extremely friendly staff and amazing food and drinks.",
+      "source": "Google"
+     },
+     {
+      "text": "1st visit to the Grove Cafe and I will say I was pleasantly surprised. It was the weekend so we thought it was going to be crazy busy, to our surprise it wasn't. We ordered and got a table inside right away. First impression is that its very inviting and cozy. Staff was so friendly.",
+      "source": "Google"
+     }
+    ],
+    "services": [
+     "American breakfast, brunch and lunch cafe",
+     "Local and organic ingredients",
+     "Breakfast burritos",
+     "Sweet potato hash",
+     "House-made English muffins",
+     "Freshly baked pastries",
+     "Espresso, wine and mimosas"
+    ],
+    "hours": "Tuesday-Sunday 8:00 AM-2:00 PM; Monday closed",
+    "price_range": "$$",
+    "image_url": "https://assets.simpleviewinc.com/simpleview/image/upload/c_fill,h_652,q_75,w_977/v1/clients/albuquerque/_DSC0062_ce75fcaf-0cd5-463c-b981-bf741dd754fa.jpg",
+    "why_it_ranks": "A 4.5-star downtown/EDo breakfast institution since 2006, repeatedly praised for outstanding, locally sourced breakfast food and a bright, inviting atmosphere, with over 2,300 Google reviews."
+   },
+   {
+    "rank": 2,
+    "name": "Frontier Restaurant",
+    "address": "2400 Central Ave SE, Albuquerque, NM 87106",
+    "phone": "(505) 266-0550",
+    "website": "https://www.frontierrestaurant.com/",
+    "rating": 4.5,
+    "review_count": 11824,
+    "reviews": [
+     {
+      "text": "I love going to Frontier every time. They are making fresh tortillas right in front, serving hundreds, and it's clean with plenty of good seating.",
+      "source": "Google"
+     },
+     {
+      "text": "Frontier Restaurant is an Albuquerque institution and a must visit when anywhere near the University of New Mexico.",
+      "source": "Google"
+     },
+     {
+      "text": "Amazing green and red chili. Price was very reasonable.",
+      "source": "Google"
+     }
+    ],
+    "services": [
+     "New Mexican and American diner",
+     "Breakfast burritos",
+     "Green chile stew",
+     "Famous sweet rolls / cinnamon rolls",
+     "Fresh flour tortillas made in-house",
+     "Huevos rancheros",
+     "Green chile cheeseburgers"
+    ],
+    "hours": "Daily 5:00 AM-12:00 AM",
+    "price_range": "$",
+    "image_url": "https://images.fineartamerica.com/images/artworkimages/mediumlarge/3/frontier-restaurant-albuquerque-new-mexico-usa-bob-pardue.jpg",
+    "why_it_ranks": "An Albuquerque institution since 1971 across from UNM, with a 4.5-star rating from over 11,000 reviews, praised for huge portions, low prices, fresh tortillas and its legendary sweet rolls."
+   },
+   {
+    "rank": 3,
+    "name": "Sadie's of New Mexico",
+    "address": "6230 4th St NW, Los Ranchos De Albuquerque, NM 87107",
+    "phone": "(505) 345-5339",
+    "website": "https://www.sadiesofnewmexico.com/",
+    "rating": 4.3,
+    "review_count": 7272,
+    "reviews": [
+     {
+      "text": "Food is phenomenal. Staff is fantastic!",
+      "source": "TripAdvisor"
+     },
+     {
+      "text": "So good. Great prices and service. Not everything on the menu is top tier, but the salsa, tacos, and other NM flavors set this place apart.",
+      "source": "Google"
+     },
+     {
+      "text": "Sadie's is a must for us at least every few months.",
+      "source": "Google"
+     }
+    ],
+    "services": [
+     "New Mexican cuisine",
+     "Carne adovada",
+     "Stuffed sopapillas with honey",
+     "Enchiladas and chile rellenos",
+     "Spicy salsa",
+     "Margaritas",
+     "Biscochitos"
+    ],
+    "hours": "Monday-Thursday 11:00 AM-9:00 PM; Friday-Saturday 11:00 AM-10:00 PM; Sunday 10:00 AM-9:00 PM",
+    "price_range": "$$",
+    "image_url": "https://www.findingtheuniverse.com/wp-content/uploads/2017/01/Sadie2527s2BRestaurant2BAlbuquerque2BNew2BMexico2Bby2BLaurence2BNorah.jpg",
+    "why_it_ranks": "Family-owned since 1954 and one of Albuquerque's most-reviewed New Mexican restaurants, with 4.3 stars from over 7,200 Google reviews, known for generous portions, fiery salsa and complimentary sopapillas."
+   },
+   {
+    "rank": 4,
+    "name": "El Pinto Restaurant & Cantina",
+    "address": "10500 4th St NW, Albuquerque, NM 87114",
+    "phone": "(505) 898-1771",
+    "website": "https://www.elpinto.com/",
+    "rating": 4.3,
+    "review_count": 8676,
+    "reviews": [
+     {
+      "text": "I asked for a recommendation for a local spot with good food and ambiance and this spot 'hit the spot'. First off, the place is HUGE!! I had the posole and let me tell you, it was fabulous:) the tamal was also super yummy.",
+      "source": "Google"
+     },
+     {
+      "text": "Food was good; green chili was great... chips and Mary's were delicious. Gorgeous outdoor space.",
+      "source": "Google"
+     },
+     {
+      "text": "El Pinto Restaurant & Cantina in Albuquerque is a true New Mexican icon and an absolute must-visit!",
+      "source": "Google"
+     }
+    ],
+    "services": [
+     "New Mexican cuisine",
+     "Posole",
+     "Tamales",
+     "Enchiladas",
+     "Red and green chile ribs",
+     "Margaritas",
+     "Sunday brunch",
+     "Large outdoor patios"
+    ],
+    "hours": "Monday-Thursday 11:00 AM-8:00 PM; Friday-Saturday 11:00 AM-9:00 PM; Sunday 10:30 AM-8:00 PM; Sunday brunch 10:30 AM-2:00 PM",
+    "price_range": "$$",
+    "image_url": "https://scontent-ord5-2.xx.fbcdn.net/v/t39.30808-1/309271713_10159371330723195_4511062951219741267_n.jpg?stp=dst-jpg_tt6&cstp=mx1200x1200&ctp=s720x720&_nc_cat=110&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=3ab345&_nc_ohc=t5mYpIM8QpoQ7kNvwH8rOAQ&_nc_oc=Adol7mODdm8z25pUrVP_iig-CQdXmcmbJykL4A7v30eWR4wPN7J9mga031tE0lB509BPDrRRjMLmOxeSPN_qsBlQ&_nc_zt=24&_nc_ht=scontent-ord5-2.xx&_nc_gid=B-U5kEjnq5-fi6Dlrw-5Cg&_nc_ss=7e30f&oh=00_AQXTQiYzorbS4Yfq-68plazJenJjQUP3J3yU_q8i20KeHA&oe=6B1122C8",
+    "why_it_ranks": "A New Mexican culinary icon since 1962 with 4.3 stars from over 8,600 Google reviews, famed for its hacienda setting, multiple patios, margaritas and classic red and green chile dishes."
+   },
+   {
+    "rank": 5,
+    "name": "Mesa Provisions",
+    "address": "3009 Central Ave NE, Albuquerque, NM 87106",
+    "phone": "(505) 494-5264",
+    "website": "https://www.mesaprovisions.com/",
+    "rating": 4.7,
+    "review_count": 492,
+    "reviews": [
+     {
+      "text": "The meal I had here was flawless. The presentation, flavors, service, execution, all of it. The smoked chicken was tender and moist, the squash was some of the best I've ever had, and their deserts were delicious and well balanced.",
+      "source": "Google"
+     },
+     {
+      "text": "The food really was amazing. Such creative flavors. Great waitstaff. Good vibes, good biscuits. What more could you ask for",
+      "source": "Google"
+     },
+     {
+      "text": "Chef Steve Riley is a James Beard semi-finalist this year and for good reason: his plates are incredibly creative (and some playful) but the constant thread though all of them is that they are amazingly delicious.",
+      "source": "TripAdvisor"
+     }
+    ],
+    "services": [
+     "Contemporary American / New American Southwest cuisine",
+     "Seasonal, locally inspired dishes",
+     "Smoked chicken",
+     "Yellowfin tuna crudo",
+     "BBQ beet",
+     "Biscuits",
+     "Creative cocktails"
+    ],
+    "hours": "Wednesday-Sunday 5:00 PM-9:00 PM; Monday-Tuesday closed",
+    "price_range": "$$$",
+    "image_url": "https://res.cloudinary.com/the-infatuation/image/upload/c_fill,w_3840,ar_4:3,g_center,f_auto/images/PR_ABQ_Mesa_Provisions_Amanda_Powell_8_khwf06",
+    "why_it_ranks": "Nob Hill's highest-rated fine-dining pick at 4.7 stars, led by James Beard semi-finalist/finalist chef Steve Riley, praised for creative, playful New American Southwest plates and impeccable service."
+   },
+   {
+    "rank": 6,
+    "name": "Antiquity Restaurant",
+    "address": "112 Romero St NW, Albuquerque, NM 87104",
+    "phone": "(505) 247-3545",
+    "website": "http://www.antiquityrestaurant.com/",
+    "rating": 4.6,
+    "review_count": 1169,
+    "reviews": [
+     {
+      "text": "So many people rave about Antiquity we decided to take our daughter there to celebrate. When we walked in, we loved the quaint, quirky ambiance and were warmly greeted by Steve, the manager on duty.",
+      "source": "TripAdvisor"
+     },
+     {
+      "text": "Reviewers consistently praise Antiquity for its intimate, romantic setting in a historic adobe home, attentive service, and perfectly cooked steaks and seafood.",
+      "source": "Google",
+      "summary": true
+     },
+     {
+      "text": "It was the best meal we had in Albuquerque!",
+      "source": "Google"
+     }
+    ],
+    "services": [
+     "Fine dining steakhouse and seafood",
+     "Prime filet mignon",
+     "Henry IV steak",
+     "Chateaubriand for two",
+     "Tenderloin au poivre",
+     "Escargot",
+     "Oysters Rockefeller",
+     "Fresh seafood and continental classics"
+    ],
+    "hours": "Tuesday-Thursday 5:00 PM-9:00 PM; Friday-Saturday 5:00 PM-10:00 PM; Sunday-Monday closed",
+    "price_range": "$$$",
+    "image_url": "https://itin-dev.wanderlogstatic.com/freeImage/s4VPbwIPGM6RFnMqB14tXTZcsRE2kKSn",
+    "why_it_ranks": "Old Town's top fine-dining choice at 4.6 stars, set in a historic adobe home and praised for intimate, romantic dining, classic continental cooking and expertly prepared steaks and seafood."
+   },
+   {
+    "rank": 7,
+    "name": "Farina Pizzeria & Wine Bar",
+    "address": "510 Central Ave SE, Albuquerque, NM 87102",
+    "phone": "(505) 243-0130",
+    "website": "https://www.farinapizzeria.com/",
+    "rating": 4.7,
+    "review_count": 1621,
+    "reviews": [
+     {
+      "text": "If you find yourself in Albuquerque and craving pizza, this is the place. Fantastic, thin, crispy, charred pizza with quality ingredients. But also a nice vibe, great menu and super people.",
+      "source": "Google"
+     },
+     {
+      "text": "Staff was extremely friendly and efficient. Pizza was great.",
+      "source": "TripAdvisor"
+     },
+     {
+      "text": "amazing, the food was so good, like so good.",
+      "source": "TripAdvisor"
+     }
+    ],
+    "services": [
+     "Italian pizzeria and wine bar",
+     "Wood-fired thin-crust pizza",
+     "Wild mushroom pizza",
+     "Margherita pizza",
+     "Calzone",
+     "House-made pastas",
+     "Salads",
+     "Gorgonzola dipping sauce",
+     "Wine and beer"
+    ],
+    "hours": "Monday-Saturday 11:00 AM-9:00 PM; Sunday closed",
+    "price_range": "$$",
+    "image_url": "https://s6.localdatacdn.com/images/3532976/m_farina_pizzeria_wine_bar_downtown_photo.jpg?q=6a1c7dd2397fb",
+    "why_it_ranks": "Rated 4.7 stars from over 1,600 Google reviews and ranked #1 among Albuquerque pizza restaurants by Google rating in one aggregator, praised as the best pizza in the city with a cozy, convivial wine-bar atmosphere."
+   },
+   {
+    "rank": 8,
+    "name": "Duran Central Pharmacy",
+    "address": "1815 Central Ave NW, Albuquerque, NM 87104",
+    "phone": "(505) 247-4141",
+    "website": "https://duransrx.com/",
+    "rating": 4.4,
+    "review_count": 1094,
+    "reviews": [
+     {
+      "text": "Duran Central Pharmacy has the best New Mexican food in town, and the coolest pharmacy/store in New Mexico.",
+      "source": "Google"
+     },
+     {
+      "text": "Best red chile and homemade tortilla! Service is always awesome",
+      "source": "Google"
+     },
+     {
+      "text": "It was a good Mexican food that you won't regret. Very tasteful yet affordable with list of different choices you can have. I had pork tamales and it was good. What makes it even better was red and green chillies that make beans and tamales better tasteful.",
+      "source": "Google"
+     }
+    ],
+    "services": [
+     "New Mexican diner inside a working pharmacy",
+     "Red and green chile",
+     "Homemade tortillas",
+     "Pork tamales",
+     "Breakfast, lunch and dinner",
+     "Pharmacy and specialty gift shop"
+    ],
+    "hours": "Restaurant: Saturday-Tuesday 9:00 AM-4:00 PM; Wednesday-Friday 9:00 AM-7:00 PM",
+    "price_range": null,
+    "image_url": "https://assets.simpleviewinc.com/simpleview/image/upload/c_fill,h_800,q_75,w_1200/v1/clients/albuquerque/E_DRT_DuransPharmacy_ext_2da76a66-c506-4c11-85eb-5e8b6c1fd56e.jpg",
+    "why_it_ranks": "A beloved Route 66 landmark since 1942, rated 4.4 stars, where a full New Mexican diner sits inside a vintage pharmacy and gift shop \u2014 reviewers single out its red chile and homemade tortillas."
+   },
+   {
+    "rank": 9,
+    "name": "Indian Pueblo Kitchen",
+    "address": "2401 12th St NW, Albuquerque, NM 87104",
+    "phone": "(505) 724-3510",
+    "website": "https://indianpueblokitchen.org/",
+    "rating": 4.5,
+    "review_count": 2008,
+    "reviews": [
+     {
+      "text": "the service was wonderful and the food was so so good! perfect for the whole family. i had never had indian fry bread before and it was delicious. the blue corn onion rings with the dip are also a must. i got the navajo taco which was filling and scrumptious",
+      "source": "Google"
+     },
+     {
+      "text": "The serving was beyond generous, the service cordial and attentive.",
+      "source": "TripAdvisor"
+     },
+     {
+      "text": "Reviewers praise the Indian tacos, green chile stew, blue corn enchiladas, prime rib fry bread dip and fried Kool-Aid pickles, along with generous portions.",
+      "source": "Google",
+      "summary": true
+     }
+    ],
+    "services": [
+     "Native American / Pueblo cuisine",
+     "Indian tacos / Navajo tacos",
+     "Blue corn enchiladas",
+     "Red chile beef stew",
+     "Elk chili",
+     "Prime rib fry bread dip",
+     "Fried Kool-Aid pickles",
+     "Pueblo bread pudding"
+    ],
+    "hours": "Daily 9:00 AM-5:00 PM",
+    "price_range": "$$",
+    "image_url": "https://i.travelapi.com/lodging/3000000/2080000/2078500/2078404/380f979a_z.jpg",
+    "why_it_ranks": "Inside the Indian Pueblo Cultural Center and owned and operated by New Mexico's 19 Pueblos, it holds 4.5 stars from over 2,000 Google reviews for its distinctive Pueblo-inspired menu and generous, family-friendly portions."
+   },
+   {
+    "rank": 10,
+    "name": "Sixty-Six Acres",
+    "address": "2400 12th St NW, Albuquerque, NM 87104",
+    "phone": "(505) 243-2230",
+    "website": "https://www.sixtysixacres.com/",
+    "rating": 4.5,
+    "review_count": 945,
+    "reviews": [
+     {
+      "text": "Everything was exceptionally fresh! Burger was juicy, the green chile bun was so soft, a little bit of crisp on the top. The fries were perfectly cooked. The bahn mi was tasty with a little kick.",
+      "source": "Google"
+     },
+     {
+      "text": "Customers love the fantastic food and service, frequently praising dishes like the calamari, goat cheese dip, and Korean chicken bites.",
+      "source": "Google",
+      "summary": true
+     },
+     {
+      "text": "Reviewers also praise the airy modern space, patio, happy hour, and vegetarian-friendly bowls and salads.",
+      "source": "Google",
+      "summary": true
+     }
+    ],
+    "services": [
+     "Modern bar and grill",
+     "New Mexican and Asian fusion",
+     "Korean chicken bites",
+     "Banh mi",
+     "Green chile cheeseburger",
+     "Calamari",
+     "Goat cheese dip",
+     "Harvest grain bowls",
+     "Craft cocktails and beer"
+    ],
+    "hours": "Monday-Saturday 11:00 AM-9:00 PM; Sunday 11:00 AM-8:00 PM; happy hour Monday-Saturday 3:00-5:30 PM",
+    "price_range": "$$",
+    "image_url": "https://s3.us-east-1.amazonaws.com/uploads.thevendry.co/36210/1692125241050_unnamed-%281%29.jpg",
+    "why_it_ranks": "A modern bar and grill in Avanyu Plaza across from the Indian Pueblo Cultural Center, rated 4.5 stars and praised for fresh, creative New Mexican-Asian fusion dishes, strong service and a lively patio."
+   }
+  ]
+ },
+ {
+  "keyword": "best hotels in albuquerque",
+  "businesses": [
+   {
+    "rank": 1,
+    "name": "Hotel Chaco",
+    "address": "2000 Bellamah Ave NW, Albuquerque, NM 87104",
+    "phone": "(505) 246-9989",
+    "website": "https://www.hotelchaco.com/",
+    "rating": 4.5,
+    "review_count": 1428,
+    "reviews": [
+     {
+      "text": "Wonderful staff, beautiful rooms, great amenities, and super comfy beds.",
+      "source": "Google"
+     },
+     {
+      "text": "Reviewers consistently praise the hotel's location near Old Town and the Sawmill District, attentive service, and cleanliness, with the rooftop restaurant and pool area frequently highlighted.",
+      "source": "Google",
+      "summary": true
+     }
+    ],
+    "services": [
+     "Outdoor pool",
+     "Hot tub",
+     "Spa",
+     "Rooftop restaurant (Level 5)",
+     "Bar/lounge",
+     "Fitness center",
+     "Free Wi-Fi",
+     "Pet-friendly",
+     "Room service",
+     "Free valet parking",
+     "24-hour front desk"
+    ],
+    "hours": "24-hour front desk",
+    "price_range": "$190-$316/night",
+    "image_url": "https://chaco.new-mexico-hotels.com/data/Pictures/OriginalPhoto/17228/1722829/1722829776/picture-albuquerque-hotel-chaco-10.JPEG",
+    "why_it_ranks": "Albuquerque's highest-rated luxury boutique hotel near Old Town, at 4.5 stars on Google, with Pueblo-inspired design, Native American art, a rooftop restaurant and spa that reviewers consistently praise."
+   },
+   {
+    "rank": 2,
+    "name": "Hotel Albuquerque at Old Town",
+    "address": "800 Rio Grande Blvd NW, Albuquerque, NM 87104",
+    "phone": "(505) 843-6300",
+    "website": "https://www.hotelabq.com/",
+    "rating": 4.3,
+    "review_count": 3080,
+    "reviews": [
+     {
+      "text": "The room service food was of good quality and was delivered quickly.",
+      "source": "Google"
+     },
+     {
+      "text": "Great location in old town. staff was super friendly. room was clean and housekeeping was very efficient.",
+      "source": "Google"
+     }
+    ],
+    "services": [
+     "Outdoor pool",
+     "Hot tub",
+     "Restaurant",
+     "Bar and nightclub",
+     "Room service",
+     "Free parking",
+     "Pet-friendly",
+     "Spa",
+     "Fitness center",
+     "Free Wi-Fi"
+    ],
+    "hours": "24-hour front desk",
+    "price_range": "$154-$209/night",
+    "image_url": "https://i.travelapi.com/lodging/1000000/20000/12800/12776/fa880f86_z.jpg",
+    "why_it_ranks": "A long-established Old Town landmark with more than 3,000 Google reviews, praised for its location a block from Old Town Plaza, its Mexican restaurant and its gardens and pool."
+   },
+   {
+    "rank": 3,
+    "name": "Hotel Andaluz Albuquerque, Curio Collection by Hilton",
+    "address": "125 2nd St NW, Albuquerque, NM 87102",
+    "phone": "(505) 242-9090",
+    "website": "https://www.hotelandaluz.com/",
+    "rating": 4.3,
+    "review_count": 2052,
+    "reviews": [
+     {
+      "text": "Absolutely gorgeous hotel. A 5 star atmosphere for a completely reasonable price. Multiple bars, including a rooftop bar and a speakeasy.",
+      "source": "Google"
+     },
+     {
+      "text": "Room was beautiful. The original elevators are so beautifully restored. Smart TVs are great.",
+      "source": "Google"
+     }
+    ],
+    "services": [
+     "Restaurant (Char)",
+     "Rooftop bar",
+     "Speakeasy bar",
+     "Fitness center",
+     "Free Wi-Fi",
+     "Room service",
+     "Valet parking",
+     "Pet-friendly",
+     "Meeting and event space",
+     "24-hour front desk"
+    ],
+    "hours": "24-hour front desk",
+    "price_range": "$149-$222/night",
+    "image_url": "https://assets.milestoneinternet.com/cdn-cgi/image/f=auto/legacy-development-management/hotel-andaluz/site-images/our-hotel/exterior-drone-new-hero-image.jpg?width=1440&height=800",
+    "why_it_ranks": "A restored 1939 Conrad Hilton hotel in downtown Albuquerque, valued for its historic Andalusian architecture, rooftop bar and Char restaurant, steps from the Convention Center."
+   },
+   {
+    "rank": 4,
+    "name": "Los Poblanos Historic Inn & Organic Farm",
+    "address": "4803 Rio Grande Blvd NW, Los Ranchos de Albuquerque, NM 87107",
+    "phone": "(505) 985-5000",
+    "website": "https://www.lospoblanos.com/",
+    "rating": 4.7,
+    "review_count": 1766,
+    "reviews": [
+     {
+      "text": "The smell, the scenery, The friendly atmosphere and the food..soooo goood.",
+      "source": "Google"
+     },
+     {
+      "text": "The facility is well cared for, well run, and the staff are very friendly.",
+      "source": "Google"
+     },
+     {
+      "text": "This place is magical. We were only able to stay one night due to travel schedules, but we wished we could stay all week.",
+      "source": "TripAdvisor"
+     }
+    ],
+    "services": [
+     "Farm-to-table restaurant",
+     "Spa (Hacienda Spa)",
+     "Organic farm and lavender fields",
+     "Farm shop",
+     "Free Wi-Fi",
+     "Yoga"
+    ],
+    "hours": null,
+    "price_range": "$300-$600/night",
+    "image_url": "https://assets.simpleviewinc.com/simpleview/image/upload/c_fill,h_469,q_75,w_1200/v1/clients/albuquerque/DM_los_poblanos_south_field_rooms_sunrise_lavender_a1a2a2c5-b141-4384-bcfb-b0079405f5f1.jpg",
+    "why_it_ranks": "The highest Google rating in this top 10 at 4.7 stars, and a 2-Michelin-Key inn on a 25-acre organic lavender farm, praised for its grounds, farm-to-table dining and spa."
+   },
+   {
+    "rank": 5,
+    "name": "Hotel Parq Central",
+    "address": "806 Central Ave SE, Albuquerque, NM 87102",
+    "phone": "(505) 242-0040",
+    "website": "https://www.hotelparqcentral.com/",
+    "rating": 4.3,
+    "review_count": 1159,
+    "reviews": [
+     {
+      "text": "The staff were all very sweet. I enjoyed the Apothecary Lounge. The bartenders make a mean old fashioned. The rooms were clean and modern.",
+      "source": "Google"
+     },
+     {
+      "text": "Very nice and what a great staff. We booked this hotel as a rest stop on a road trip out west. We were pleasantly surprised at the overall experience with great rooms with a spacious modern appointed bathroom.",
+      "source": "Google"
+     }
+    ],
+    "services": [
+     "Rooftop Apothecary Lounge",
+     "Spa treatments",
+     "Free continental breakfast",
+     "Hot tub",
+     "24-hour fitness center",
+     "Pet-friendly",
+     "Free Wi-Fi",
+     "Airport shuttle",
+     "Bar"
+    ],
+    "hours": null,
+    "price_range": "$100-$188/night",
+    "image_url": "https://i.travelapi.com/lodging/4000000/3970000/3968500/3968406/99e8c066_z.jpg",
+    "why_it_ranks": "A restored 1926 Santa Fe Railroad hospital turned boutique hotel on Route 66, praised for its friendly staff, rooftop Apothecary Lounge and free breakfast, with a 9.2/10 guest score on Hotels.com."
+   },
+   {
+    "rank": 6,
+    "name": "Sandia Resort & Casino",
+    "address": "30 Rainbow Rd NE, Albuquerque, NM 87113",
+    "phone": "(505) 796-7500",
+    "website": "https://www.sandiacasino.com/",
+    "rating": 4.2,
+    "review_count": 17642,
+    "reviews": [
+     {
+      "text": "Free parking Super clean Fast check in Nice rooms Great staff Good food Great.",
+      "source": "Google"
+     },
+     {
+      "text": "Sandia Resort exceeded every expectation. Beautiful hotel, and I'll say this: the main floor doesn't even do the rest of the property justice.",
+      "source": "TripAdvisor"
+     },
+     {
+      "text": "We had a great stay! Amazing service everyone is so friendly. The entire place is very clean and cared for.",
+      "source": "Google"
+     }
+    ],
+    "services": [
+     "Casino",
+     "Outdoor pool",
+     "Spa (Green Reed Spa)",
+     "18-hole golf course",
+     "Restaurants (Council Room, Bien Shur)",
+     "Bars",
+     "Fitness center",
+     "Amphitheater",
+     "Free Wi-Fi",
+     "Room service"
+    ],
+    "hours": "24-hour front desk",
+    "price_range": "$177-$235/night",
+    "image_url": "https://www.sandiacasino.com/wp-content/uploads/2018/10/about_sandia_location.jpg",
+    "why_it_ranks": "By far the most-reviewed property in this list at over 17,600 Google reviews, combining a large casino, golf course, spa and mountain views near Balloon Fiesta Park."
+   },
+   {
+    "rank": 7,
+    "name": "El Vado Motel",
+    "address": "2500 Central Ave SW, Albuquerque, NM 87104",
+    "phone": "(505) 361-1667",
+    "website": "https://elvadoabq.com/",
+    "rating": 4.6,
+    "review_count": 1262,
+    "reviews": [
+     {
+      "text": "Super relaxing vibe, friendly staff, beautiful scenery, delicious food",
+      "source": "Google"
+     },
+     {
+      "text": "Awesome place enjoy the food & variety the live music drinks rooms are nice",
+      "source": "Google"
+     }
+    ],
+    "services": [
+     "Outdoor pool",
+     "Taproom",
+     "Restaurant",
+     "Free Wi-Fi",
+     "Free parking"
+    ],
+    "hours": null,
+    "price_range": "$115-$152/night",
+    "image_url": "https://dryheatblog.com/wp-content/uploads/2023/03/Merc66-2046-scaled.jpg",
+    "why_it_ranks": "A meticulously restored 1937 Route 66 motel, reopened in 2018, with the second-highest Google rating here at 4.6 stars, praised for its relaxing vibe, food, live music and pool."
+   },
+   {
+    "rank": 8,
+    "name": "The Clyde Hotel (formerly Hyatt Regency Albuquerque)",
+    "address": "330 Tijeras Ave NW, Albuquerque, NM 87102",
+    "phone": "(505) 212-9173",
+    "website": "https://www.clydehotel.com/",
+    "rating": 3.9,
+    "review_count": 607,
+    "reviews": [
+     {
+      "text": "Friendly and responsive staff. Conveniently located. Good value/price.",
+      "source": "TripAdvisor"
+     },
+     {
+      "text": "Guests consistently praise the hotel for its excellent downtown location and high standards of cleanliness, and it holds a TripAdvisor Travellers' Choice 2026 award.",
+      "source": "TripAdvisor",
+      "summary": true
+     }
+    ],
+    "services": [
+     "Rooftop pool",
+     "Hot tub",
+     "Restaurant",
+     "Bar (1922 lobby bar)",
+     "Fitness center",
+     "Pet-friendly",
+     "Free Wi-Fi",
+     "Breakfast (surcharge)",
+     "24-hour front desk"
+    ],
+    "hours": "24-hour front desk",
+    "price_range": "$107-$179/night",
+    "image_url": "https://images.cvent.com/csn/0503200e-54e1-48bb-a593-5074881869fa/images/702e60ad23534ef7814b02be0c6d30a1_large!_!260cce5af430de3774b7de380ef6b4ee.jpg?d=1920",
+    "why_it_ranks": "Replacement for Hyatt Regency Albuquerque, which was rebranded as The Clyde Hotel on April 1, 2022. The 20-story downtown landmark, Albuquerque's tallest hotel, is ranked #8 of 152 Albuquerque hotels on TripAdvisor with a rooftop pool and Pueblo Deco decor."
+   },
+   {
+    "rank": 9,
+    "name": "Embassy Suites by Hilton Albuquerque",
+    "address": "1000 Woodward Pl NE, Albuquerque, NM 87102",
+    "phone": "(505) 245-7100",
+    "website": "https://www.hilton.com/en/hotels/abqemes-embassy-suites-albuquerque/",
+    "rating": 4.1,
+    "review_count": 4191,
+    "reviews": [
+     {
+      "text": "This location was very nice. Rooms were clean, spacious, and nice. Even better, the staff was so friendly and accommodating!",
+      "source": "Google"
+     },
+     {
+      "text": "Reviewers frequently praise the hotel's friendly and helpful staff, comfortable beds and cleanliness, and value the free made-to-order breakfast and evening reception.",
+      "source": "Google",
+      "summary": true
+     }
+    ],
+    "services": [
+     "Free made-to-order breakfast",
+     "Complimentary evening reception",
+     "Indoor pool",
+     "Fitness center",
+     "Spa",
+     "Restaurant",
+     "Bar",
+     "Pet-friendly",
+     "Free Wi-Fi",
+     "EV charging",
+     "Room service",
+     "Meeting rooms"
+    ],
+    "hours": "24-hour front desk",
+    "price_range": "$110+/night",
+    "image_url": "https://www.hilton.com/im/en/ABQEMES/16631566/abquem-extday.jpg?impolicy=crop&cw=4500&ch=2512&gravity=NorthWest&xposition=0&yposition=488&rw=768&rh=430",
+    "why_it_ranks": "A downtown all-suite hotel with over 4,100 Google reviews, valued for spacious two-room suites, free cooked-to-order breakfast and evening reception, and its location near the Convention Center and University of New Mexico."
+   },
+   {
+    "rank": 10,
+    "name": "The Imperial",
+    "address": "701 Central Ave NE, Albuquerque, NM 87102",
+    "phone": "(505) 460-1950",
+    "website": "https://www.theimperialabq.com/",
+    "rating": 4.2,
+    "review_count": 514,
+    "reviews": [
+     {
+      "text": "My three night stay in mid February, '26 had personable, friendly and exceptionally helpful front desk service.",
+      "source": "Google"
+     },
+     {
+      "text": "The Imperial is wonderfully restored to classic Route 66 chic.",
+      "source": "Google"
+     }
+    ],
+    "services": [
+     "Outdoor pool",
+     "Restaurants",
+     "Bar",
+     "Fitness center",
+     "Free Wi-Fi",
+     "Sun terrace",
+     "Outdoor fireplace"
+    ],
+    "hours": null,
+    "price_range": "$76-$131/night",
+    "image_url": "https://assets.simpleviewinc.com/simpleview/image/upload/c_fill,h_652,q_75,w_977/v1/clients/albuquerque/NMTD_Route66_5321_40e947d5-a631-409e-965c-da00e7d275ce.jpg",
+    "why_it_ranks": "A renovated retro Route 66 motel in East Downtown, reopened in March 2024, praised for clean rooms, comfortable beds, helpful staff and its pool area, at the lowest prices in this top 10."
+   }
+  ]
+ }
 ]

@@ -161,7 +161,7 @@
     "keyword": "best colon and rectal surgeons in albuquerque",
     "slug": "best-colon-and-rectal-surgeons-in-albuquerque",
     "aliases": [],
-    "status": "queued",
+    "status": "done",
     "batch": null
    },
    {
@@ -175,7 +175,7 @@
      "best cosmetic dentists in albuquerque",
      "best cosmetic dentists in albuquerque nm"
     ],
-    "status": "queued",
+    "status": "done",
     "batch": null
    },
    {
@@ -184,14 +184,14 @@
     "aliases": [
      "best dental implant surgeon albuquerque nm"
     ],
-    "status": "queued",
+    "status": "done",
     "batch": null
    },
    {
     "keyword": "best dentist albuquerque 87111",
     "slug": "best-dentist-albuquerque-87111",
     "aliases": [],
-    "status": "queued",
+    "status": "done",
     "batch": null
    },
    {
@@ -205,14 +205,14 @@
     "keyword": "best dermatologist in albuquerque for acne",
     "slug": "best-dermatologist-in-albuquerque-for-acne",
     "aliases": [],
-    "status": "queued",
+    "status": "done",
     "batch": null
    },
    {
     "keyword": "best doctors for osteoporosis in albuquerque",
     "slug": "best-doctors-for-osteoporosis-in-albuquerque",
     "aliases": [],
-    "status": "queued",
+    "status": "done",
     "batch": null
    },
    {
@@ -222,7 +222,7 @@
      "albuquerque best doctors",
      "best doctors in albuquerque nm"
     ],
-    "status": "queued",
+    "status": "done",
     "batch": null
    },
    {
@@ -231,14 +231,14 @@
     "aliases": [
      "best ent doctors in albuquerque nm"
     ],
-    "status": "queued",
+    "status": "done",
     "batch": null
    },
    {
     "keyword": "best facial plastic surgeon in albuquerque",
     "slug": "best-facial-plastic-surgeon-in-albuquerque",
     "aliases": [],
-    "status": "queued",
+    "status": "done",
     "batch": null
    },
    {
@@ -247,35 +247,36 @@
     "aliases": [
      "best albuquerque family dentist"
     ],
-    "status": "queued",
+    "status": "done",
     "batch": null
    },
    {
     "keyword": "best family doctors in albuquerque",
     "slug": "best-family-doctors-in-albuquerque",
     "aliases": [],
-    "status": "queued",
+    "status": "done",
     "batch": null
    },
    {
     "keyword": "best family practice doctors albuquerque",
     "slug": "best-family-practice-doctors-albuquerque",
     "aliases": [],
-    "status": "queued",
-    "batch": null
+    "status": "skipped",
+    "batch": null,
+    "note": "Duplicate of best family doctors in albuquerque (batch R) and best doctors in albuquerque (batch P); no separate page, per batch-S overlap assessment 2026-11-29"
    },
    {
     "keyword": "best general surgeons in albuquerque",
     "slug": "best-general-surgeons-in-albuquerque",
     "aliases": [],
-    "status": "queued",
+    "status": "done",
     "batch": null
    },
    {
     "keyword": "best hand surgeon in albuquerque",
     "slug": "best-hand-surgeon-in-albuquerque",
     "aliases": [],
-    "status": "queued",
+    "status": "done",
     "batch": null
    },
    {
@@ -284,15 +285,16 @@
     "aliases": [
      "best hip replacement surgeons albuquerque"
     ],
-    "status": "queued",
+    "status": "done",
     "batch": null
    },
    {
     "keyword": "best implant dentist in albuquerque",
     "slug": "best-implant-dentist-in-albuquerque",
     "aliases": [],
-    "status": "queued",
-    "batch": null
+    "status": "skipped",
+    "batch": null,
+    "note": "Duplicate of best dental implant surgeon albuquerque (batch N) and the dentist pages (batches C/M/O/R); implants are already a listed service for 28 published businesses, per batch-U overlap assessment 2026-11-29"
    },
    {
     "keyword": "best infectious disease doctors in albuquerque",
@@ -300,7 +302,7 @@
     "aliases": [
      "best infectious disease doctors in albuquerque nm"
     ],
-    "status": "queued",
+    "status": "done",
     "batch": null
    },
    {
@@ -309,7 +311,7 @@
     "aliases": [
      "best internal medicine doctors in albuquerque nm"
     ],
-    "status": "queued",
+    "status": "done",
     "batch": null
    },
    {
@@ -319,14 +321,14 @@
      "best pediatric dentist albuquerque",
      "best pediatric dentist in albuquerque"
     ],
-    "status": "queued",
+    "status": "done",
     "batch": null
    },
    {
     "keyword": "best lasik surgeon in albuquerque",
     "slug": "best-lasik-surgeon-in-albuquerque",
     "aliases": [],
-    "status": "queued",
+    "status": "done",
     "batch": null
    },
    {
@@ -335,21 +337,21 @@
     "aliases": [
      "best neurosurgeons in albuquerque"
     ],
-    "status": "queued",
+    "status": "done",
     "batch": null
    },
    {
     "keyword": "best oral surgeons in albuquerque",
     "slug": "best-oral-surgeons-in-albuquerque",
     "aliases": [],
-    "status": "queued",
+    "status": "done",
     "batch": null
    },
    {
     "keyword": "best orthopedic hand surgeons in albuquerque",
     "slug": "best-orthopedic-hand-surgeons-in-albuquerque",
     "aliases": [],
-    "status": "queued",
+    "status": "done",
     "batch": null
    },
    {
@@ -361,14 +363,14 @@
      "best orthopedic surgeons albuquerque",
      "best orthopedic surgeons in albuquerque"
     ],
-    "status": "queued",
+    "status": "done",
     "batch": null
    },
    {
     "keyword": "best pain medicine doctors in albuquerque",
     "slug": "best-pain-medicine-doctors-in-albuquerque",
     "aliases": [],
-    "status": "queued",
+    "status": "done",
     "batch": null
    },
    {
@@ -381,14 +383,14 @@
      "best plastic surgeons in albuquerque",
      "best plastic surgeons in albuquerque new mexico"
     ],
-    "status": "queued",
+    "status": "done",
     "batch": null
    },
    {
     "keyword": "best primary care doctors in albuquerque",
     "slug": "best-primary-care-doctors-in-albuquerque",
     "aliases": [],
-    "status": "queued",
+    "status": "done",
     "batch": null
    },
    {
@@ -397,7 +399,7 @@
     "aliases": [
      "best rhinoplasty surgeon albuquerque"
     ],
-    "status": "queued",
+    "status": "done",
     "batch": null
    },
    {
@@ -406,7 +408,7 @@
     "aliases": [
      "best sedation dentist albuquerque nm"
     ],
-    "status": "queued",
+    "status": "done",
     "batch": null
    },
    {
@@ -415,14 +417,14 @@
     "aliases": [
      "best spine surgeons in albuquerque"
     ],
-    "status": "queued",
+    "status": "done",
     "batch": null
    },
    {
     "keyword": "best vascular surgeons in albuquerque",
     "slug": "best-vascular-surgeons-in-albuquerque",
     "aliases": [],
-    "status": "queued",
+    "status": "done",
     "batch": null
    },
    {
@@ -7470,7 +7472,8 @@
   ]
  },
  "summary": {
-  "done": 24,
-  "queued": 790
+  "done": 53,
+  "queued": 759,
+  "skipped": 2
  }
 }

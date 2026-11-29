@@ -1,0 +1,769 @@
+[
+ {
+  "keyword": "best internal medicine doctors in albuquerque",
+  "businesses": [
+   {
+    "name": "Dr. Jorge Sedas, MD",
+    "rank": 1,
+    "rating": 5.0,
+    "review_count": 30,
+    "review_source": "WebMD",
+    "address": "2901 Transport St SE, Albuquerque, NM 87106",
+    "phone": "(505) 262-7110",
+    "website": "https://www.optum.com/locations-nav/providers/ocnm/jorge-sedas-md/1710910203.html",
+    "hours": null,
+    "services": [
+     "Internal medicine",
+     "Primary care",
+     "Preventive care",
+     "Chronic disease management",
+     "Telehealth visits"
+    ],
+    "image_url": "https://dims.healthgrades.com/dims3/MMH/format/webp/?url=https:%2F%2Fphotos.healthgrades.com%2Fimg%2Fprov%2F2%2F9%2F8%2F298nq_w185h248_vc2bb791178a2c00971b8553c838cf61a5644307b.jpg%3Fname%3DDr.%2520Jorge%2520Sedas%252C%2520MD",
+    "price_range": null,
+    "specialty": "Internal Medicine",
+    "doctor": "Dr. Jorge Sedas, MD",
+    "years_experience": 45,
+    "languages": [
+     "English",
+     "Spanish"
+    ],
+    "insurance_accepted": [
+     "Blue Cross Blue Shield",
+     "MultiPlan",
+     "Presbyterian Health Plan",
+     "Anthem",
+     "First Health",
+     "Curative",
+     "CareFirst"
+    ],
+    "license_warning": "WebMD lists Dr. Sedas's New Mexico medical license as expired in 2026. Confirm his current license before booking.",
+    "limited_reviews": false,
+    "best_for": "Long experience in internal medicine",
+    "reviews": [
+     {
+      "source": "WebMD",
+      "summary": true,
+      "text": "WebMD reviewers give Dr. Sedas 5.0 stars across 30 ratings."
+     }
+    ],
+    "why_it_ranks": "5.0 stars across 30 WebMD ratings; 45 years in internal medicine; a WebMD Patients' Choice award winner in Albuquerque; speaks English and Spanish; accepting new patients with telehealth appointments available. Warning: WebMD lists Dr. Sedas's New Mexico medical license as expired in 2026, so confirm his current license before booking."
+   },
+   {
+    "name": "Dr. Richard Roche, MD",
+    "rank": 2,
+    "rating": 4.5,
+    "review_count": 33,
+    "review_source": "WebMD",
+    "address": "6701 Jefferson St NE, Albuquerque, NM 87109",
+    "phone": "(505) 727-7800",
+    "website": null,
+    "hours": null,
+    "services": [
+     "Internal medicine",
+     "Geriatric medicine",
+     "Primary care",
+     "Chronic disease management"
+    ],
+    "image_url": null,
+    "price_range": null,
+    "specialty": "Internal Medicine",
+    "doctor": "Dr. Richard Roche, MD",
+    "years_experience": 40,
+    "languages": [
+     "English",
+     "Spanish"
+    ],
+    "insurance_accepted": null,
+    "license_warning": null,
+    "limited_reviews": false,
+    "best_for": "Geriatric and senior care",
+    "reviews": [
+     {
+      "source": "WebMD",
+      "summary": true,
+      "text": "WebMD reviewers give Dr. Roche 4.5 stars across 33 ratings."
+     }
+    ],
+    "why_it_ranks": "4.5 stars across 33 WebMD ratings; board certified in internal medicine with 40 years of experience, focused on geriatric care at Lovelace Medical Group; speaks English and Spanish. Note: Healthgrades lists him as not accepting new patients, so call first."
+   },
+   {
+    "name": "Dr. Ben Muneta, MD",
+    "rank": 3,
+    "rating": 4.5,
+    "review_count": 26,
+    "review_source": "WebMD",
+    "address": "3309 Juan Tabo Blvd NE Ste C, Albuquerque, NM 87111",
+    "phone": "(505) 554-1786",
+    "website": null,
+    "hours": null,
+    "services": [
+     "Internal medicine",
+     "Family medicine",
+     "Primary care",
+     "Preventive care"
+    ],
+    "image_url": null,
+    "price_range": null,
+    "specialty": "Internal Medicine",
+    "doctor": "Dr. Ben Muneta, MD",
+    "years_experience": 46,
+    "languages": [
+     "English"
+    ],
+    "insurance_accepted": [
+     "Medicaid",
+     "Medicare"
+    ],
+    "license_warning": null,
+    "limited_reviews": false,
+    "best_for": "Long experience in family and internal medicine",
+    "reviews": [
+     {
+      "source": "WebMD",
+      "summary": true,
+      "text": "WebMD reviewers give Dr. Muneta 4.5 stars across 26 ratings."
+     }
+    ],
+    "why_it_ranks": "4.5 stars across 26 WebMD ratings; 46 years in internal medicine and family medicine at Juan Tabo Family Medicine; accepts Medicaid and Medicare; accepting new patients."
+   },
+   {
+    "name": "Dr. Clare Alyne Castiglia, MD",
+    "rank": 4,
+    "rating": 5.0,
+    "review_count": 18,
+    "review_source": "WebMD",
+    "address": "3901 Carlisle Blvd NE, Albuquerque, NM 87107",
+    "phone": "(505) 275-4288",
+    "website": null,
+    "hours": null,
+    "services": [
+     "Internal medicine",
+     "Primary care",
+     "Telehealth visits"
+    ],
+    "image_url": "https://mdxvitals-res.cloudinary.com/private_images/h_400,w_400,c_fill,g_face,f_auto,dpr_auto/professionals/1967548/photo.jpg",
+    "price_range": null,
+    "specialty": "Internal Medicine",
+    "doctor": "Dr. Clare Alyne Castiglia, MD",
+    "years_experience": 42,
+    "languages": [
+     "English",
+     "Spanish",
+     "Vietnamese"
+    ],
+    "insurance_accepted": null,
+    "license_warning": null,
+    "limited_reviews": true,
+    "best_for": "Highly rated with decades of experience",
+    "reviews": [
+     {
+      "source": "WebMD",
+      "summary": true,
+      "text": "WebMD reviewers give Dr. Castiglia 5.0 stars across 18 ratings."
+     }
+    ],
+    "why_it_ranks": "5.0 stars across 18 WebMD ratings; 42 years in internal medicine; speaks English, Spanish and Vietnamese; offers telehealth. Note: her older Optum clinic listings show as closed, so call ahead to confirm where she is seeing patients."
+   },
+   {
+    "name": "Dr. Kevin J Goodluck, MD",
+    "rank": 5,
+    "rating": 4.5,
+    "review_count": 22,
+    "review_source": "WebMD",
+    "address": "4801 McMahon Blvd NW Ste 210, Albuquerque, NM 87114",
+    "phone": "(505) 234-1616",
+    "website": null,
+    "hours": null,
+    "services": [
+     "Internal medicine",
+     "Primary care",
+     "Chronic disease management"
+    ],
+    "image_url": null,
+    "price_range": null,
+    "specialty": "Internal Medicine",
+    "doctor": "Dr. Kevin J Goodluck, MD",
+    "years_experience": 32,
+    "languages": [
+     "English"
+    ],
+    "insurance_accepted": null,
+    "license_warning": null,
+    "limited_reviews": false,
+    "best_for": "Westside internal medicine care",
+    "reviews": [
+     {
+      "source": "WebMD",
+      "summary": true,
+      "text": "WebMD reviewers give Dr. Goodluck 4.5 stars across 22 ratings."
+     }
+    ],
+    "why_it_ranks": "4.5 stars across 22 WebMD ratings; 32 years in internal medicine at Lovelace on the Westside; comprehensive adult healthcare."
+   },
+   {
+    "name": "Dr. David Robert Sears, MD",
+    "rank": 6,
+    "rating": 4.5,
+    "review_count": 21,
+    "review_source": "WebMD",
+    "address": "717 Encino Pl NE Ste 17, Albuquerque, NM 87110",
+    "phone": "(505) 243-7717",
+    "website": null,
+    "hours": null,
+    "services": [
+     "Internal medicine",
+     "Primary care",
+     "Preventive care"
+    ],
+    "image_url": null,
+    "price_range": null,
+    "specialty": "Internal Medicine",
+    "doctor": "Dr. David Robert Sears, MD",
+    "years_experience": 46,
+    "languages": [
+     "English",
+     "Spanish"
+    ],
+    "insurance_accepted": null,
+    "license_warning": null,
+    "limited_reviews": false,
+    "best_for": "Decades of internal medicine experience",
+    "reviews": [
+     {
+      "source": "WebMD",
+      "summary": true,
+      "text": "WebMD reviewers give Dr. Sears 4.5 stars across 21 ratings."
+     }
+    ],
+    "why_it_ranks": "4.5 stars across 21 WebMD ratings; 46 years in internal medicine; speaks English and Spanish. Note: the office listing shows as possibly temporarily closed, so call ahead to confirm."
+   },
+   {
+    "name": "Dr. Lisa Suzanne Noya, MD",
+    "rank": 7,
+    "rating": 3.5,
+    "review_count": 49,
+    "review_source": "WebMD",
+    "address": "4304 Carlisle Blvd NE, Albuquerque, NM 87107",
+    "phone": "(505) 888-1075",
+    "website": null,
+    "hours": null,
+    "services": [
+     "Internal medicine",
+     "Primary care",
+     "Post acute and long term care"
+    ],
+    "image_url": null,
+    "price_range": null,
+    "specialty": "Internal Medicine",
+    "doctor": "Dr. Lisa Suzanne Noya, MD",
+    "years_experience": 17,
+    "languages": [
+     "English"
+    ],
+    "insurance_accepted": null,
+    "license_warning": null,
+    "limited_reviews": false,
+    "best_for": "Most reviewed doctor on this list",
+    "reviews": [
+     {
+      "source": "WebMD",
+      "summary": true,
+      "text": "WebMD reviewers give Dr. Noya 3.5 stars across 49 ratings, the most ratings of any doctor on this list."
+     }
+    ],
+    "why_it_ranks": "3.5 stars across 49 WebMD ratings, the most ratings on this list; board certified in internal medicine and a fellow of the American College of Physicians; also serves as medical director at a rehabilitation center in Belen. Note: her office listing shows as possibly temporarily closed, so call ahead to confirm."
+   },
+   {
+    "name": "Dr. Ronald John Rosandich, MD",
+    "rank": 8,
+    "rating": 5.0,
+    "review_count": 13,
+    "review_source": "WebMD",
+    "address": "8010 Mountain Rd NE Ste 1, Albuquerque, NM 87110",
+    "phone": "(505) 268-2481",
+    "website": null,
+    "hours": null,
+    "services": [
+     "Internal medicine",
+     "Allergy and immunology",
+     "Primary care"
+    ],
+    "image_url": null,
+    "price_range": null,
+    "specialty": "Internal Medicine",
+    "doctor": "Dr. Ronald John Rosandich, MD",
+    "years_experience": 67,
+    "languages": [
+     "English"
+    ],
+    "insurance_accepted": null,
+    "license_warning": "WebMD lists Dr. Rosandich's New Mexico medical license as inactive as of 2025. Confirm his current license before booking.",
+    "limited_reviews": true,
+    "best_for": "Allergy and internal medicine care",
+    "reviews": [
+     {
+      "source": "WebMD",
+      "summary": true,
+      "text": "WebMD reviewers give Dr. Rosandich 5.0 stars across 13 ratings."
+     }
+    ],
+    "why_it_ranks": "5.0 stars across 13 WebMD ratings; 67 years in internal medicine and allergy and immunology, the longest career on this list. Warning: WebMD lists his New Mexico medical license as inactive as of 2025, so confirm his current license before booking."
+   },
+   {
+    "name": "Dr. Lance Allen Rudolph, MD",
+    "rank": 9,
+    "rating": 5.0,
+    "review_count": 13,
+    "review_source": "WebMD",
+    "address": "300 Oak St NE, Albuquerque, NM 87106",
+    "phone": "(505) 855-5525",
+    "website": "https://www.optum.com/en/care/facilities/nm/new-mexico-clinical-research-osteoporosis-center-inc-12661_1208.html",
+    "hours": null,
+    "services": [
+     "Internal medicine",
+     "Primary care",
+     "Osteoporosis care"
+    ],
+    "image_url": "https://mdxvitals-res.cloudinary.com/private_images/h_400,w_400,c_fill,g_face,f_auto,dpr_auto/professionals/1896839/photo.jpg",
+    "price_range": null,
+    "specialty": "Internal Medicine",
+    "doctor": "Dr. Lance Allen Rudolph, MD",
+    "years_experience": 52,
+    "languages": [
+     "English",
+     "Spanish"
+    ],
+    "insurance_accepted": null,
+    "license_warning": "WebMD lists Dr. Rudolph's New Mexico medical license as expired in 2026. Confirm his current license before booking.",
+    "limited_reviews": true,
+    "best_for": "Internal medicine at the osteoporosis center",
+    "reviews": [
+     {
+      "source": "WebMD",
+      "summary": false,
+      "text": "Dr Rudolph is very knowledgeable in many disciplines. He is a fantastic physician to have on the patient side."
+     }
+    ],
+    "why_it_ranks": "5.0 stars across 13 WebMD ratings; 52 years in internal medicine at the New Mexico Clinical Research Osteoporosis Center; accepting new patients. Warning: WebMD lists his New Mexico medical license as expired in 2026, so confirm his current license before booking."
+   },
+   {
+    "name": "Dr. Fredie C Diaz, MD",
+    "rank": 10,
+    "rating": 4.0,
+    "review_count": 24,
+    "review_source": "WebMD",
+    "address": "3900 Las Estancias Ct SW, Albuquerque, NM 87121",
+    "phone": "(505) 727-4200",
+    "website": "https://lovelace.com/find-a-provider/provider/1376578500",
+    "hours": "Monday 8:00 AM to 5:00 PM; Tuesday 8:00 AM to 5:00 PM; Wednesday 8:00 AM to 5:00 PM; Thursday 8:00 AM to 5:00 PM; Friday 8:00 AM to 5:00 PM; Saturday and Sunday Closed",
+    "services": [
+     "Internal medicine",
+     "Family medicine",
+     "Primary care"
+    ],
+    "image_url": "https://mdxvitals-res.cloudinary.com/private_images/h_400,w_400,c_fill,g_face,f_auto,dpr_auto/professionals/1772687/photo.jpg",
+    "price_range": null,
+    "specialty": "Internal Medicine",
+    "doctor": "Dr. Fredie C Diaz, MD",
+    "years_experience": 34,
+    "languages": [
+     "English"
+    ],
+    "insurance_accepted": null,
+    "license_warning": null,
+    "limited_reviews": false,
+    "best_for": "South Valley internal medicine",
+    "reviews": [
+     {
+      "source": "WebMD",
+      "summary": true,
+      "text": "WebMD reviewers praise Dr. Diaz for being straight forward and to the point, and for giving plain diagnoses without sugar coating."
+     }
+    ],
+    "why_it_ranks": "4.0 stars across 24 WebMD ratings; 34 years in internal medicine at Lovelace Medical Group Las Estancias; weekday hours 8 AM to 5 PM."
+   }
+  ]
+ },
+ {
+  "keyword": "best kids dentist in albuquerque",
+  "businesses": [
+   {
+    "name": "Smiles for Kids Dentistry & Orthodontics, East",
+    "rank": 1,
+    "rating": 4.5,
+    "review_count": 1359,
+    "review_source": "Google",
+    "address": "2801 Eubank Blvd NE Ste J, Albuquerque, NM 87112",
+    "phone": "(505) 299-9606",
+    "website": "https://smilesforkidsdentistry.com/locations/sfk-east/",
+    "hours": "Monday 8:00 AM to 5:00 PM; Tuesday 7:00 AM to 6:00 PM; Wednesday 8:00 AM to 6:00 PM; Thursday 7:00 AM to 6:00 PM; Friday 8:00 AM to 4:00 PM; Saturday and Sunday Closed",
+    "services": [
+     "Pediatric dentistry",
+     "Orthodontics",
+     "Oral surgery",
+     "Special needs care",
+     "Preventive care",
+     "Cleanings and exams"
+    ],
+    "image_url": "https://www.smilesforkidsdentistry.com/wp-content/uploads/sites/30/2022/10/reception-eaSt.png",
+    "price_range": null,
+    "specialty": "Pediatric Dentistry",
+    "doctor": null,
+    "years_experience": null,
+    "languages": null,
+    "insurance_accepted": null,
+    "license_warning": null,
+    "limited_reviews": false,
+    "best_for": "Top ranked kids dentist on this list",
+    "reviews": [
+     {
+      "source": "Google",
+      "summary": true,
+      "text": "Google reviewers give Smiles for Kids East 4.5 stars across 1,359 reviews, the best score of any kids dentist on this list."
+     }
+    ],
+    "why_it_ranks": "4.5 stars across 1,359 Google reviews, the best score of any kids dentist on this list; pediatric dentistry, orthodontics and oral surgery under one roof; 2026 ABQ Moms Choice Awards winner for Best Pediatric Dentist; serves children from 9 months to 18 years, and special needs patients up to 26."
+   },
+   {
+    "name": "Adventure Dental, Vision and Orthodontics",
+    "rank": 2,
+    "rating": 4.3,
+    "review_count": 1515,
+    "review_source": "Google",
+    "address": "5000 Menaul Blvd NE Ste B, Albuquerque, NM 87110",
+    "phone": "(505) 872-1212",
+    "website": "https://kidsdentalvisioncare.com/",
+    "hours": "Monday 8:00 AM to 5:00 PM; Tuesday 8:00 AM to 5:00 PM; Wednesday 8:00 AM to 5:00 PM; Thursday 8:00 AM to 5:00 PM; Friday 8:00 AM to 5:00 PM; Saturday and Sunday Closed",
+    "services": [
+     "Pediatric dentistry",
+     "Vision care",
+     "Orthodontics",
+     "Medicaid accepted"
+    ],
+    "image_url": "https://kidsdentalvisioncare.com/wp-content/uploads/2025/06/boy-with-cardboard-wingts.png",
+    "price_range": null,
+    "specialty": "Pediatric Dentistry",
+    "doctor": null,
+    "years_experience": null,
+    "languages": null,
+    "insurance_accepted": [
+     "Medicaid"
+    ],
+    "license_warning": null,
+    "limited_reviews": false,
+    "best_for": "Most reviewed kids dentist on this list",
+    "reviews": [
+     {
+      "source": "Google",
+      "summary": true,
+      "text": "Google reviewers give Adventure Dental 4.3 stars across 1,515 reviews, the most reviews of any kids dentist on this list."
+     }
+    ],
+    "why_it_ranks": "4.3 stars across 1,515 Google reviews, the most reviews on this list; dental, vision and orthodontics in one place for kids from 6 months to 21 years; Medicaid welcome."
+   },
+   {
+    "name": "ABQ Pediatric Dentistry",
+    "rank": 3,
+    "rating": 4.9,
+    "review_count": 478,
+    "review_source": "Google",
+    "address": "4620 Jefferson Ln NE Ste C, Albuquerque, NM 87109",
+    "phone": "(505) 888-3520",
+    "website": "https://abqpediatricdentistry.com/",
+    "hours": "Monday 9:00 AM to 12:00 PM; Tuesday 9:00 AM to 12:00 PM; Wednesday 8:00 AM to 4:00 PM; Thursday 9:00 AM to 5:00 PM; Friday 8:00 AM to 4:00 PM; Saturday and Sunday Closed",
+    "services": [
+     "Preventive dentistry",
+     "Restorative dentistry",
+     "Cosmetic dentistry",
+     "Sedation dentistry"
+    ],
+    "image_url": "https://www.abqpediatricdentistry.com/wp-content/uploads/dr-christina-chung-480x-image.jpg",
+    "price_range": null,
+    "specialty": "Pediatric Dentistry",
+    "doctor": "Dr. Spencer J. Tasker, DMD",
+    "years_experience": null,
+    "languages": null,
+    "insurance_accepted": null,
+    "license_warning": null,
+    "limited_reviews": false,
+    "best_for": "Board certified pediatric specialist",
+    "reviews": [
+     {
+      "source": "Google",
+      "summary": true,
+      "text": "Google reviewers give ABQ Pediatric Dentistry 4.9 stars across 478 reviews."
+     }
+    ],
+    "why_it_ranks": "4.9 stars across 478 Google reviews; board certified pediatric dentist Dr. Spencer Tasker with Dr. Christina Chung on staff; conservative, prevention focused care; first visits recommended by the first birthday."
+   },
+   {
+    "name": "Albuquerque Pediatric Dental Associates",
+    "rank": 4,
+    "rating": 4.8,
+    "review_count": 376,
+    "review_source": "Google",
+    "address": "3900 Eubank Blvd NE, Albuquerque, NM 87111",
+    "phone": "(888) 298-5522",
+    "website": "https://www.albuquerquepediatricdental.com/",
+    "hours": "Monday 8:30 AM to 5:00 PM; Tuesday 8:30 AM to 5:00 PM; Wednesday 8:30 AM to 5:00 PM; Thursday 8:30 AM to 5:00 PM; Friday 8:30 AM to 12:00 PM; Saturday and Sunday Closed",
+    "services": [
+     "Pediatric dentistry",
+     "Preventive care",
+     "Special needs care",
+     "Adolescent dentistry"
+    ],
+    "image_url": null,
+    "price_range": null,
+    "specialty": "Pediatric Dentistry",
+    "doctor": null,
+    "years_experience": null,
+    "languages": null,
+    "insurance_accepted": null,
+    "license_warning": null,
+    "limited_reviews": false,
+    "best_for": "Child friendly preventive care",
+    "reviews": [
+     {
+      "source": "Google",
+      "summary": true,
+      "text": "Google reviewers give Albuquerque Pediatric Dental Associates 4.8 stars across 376 reviews."
+     }
+    ],
+    "why_it_ranks": "4.8 stars across 376 Google reviews; specialized dentistry for infants, children, teens and special needs patients in a child friendly office."
+   },
+   {
+    "name": "South Valley Children's Dentistry & Orthodontics",
+    "rank": 5,
+    "rating": 4.3,
+    "review_count": 586,
+    "review_source": "Google",
+    "address": "3510 Coors Blvd SW Ste A, Albuquerque, NM 87121",
+    "phone": "(505) 873-4444",
+    "website": "https://southvalleychildrensdentistry.com/",
+    "hours": "Monday 7:30 AM to 5:30 PM; Tuesday 8:00 AM to 2:00 PM; Wednesday 8:00 AM to 4:00 PM; Thursday 10:00 AM to 6:00 PM; Friday Closed; Saturday and Sunday Closed",
+    "services": [
+     "Pediatric dentistry",
+     "Orthodontics",
+     "Sedation dentistry",
+     "Special needs dentistry",
+     "Digital X rays",
+     "Fluoride"
+    ],
+    "image_url": "https://www.southvalleychildrensdentistry.com/wp-content/uploads/sites/15/2022/08/main-office.png",
+    "price_range": null,
+    "specialty": "Pediatric Dentistry",
+    "doctor": null,
+    "years_experience": null,
+    "languages": null,
+    "insurance_accepted": [
+     "Medicaid"
+    ],
+    "license_warning": null,
+    "limited_reviews": false,
+    "best_for": "South Valley kids dental and braces",
+    "reviews": [
+     {
+      "source": "Google",
+      "summary": false,
+      "text": "More than excellent, great attention from the staff, very professional and with a great attitude of empathy and respect."
+     },
+     {
+      "source": "Google",
+      "summary": false,
+      "text": "My son had a really bad pain on his left side of his mouth called the dentist they got us in the next day and they were even able to extract his tooth that needed to be taken out I recommend this dentist."
+     }
+    ],
+    "why_it_ranks": "4.3 stars across 586 Google reviews; pediatric dentistry and orthodontics for children from 9 months to 18 years; sedation and special needs care; Medicaid accepted; early morning Monday hours from 7:30 AM."
+   },
+   {
+    "name": "Route 66 Children's Dentistry & Orthodontics West",
+    "rank": 6,
+    "rating": 4.5,
+    "review_count": 404,
+    "review_source": "Google",
+    "address": "111 Coors Blvd NW Ste E6, Albuquerque, NM 87121",
+    "phone": "(505) 352-3808",
+    "website": "https://route66childrensdentistry.com/",
+    "hours": "Monday 10:00 AM to 6:00 PM; Tuesday Closed; Wednesday 9:00 AM to 5:00 PM; Thursday 8:00 AM to 4:00 PM; Friday 8:00 AM to 4:00 PM; Saturday and Sunday Closed",
+    "services": [
+     "Pediatric dentistry",
+     "Orthodontics",
+     "Sedation dentistry",
+     "Special needs dentistry",
+     "Digital X rays",
+     "Fluoride"
+    ],
+    "image_url": "https://www.route66childrensdentistry.com/wp-content/uploads/sites/31/2022/10/exterior66.png",
+    "price_range": null,
+    "specialty": "Pediatric Dentistry",
+    "doctor": null,
+    "years_experience": null,
+    "languages": null,
+    "insurance_accepted": null,
+    "license_warning": null,
+    "limited_reviews": false,
+    "best_for": "Westside kids dental and braces",
+    "reviews": [
+     {
+      "source": "Google",
+      "summary": true,
+      "text": "Google reviewers give Route 66 Children's Dentistry 4.5 stars across 404 reviews."
+     }
+    ],
+    "why_it_ranks": "4.5 stars across 404 Google reviews; pediatric dentistry and orthodontics for children from age 1 to 18; sedation and special needs care; evening hours Monday until 6 PM."
+   },
+   {
+    "name": "Duke City Pediatric Dentistry",
+    "rank": 7,
+    "rating": 4.9,
+    "review_count": 214,
+    "review_source": "Google",
+    "address": "8220 Louisiana Blvd NE Ste A, Albuquerque, NM 87109",
+    "phone": "(505) 433-3366",
+    "website": "https://dukecitypediatricdentistry.com/",
+    "hours": "Monday 8:00 AM to 5:00 PM; Tuesday 8:00 AM to 5:00 PM; Wednesday 8:00 AM to 5:00 PM; Thursday 8:00 AM to 5:00 PM; Friday 9:00 AM to 1:00 PM; Saturday and Sunday Closed",
+    "services": [
+     "Preventive care",
+     "Dental exams and cleanings",
+     "Tooth colored fillings",
+     "Crowns",
+     "Extractions",
+     "Nitrous oxide",
+     "Pediatric dental emergencies",
+     "Pediatric hospital dentistry"
+    ],
+    "image_url": "https://dukecitypediatricdentistry.com/assets/images/slideshow/poster.jpg",
+    "price_range": null,
+    "specialty": "Pediatric Dentistry",
+    "doctor": "Dr. Tamera Coffman",
+    "years_experience": null,
+    "languages": null,
+    "insurance_accepted": null,
+    "license_warning": null,
+    "limited_reviews": false,
+    "best_for": "Highly rated small pediatric practice",
+    "reviews": [
+     {
+      "source": "Google",
+      "summary": true,
+      "text": "Google reviewers give Duke City Pediatric Dentistry 4.9 stars across 214 reviews."
+     }
+    ],
+    "why_it_ranks": "4.9 stars across 214 Google reviews; Dr. Tamera Coffman offers exams, cleanings, tooth colored fillings, crowns and hospital dentistry for children; nitrous oxide available for anxious kids."
+   },
+   {
+    "name": "Sandia Pediatric Dentistry",
+    "rank": 8,
+    "rating": 4.8,
+    "review_count": 141,
+    "review_source": "Google",
+    "address": "7007 Wyoming Blvd NE Ste C2, Albuquerque, NM 87109",
+    "phone": "(505) 200-3516",
+    "website": "https://sandiapediatricdentistry.com/",
+    "hours": "Monday 8:00 AM to 5:00 PM; Tuesday 8:00 AM to 5:00 PM; Wednesday 8:00 AM to 5:00 PM; Thursday 8:00 AM to 5:00 PM; Friday 8:00 AM to 4:00 PM; Saturday and Sunday Closed",
+    "services": [
+     "Pediatric dentistry",
+     "Preventive care",
+     "Special needs care",
+     "Digital X rays"
+    ],
+    "image_url": "https://www.sandiapediatricdentistry.com/wp-content/uploads/2026/11/sandia-waiting.webp",
+    "price_range": null,
+    "specialty": "Pediatric Dentistry",
+    "doctor": "Dr. Danen Sjostrom",
+    "years_experience": null,
+    "languages": null,
+    "insurance_accepted": null,
+    "license_warning": null,
+    "limited_reviews": false,
+    "best_for": "Board certified pediatric specialist with a PhD",
+    "reviews": [
+     {
+      "source": "Google",
+      "summary": true,
+      "text": "Google reviewers give Sandia Pediatric Dentistry 4.8 stars across 141 reviews."
+     }
+    ],
+    "why_it_ranks": "4.8 stars across 141 Google reviews; Dr. Danen Sjostrom is a board certified pediatric dentist, the only pediatric specialist in New Mexico with a PhD; care for infants, kids, teens and children with special needs; digital X rays for less radiation."
+   },
+   {
+    "name": "Kids First Dental Care",
+    "rank": 9,
+    "rating": 4.6,
+    "review_count": 106,
+    "review_source": "Google",
+    "address": "7711 Zuni Rd SE, Albuquerque, NM 87108",
+    "phone": "(505) 256-7711",
+    "website": "https://kidsfirstabq.com/",
+    "hours": "Monday 9:00 AM to 4:30 PM; Tuesday 9:00 AM to 4:30 PM; Wednesday 9:00 AM to 4:30 PM; Thursday 9:00 AM to 4:30 PM; Friday, Saturday and Sunday Closed",
+    "services": [
+     "Exams",
+     "Cleanings",
+     "Fillings",
+     "Extractions",
+     "Orthodontics",
+     "Space maintenance"
+    ],
+    "image_url": "https://custom-images.strikinglycdn.com/res/hrscywv4p/image/upload/c_limit,fl_lossy,h_9000,w_1200,f_auto,q_auto/68698/180052_573466.jpeg",
+    "price_range": null,
+    "specialty": "Pediatric Dentistry",
+    "doctor": "Dr. Scott N. Bingham, DMD, MPH",
+    "years_experience": null,
+    "languages": null,
+    "insurance_accepted": [
+     "Medicaid"
+    ],
+    "license_warning": null,
+    "limited_reviews": false,
+    "best_for": "Medicaid friendly kids dentist",
+    "reviews": [
+     {
+      "source": "Google",
+      "summary": true,
+      "text": "Google reviewers give Kids First Dental Care 4.6 stars across 106 reviews."
+     }
+    ],
+    "why_it_ranks": "4.6 stars across 106 Google reviews; Dr. Scott Bingham serves kids, teens and young adults up to age 30; exams, cleanings, fillings, extractions and early orthodontics; Medicaid and most insurance accepted; same day appointments available."
+   },
+   {
+    "name": "Dr. David J. Martinez, DDS",
+    "rank": 10,
+    "rating": 4.9,
+    "review_count": 9,
+    "review_source": "Google",
+    "address": "7500 Holly Ave NE, Albuquerque, NM 87113",
+    "phone": "(505) 257-5351",
+    "website": "https://abqkidsdentist.com/",
+    "hours": "Monday 8:00 AM to 2:00 PM; Tuesday 8:00 AM to 5:00 PM; Wednesday 8:00 AM to 5:00 PM; Thursday 8:00 AM to 5:00 PM",
+    "services": [
+     "Comprehensive exams",
+     "Dental cleanings",
+     "Fluoride treatments",
+     "Dental sealants",
+     "Composite fillings",
+     "Crowns",
+     "Extractions"
+    ],
+    "image_url": "https://le-cdn.hibuwebsites.com/e213501f5de244da9812f4d9937744c8/dms3rep/multi/opt/dr-david-j-martinez-dds-hero-home-1920w.jpg",
+    "price_range": null,
+    "specialty": "Pediatric Dentistry",
+    "doctor": "Dr. David J. Martinez, DDS",
+    "years_experience": null,
+    "languages": null,
+    "insurance_accepted": null,
+    "license_warning": null,
+    "limited_reviews": true,
+    "best_for": "Small highly rated kids dental office",
+    "reviews": [
+     {
+      "source": "Google",
+      "summary": true,
+      "text": "Google reviewers give Dr. David J. Martinez 4.9 stars across 9 reviews."
+     }
+    ],
+    "why_it_ranks": "4.9 stars across 9 Google reviews; a small single doctor pediatric practice on Holly Avenue; exams, cleanings, fluoride, sealants, fillings and crowns for children."
+   }
+  ]
+ }
+]

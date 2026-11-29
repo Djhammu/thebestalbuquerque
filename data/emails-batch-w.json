@@ -1,0 +1,92 @@
+[
+  {
+    "businesses": [
+      {
+        "email": "julietteeye@gmail.com",
+        "name": "Dr. Robert F. Melendez, MD",
+        "source": "Juliette Eye Institute privacy policy, https://www.julietteeye.com/privacy-policy/ (re-verified today; same address recorded in emails-batch-k.json)"
+      },
+      {
+        "email": "info@eyenm.com",
+        "name": "Dr. Arthur Weinstein, MD",
+        "source": "Eye Associates of New Mexico published contact email, third-party business directory listing (ThreeBestRated/Cylex/Chamber of Commerce) as recorded in emails-batch-d.json; the practice's own site currently lists phone contacts only"
+      },
+      {
+        "email": "info@eyenm.com",
+        "name": "Dr. Mark Lesher, MD",
+        "source": "Eye Associates of New Mexico published contact email, third-party business directory listing (ThreeBestRated/Cylex/Chamber of Commerce) as recorded in emails-batch-d.json; the practice's own site currently lists phone contacts only"
+      },
+      {
+        "email": "info@eyenm.com",
+        "name": "Dr. Paul Sanchez, MD",
+        "source": "Eye Associates of New Mexico published contact email, third-party business directory listing (ThreeBestRated/Cylex/Chamber of Commerce) as recorded in emails-batch-d.json; the practice's own site currently lists phone contacts only"
+      },
+      {
+        "email": "info@eyenm.com",
+        "name": "Dr. Patrick Commiskey, MD",
+        "source": "Eye Associates of New Mexico published contact email, third-party business directory listing (ThreeBestRated/Cylex/Chamber of Commerce) as recorded in emails-batch-d.json; the practice's own site currently lists phone contacts only"
+      },
+      {
+        "email": "patientcare@lca.com",
+        "name": "Dr. Alfred Lovato Jr., MD",
+        "source": "LasikPlus published patient care email, third-party business directory listing as recorded in emails-batch-d.json; corroborated today by LasikPlus center listings describing it as the patient care address LasikPlus centers publish"
+      },
+      {
+        "email": "info@eyenm.com",
+        "name": "Dr. Gavin Gorrell, MD",
+        "source": "Eye Associates of New Mexico published contact email, third-party business directory listing (ThreeBestRated/Cylex/Chamber of Commerce) as recorded in emails-batch-d.json; the practice's own site currently lists phone contacts only"
+      },
+      {
+        "email": "info@colemanvision.com",
+        "name": "Dr. Stephen Coleman, MD",
+        "source": "Coleman Vision own website contact page, https://colemanvision.com/contact-us/ (verified today)"
+      },
+      {
+        "email": "info@eyenm.com",
+        "name": "Dr. Halward Blegen IV, DO",
+        "source": "Eye Associates of New Mexico published contact email, third-party business directory listing (ThreeBestRated/Cylex/Chamber of Commerce) as recorded in emails-batch-d.json; the practice's own site currently lists phone contacts only"
+      }
+    ],
+    "keyword": "best lasik surgeon in albuquerque"
+  },
+  {
+    "businesses": [
+      {
+        "email": null,
+        "name": "Dr. Andrew Metzger, MD",
+        "source": "Southwest Neurosurgical Associates (swnsa.com) publishes no patient contact email; the only address on its site is DenverROI@ironmountain.com, a records vendor's address, not a practice contact"
+      },
+      {
+        "email": "info@phs.org",
+        "name": "Dr. Gregory Sherr, MD",
+        "source": "Presbyterian Healthcare Services published general contact, phs.org (precedent re-verified in batch T)"
+      },
+      {
+        "email": null,
+        "name": "Dr. Chad Cole, MD",
+        "source": "UNM publishes no general patient contact email for its providers (batch-S precedent, Dr. Edward Auyang)"
+      },
+      {
+        "email": "whitney.alcantar@lovelace.com",
+        "name": "Dr. Jorge Gonzalez-Cruz, MD",
+        "source": "Lovelace Medical Group; current Lovelace media contact, re-verified in batches S/T (press releases through April 2026)"
+      },
+      {
+        "email": null,
+        "name": "Dr. Peter Shin, MD",
+        "source": "UNM publishes no general patient contact email for its providers (batch-S precedent, Dr. Edward Auyang)"
+      },
+      {
+        "email": "info@phs.org",
+        "name": "Dr. Michael Ziemke, MD",
+        "source": "Presbyterian Healthcare Services published general contact, phs.org (precedent re-verified in batch T)"
+      },
+      {
+        "email": null,
+        "name": "Dr. James Botros, MD",
+        "source": "UNM Children's Hospital publishes no general patient contact email for its providers (batch-S precedent, Dr. Edward Auyang)"
+      }
+    ],
+    "keyword": "best neurosurgeon in albuquerque"
+  }
+]

@@ -9,7 +9,7 @@
 
 | Category | Total | Done | Queued |
 |---|---:|---:|---:|
-| Doctors and Health | 110 | 10 | 100 |
+| Doctors and Health | 110 | 16 | 94 |
 | Legal Services | 47 | 1 | 46 |
 | Home Services | 92 | 1 | 91 |
 | Cars and Dealerships | 43 | 2 | 41 |
@@ -27,16 +27,16 @@
 
 ## First 10 queued pages (publishing order)
 
-1. **best bariatric surgeons in albuquerque** (`best-bariatric-surgeons-in-albuquerque`) — Doctors and Health
-2. **best breast augmentation surgeons in albuquerque** (`best-breast-augmentation-surgeons-in-albuquerque`) — Doctors and Health
-3. **best breast surgeon in albuquerque** (`best-breast-surgeon-in-albuquerque`) — Doctors and Health
-4. **best cataract surgeon in albuquerque** (`best-cataract-surgeon-in-albuquerque`) — Doctors and Health
-5. **best colon and rectal surgeons in albuquerque** (`best-colon-and-rectal-surgeons-in-albuquerque`) — Doctors and Health
-6. **best cosmetic dentist albuquerque** (`best-cosmetic-dentist-albuquerque`) — Doctors and Health
-7. **best dental implant surgeon albuquerque** (`best-dental-implant-surgeon-albuquerque`) — Doctors and Health
-8. **best dentist albuquerque 87111** (`best-dentist-albuquerque-87111`) — Doctors and Health
-9. **best dentist albuquerque journal** (`best-dentist-albuquerque-journal`) — Doctors and Health
-10. **best dermatologist in albuquerque for acne** (`best-dermatologist-in-albuquerque-for-acne`) — Doctors and Health
+1. **best dental implant surgeon albuquerque** (`best-dental-implant-surgeon-albuquerque`) — Doctors and Health
+2. **best dentist albuquerque 87111** (`best-dentist-albuquerque-87111`) — Doctors and Health
+3. **best dentist albuquerque journal** (`best-dentist-albuquerque-journal`) — Doctors and Health
+4. **best dermatologist in albuquerque for acne** (`best-dermatologist-in-albuquerque-for-acne`) — Doctors and Health
+5. **best doctors for osteoporosis in albuquerque** (`best-doctors-for-osteoporosis-in-albuquerque`) — Doctors and Health
+6. **best doctors in albuquerque** (`best-doctors-in-albuquerque`) — Doctors and Health
+7. **best ent doctors in albuquerque** (`best-ent-doctors-in-albuquerque`) — Doctors and Health
+8. **best facial plastic surgeon in albuquerque** (`best-facial-plastic-surgeon-in-albuquerque`) — Doctors and Health
+9. **best family dentist albuquerque** (`best-family-dentist-albuquerque`) — Doctors and Health
+10. **best family doctors in albuquerque** (`best-family-doctors-in-albuquerque`) — Doctors and Health
 
 ## Notes
 

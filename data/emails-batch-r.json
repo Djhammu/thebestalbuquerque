@@ -1,0 +1,112 @@
+[
+ {
+  "keyword": "best family dentist albuquerque",
+  "businesses": [
+   {
+    "name": "Family Choice Dental",
+    "email": null,
+    "source": "Official website publishes phone and contact form only; the only email on the site is awilliams@valerdental.com, a resume/hiring address for the parent company Valer Dental, not a patient contact"
+   },
+   {
+    "name": "Sunridge Dental Care",
+    "email": null,
+    "source": "Official website publishes phone and appointment form only; no email found"
+   },
+   {
+    "name": "Dental Care on San Antonio",
+    "email": null,
+    "source": "No email on official website (homepage and contact page checked) or in search results; phone only"
+   },
+   {
+    "name": "New Mexico Smile Center",
+    "email": null,
+    "source": "Own homepage lists it only as an sms: texting contact (email-to-SMS gateway), not a mailto email contact, so recorded as null"
+   },
+   {
+    "name": "Celebrate Dental & Braces",
+    "email": null,
+    "source": "Official website publishes phone and inquiry form only; no email found"
+   },
+   {
+    "name": "Apex Dental",
+    "email": null,
+    "source": "Practice website apexdentalnm.com publishes no email; apexdental09@gmail.com found in search belongs to Apex Dental Lab, a different business (India), and was not used"
+   },
+   {
+    "name": "Bear Canyon Family Dentistry",
+    "email": null,
+    "source": "Official website publishes phone only; no email found"
+   },
+   {
+    "name": "Precision Dental Care",
+    "email": null,
+    "source": "Official website publishes phone only; no email found"
+   },
+   {
+    "name": "Sandia Dental Care",
+    "email": "info@sandiadentalcare.com",
+    "source": "Official website homepage footer contact block, alongside phone and address"
+   },
+   {
+    "name": "Platinum Care Dental",
+    "email": null,
+    "source": "Official website publishes phone only; no email found"
+   }
+  ]
+ },
+ {
+  "keyword": "best family doctors in albuquerque",
+  "businesses": [
+   {
+    "name": "Dr. Trang Minh Tran, MD",
+    "email": null,
+    "source": "Own practice The 5th Element Medical Practice website lists only a Wix template placeholder (info@mysite.com), not a real email; phone only"
+   },
+   {
+    "name": "Dr. Phillip Allen Wong, DO",
+    "email": "phillipwongdo@aol.com",
+    "source": "Official website phillipwongdo.com, mailto link in the email section of the homepage"
+   },
+   {
+    "name": "Dr. Santana Macias Fontana, MD",
+    "email": "info@phs.org",
+    "source": "Presbyterian Healthcare Services published general contact; Presbyterian Medical Group"
+   },
+   {
+    "name": "Dr. Corina Iolanda Procell, MD",
+    "email": "info@phs.org",
+    "source": "Presbyterian Healthcare Services published general contact; Presbyterian Medical Group Family Medicine"
+   },
+   {
+    "name": "Dr. Ximena Galarza-Rios, MD",
+    "email": "whitney.alcantar@lovelace.com",
+    "source": "Lovelace Health System current media contact, published on lovelace.com press release, Oct 2025; Lovelace Medical Group"
+   },
+   {
+    "name": "Dr. Dayana M George-Lucero, MD",
+    "email": "info@phs.org",
+    "source": "Presbyterian Healthcare Services published general contact; Presbyterian Medical Group Family Medicine"
+   },
+   {
+    "name": "Dr. Ronald Edwin Sautter, MD",
+    "email": null,
+    "source": "Practice at 8208 Louisiana Blvd NE (GoPrivateMD / Dallas R Sheckler PA) publishes no email; goprivatemd.com appears to be a broken/template page with no usable contact email"
+   },
+   {
+    "name": "Dr. Bhalachandra A Kulkarni, MD",
+    "email": null,
+    "source": "Own independent practice (Bhalachandra Kulkarni LLC) publishes no email and has no website; affiliated with Presbyterian Hospital, but info@phs.org is not his own practice's published contact, so not used"
+   },
+   {
+    "name": "Dr. Aroboyi Veronica Imoisi, MD",
+    "email": "whitney.alcantar@lovelace.com",
+    "source": "Lovelace Health System current media contact, published on lovelace.com press release, Oct 2025; Lovelace Medical Center Downtown"
+   },
+   {
+    "name": "Dr. Khadija Mamsa, MD",
+    "email": "whitney.alcantar@lovelace.com",
+    "source": "Lovelace Health System current media contact, published on lovelace.com press release, Oct 2025; Lovelace Medical Group"
+   }
+  ]
+ }
+]

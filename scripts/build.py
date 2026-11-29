@@ -7,14 +7,24 @@ homepage, one page per keyword, category hub pages, essential pages,
 assets/style.css and assets/search.js. Run: python3 scripts/build.py
 """
 import json
+import math
 import re
+import sys
 import html as htmlmod
+from datetime import date, datetime
 from pathlib import Path
+
+try:
+    from zoneinfo import ZoneInfo
+    _BUILD_TODAY = datetime.now(ZoneInfo("Asia/Karachi")).date()
+except Exception:
+    _BUILD_TODAY = date.today()
+BUILD_DATE_STR = _BUILD_TODAY.strftime("%B %d, %Y").replace(" 0", " ")
 
 ROOT = Path(__file__).resolve().parent.parent
 DATA_DIR = ROOT / "data"
 OUT = ROOT / "public"
-BATCHES = ["batch-%s" % c for c in "abcdefghijkl"]
+BATCHES = ["batch-%s" % c for c in "abcdefghijklmnopqrstuvwxyz"] + ["batch-aa", "batch-ab"]
 SITE_NAME = "The Best Albuquerque"
 DOMAIN = "https://thebestalbuquerque.com"
 UPDATED = "November 2026"
@@ -53,7 +63,36 @@ CATEGORIES = [
                   "best bariatric surgeons in albuquerque",
                   "best cataract surgeon in albuquerque",
                   "best breast augmentation surgeons in albuquerque",
-                  "best breast surgeon in albuquerque"]},
+                  "best breast surgeon in albuquerque",
+                  "best colon and rectal surgeons in albuquerque",
+                  "best cosmetic dentist albuquerque",
+                  "best dental implant surgeon albuquerque",
+                  "best dermatologist in albuquerque for acne",
+                  "best dentist albuquerque 87111",
+                  "best doctors for osteoporosis in albuquerque",
+                  "best doctors in albuquerque",
+                  "best ent doctors in albuquerque",
+                  "best facial plastic surgeon in albuquerque",
+                  "best family dentist albuquerque",
+                  "best family doctors in albuquerque",
+                  "best general surgeons in albuquerque",
+                  "best hand surgeon in albuquerque",
+                  "best hip replacement surgeons in albuquerque",
+                  "best infectious disease doctors in albuquerque",
+                  "best internal medicine doctors in albuquerque",
+                  "best kids dentist in albuquerque",
+                  "best lasik surgeon in albuquerque",
+                  "best neurosurgeon in albuquerque",
+                  "best oral surgeons in albuquerque",
+                  "best orthopedic hand surgeons in albuquerque",
+                  "best orthopedic surgeon in albuquerque",
+                  "best pain medicine doctors in albuquerque",
+                  "best plastic surgeon in albuquerque",
+                  "best primary care doctors in albuquerque",
+                  "best rhinoplasty surgeon in albuquerque",
+                  "best sedation dentist albuquerque",
+                  "best spine surgeon in albuquerque",
+                  "best vascular surgeons in albuquerque"]},
     {"slug": "home-services", "name": "Home Services",
      "tag": "Pros who show up and do it right",
      "desc": ("When something breaks at home, you want someone who shows up "
@@ -94,7 +133,36 @@ LATEST_KEYWORDS = ["best commercial truck dealerships albuquerque",
                    "best bariatric surgeons in albuquerque",
                    "best cataract surgeon in albuquerque",
                    "best breast augmentation surgeons in albuquerque",
-                   "best breast surgeon in albuquerque"]
+                   "best breast surgeon in albuquerque",
+                   "best colon and rectal surgeons in albuquerque",
+                   "best cosmetic dentist albuquerque",
+                   "best dental implant surgeon albuquerque",
+                   "best dermatologist in albuquerque for acne",
+                   "best dentist albuquerque 87111",
+                   "best doctors for osteoporosis in albuquerque",
+                   "best doctors in albuquerque",
+                   "best ent doctors in albuquerque",
+                   "best facial plastic surgeon in albuquerque",
+                   "best family dentist albuquerque",
+                   "best family doctors in albuquerque",
+                   "best general surgeons in albuquerque",
+                   "best hand surgeon in albuquerque",
+                   "best hip replacement surgeons in albuquerque",
+                   "best infectious disease doctors in albuquerque",
+                   "best internal medicine doctors in albuquerque",
+                   "best kids dentist in albuquerque",
+                   "best lasik surgeon in albuquerque",
+                   "best neurosurgeon in albuquerque",
+                   "best oral surgeons in albuquerque",
+                   "best orthopedic hand surgeons in albuquerque",
+                   "best orthopedic surgeon in albuquerque",
+                   "best pain medicine doctors in albuquerque",
+                   "best plastic surgeon in albuquerque",
+                   "best primary care doctors in albuquerque",
+                   "best rhinoplasty surgeon in albuquerque",
+                   "best sedation dentist albuquerque",
+                   "best spine surgeon in albuquerque",
+                   "best vascular surgeons in albuquerque"]
 
 # ---------------------------------------------------------------- helpers
 def slugify(keyword: str) -> str:
@@ -113,14 +181,34 @@ def clean_dashes(text: str) -> str:
     if not text:
         return text
     text = text.replace(" \u2014 ", ", ").replace("\u2014", ",")
-    text = text.replace(" \u2013 ", " to ").replace("\u2013", "-")
+    text = text.replace(" \u2013 ", " to ").replace("\u2013", " to ")
+    text = text.replace("_", " ")
     return text
+
+def rank_score(b) -> float:
+    """Ranking score: rating * log10(review_count + 1). A business with no
+    public rating scores below every rated business and sorts last."""
+    rating = b.get("rating")
+    if rating is None:
+        return -1.0
+    rc = b.get("review_count") or 0
+    return float(rating) * math.log10(rc + 1)
 
 def topic_phrase(keyword: str) -> str:
     """Keyword minus location/filler words, for clean sentences, e.g.
     'best dermatologist in albuquerque' -> 'best dermatologist'."""
     drop = {"albuquerque", "nm", "in", "reviews"}
     return " ".join(w for w in keyword.lower().split() if w not in drop)
+
+def plural_topic(keyword: str) -> str:
+    """Plural topic noun for sentences like 'the top 10 dentists', e.g.
+    'best dentist albuquerque' -> 'dentists'. Only the last word is
+    pluralised, and only when it is not already plural."""
+    words = [w for w in keyword.lower().split()
+             if w not in {"best", "albuquerque", "nm", "in", "reviews"}]
+    if words and not words[-1].endswith("s"):
+        words[-1] = words[-1] + "s"
+    return " ".join(words)
 
 def title_case(keyword: str) -> str:
     words = keyword.split()
@@ -158,7 +246,7 @@ def rating_text(rating):
 
 def stars_html(rating, review_count):
     if rating is None:
-        return '<span class="no-rating">Rating not listed</span>'
+        return '<span class="no-rating">No rating yet</span>'
     r = float(rating)
     full = int(r + 0.5)
     full = max(0, min(5, full))
@@ -192,11 +280,19 @@ for batch in BATCHES:
     for entry in data:
         kw = entry["keyword"]
         cat = next((c for c in CATEGORIES if kw in c["keywords"]), None)
+        # Rank by the one stated formula, never by the stored rank order:
+        # score = rating * log10(review_count + 1), null rating sorts last.
+        ranked = sorted(
+            entry["businesses"],
+            key=lambda b: (-rank_score(b), norm_name(b.get("name") or "")),
+        )
+        for i, b in enumerate(ranked, start=1):
+            b["rank"] = i
         keywords.append({
             "keyword": kw,
             "slug": slugify(kw),
             "title": title_case(kw),
-            "businesses": sorted(entry["businesses"], key=lambda b: b.get("rank") or 999),
+            "businesses": ranked,
             "category": cat["name"] if cat else "All Lists",
             "category_slug": cat["slug"] if cat else "",
         })
@@ -206,16 +302,21 @@ TOTAL_BUSINESSES = sum(len(k["businesses"]) for k in keywords)
 
 # ---------------------------------------------------------------- load articles
 # article_by_slug[kw_slug][normalized business name] = article HTML
+# best_for_by_slug[kw_slug][normalized business name] = short "Best for" label
 article_by_slug = {}
+best_for_by_slug = {}
 for path in sorted(DATA_DIR.glob("articles-batch-*.json")):
     with open(path, encoding="utf-8") as f:
         data = json.load(f)
     for entry in data:
         slug = entry.get("slug") or slugify(entry["keyword"])
         slot = article_by_slug.setdefault(slug, {})
+        bf_slot = best_for_by_slug.setdefault(slug, {})
         for biz in entry.get("businesses", []):
             if biz.get("article"):
                 slot[norm_name(biz.get("name"))] = clean_dashes(biz["article"])
+            if biz.get("best_for"):
+                bf_slot[norm_name(biz.get("name"))] = biz["best_for"]
 # batch-g style: inline plain text article field on the business itself
 for k in keywords:
     slot = article_by_slug.setdefault(k["slug"], {})
@@ -225,6 +326,79 @@ for k in keywords:
 
 def article_for(kw_slug, business_name):
     return article_by_slug.get(kw_slug, {}).get(norm_name(business_name))
+
+def best_for_for(kw_slug, business_name):
+    """Short 'Best for' label from the articles file, mirroring article_for().
+    Returns None when the articles file has no label for this business yet."""
+    return best_for_by_slug.get(kw_slug, {}).get(norm_name(business_name))
+
+def best_for_display(kw_slug, b):
+    """Best for label for a card or table row: the articles label when present,
+    otherwise the business's first listed service, which is verified data.
+    Returns None only when neither exists."""
+    label = best_for_for(kw_slug, b.get("name"))
+    if label:
+        return clean_dashes(label)
+    services = b.get("services") or []
+    return clean_dashes(services[0]) if services else None
+
+# ---------------------------------------------------------------- load image manifest
+# image-manifest.json (written by the image pipeline) maps each remote photo
+# URL to its self hosted copy: {"downloaded": {remote_url: "assets/images/x.jpg"
+# or {"path": ..., "description": ...}}, "failed": [remote_url, ...]}.
+# When the manifest is absent (not generated yet) we keep the previous
+# behaviour and use the remote image_url. When it is present, a business
+# uses its local copy, or the initials placeholder when its remote URL is
+# missing from the manifest or listed as failed. Remote URLs are never
+# hotlinked once the manifest exists.
+IMAGE_LOCAL = {}   # remote_url -> local site relative path, e.g. assets/images/x.jpg
+IMAGE_ALT = {}     # remote_url -> honest alt text from the manifest, if given
+IMAGE_FAILED = set()
+_manifest_path = DATA_DIR / "image-manifest.json"
+if _manifest_path.exists():
+    with open(_manifest_path, encoding="utf-8") as f:
+        _manifest = json.load(f)
+    for _remote, _entry in (_manifest.get("downloaded") or {}).items():
+        if isinstance(_entry, dict):
+            _local = _entry.get("path") or _entry.get("local") or _entry.get("file")
+            if _entry.get("description"):
+                IMAGE_ALT[_remote] = _entry["description"]
+        else:
+            _local = _entry
+        if _local:
+            IMAGE_LOCAL[_remote] = _local
+    IMAGE_FAILED = set(_manifest.get("failed") or [])
+    _MANIFEST_PRESENT = True
+else:
+    _MANIFEST_PRESENT = False
+
+def display_image(b):
+    """(src, alt) for a business photo, or (None, None) for the placeholder.
+    src is a site relative path (local copy), an absolute hosted URL (R2),
+    or the remote URL when no manifest exists yet."""
+    url = b.get("image_url")
+    if not url:
+        return None, None
+    if _MANIFEST_PRESENT:
+        if url in IMAGE_FAILED or url not in IMAGE_LOCAL:
+            return None, None
+        local = IMAGE_LOCAL[url]
+        # R2-hosted copies are stored as full https URLs in the manifest.
+        src = local if local.startswith("http") else "/" + local.lstrip("/")
+        alt = IMAGE_ALT.get(url)
+        if not alt:
+            alt = f"Photo of {b.get('name')} in Albuquerque, NM"
+        return src, alt
+    return url, f"Photo of {b.get('name')} in Albuquerque, NM"
+
+def display_image_abs(b):
+    """Absolute URL for schema markup, matching the displayed photo."""
+    src, _alt = display_image(b)
+    if not src:
+        return None
+    if src.startswith("http"):
+        return src
+    return DOMAIN + src
 
 # ---------------------------------------------------------------- load emails
 # email_by_slug[kw_slug][normalized business name] = public contact email or None
@@ -250,8 +424,9 @@ def cat_photo(cat):
         if not k:
             continue
         for b in k["businesses"]:
-            if b.get("image_url"):
-                return b["image_url"], b["name"]
+            src, _alt = display_image(b)
+            if src:
+                return src, b["name"]
     return None, None
 
 def top_pick(k):
@@ -260,7 +435,7 @@ def top_pick(k):
 # ---------------------------------------------------------------- CSS
 CSS = """/* The Best Albuquerque — shared stylesheet.
    Warm New Mexico desert feel: terracotta and cream, deep teal accent,
-   serif display type, generous whitespace. */
+   Poppins type throughout, generous whitespace. */
 :root {
   --terra: #b4552d;
   --terra-dark: #8a3d1c;
@@ -276,8 +451,8 @@ CSS = """/* The Best Albuquerque — shared stylesheet.
   --line: #e3d6bf;
   --card: #ffffff;
   --radius: 16px;
-  --serif: Georgia, 'Iowan Old Style', 'Palatino Linotype', 'Times New Roman', serif;
-  --sans: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --serif: 'Poppins', 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+  --sans: 'Poppins', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
 }
 * { box-sizing: border-box; }
 html { scroll-behavior: smooth; }
@@ -469,13 +644,16 @@ h2 a:hover { color: var(--terra); }
 .biz-list { display: flex; flex-direction: column; gap: 1.6rem; margin-top: 1.5rem; }
 .biz {
   background: var(--card); border: 1px solid var(--line); border-radius: var(--radius);
-  overflow: hidden; display: grid; grid-template-columns: 320px 1fr; align-items: start;
+  overflow: hidden; display: block;
   box-shadow: 0 4px 16px rgba(42, 33, 26, 0.05);
+  scroll-margin-top: 130px;
 }
-.biz-photo { background: var(--sand-dark); width: 320px; height: 320px; overflow: hidden; }
-.biz-photo img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.biz-photo {
+  background: var(--sand-dark); width: 100%; height: 400px; overflow: hidden;
+}
+.biz-photo img { width: 100%; height: 100%; object-fit: cover; object-position: center 20%; display: block; }
 .biz-photo .placeholder {
-  height: 100%; min-height: 220px; display: flex; flex-direction: column;
+  height: 100%; min-height: 0; display: flex; flex-direction: column;
   align-items: center; justify-content: center; gap: 0.4rem;
   background: linear-gradient(135deg, var(--sand-dark), #e8dcc8); color: var(--muted);
 }
@@ -494,16 +672,34 @@ h2 a:hover { color: var(--terra); }
 .biz-head h2 { margin: 0; font-size: 1.4rem; }
 .biz-rating { margin: 0.35rem 0 0.6rem; font-size: 0.98rem; }
 .biz-rating .stars { font-size: 1.05rem; }
-.biz-meta { list-style: none; margin: 0 0 0.7rem; padding: 0; font-size: 0.96rem; }
-.biz-meta li { margin: 0.15rem 0; }
-.biz-meta .label { color: var(--muted); font-weight: 600; }
+.best-for {
+  display: inline-block; margin: 0 0 0.6rem; font-size: 0.92rem; font-weight: 700;
+  color: var(--teal-dark); background: #e3efec; border-radius: 999px; padding: 0.15rem 0.75rem;
+}
+.limited-flag {
+  display: inline-block; font-size: 0.8rem; font-weight: 700; color: #7a5b00;
+  background: #fdf3d0; border: 1px solid #ecd27a; border-radius: 999px;
+  padding: 0.1rem 0.6rem; margin-left: 0.5rem; vertical-align: middle;
+}
 .chips { display: flex; flex-wrap: wrap; gap: 0.35rem; margin: 0.5rem 0 0.8rem; padding: 0; list-style: none; }
 .chips li {
   background: var(--sand); border: 1px solid var(--line); border-radius: 999px;
   padding: 0.15rem 0.7rem; font-size: 0.85rem; color: #4a3f33;
 }
-.why { margin: 0.6rem 0 0; font-size: 0.97rem; }
-.why strong { color: var(--terra-dark); }
+/* Key facts as a cute table: the one facts block on a card. Missing fields are hidden. */
+table.key-facts { width: 100%; border-collapse: separate; border-spacing: 0; margin: 0 0 0.7rem; font-size: 0.96rem; border: 1px solid var(--line); border-radius: 12px; overflow: hidden; }
+.key-facts th, .key-facts td { text-align: left; padding: 0.55rem 0.9rem; vertical-align: top; }
+.key-facts th { width: 132px; color: var(--teal-dark); font-weight: 700; background: var(--sand); white-space: nowrap; }
+.key-facts td { background: #fff; }
+.key-facts tr + tr th, .key-facts tr + tr td { border-top: 1px solid var(--line); }
+.key-facts tr:nth-child(even) td { background: var(--cream); }
+.biz-actions { display: flex; flex-wrap: wrap; gap: 0.6rem; margin: 0.9rem 0 0; }
+.biz-actions .btn {
+  background: var(--terra); color: #fff; padding: 0.6rem 1.3rem; font-size: 0.95rem;
+}
+.biz-actions .btn:hover { background: var(--terra-dark); text-decoration: none; }
+.biz-actions .btn-call { background: var(--teal); }
+.biz-actions .btn-call:hover { background: var(--teal-dark); }
 .reviews { margin: 0.9rem 0 0; border-top: 1px solid var(--line); padding-top: 0.8rem; }
 .reviews h3 { font-size: 0.95rem; text-transform: uppercase; letter-spacing: 0.04em; color: var(--muted); margin: 0 0 0.6rem; font-family: var(--sans); }
 .reviews blockquote {
@@ -516,21 +712,43 @@ h2 a:hover { color: var(--terra); }
 
 /* Full per business article */
 .biz-article { border-top: 1px solid var(--line); margin-top: 1rem; padding-top: 0.9rem; }
-.biz-article .article-kicker {
-  font-size: 0.8rem; font-weight: 800; letter-spacing: 0.1em; text-transform: uppercase;
-  color: var(--teal); margin: 0 0 0.5rem;
-}
-.biz-article h3 { font-size: 1.08rem; margin: 1.1rem 0 0.3rem; color: var(--terra-dark); }
 .biz-article p { margin: 0.45rem 0; font-size: 0.98rem; }
-.biz-details { margin: 0.9rem 0 0.5rem; }
-.biz-details h3 { font-size: 1.08rem; margin: 0 0 0.5rem; color: var(--terra-dark); }
-.biz-details table { width: 100%; border-collapse: collapse; font-size: 0.95rem; }
-.biz-details th, .biz-details td { text-align: left; padding: 0.45rem 0.65rem; border: 1px solid var(--line); vertical-align: top; }
-.biz-details td { overflow-wrap: anywhere; }
-.biz-details th { width: 9rem; background: var(--sand); color: var(--muted); font-weight: 600; }
-@media (max-width: 600px) {
-  .biz-details th { width: 7rem; }
+
+/* Sticky jump to bar: anchor links to every business on the page */
+.jump-bar {
+  position: sticky; top: 57px; z-index: 40;
+  display: flex; gap: 0.4rem; align-items: center;
+  overflow-x: auto; white-space: nowrap;
+  background: rgba(250, 245, 236, 0.97); border-bottom: 1px solid var(--line);
+  padding: 0.55rem 1.25rem; margin: 0 -1.25rem;
+  scrollbar-width: thin;
 }
+.jump-bar .jump-label { font-size: 0.85rem; font-weight: 800; color: var(--muted); text-transform: uppercase; letter-spacing: 0.06em; flex: 0 0 auto; }
+.jump-bar a {
+  flex: 0 0 auto; font-size: 0.9rem; font-weight: 600; color: var(--ink);
+  background: #fff; border: 1px solid var(--line); border-radius: 999px; padding: 0.2rem 0.75rem;
+}
+.jump-bar a:hover { color: var(--terra); text-decoration: none; border-color: var(--terra); }
+
+/* Quick comparison table: horizontally scrollable on small screens */
+.table-scroll { overflow-x: auto; margin-top: 1.4rem; border: 1px solid var(--line); border-radius: var(--radius); background: #fff; }
+table.compare { width: 100%; min-width: 620px; border-collapse: collapse; font-size: 0.95rem; }
+.compare caption { text-align: left; font-family: var(--serif); font-size: 1.15rem; font-weight: 700; padding: 0.9rem 1rem 0.4rem; }
+.compare th, .compare td { text-align: left; padding: 0.6rem 0.9rem; border-top: 1px solid var(--line); vertical-align: top; }
+.compare thead th { background: var(--sand); color: var(--muted); font-size: 0.85rem; text-transform: uppercase; letter-spacing: 0.04em; border-top: none; }
+.compare tbody tr:hover { background: var(--cream); }
+.compare td a { color: var(--ink); font-weight: 600; }
+.compare td a:hover { color: var(--terra); }
+.compare .rank-cell { font-weight: 800; color: var(--terra-dark); white-space: nowrap; }
+.compare .rating-cell { white-space: nowrap; }
+
+/* FAQ */
+.faq { margin-top: 2.5rem; }
+.faq h2 { margin-bottom: 0.8rem; }
+.faq-item { background: #fff; border: 1px solid var(--line); border-radius: 12px; padding: 1rem 1.2rem; margin-bottom: 0.7rem; }
+.faq-item h3 { margin: 0 0 0.3rem; font-size: 1.08rem; font-family: var(--sans); }
+.faq-item p { margin: 0; color: #4a3f33; }
+.disclaimer { font-size: 0.95rem; color: var(--muted); }
 
 /* More lists */
 .more-lists { margin-top: 2.5rem; }
@@ -595,10 +813,12 @@ footer.site-footer {
 }
 @media (max-width: 720px) {
   .page-head h1 { font-size: 1.7rem; }
-  .biz { grid-template-columns: 1fr; }
-  .biz-photo { width: 100%; height: auto; aspect-ratio: 1 / 1; }
-  .biz-photo .placeholder { height: auto; min-height: 0; aspect-ratio: 1 / 1; }
+  .biz-photo { height: 240px; }
+  .biz-photo .placeholder { height: 100%; }
+  .key-facts th { width: 104px; padding: 0.5rem 0.7rem; }
+  .key-facts td { padding: 0.5rem 0.7rem; }
   .nav-links { display: none; }
+  .jump-bar { top: 56px; }
 }
 """.replace("__HERO_PHOTO__", HERO_PHOTO)
 
@@ -669,10 +889,16 @@ FOOTER = f"""<footer class="site-footer">
 </div>
 </footer>"""
 
-METHODOLOGY = f"""<section class="note-box" aria-label="How we rank">
+REVIEW_DISCLAIMER = ("Rankings on this page are based on public reviews, not professional "
+                     "endorsement. Use them as a starting point, and check credentials, "
+                     "licensing and fit for your own needs before you decide.")
+
+def how_we_rank_section():
+    """Short 'How we rank' box for keyword pages: the one formula, in plain words."""
+    return f"""<section class="note-box" aria-label="How we rank">
 <h2>How we rank</h2>
-<p>Rankings are based on real customer ratings and review volume from Google, Yelp and other review sites, along with the consistency of recent feedback. We never accept payment for placement.</p>
-<p>Business details, hours and photos come from the businesses themselves and public listings. Ratings and review counts change over time. This page was last updated in {UPDATED}. <a href="/how-we-rank/">Read the full method</a></p>
+<p>Every business on this page is scored with one formula: score equals its star rating times log10 of its review count plus one. A high rating backed by many reviews beats a perfect rating from a handful, and a business with no public rating sorts last. We never accept payment for placement.</p>
+<p><a href="/how-we-rank/">Read the full method</a></p>
 </section>"""
 
 def page_shell(title, description, slug_path, body_html, extra_head=""):
@@ -685,6 +911,9 @@ def page_shell(title, description, slug_path, body_html, extra_head=""):
 <title>{esc(title)}</title>
 <meta name="description" content="{esc(description)}">
 <link rel="canonical" href="{canon}">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="/assets/style.css">
 {extra_head}</head>
 <body>
@@ -778,8 +1007,9 @@ def business_schema(b, keyword: str, email=None):
     site = web_url(b.get("website"))
     if site:
         node["url"] = site
-    if b.get("image_url"):
-        node["image"] = b["image_url"]
+    img_abs = display_image_abs(b)
+    if img_abs:
+        node["image"] = img_abs
     if b.get("phone"):
         node["telephone"] = b["phone"]
     if email:
@@ -877,125 +1107,292 @@ def contact_schema():
     }
 
 # ---------------------------------------------------------------- business card
-def details_table(b, kw_slug):
-    """Business details table: Name, Number, Working Hours, Email, Address, Services.
-    Missing values show as Not listed, never invented."""
-    def row(label, value_html):
-        return f'<tr><th scope="row">{label}</th><td>{value_html}</td></tr>'
-    name = esc(b.get("name") or "Not listed")
-    phone = b.get("phone")
-    phone_html = (f'<a href="tel:{esc(tel_link(phone))}">{esc(phone)}</a>'
-                  if phone else "Not listed")
-    hours = esc(clean_dashes(b["hours"])) if b.get("hours") else "Not listed"
-    email = email_for(kw_slug, b.get("name"))
-    email_html = (f'<a href="mailto:{esc(email)}">{esc(email)}</a>'
-                  if email else "Not listed")
-    address = esc(clean_dashes(b["address"])) if b.get("address") else "Not listed"
-    services = b.get("services") or []
-    services_html = (esc(", ".join(clean_dashes(s) for s in services))
-                     if services else "Not listed")
-    rows = "".join([
-        row("Name", name),
-        row("Number", phone_html),
-        row("Working Hours", hours),
-        row("Email", email_html),
-        row("Address", address),
-        row("Services", services_html),
-    ])
-    return (f'<div class="biz-details"><h3>Business details</h3>'
-            f'<table><tbody>{rows}</tbody></table></div>')
-
-def biz_card(b, kw_slug):
-    name = esc(b.get("name") or "Business name not listed")
-    rank = b.get("rank")
+def biz_card(b, kw_slug, rank, biz_id):
+    """One listing card. Each fact appears once: rating in the header, the
+    address/phone/website/hours/email/price in the single key facts block,
+    services only as chips, the write up only as the article paragraph.
+    Missing fields are hidden, never printed as a placeholder."""
+    name = b.get("name") or "Business name unavailable"
+    name_e = esc(name)
     rating = b.get("rating")
     rc = b.get("review_count")
-    img = b.get("image_url")
-    if img:
-        photo = (f'<div class="biz-photo"><img src="{esc(img)}" alt="Photo of {name}" '
-                 f'loading="lazy" referrerpolicy="no-referrer"></div>')
+    src, alt = display_image(b)
+    if src:
+        photo = (f'<div class="biz-photo"><img src="{esc(src)}" alt="{esc(alt)}" '
+                 f'loading="lazy"></div>')
     else:
         photo = (f'<div class="biz-photo"><div class="placeholder">'
-                 f'<span class="ph-initials">{esc(initials(b.get("name") or "?"))}</span>'
+                 f'<span class="ph-initials">{esc(initials(name))}</span>'
                  f'<small>Photo not available</small></div></div>')
-    meta = []
+    best_for = best_for_display(kw_slug, b)
+    best_for_html = (f'<p class="best-for">Best for {esc(best_for)}</p>'
+                     if best_for else "")
+    limited = (f'<span class="limited-flag">Limited reviews</span>'
+               if rc is not None and rc < 20 else "")
+    rating_html = (f'<p class="biz-rating">{stars_html(rating, rc)}{limited}</p>')
+    facts = []
     if b.get("address"):
-        meta.append(f'<li><span class="label">Address:</span> {esc(clean_dashes(b["address"]))}</li>')
+        facts.append(f'<tr><th>Address</th><td>'
+                     f'{esc(clean_dashes(b["address"]))}</td></tr>')
     if b.get("phone"):
-        meta.append(f'<li><span class="label">Phone:</span> '
-                    f'<a href="tel:{esc(tel_link(b["phone"]))}">{esc(b["phone"])}</a></li>')
+        facts.append(f'<tr><th>Phone</th><td>'
+                     f'<a href="tel:{esc(tel_link(b["phone"]))}">{esc(b["phone"])}</a></td></tr>')
     if b.get("website"):
-        meta.append(f'<li><span class="label">Website:</span> '
-                    f'<a href="{esc(web_url(b["website"]))}" rel="nofollow noopener" target="_blank">'
-                    f'Visit website</a></li>')
+        site = web_url(b["website"])
+        facts.append(f'<tr><th>Website</th><td>'
+                     f'<a href="{esc(site)}" rel="nofollow noopener" target="_blank">'
+                     f'{esc(re.sub(r"^https?://(www\.)?", "", site).rstrip("/"))}</a></td></tr>')
     if b.get("hours"):
-        meta.append(f'<li><span class="label">Hours:</span> {esc(clean_dashes(b["hours"]))}</li>')
+        facts.append(f'<tr><th>Hours</th><td>'
+                     f'{esc(clean_dashes(b["hours"]))}</td></tr>')
+    email = email_for(kw_slug, b.get("name"))
+    if email:
+        facts.append(f'<tr><th>Email</th><td>'
+                     f'<a href="mailto:{esc(email)}">{esc(email)}</a></td></tr>')
     if b.get("price_range"):
-        meta.append(f'<li><span class="label">Price:</span> {esc(b["price_range"])}</li>')
-    meta_html = f'<ul class="biz-meta">{"".join(meta)}</ul>' if meta else ""
-    services = b.get("services") or []
+        facts.append(f'<tr><th>Price range</th><td>'
+                     f'{esc(b["price_range"])}</td></tr>')
+    facts_html = (f'<table class="key-facts">{"".join(facts)}</table>' if facts else "")
+    services = (b.get("services") or [])[:8]
     chips = (f'<ul class="chips">{"".join(f"<li>{esc(clean_dashes(s))}</li>" for s in services)}</ul>'
              if services else "")
-    why = (f'<p class="why"><strong>Why it ranks:</strong> {esc(clean_dashes(b["why_it_ranks"]))}</p>'
-           if b.get("why_it_ranks") else "")
     rev_html = ""
-    reviews = b.get("reviews") or []
+    reviews = [r for r in (b.get("reviews") or []) if (r.get("text") or "").strip()][:2]
     if reviews:
         parts = ['<div class="reviews"><h3>Customer reviews</h3>']
         for r in reviews:
-            text = esc(r.get("text") or "")
-            src = esc(r.get("source") or "Review site")
-            if not text:
-                continue
+            text = r.get("text") or ""
+            src_name = esc(clean_dashes(r.get("source") or "Review site"))
             if r.get("summary"):
-                text = esc(clean_dashes(r.get("text") or ""))
-                parts.append(f'<p class="reviewer-note"><strong>What reviewers say:</strong> {text} '
-                             f'<span class="src">, a summary of reviews on {src}</span></p>')
+                parts.append(f'<p class="reviewer-note"><strong>What reviewers say:</strong> '
+                             f'{esc(clean_dashes(text))} '
+                             f'<span class="src">, a summary of reviews on {src_name}</span></p>')
             else:
-                parts.append(f'<blockquote>&ldquo;{text}&rdquo;'
-                             f'<footer>via {src}</footer></blockquote>')
+                parts.append(f'<blockquote>&ldquo;{esc(text)}&rdquo;'
+                             f'<footer>via {src_name}</footer></blockquote>')
         parts.append("</div>")
         rev_html = "".join(parts)
     article_html = article_for(kw_slug, b.get("name"))
-    details = details_table(b, kw_slug)
-    article_block = ""
-    if article_html:
-        article_block = (f'<div class="biz-article">'
-                         f'<p class="article-kicker">Our full write up</p>'
-                         f'{details}'
-                         f'{article_html}</div>')
-    else:
-        article_block = f'<div class="biz-article">{details}</div>'
-    return f"""<article class="biz">
+    article_block = (f'<div class="biz-article">{article_html}</div>'
+                     if article_html else "")
+    actions = []
+    if b.get("website"):
+        actions.append(f'<a class="btn" href="{esc(web_url(b["website"]))}" '
+                       f'rel="nofollow noopener" target="_blank">Visit website</a>')
+    if b.get("phone"):
+        actions.append(f'<a class="btn btn-call" href="tel:{esc(tel_link(b["phone"]))}">'
+                       f'Call {esc(b["phone"])}</a>')
+    actions_html = (f'<div class="biz-actions">{"".join(actions)}</div>'
+                    if actions else "")
+    return f"""<article class="biz" id="{biz_id}">
 {photo}
 <div class="biz-body">
-<div class="biz-head"><span class="rank-badge">#{rank}</span><h2>{name}</h2></div>
-<p class="biz-rating">{stars_html(rating, rc)}</p>
-{meta_html}
+<div class="biz-head"><span class="rank-badge">#{rank}</span><h2>{name_e}</h2></div>
+{rating_html}
+{best_for_html}
+{facts_html}
 {chips}
-{why}
-{rev_html}
 {article_block}
+{rev_html}
+{actions_html}
 </div>
 </article>"""
 
 # ---------------------------------------------------------------- keyword pages
+_SOURCE_KEYWORDS = ["Google", "Healthgrades", "DealerRater", "Yelp", "WebMD",
+                    "TripAdvisor", "CARFAX", "Birdeye", "RealSelf", "Vitals",
+                    "RateMDs", "BBB", "Zola", "The Knot", "WeddingWire",
+                    "TrustReviewers", "Facebook", "Groupon", "DoorDash",
+                    "Tebra", "Manta", "Healthline"]
+
+def data_sources(k):
+    """Canonical review source names actually present in this list's reviews,
+    most frequent first, capped at four. Used for the intro line only."""
+    from collections import Counter
+    counts = Counter()
+    for b in k["businesses"]:
+        for r in b.get("reviews") or []:
+            src = (r.get("source") or "").lower()
+            for canon in _SOURCE_KEYWORDS:
+                if canon.lower() in src:
+                    counts[canon] += 1
+                    break
+    return [s for s, _c in counts.most_common(4)]
+
+def _join_and(items):
+    items = list(items)
+    if not items:
+        return ""
+    if len(items) == 1:
+        return items[0]
+    return ", ".join(items[:-1]) + " and " + items[-1]
+
+def biz_anchor_id(name, seen):
+    """Unique in page anchor id for a business card, e.g. biz-drivetime-used-cars."""
+    base = "biz-" + slugify(name or "business")
+    slug = base
+    n = 2
+    while slug in seen:
+        slug = f"{base}-{n}"
+        n += 1
+    seen.add(slug)
+    return slug
+
+def comparison_table(k, biz_ids):
+    """Quick comparison table. The extra column uses price_range when any
+    business on the list has one, otherwise the business's first service
+    as 'Known for'. Every value comes from the data, nothing is invented."""
+    has_price = any(b.get("price_range") for b in k["businesses"])
+    col_label = "Price range" if has_price else "Known for"
+    rows = []
+    for i, b in enumerate(k["businesses"], start=1):
+        if b.get("rating") is not None:
+            rc = b.get("review_count")
+            rating_cell = (f"{float(b['rating']):g} "
+                           f"({int(rc):,} reviews)" if rc is not None
+                           else f"{float(b['rating']):g}")
+        else:
+            rating_cell = "No rating yet"
+        if has_price:
+            col_value = b.get("price_range") or ""
+        else:
+            services = b.get("services") or []
+            col_value = clean_dashes(services[0]) if services else ""
+        best_for = best_for_display(k["slug"], b) or ""
+        rows.append(
+            f'<tr><td class="rank-cell">#{i}</td>'
+            f'<td><a href="#{biz_ids[i - 1]}">{esc(b.get("name") or "")}</a></td>'
+            f'<td class="rating-cell">{esc(rating_cell)}</td>'
+            f'<td>{esc(col_value)}</td>'
+            f'<td>{esc(best_for)}</td></tr>'
+        )
+    return (f'<div class="table-scroll"><table class="compare">'
+            f'<caption>Quick comparison</caption>'
+            f'<thead><tr><th scope="col">Rank</th><th scope="col">Name</th>'
+            f'<th scope="col">Rating (review count)</th>'
+            f'<th scope="col">{esc(col_label)}</th>'
+            f'<th scope="col">Best for</th></tr></thead>'
+            f'<tbody>{"".join(rows)}</tbody></table></div>')
+
+def _price_key(value):
+    """Sort key for price_range strings: nightly dollar amounts numerically,
+    bare $ symbols by how many there are, so $ sorts before $$ before $$$."""
+    m = re.search(r"(\d+)", value or "")
+    if m:
+        return (1, int(m.group(1)))
+    return (0, (value or "").count("$"))
+
+def faq_for(k):
+    """(question, answer) pairs computed only from this list's data.
+    A question is only asked when the data can answer it."""
+    from collections import Counter
+    n = len(k["businesses"])
+    topic = plural_topic(k["keyword"])
+    top = k["businesses"][0] if k["businesses"] else None
+    faqs = []
+    q = f"How many {topic} did you rank in Albuquerque?"
+    a = f"We ranked {n} {topic} in Albuquerque for this list."
+    if n < 10:
+        a += (" That is every business in this category with enough verified "
+              "review data to rank.")
+    faqs.append((q, a))
+    if top:
+        name = top.get("name")
+        rating = top.get("rating")
+        rc = top.get("review_count")
+        q = "Who ranks first on this list?"
+        if rating is not None and rc is not None:
+            a = (f"{name} ranks first, with a {float(rating):g} star rating "
+                 f"from {int(rc):,} reviews.")
+        elif rating is not None:
+            a = f"{name} ranks first, with a {float(rating):g} star rating."
+        else:
+            a = (f"{name} ranks first on this list. No public star rating "
+                 f"was available for it.")
+        faqs.append((q, a))
+    rated = [b for b in k["businesses"] if b.get("review_count")]
+    if rated:
+        most = max(rated, key=lambda b: b.get("review_count") or 0)
+        faqs.append((
+            "Which business on this list has the most reviews?",
+            f"{most.get('name')} has the most reviews on this list, "
+            f"{int(most['review_count']):,}.",
+        ))
+    prices = sorted({b["price_range"] for b in k["businesses"] if b.get("price_range")},
+                    key=_price_key)
+    if prices:
+        if len(prices) == 1:
+            a = f"Every business on this list that shows a price shows {prices[0]}."
+        else:
+            a = (f"Listed prices on this page run from {prices[0]} "
+                 f"to {prices[-1]}.")
+        faqs.append(("What price range should I expect?", a))
+    else:
+        with_hours = sum(1 for b in k["businesses"] if b.get("hours"))
+        faqs.append((
+            f"Do the businesses on this list show their hours?",
+            f"{with_hours} of {n} businesses on this list show their hours "
+            f"on this page.",
+        ))
+    svc_counts = Counter()
+    for b in k["businesses"]:
+        for s in set(b.get("services") or []):
+            svc_counts[s] += 1
+    if svc_counts:
+        svc, count = svc_counts.most_common(1)[0]
+        faqs.append((
+            "What services come up most often?",
+            f"The most common service on this list is {clean_dashes(svc)}, "
+            f"listed by {count} of {n} businesses.",
+        ))
+    return [(q, clean_dashes(a)) for q, a in faqs]
+
+def faq_schema(faqs):
+    return {
+        "@context": "https://schema.org",
+        "@type": "FAQPage",
+        "mainEntity": [
+            {"@type": "Question", "name": q,
+             "acceptedAnswer": {"@type": "Answer", "text": a}}
+            for q, a in faqs
+        ],
+    }
+
 def keyword_page(k):
     n = len(k["businesses"])
     title = k["title"]
-    desc = (f"The top {n} {topic_phrase(k['keyword'])} in Albuquerque, NM, real ratings, customer "
-            f"reviews, addresses, phone numbers and photos. Updated {UPDATED}.")
-    if n < 10:
-        count_note = (f'<p class="count-note">We found {n} businesses in this category with enough '
-                      f'verified review data to rank, so this list shows the top {n}.</p>')
-    else:
-        count_note = ""
-    intro = (f"We compared ratings, review volume and recent customer feedback from Google, Yelp "
-             f"and other review sites to rank the top {n} {topic_phrase(k['keyword'])} in Albuquerque, New Mexico. "
-             f"Each listing below includes the business's real rating, what customers actually say, "
-             f"address, phone, website, hours and a real photo, plus a full write up of what they "
-             f"offer and why they made the list.")
-    cards = "\n".join(biz_card(b, k["slug"]) for b in k["businesses"])
+    desc = (f"The top {n} {plural_topic(k['keyword'])} in Albuquerque, NM, real ratings, customer "
+            f"reviews, addresses, phone numbers and photos. Updated {BUILD_DATE_STR}.")
+    sources = data_sources(k)
+    sources_text = _join_and(sources) if sources else "public review sites"
+    intro = (f"We ranked the top {n} {plural_topic(k['keyword'])} in Albuquerque, New Mexico, "
+             f"using public reviews from {sources_text}.")
+    intro2 = (f"Last updated {BUILD_DATE_STR}. Rankings use one formula, rating times "
+              f"log10 of review count plus one, so a high rating backed by many reviews ranks first.")
+    seen_ids = set()
+    biz_ids = [biz_anchor_id(b.get("name"), seen_ids) for b in k["businesses"]]
+    cards = "\n".join(
+        biz_card(b, k["slug"], i + 1, biz_ids[i])
+        for i, b in enumerate(k["businesses"])
+    )
+    jump_links = "".join(
+        f'<a href="#{biz_ids[i]}">#{i + 1} {esc(b.get("name") or "")}</a>'
+        for i, b in enumerate(k["businesses"])
+    )
+    jump_bar = (f'<nav class="jump-bar" aria-label="Jump to a business">'
+                f'<span class="jump-label">Jump to</span>{jump_links}</nav>')
+    disclaimer_html = ""
+    if k["category_slug"] in ("doctors-and-health", "legal-services"):
+        disclaimer_html = (f'<p class="disclaimer">{esc(REVIEW_DISCLAIMER)}</p>')
+    faqs = faq_for(k)
+    faq_html = ""
+    if faqs:
+        items = "".join(
+            f'<div class="faq-item"><h3>{esc(q)}</h3><p>{esc(a)}</p></div>'
+            for q, a in faqs
+        )
+        faq_html = (f'<section class="faq" aria-label="Frequently asked questions">'
+                    f'<h2>Frequently asked questions</h2>{items}</section>')
     others = [o for o in keywords if o["slug"] != k["slug"]]
     more = "".join(
         f'<li><a href="/{o["slug"]}/">{esc(o["title"])}</a></li>' for o in others
@@ -1006,18 +1403,25 @@ def keyword_page(k):
 <div class="page-head">
 <p class="crumbs"><a href="/">Home</a> &rsaquo; {cat_crumb} &rsaquo; {esc(title)}</p>
 <h1>{esc(title)}</h1>
-<p class="intro">{intro}</p>
-{count_note}
+<p class="intro">{esc(clean_dashes(intro))}</p>
+<p class="intro">{esc(clean_dashes(intro2))}</p>
+{disclaimer_html}
 </div>
+{jump_bar}
+{comparison_table(k, biz_ids)}
 <div class="biz-list">
 {cards}
 </div>
-{METHODOLOGY}
+{how_we_rank_section()}
+{faq_html}
 <section class="more-lists"><h2>More top 10 lists in Albuquerque</h2>
 <ul>{more}</ul></section>
 </div>"""
+    extra = json_ld(keyword_schema(k))
+    if faqs:
+        extra += "\n" + json_ld(faq_schema(faqs))
     return page_shell(f"{title} | {SITE_NAME}", desc, f"{k['slug']}/", body,
-                      extra_head=json_ld(keyword_schema(k)))
+                      extra_head=extra)
 
 # ---------------------------------------------------------------- homepage
 def category_card(cat):
@@ -1047,7 +1451,9 @@ def category_card(cat):
 
 def guide_card(k):
     top = top_pick(k)
-    img = top.get("image_url") if top else None
+    img = None
+    if top:
+        img, _alt = display_image(top)
     top_line = ""
     if top:
         top_line = (f'<p class="top-pick">#1: <strong>{esc(top["name"])}</strong> '
@@ -1055,8 +1461,7 @@ def guide_card(k):
     photo_html = ""
     if img:
         photo_html = (f'<div class="guide-photo"><img src="{esc(img)}" '
-                      f'alt="Photo of {esc(top["name"])}" loading="lazy" '
-                      f'referrerpolicy="no-referrer"></div>')
+                      f'alt="Photo of {esc(top["name"])}" loading="lazy"></div>')
     return f"""<article class="guide-card">
 {photo_html}
 <div class="guide-body">
@@ -1163,12 +1568,13 @@ def category_hub_page(cat):
         if not k:
             continue
         top = top_pick(k)
-        img = top.get("image_url") if top else None
+        img = None
+        if top:
+            img, _alt = display_image(top)
         photo_html = ""
         if img:
             photo_html = (f'<div class="cat-photo"><img src="{esc(img)}" '
-                          f'alt="Photo of {esc(top["name"])}" loading="lazy" '
-                          f'referrerpolicy="no-referrer"></div>')
+                          f'alt="Photo of {esc(top["name"])}" loading="lazy"></div>')
         top_line = ""
         if top:
             top_line = (f'<p class="cat-meta">Top pick: <strong>{esc(top["name"])}</strong> '
@@ -1238,7 +1644,7 @@ def about_page():
 <h1>About The Best Albuquerque</h1>
 <p class="lede">We started this site with a simple idea. Albuquerque has a lot of great local businesses, and finding the best one should not take hours of scrolling through mixed reviews and sponsored results.</p>
 <h2>What we do</h2>
-<p>We research local businesses across Albuquerque and rank the top 10 in each category, from dentists and plumbers to restaurants and car dealerships. Every ranking is built from real customer ratings and real reviews on Google, Yelp and other review sites. Every business on a list gets a full write up: what services they offer, why you should consider them, and why they made the list.</p>
+<p>We research local businesses across Albuquerque and rank the top 10 in each category, from dentists and plumbers to restaurants and car dealerships. Every ranking is built from real customer ratings and real reviews on Google, Yelp and other review sites. Every business on a list gets a short write up: what stands out, who it suits, and one honest drawback, plus the key facts you need to decide, like address, hours and services.</p>
 <h2>Why we built it</h2>
 <p>When you search for a dentist or a plumber, you mostly get ads, or lists that read like they were written by a machine. We wanted something better: a site that feels like a neighbor who already did the homework. Someone who read the reviews, checked the ratings, and can tell you plainly who is worth calling first.</p>
 <h2>How we stay independent</h2>
@@ -1285,7 +1691,7 @@ def privacy_page():
 <h2>What we collect</h2>
 <p>We do not run user accounts, and we do not ask you to sign in. The site itself does not set tracking cookies and does not collect your name, address, or browsing history. If you use the contact form, your email app sends us a message, and the only information we receive is what you choose to write in it.</p>
 <h2>Photos and business information</h2>
-<p>Business names, addresses, phone numbers, hours, ratings, reviews and photos on this site come from public listings and the businesses themselves. Photos are hosted by the businesses or by the review sites and platforms they were published on, and they load directly from those sources when you open a page.</p>
+<p>Business names, addresses, phone numbers, hours, ratings, reviews and photos on this site come from public listings and the businesses themselves. Photos shown on this site are hosted by us alongside our pages, from copies of photos the businesses or review sites published publicly.</p>
 <h2>Links to other sites</h2>
 <p>Our pages link out to business websites, Google, Yelp and other review sites. Those sites have their own privacy policies, and we are not responsible for how they handle your information once you leave our site.</p>
 <h2>Changes to this policy</h2>
@@ -1323,13 +1729,18 @@ def how_we_rank_page():
     body = """<div class="wrap-narrow"><div class="page-head prose">
 <p class="crumbs"><a href="/">Home</a> &rsaquo; How We Rank</p>
 <h1>How We Rank</h1>
-<p class="lede">Every top 10 list on this site is built the same way: real ratings, real reviews, and no paid placement. Here is the full method, in plain words.</p>
+<p class="lede">Every top 10 list on this site is built the same way: one formula, real ratings, real reviews, and no paid placement. Here is the full method, in plain words.</p>
+<h2>The formula</h2>
+<p>Each business gets one score: score equals its star rating times log10 of its review count plus one. In symbols: score = rating x log10(review count + 1). The list is sorted highest score first.</p>
+<p>Why this shape? The rating says how happy customers were. The log of the review count says how much evidence sits behind that rating, without letting a huge review count swamp everything else. A 4.9 from 3,434 reviews scores about 17.3, while a perfect 5.0 from a single review scores about 1.5, so the well reviewed business ranks first even though its stars are a touch lower.</p>
+<p>Worked example: a business rated 4.8 with 99 reviews scores 4.8 times log10 of 100, which is 4.8 times 2, or 9.6. A business rated 5.0 with 9 reviews scores 5.0 times log10 of 10, which is 5.0 times 1, or 5.0. The 4.8 wins, because 99 happy customers outweigh 9.</p>
+<p>Two edge cases. A business with no public star rating has no score to compute, so it sorts last, after every rated business. And a business with fewer than 20 reviews carries a Limited reviews flag on its card, so you can see at a glance when a high rating rests on very little evidence. When two businesses land on exactly the same score, they are ordered alphabetically, so the order is always reproducible.</p>
 <h2>Step 1: We check the numbers</h2>
-<p>We start with ratings and review volume from Google, Yelp and other public review sites. A business needs real customers behind it. A perfect score from three reviews does not beat a 4.8 from two thousand reviews, and we say so when a small review count is doing the heavy lifting.</p>
+<p>We start with ratings and review counts from Google, Yelp and other public review sites. A business needs real customers behind it. A perfect score from three reviews does not beat a 4.8 from two thousand reviews, and we say so when a small review count is doing the heavy lifting.</p>
 <h2>Step 2: We read what people actually wrote</h2>
 <p>Star counts only tell part of the story, so we read the reviews. We look for the same praise and the same complaints coming up again and again. When we quote a customer, we name the source. When no direct quote was available, we say clearly that the note is a summary of what reviewers say, not a quote.</p>
 <h2>Step 3: We rank, and no one can pay to move up</h2>
-<p>The order comes from the data: rating, review volume, and how consistent the recent feedback is. Businesses cannot pay for a better spot. There are no sponsored positions on any list, and no business gets a heads up before a list goes live.</p>
+<p>The order comes from the formula above, nothing else. Businesses cannot pay for a better spot. There are no sponsored positions on any list, and no business gets a heads up before a list goes live.</p>
 <h2>When a list is short</h2>
 <p>Sometimes a category only has a few businesses with enough verified review data to rank honestly. When that happens, we publish a shorter list and say so on the page, instead of padding it with businesses we cannot stand behind.</p>
 <h2>Photos</h2>
@@ -1369,6 +1780,14 @@ def main():
     for k in keywords:
         n_art = sum(1 for b in k["businesses"] if article_for(k["slug"], b.get("name")))
         print(f"  /{k['slug']}/ : {len(k['businesses'])} businesses, {n_art} with articles")
+    # Regenerate sitemap.xml + robots.txt on every build (never break the
+    # site build if the sitemap script is unavailable).
+    try:
+        sys.path.insert(0, str(Path(__file__).resolve().parent))
+        import make_sitemap
+        make_sitemap.main()
+    except Exception as exc:
+        print(f"Warning: sitemap generation skipped ({exc})")
 
 if __name__ == "__main__":
     main()

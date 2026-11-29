@@ -6,6 +6,9 @@
 <title>How We Rank | The Best Albuquerque</title>
 <meta name="description" content="How The Best Albuquerque ranks the top 10 businesses in each category: real ratings, real reviews, no paid placement.">
 <link rel="canonical" href="https://thebestalbuquerque.com/how-we-rank/">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="/assets/style.css">
 </head>
 <body>
@@ -22,13 +25,18 @@
 <div class="wrap-narrow"><div class="page-head prose">
 <p class="crumbs"><a href="/">Home</a> &rsaquo; How We Rank</p>
 <h1>How We Rank</h1>
-<p class="lede">Every top 10 list on this site is built the same way: real ratings, real reviews, and no paid placement. Here is the full method, in plain words.</p>
+<p class="lede">Every top 10 list on this site is built the same way: one formula, real ratings, real reviews, and no paid placement. Here is the full method, in plain words.</p>
+<h2>The formula</h2>
+<p>Each business gets one score: score equals its star rating times log10 of its review count plus one. In symbols: score = rating x log10(review count + 1). The list is sorted highest score first.</p>
+<p>Why this shape? The rating says how happy customers were. The log of the review count says how much evidence sits behind that rating, without letting a huge review count swamp everything else. A 4.9 from 3,434 reviews scores about 17.3, while a perfect 5.0 from a single review scores about 1.5, so the well reviewed business ranks first even though its stars are a touch lower.</p>
+<p>Worked example: a business rated 4.8 with 99 reviews scores 4.8 times log10 of 100, which is 4.8 times 2, or 9.6. A business rated 5.0 with 9 reviews scores 5.0 times log10 of 10, which is 5.0 times 1, or 5.0. The 4.8 wins, because 99 happy customers outweigh 9.</p>
+<p>Two edge cases. A business with no public star rating has no score to compute, so it sorts last, after every rated business. And a business with fewer than 20 reviews carries a Limited reviews flag on its card, so you can see at a glance when a high rating rests on very little evidence. When two businesses land on exactly the same score, they are ordered alphabetically, so the order is always reproducible.</p>
 <h2>Step 1: We check the numbers</h2>
-<p>We start with ratings and review volume from Google, Yelp and other public review sites. A business needs real customers behind it. A perfect score from three reviews does not beat a 4.8 from two thousand reviews, and we say so when a small review count is doing the heavy lifting.</p>
+<p>We start with ratings and review counts from Google, Yelp and other public review sites. A business needs real customers behind it. A perfect score from three reviews does not beat a 4.8 from two thousand reviews, and we say so when a small review count is doing the heavy lifting.</p>
 <h2>Step 2: We read what people actually wrote</h2>
 <p>Star counts only tell part of the story, so we read the reviews. We look for the same praise and the same complaints coming up again and again. When we quote a customer, we name the source. When no direct quote was available, we say clearly that the note is a summary of what reviewers say, not a quote.</p>
 <h2>Step 3: We rank, and no one can pay to move up</h2>
-<p>The order comes from the data: rating, review volume, and how consistent the recent feedback is. Businesses cannot pay for a better spot. There are no sponsored positions on any list, and no business gets a heads up before a list goes live.</p>
+<p>The order comes from the formula above, nothing else. Businesses cannot pay for a better spot. There are no sponsored positions on any list, and no business gets a heads up before a list goes live.</p>
 <h2>When a list is short</h2>
 <p>Sometimes a category only has a few businesses with enough verified review data to rank honestly. When that happens, we publish a shorter list and say so on the page, instead of padding it with businesses we cannot stand behind.</p>
 <h2>Photos</h2>
