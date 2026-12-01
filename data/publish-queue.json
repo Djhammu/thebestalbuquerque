@@ -5310,8 +5310,8 @@
           "best tamales in albuquerque new mexico",
           "best tamales in albuquerque nm"
         ],
-        "status": "queued",
-        "batch": null
+        "status": "done",
+        "batch": "batch-aj"
       },
       {
         "keyword": "best tex mex albuquerque",
@@ -6595,8 +6595,8 @@
           "best jewelry stores albuquerque nm",
           "best jewelry stores in albuquerque"
         ],
-        "status": "queued",
-        "batch": null
+        "status": "done",
+        "batch": "batch-aj"
       },
       {
         "keyword": "best liquor store albuquerque",
@@ -7485,8 +7485,8 @@
     ]
   },
   "summary": {
-    "done": 65,
-    "queued": 746,
+    "done": 67,
+    "queued": 744,
     "skipped": 3
   }
 }
