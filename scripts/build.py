@@ -25,7 +25,7 @@ BUILD_DATE_STR = _BUILD_TODAY.strftime("%B %d, %Y").replace(" 0", " ")
 ROOT = Path(__file__).resolve().parent.parent
 DATA_DIR = ROOT / "data"
 OUT = ROOT / "public"
-BATCHES = ["batch-%s" % c for c in "abcdefghijklmnopqrstuvwxyz"] + ["batch-aa", "batch-ab", "batch-ac", "batch-ad", "batch-ae", "batch-af", "batch-ag", "batch-ah", "batch-ai", "batch-aj", "batch-ak", "batch-al", "batch-am", "batch-an"]
+BATCHES = ["batch-%s" % c for c in "abcdefghijklmnopqrstuvwxyz"] + ["batch-aa", "batch-ab", "batch-ac", "batch-ad", "batch-ae", "batch-af", "batch-ag", "batch-ah", "batch-ai", "batch-aj", "batch-ak", "batch-al", "batch-am", "batch-an", "batch-ao"]
 SITE_NAME = "The Best Albuquerque"
 DOMAIN = "https://thebestalbuquerque.com"
 UPDATED = "November 2026"
@@ -125,7 +125,8 @@ CATEGORIES = [
                   "best tamales in albuquerque",
                   "best coffee in albuquerque",
                   "best ice cream in albuquerque",
-                  "best salads in albuquerque"]},
+                  "best salads in albuquerque",
+                  "best biscochitos in albuquerque"]},
     {"slug": "legal-services", "name": "Legal Services",
      "tag": "Lawyers with strong client reviews",
      "desc": ("When you need a lawyer, you need a good one. These firms have "
@@ -148,6 +149,11 @@ CATEGORIES = [
      "desc": ("Real estate agents and agencies, ranked by real client reviews. "
               "Find someone you can trust with your next move."),
      "keywords": ["best affordable apartments in albuquerque"]},
+    {"slug": "events-and-entertainment", "name": "Events and Entertainment",
+     "tag": "Get out and enjoy Albuquerque",
+     "desc": ("Golf courses, venues and things to do around the city, ranked "
+              "by real customer reviews."),
+     "keywords": ["best public golf courses in albuquerque"]},
 ]
 
 FEATURED_KEYWORDS = ["best restaurants in albuquerque",
@@ -217,7 +223,9 @@ LATEST_KEYWORDS = ["best commercial truck dealerships albuquerque",
                    "best rheumatologist in albuquerque",
                    "best psychologist in albuquerque",
                    "best roofing albuquerque",
-                   "best salads in albuquerque"]
+                   "best salads in albuquerque",
+                   "best biscochitos in albuquerque",
+                   "best public golf courses in albuquerque"]
 
 # ---------------------------------------------------------------- helpers
 def slugify(keyword: str) -> str:

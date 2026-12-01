@@ -2891,8 +2891,8 @@
         "aliases": [
           "best biscochitos albuquerque"
         ],
-        "status": "queued",
-        "batch": null
+        "status": "done",
+        "batch": "ao"
       },
       {
         "keyword": "best boba in albuquerque",
@@ -7429,8 +7429,8 @@
         "aliases": [
           "best public golf courses albuquerque"
         ],
-        "status": "queued",
-        "batch": null
+        "status": "done",
+        "batch": "ao"
       },
       {
         "keyword": "best wedding photographer albuquerque",
@@ -7485,8 +7485,8 @@
     ]
   },
   "summary": {
-    "done": 74,
-    "queued": 737,
+    "done": 76,
+    "queued": 735,
     "skipped": 3
   }
 }
