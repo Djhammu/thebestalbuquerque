@@ -1,6 +1,6 @@
 # The Best Albuquerque
 
-> The Best Albuquerque is an independent directory of the best businesses in Albuquerque, New Mexico. It publishes hand researched top 10 lists built from real ratings and real customer reviews, with one real photo per business. No ads, no paid placements. 114 top 10 lists, 1065 businesses reviewed. Updated November 2026.
+> The Best Albuquerque is an independent directory of the best businesses in Albuquerque, New Mexico. It publishes hand researched top 10 lists built from real ratings and real customer reviews, with one real photo per business. No ads, no paid placements. 116 top 10 lists, 1080 businesses reviewed. Updated November 2026.
 
 Every list is ranked by one formula: rating times log10 of review count plus one. Businesses with under 20 reviews are flagged Limited reviews, never excluded. Rankings reflect public reviews, not professional endorsement.
 
@@ -78,6 +78,7 @@ Every list is ranked by one formula: rating times log10 of review count plus one
 - [Best Roofing Albuquerque](https://thebestalbuquerque.com/best-roofing-albuquerque/): Top 10. Highest ranked: Ridgeview Roofing & Restoration (5.0, 279 reviews).
 - [Best Hotel Pool in Albuquerque](https://thebestalbuquerque.com/best-hotel-pool-in-albuquerque/): Top 10. Highest ranked: Sandia Resort & Casino (4.2, 17642 reviews).
 - [Best Storage Units in Albuquerque](https://thebestalbuquerque.com/best-storage-units-in-albuquerque/): Top 10. Highest ranked: Extra Space Storage (4.9, 1840 reviews).
+- [Best Internet Provider in Albuquerque](https://thebestalbuquerque.com/best-internet-provider-in-albuquerque/): Top 10. Highest ranked: Ezee Fiber (4.9, 1871 reviews).
 
 ## Restaurants and Hotels
 - [Best Restaurants in Albuquerque](https://thebestalbuquerque.com/best-restaurants-in-albuquerque/): Top 10. Highest ranked: Frontier Restaurant (4.5, 11824 reviews).
@@ -106,6 +107,7 @@ Every list is ranked by one formula: rating times log10 of review count plus one
 - [Best Dinner Restaurants in Albuquerque](https://thebestalbuquerque.com/best-dinner-restaurants-in-albuquerque/): Top 10. Highest ranked: Fogo de Chão Brazilian Steakhouse (4.7, 7513 reviews).
 - [Best Food Places in Albuquerque](https://thebestalbuquerque.com/best-food-places-in-albuquerque/): Top 10. Highest ranked: Fogo de Chão Brazilian Steakhouse (4.7, 7513 reviews).
 - [Best Authentic Mexican Food in Albuquerque](https://thebestalbuquerque.com/best-authentic-mexican-food-in-albuquerque/): Top 10. Highest ranked: Frontier Restaurant (4.5, 11110 reviews).
+- [Best Mexican Food in Albuquerque](https://thebestalbuquerque.com/best-mexican-food-in-albuquerque/): Top 10. Highest ranked: Frontier Restaurant (4.5, 11110 reviews).
 
 ## Legal Services
 - [Best Lawyers in Albuquerque](https://thebestalbuquerque.com/best-lawyers-in-albuquerque/): Top 10. Highest ranked: Glenn Smith Valdez (5.0, 2594 reviews).
