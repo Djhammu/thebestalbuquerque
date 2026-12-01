@@ -1,6 +1,6 @@
 # The Best Albuquerque
 
-> The Best Albuquerque is an independent directory of the best businesses in Albuquerque, New Mexico. It publishes hand researched top 10 lists built from real ratings and real customer reviews, with one real photo per business. No ads, no paid placements. 120 top 10 lists, 1120 businesses reviewed. Updated November 2026.
+> The Best Albuquerque is an independent directory of the best businesses in Albuquerque, New Mexico. It publishes hand researched top 10 lists built from real ratings and real customer reviews, with one real photo per business. No ads, no paid placements. 122 top 10 lists, 1140 businesses reviewed. Updated November 2026.
 
 Every list is ranked by one formula: rating times log10 of review count plus one. Businesses with under 20 reviews are flagged Limited reviews, never excluded. Rankings reflect public reviews, not professional endorsement.
 
@@ -111,6 +111,8 @@ Every list is ranked by one formula: rating times log10 of review count plus one
 - [Best Authentic Mexican Food in Albuquerque](https://thebestalbuquerque.com/best-authentic-mexican-food-in-albuquerque/): Top 10. Highest ranked: Frontier Restaurant (4.5, 11110 reviews).
 - [Best Mexican Food in Albuquerque](https://thebestalbuquerque.com/best-mexican-food-in-albuquerque/): Top 10. Highest ranked: Frontier Restaurant (4.5, 11110 reviews).
 - [Best Sandwich in Albuquerque](https://thebestalbuquerque.com/best-sandwich-in-albuquerque/): Top 10. Highest ranked: Cheba Hut (4.6, 2133 reviews).
+- [Best Food Trucks in Albuquerque](https://thebestalbuquerque.com/best-food-trucks-in-albuquerque/): Top 10. Highest ranked: Pop Pop's Italian Ice & Exotic Snacks (4.9, 751 reviews).
+- [Best New Restaurants in Albuquerque](https://thebestalbuquerque.com/best-new-restaurants-in-albuquerque/): Top 10. Highest ranked: Tasty Pot (4.5, 1023 reviews).
 
 ## Legal Services
 - [Best Lawyers in Albuquerque](https://thebestalbuquerque.com/best-lawyers-in-albuquerque/): Top 10. Highest ranked: Glenn Smith Valdez (5.0, 2594 reviews).
