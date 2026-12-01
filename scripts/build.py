@@ -25,7 +25,7 @@ BUILD_DATE_STR = _BUILD_TODAY.strftime("%B %d, %Y").replace(" 0", " ")
 ROOT = Path(__file__).resolve().parent.parent
 DATA_DIR = ROOT / "data"
 OUT = ROOT / "public"
-BATCHES = ["batch-%s" % c for c in "abcdefghijklmnopqrstuvwxyz"] + ["batch-aa", "batch-ab", "batch-ac", "batch-ad", "batch-ae", "batch-af", "batch-ag", "batch-ah", "batch-ai", "batch-aj", "batch-ak", "batch-al", "batch-am", "batch-an", "batch-ao", "batch-ap", "batch-aq", "batch-ar", "batch-as", "batch-at", "batch-au", "batch-av", "batch-aw", "batch-ax", "batch-ay", "batch-az", "batch-ba", "batch-bb", "batch-bc", "batch-bd", "batch-be", "batch-bf", "batch-bg", "batch-bh", "batch-bi", "batch-bj"]
+BATCHES = ["batch-%s" % c for c in "abcdefghijklmnopqrstuvwxyz"] + ["batch-aa", "batch-ab", "batch-ac", "batch-ad", "batch-ae", "batch-af", "batch-ag", "batch-ah", "batch-ai", "batch-aj", "batch-ak", "batch-al", "batch-am", "batch-an", "batch-ao", "batch-ap", "batch-aq", "batch-ar", "batch-as", "batch-at", "batch-au", "batch-av", "batch-aw", "batch-ax", "batch-ay", "batch-az", "batch-ba", "batch-bb", "batch-bc", "batch-bd", "batch-be", "batch-bf", "batch-bg", "batch-bh", "batch-bi", "batch-bj", "batch-bk"]
 SITE_NAME = "The Best Albuquerque"
 DOMAIN = "https://thebestalbuquerque.com"
 UPDATED = "November 2026"
@@ -113,7 +113,8 @@ CATEGORIES = [
                   "best heart hospital in albuquerque",
                   "best endocrinologist in albuquerque",
                   "best pulmonologist in albuquerque",
-                  "best nursing homes in albuquerque"]},
+                  "best nursing homes in albuquerque",
+                  "best urologist in albuquerque"]},
     {"slug": "home-services", "name": "Home Services",
      "tag": "Pros who show up and do it right",
      "desc": ("When something breaks at home, you want someone who shows up "
@@ -155,7 +156,8 @@ CATEGORIES = [
                   "best dinner restaurants in albuquerque",
                   "best food places in albuquerque",
                   "best authentic mexican food in albuquerque",
-                  "best mexican food in albuquerque"]},
+                  "best mexican food in albuquerque",
+                  "best sandwich in albuquerque"]},
     {"slug": "legal-services", "name": "Legal Services",
      "tag": "Lawyers with strong client reviews",
      "desc": ("When you need a lawyer, you need a good one. These firms have "
@@ -321,7 +323,9 @@ LATEST_KEYWORDS = ["best commercial truck dealerships albuquerque",
                    "best mexican food in albuquerque",
                    "best internet provider in albuquerque",
                    "best shops in old town albuquerque",
-                   "best car wash in albuquerque"]
+                   "best car wash in albuquerque",
+                   "best urologist in albuquerque",
+                   "best sandwich in albuquerque"]
 
 # ---------------------------------------------------------------- helpers
 def slugify(keyword: str) -> str:

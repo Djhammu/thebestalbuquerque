@@ -1,0 +1,918 @@
+[
+  {
+    "businesses": [
+      {
+        "address": "6701 Jefferson St NE, Albuquerque, NM 87109",
+        "best_for": "General urology care",
+        "doctor": "Dr. Aaron Geswaldo, DO",
+        "hours": null,
+        "image_url": "https://img.lb.wbmdstatic.com/lhd/provider/1178662_d3bf55f9-983f-4891-8453-7021f028f75f.jpg",
+        "insurance_accepted": null,
+        "languages": [
+          "English"
+        ],
+        "license_warning": "WebMD lists Dr. Geswaldo's New Mexico medical license as expired in 2026. Confirm his current license before booking.",
+        "limited_reviews": false,
+        "name": "Dr. Aaron Geswaldo, DO",
+        "phone": "(505) 727-6200",
+        "price_range": null,
+        "rank": 1,
+        "rating": 5.0,
+        "review_count": 43,
+        "review_source": "WebMD",
+        "reviews": [
+          {
+            "source": "WebMD",
+            "summary": false,
+            "text": "Great doctor!"
+          },
+          {
+            "source": "WebMD",
+            "summary": false,
+            "text": "Dr Geswaldo is Amazing! He talks to me, listens to me, explains things and doesn't make me feel like an inconvenience or stupid!"
+          }
+        ],
+        "services": [
+          "BPH care",
+          "Kidney Stone care",
+          "Prostate Cancer care",
+          "Bladder Cancer care",
+          "Urinary Incontinence care",
+          "Erectile Dysfunction care",
+          "Vasectomy",
+          "Cystoscopy"
+        ],
+        "specialty": "Urology",
+        "website": "https://www.lovelace.com",
+        "why_it_ranks": "A perfect 5.0 on 43 WebMD ratings, the largest review base of any urologist here, for a Lovelace urologist with 27 years in practice.",
+        "years_experience": 27
+      },
+      {
+        "address": "2211 Lomas Blvd NE, Albuquerque, NM 87106",
+        "best_for": "Minimally invasive and robotic urologic surgery",
+        "doctor": "Dr. Satyan Kirit Shah, MD",
+        "hours": null,
+        "image_url": "https://video.xx.fbcdn.net/o1/v/t2/f2/m343/AQPlc0uli2ZOQTFW_1UWhog5umkVmE4RW2hEMAH-uDwzs8cHO_UWgC8PZxHHFOw4RXRWc0ZoD1S3oynjandLXAOYIrLo?_nc_ht=video.xx.fbcdn.net&_nc_sid=d0ad10&ccb=9-4&oh=00_AQW71DxXwdQU7F-uyRNhL8hcHqN1XKB-XV28ZQD0tSrW8g&oe=6B10840A",
+        "insurance_accepted": null,
+        "languages": [
+          "English",
+          "Spanish"
+        ],
+        "license_warning": null,
+        "limited_reviews": false,
+        "name": "Dr. Satyan Kirit Shah, MD",
+        "phone": "(505) 272-3189",
+        "price_range": null,
+        "rank": 2,
+        "rating": 5.0,
+        "review_count": 28,
+        "review_source": "WebMD",
+        "reviews": [
+          {
+            "source": "WebMD",
+            "summary": false,
+            "text": "I feel very fortunate to be a patient of Dr. Shah. He answered my questions completely. I had an appointment within just a few days of my request. Thank you, Dr. Shah."
+          },
+          {
+            "source": "WebMD",
+            "summary": true,
+            "text": "Dr. Shah holds a perfect 5.0 across 28 WebMD ratings, the second largest review base on this list, for a UNM urologist who leads minimally invasive and robotic surgery."
+          }
+        ],
+        "services": [
+          "Robotic Urologic Surgery",
+          "Minimally Invasive Surgery",
+          "Kidney Stone care",
+          "Prostate Cancer care",
+          "BPH care",
+          "Bladder Cancer care",
+          "Urinary Incontinence care",
+          "Cystoscopy"
+        ],
+        "specialty": "Urology",
+        "website": "https://hsc.unm.edu/medicine/departments/surgery/divisions/urology/",
+        "why_it_ranks": "A perfect 5.0 on 28 WebMD ratings for a UNM professor who directs minimally invasive and robotic urologic surgery.",
+        "years_experience": 24
+      },
+      {
+        "address": "8300 Carmel Ave NE Ste 303, Albuquerque, NM 87122",
+        "best_for": "Vasectomy and men's urologic health",
+        "doctor": "Dr. Wayne Wei Kuang, MD",
+        "hours": null,
+        "image_url": "https://mdxvitals-res.cloudinary.com/private_images/h_150,w_150,c_fill,g_face,f_auto,dpr_auto/professionals/1876864/photo.jpg",
+        "insurance_accepted": null,
+        "languages": null,
+        "license_warning": null,
+        "limited_reviews": false,
+        "name": "Dr. Wayne Wei Kuang, MD",
+        "phone": "(505) 433-4665",
+        "price_range": null,
+        "rank": 3,
+        "rating": 5.0,
+        "review_count": 25,
+        "review_source": "WebMD",
+        "reviews": [
+          {
+            "source": "WebMD",
+            "summary": false,
+            "text": "Procedure went well. No issues. I was down resting and recovering day of and was walking around fine by next day. Quick and easy. No complaints. Overall, good experience."
+          },
+          {
+            "source": "WebMD",
+            "summary": true,
+            "text": "Patients praise Dr. Kuang as friendly and thorough with his explanations, and describe the vasectomy experience at MD for Men as quick and easy."
+          }
+        ],
+        "services": [
+          "Vasectomy",
+          "Erectile Dysfunction care",
+          "Low Testosterone care",
+          "BPH care",
+          "Kidney Stone care",
+          "Prostate Cancer care",
+          "Urinary Incontinence care",
+          "Cystoscopy"
+        ],
+        "specialty": "Urology",
+        "website": "https://mdformen.com",
+        "why_it_ranks": "A perfect 5.0 on 25 WebMD ratings for a Stanford trained urologist whose vasectomy patients praise a quick and easy experience.",
+        "years_experience": 27
+      },
+      {
+        "address": "2211 Lomas Blvd NE, Albuquerque, NM 87106",
+        "best_for": "Kidney stones and urinary retention care",
+        "doctor": "Dr. Frances Maria Alba, MD",
+        "hours": null,
+        "image_url": "https://img.lb.wbmdstatic.com/lhd/provider/1649646_092fb7c1-36e0-4b65-9b9d-348239fb7c0a.jpg",
+        "insurance_accepted": null,
+        "languages": [
+          "English",
+          "Spanish",
+          "Vietnamese"
+        ],
+        "license_warning": "WebMD lists Dr. Alba's New Mexico medical license as expired in 2026. Confirm her current license before booking.",
+        "limited_reviews": false,
+        "name": "Dr. Frances Maria Alba, MD",
+        "phone": "(505) 272-3189",
+        "price_range": null,
+        "rank": 4,
+        "rating": 4.5,
+        "review_count": 32,
+        "review_source": "WebMD",
+        "reviews": [
+          {
+            "source": "WebMD",
+            "summary": false,
+            "text": "My visit with Dr Alba went very well. I went to her for second opinion. She was very patient and told me all my options. Staff was kind. I have confidence in her and she will do my surgery."
+          },
+          {
+            "source": "WebMD",
+            "summary": false,
+            "text": "Visit went very well. Dr. Alba and the staff were very kind and personable. Felt very confident in her advise and skills. Now after surgery I know I made the right choice."
+          }
+        ],
+        "services": [
+          "Kidney Stone care",
+          "Urinary Retention care",
+          "BPH care",
+          "Bladder care",
+          "Urinary Incontinence care",
+          "Cystoscopy",
+          "Urodynamic Testing",
+          "Female Urology care"
+        ],
+        "specialty": "Urology",
+        "website": "https://hsc.unm.edu/medicine/departments/surgery/divisions/urology/",
+        "why_it_ranks": "A 4.5 on 32 WebMD ratings for a UNM urologist who treats kidney stones and urinary retention, and who sees Spanish and Vietnamese speaking patients.",
+        "years_experience": 19
+      },
+      {
+        "address": "6701 Jefferson St NE, Albuquerque, NM 87109",
+        "best_for": "Female urology and pelvic organ prolapse care",
+        "doctor": "Dr. Brook McFadden, MD",
+        "hours": null,
+        "image_url": "https://img.lb.wbmdstatic.com/lhd/provider/938718_db88bd8e-023d-4b57-9a4f-0b19e1d8c863.jpg",
+        "insurance_accepted": null,
+        "languages": [
+          "English"
+        ],
+        "license_warning": null,
+        "limited_reviews": false,
+        "name": "Dr. Brook McFadden, MD",
+        "phone": "(505) 727-6200",
+        "price_range": null,
+        "rank": 5,
+        "rating": 5.0,
+        "review_count": 20,
+        "review_source": "WebMD",
+        "reviews": [
+          {
+            "source": "WebMD",
+            "summary": false,
+            "text": "She was the best"
+          },
+          {
+            "source": "WebMD",
+            "summary": true,
+            "text": "Dr. McFadden holds a perfect 5.0 across 20 WebMD ratings, though one recent reviewer said a first visit felt rushed and unheard."
+          }
+        ],
+        "services": [
+          "Female Urology care",
+          "Pelvic Organ Prolapse care",
+          "Urinary Incontinence care",
+          "Urodynamic Testing",
+          "Bladder care",
+          "Cystoscopy",
+          "Kidney Stone care",
+          "BPH care"
+        ],
+        "specialty": "Urology",
+        "website": "https://www.lovelace.com",
+        "why_it_ranks": "A perfect 5.0 on 20 WebMD ratings for a Lovelace urologist patients describe as friendly, professional and thorough.",
+        "years_experience": null
+      },
+      {
+        "address": "4901 Lang Ave NE, Albuquerque, NM 87109",
+        "best_for": "Kidney disease and urologic cancer care",
+        "doctor": "Dr. Damara Lee Kaplan, MD",
+        "hours": null,
+        "image_url": "https://doximity-res.cloudinary.com/images/f_auto,q_auto,t_public_profile_photo_320x320/geg7orlsr6xbt9moxksi/damara-kaplan-md-albuquerque-nm.jpg",
+        "insurance_accepted": null,
+        "languages": [
+          "English",
+          "Spanish"
+        ],
+        "license_warning": null,
+        "limited_reviews": false,
+        "name": "Dr. Damara Lee Kaplan, MD",
+        "phone": "(505) 842-8171",
+        "price_range": null,
+        "rank": 6,
+        "rating": 4.0,
+        "review_count": 28,
+        "review_source": "WebMD",
+        "reviews": [
+          {
+            "source": "WebMD",
+            "summary": false,
+            "text": "Don’t ever use this Dr. She killed my brother in law @ Presbyterian Hospital. He had bladder cancer in November and died in May, from that time of recovery, he actually spent 3 weeks total at home. My husband had the same surgery before him, at UNM, by Dr Davis. This clown Kaplan, made the comment that she worked with what she had and walked away from her. No bedside manner and total disregard for his life. My brother in law was a good man, he is totally missed. She is now working at New Mexico Cancer Center in Albuquerque. She should be disbarred, and not allowed to practice anywhere!!"
+          },
+          {
+            "source": "WebMD",
+            "summary": true,
+            "text": "Dr. Kaplan holds 4.0 stars across 28 WebMD ratings, tied for the second largest review base on this list."
+          }
+        ],
+        "services": [
+          "Chronic Kidney Disease care",
+          "Bladder Cancer care",
+          "Kidney Cancer care",
+          "Prostate Cancer care",
+          "Hematuria care",
+          "Urinary Incontinence care",
+          "Cystoscopy",
+          "Urodynamic Testing"
+        ],
+        "specialty": "Urology",
+        "website": "https://www.nmcancercenter.com",
+        "why_it_ranks": "A 4.0 on 28 WebMD ratings, tied for the second largest review base here, for a urologist with 30 years in practice at the New Mexico Cancer Center.",
+        "years_experience": 30
+      },
+      {
+        "address": "2211 Lomas Blvd NE, Albuquerque, NM 87106",
+        "best_for": "Blood in urine and urinary incontinence care",
+        "doctor": "Dr. Jay Richard Bishop Jr., DO",
+        "hours": null,
+        "image_url": "https://mdxvitals-res.cloudinary.com/private_images/h_150,w_150,c_fill,g_face,f_auto,dpr_auto/professionals/1926414/photo.jpg",
+        "insurance_accepted": null,
+        "languages": [
+          "English",
+          "Spanish"
+        ],
+        "license_warning": null,
+        "limited_reviews": false,
+        "name": "Dr. Jay Richard Bishop Jr., DO",
+        "phone": "(505) 272-2111",
+        "price_range": null,
+        "rank": 7,
+        "rating": 4.0,
+        "review_count": 26,
+        "review_source": "WebMD",
+        "reviews": [
+          {
+            "source": "WebMD",
+            "summary": false,
+            "text": "He is a super Dr. I'd recommend him in a heart beat."
+          },
+          {
+            "source": "WebMD",
+            "summary": true,
+            "text": "Dr. Bishop holds 4.0 stars across 26 WebMD ratings, with 44 years in urology, the longest career on this list."
+          }
+        ],
+        "services": [
+          "Hematuria care",
+          "Urinary Incontinence care",
+          "BPH care",
+          "Kidney Stone care",
+          "Prostate Cancer care",
+          "Bladder Cancer care",
+          "Cystoscopy",
+          "Urodynamic Testing"
+        ],
+        "specialty": "Urology",
+        "website": "https://hsc.unm.edu/medicine/departments/surgery/divisions/urology/",
+        "why_it_ranks": "A 4.0 on 26 WebMD ratings for a board certified urologist with 44 years in practice, the longest career on this list.",
+        "years_experience": 44
+      },
+      {
+        "address": "6701 Jefferson St NE, Albuquerque, NM 87109",
+        "best_for": "General urology care",
+        "doctor": "Dr. Andrew Grollman, MD",
+        "hours": null,
+        "image_url": "https://img.lb.wbmdstatic.com/lhd/provider/1047280_2400ff4d-6afc-4596-bf24-f8f207c5a8cf.jpg",
+        "insurance_accepted": null,
+        "languages": [
+          "English"
+        ],
+        "license_warning": "WebMD lists Dr. Grollman's New Mexico medical license as expired in 2026. Confirm his current license before booking.",
+        "limited_reviews": false,
+        "name": "Dr. Andrew Grollman, MD",
+        "phone": "(505) 727-6200",
+        "price_range": null,
+        "rank": 8,
+        "rating": 3.0,
+        "review_count": 66,
+        "review_source": "WebMD",
+        "reviews": [
+          {
+            "source": "WebMD",
+            "summary": false,
+            "text": "He's the worst. Arrogant and condescending. He could care less about his patients. No compassion whatsoever. He should not be a doctor."
+          },
+          {
+            "source": "WebMD",
+            "summary": false,
+            "text": "Every thing was ok , follow up I one year later"
+          }
+        ],
+        "services": [
+          "BPH care",
+          "Kidney Stone care",
+          "Prostate Cancer care",
+          "Bladder Cancer care",
+          "Urinary Incontinence care",
+          "Erectile Dysfunction care",
+          "Vasectomy",
+          "Cystoscopy"
+        ],
+        "specialty": "Urology",
+        "website": "https://www.lovelace.com",
+        "why_it_ranks": "A 3.0 on 66 WebMD ratings, the largest review base on this list by far, for a Lovelace urologist with 22 years in practice. The rating is the lowest here, and recent reviews are sharply mixed.",
+        "years_experience": 22
+      },
+      {
+        "address": "201 Cedar St SE Ste 5660, Albuquerque, NM 87106",
+        "best_for": "Prostate, kidney stone and renal mass care",
+        "doctor": "Dr. Stefan Harris Gutow, MD",
+        "hours": null,
+        "image_url": "https://mdxvitals-res.cloudinary.com/private_images/h_150,w_150,c_fill,g_face,f_auto,dpr_auto/professionals/1917081/photo.jpg",
+        "insurance_accepted": null,
+        "languages": [
+          "English",
+          "Spanish"
+        ],
+        "license_warning": null,
+        "limited_reviews": true,
+        "name": "Dr. Stefan Harris Gutow, MD",
+        "phone": "(505) 563-6565",
+        "price_range": null,
+        "rank": 9,
+        "rating": 4.5,
+        "review_count": 15,
+        "review_source": "WebMD",
+        "reviews": [
+          {
+            "source": "WebMD",
+            "summary": false,
+            "text": "Dr Gutow took as much time as we needed to discuss and plan treatment for my husbands renal masses. He respected our opinions and questions and gave us all the information to make informed decisions. We feel safe with his expertise and experience."
+          },
+          {
+            "source": "WebMD",
+            "summary": true,
+            "text": "Dr. Gutow holds 4.5 stars across 15 WebMD ratings for unhurried explanations and careful treatment planning."
+          }
+        ],
+        "services": [
+          "BPH care",
+          "Kidney Stone care",
+          "Prostate Cancer care",
+          "Bladder Cancer care",
+          "Renal Mass care",
+          "Urinary Incontinence care",
+          "Cystoscopy",
+          "Urodynamic Testing"
+        ],
+        "specialty": "Urology",
+        "website": "https://www.phs.org",
+        "why_it_ranks": "A 4.5 on 15 WebMD ratings for a Presbyterian urologist patients praise for taking time to discuss treatment plans.",
+        "years_experience": 26
+      },
+      {
+        "address": "1100 Central Ave SE, Albuquerque, NM 87106",
+        "best_for": "Urologic cancer and prostate cancer care",
+        "doctor": "Dr. Laura Anne Mihalko, MD",
+        "hours": null,
+        "image_url": null,
+        "insurance_accepted": null,
+        "languages": null,
+        "license_warning": "WebMD lists Dr. Mihalko's New Mexico medical license as expired in 2026. Confirm her current license before booking.",
+        "limited_reviews": true,
+        "name": "Dr. Laura Anne Mihalko, MD",
+        "phone": "(505) 841-1234",
+        "price_range": null,
+        "rank": 10,
+        "rating": 5.0,
+        "review_count": 9,
+        "review_source": "WebMD",
+        "reviews": [
+          {
+            "source": "WebMD",
+            "summary": false,
+            "text": "I have nothing but admiration for Dr. Mihalko, she is the best! So dedicated to her patients & their well being. Thankyou for everything. Totally impressed!"
+          },
+          {
+            "source": "WebMD",
+            "summary": true,
+            "text": "One recent reviewer said follow up after surgery came from residents rather than Dr. Mihalko herself, and called the communication poor."
+          }
+        ],
+        "services": [
+          "Prostate Cancer care",
+          "Bladder Cancer care",
+          "Kidney Cancer care",
+          "BPH care",
+          "Kidney Stone care",
+          "Urinary Incontinence care",
+          "Cystoscopy",
+          "Radiation Cystitis care"
+        ],
+        "specialty": "Urology",
+        "website": "https://www.phs.org",
+        "why_it_ranks": "A perfect 5.0 on 9 WebMD ratings for a Presbyterian urologist focused on urologic cancers, with 11 years in practice.",
+        "years_experience": 11
+      }
+    ],
+    "keyword": "best urologist in albuquerque",
+    "ratings_pulled": "2026-12-01",
+    "slug": "best-urologist-in-albuquerque"
+  },
+  {
+    "businesses": [
+      {
+        "address": "115 Harvard Dr SE, Albuquerque, NM 87106",
+        "best_for": "Late night toasted subs and the White Widow",
+        "doctor": null,
+        "hours": "Sun to Wed 10:00 AM to 12:00 AM; Thu to Sat 10:00 AM to 2:00 AM",
+        "image_url": "https://rimages.n49.ca/r_images/640x640/2016/2015193.jpg",
+        "insurance_accepted": null,
+        "languages": null,
+        "license_warning": null,
+        "limited_reviews": false,
+        "name": "Cheba Hut",
+        "phone": "(505) 232-2432",
+        "price_range": "$",
+        "rank": 1,
+        "rating": 4.6,
+        "review_count": 2133,
+        "review_source": "Google",
+        "reviews": [
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "Reviewers say the toasted subs are consistently great and the late hours make it the go to spot for a midnight sandwich, with the White Widow chicken bacon ranch drawing the most praise."
+          },
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "Reviewers call the French Dip one of the best they have had, with roast beef, portobello mushrooms and onions on toasted bread."
+          }
+        ],
+        "services": [
+          "White Widow",
+          "Kali Mist",
+          "French Dip",
+          "All The Pig",
+          "La Canna Italian",
+          "Sensi Kush BLT",
+          "Turkey and Roast Beef",
+          "Pretzel Nugs"
+        ],
+        "specialty": "Toasted sub chain with strain named subs and a craft beer bar",
+        "website": "https://chebahut.com",
+        "why_it_ranks": "A 4.6 rating across 2,133 Google reviews, the second largest review base on this list, for a toasted sub shop where the White Widow and the French Dip lead a menu of more than 30 signature subs.",
+        "years_experience": null
+      },
+      {
+        "address": "600 Central Ave SE Ste A, Albuquerque, NM 87102",
+        "best_for": "Brunch sandwiches and the Croque Madame",
+        "doctor": null,
+        "hours": "Tue to Sun 8:00 AM to 2:00 PM; closed Monday",
+        "image_url": "https://assets.simpleviewinc.com/simpleview/image/upload/c_fill,h_652,q_75,w_977/v1/clients/albuquerque/_DSC0062_ce75fcaf-0cd5-463c-b981-bf741dd754fa.jpg",
+        "insurance_accepted": null,
+        "languages": null,
+        "license_warning": null,
+        "limited_reviews": false,
+        "name": "The Grove Cafe & Market",
+        "phone": "(505) 248-9800",
+        "price_range": "$$",
+        "rank": 2,
+        "rating": 4.5,
+        "review_count": 2352,
+        "review_source": "Google",
+        "reviews": [
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "Reviewers call the Croque Madame the dish to order, with black forest ham, gruyere and a sunny side up egg on rustic farm loaf, and they praise the house made English muffins."
+          },
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "Reviewers love the bright airy room and the market shelves, and they warn that weekend mornings bring a line at the counter."
+          }
+        ],
+        "services": [
+          "Grove BLT",
+          "Lemon Herb Turkey",
+          "The Beef",
+          "Italian",
+          "House Mozzarella",
+          "Croque Madame",
+          "Classic Scramble",
+          "Fancy Breakfast Sandwich"
+        ],
+        "specialty": "Counter service cafe and market with all day breakfast",
+        "website": "https://thegrovecafemarket.com",
+        "why_it_ranks": "A 4.5 rating across 2,352 Google reviews, the largest review base on this list, for an East Downtown cafe where the Grove BLT and the Croque Madame anchor a menu of house baked breads and local ingredients.",
+        "years_experience": null
+      },
+      {
+        "address": "7200 Montgomery Blvd NE G1, Albuquerque, NM 87109",
+        "best_for": "Oversized torpedoes and the steak and green chile sub",
+        "doctor": null,
+        "hours": "Mon to Sat 11:00 AM to 7:00 PM; Sun 11:00 AM to 4:00 PM",
+        "image_url": "https://b4385483.smushcdn.com/4385483/wp-content/uploads/2013/02/YellerSub12-1-scaled.png?lossy=2&strip=1&webp=1",
+        "insurance_accepted": null,
+        "languages": null,
+        "license_warning": null,
+        "limited_reviews": false,
+        "name": "Yeller Sub",
+        "phone": "(505) 888-9784",
+        "price_range": "$$",
+        "rank": 3,
+        "rating": 4.6,
+        "review_count": 1103,
+        "review_source": "Google",
+        "reviews": [
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "Reviewers say the grilled steak torpedo with green chile and provolone is a must try, served on soft fresh baked bread with housemade chips on the side."
+          },
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "Reviewers praise the crispy seasoned fries and the thick creamy shakes, though a few recent customers note that order accuracy can vary."
+          }
+        ],
+        "services": [
+          "Super Yeller Torpedo",
+          "Steak and Grilled Onions Sub",
+          "Smoked Turkey Sub",
+          "Chicken Fajita Sub",
+          "Poseidon Sub",
+          "On Deck Torpedo",
+          "Pastrami Torpedo",
+          "Vegetarian Torpedo"
+        ],
+        "specialty": "Local sub shop serving oversized subs and torpedoes since 1979",
+        "website": "https://www.yellersub.com/",
+        "why_it_ranks": "A 4.6 rating across 1,103 Google reviews for a local sub shop serving Albuquerque since 1979, where the steak torpedo with green chile and provolone is the order regulars name first. It also took the 2025 Best Sandwich award from Albuquerque The Magazine readers.",
+        "years_experience": 47
+      },
+      {
+        "address": "2105 Louisiana Blvd NE, Albuquerque, NM 87110",
+        "best_for": "Deli sandwiches and the salad bar",
+        "doctor": null,
+        "hours": "Daily 8:00 AM to 10:00 PM",
+        "image_url": "https://img.localitybiz.com/ANXAkqGNMWxp6AJp4wm-CebFGJa0uidPUDgEomDkTnmgQUpspnXMjrbqUGEnIS1LRiyrZg-j1KUcsdvk1bW1S6EaT1fXoD-4p0dTPg=s1600-w480",
+        "insurance_accepted": null,
+        "languages": null,
+        "license_warning": null,
+        "limited_reviews": false,
+        "name": "Jason's Deli",
+        "phone": "(505) 881-6700",
+        "price_range": "$$",
+        "rank": 4,
+        "rating": 4.4,
+        "review_count": 1257,
+        "review_source": "Google",
+        "reviews": [
+          {
+            "source": "Google",
+            "summary": false,
+            "text": "Counter girl pamela has a very good vibe its shocking these days to encounter good service from nice employees. Kitchen looked very clean."
+          },
+          {
+            "source": "Google",
+            "summary": false,
+            "text": "This Jason's Deli is the most amazing place! Although it's busy the staff moves everyone along quickly and they are super nice!"
+          }
+        ],
+        "services": [
+          "California Club",
+          "Beefeater",
+          "Reuben",
+          "Muffuletta",
+          "Chicken Caprese Panini",
+          "Ranchero Wrap",
+          "Salad Bar",
+          "Build Your Own Salad"
+        ],
+        "specialty": "Deli chain known for sandwiches and a salad bar",
+        "website": "https://www.jasonsdeli.com/locations/nm/albuquerque/2105-b-louisiana-blvd-ne/",
+        "why_it_ranks": "A 4.4 rating across 1,257 Google reviews, the fourth largest review base on this list, for a deli where the California Club and the Beefeater anchor the sandwich menu.",
+        "years_experience": null
+      },
+      {
+        "address": "4411 San Mateo Blvd NE E9, Albuquerque, NM 87109",
+        "best_for": "Steamed hot subs and the Firehouse Meatball",
+        "doctor": null,
+        "hours": "Sun to Tue 10:00 AM to 10:00 PM; Wed 10:00 AM to 9:00 PM; Thu closed; Fri to Sat 10:00 AM to 10:00 PM",
+        "image_url": "https://img.localitybiz.com/ANXAkqH3O-8zIaKAmAY8fAErUALeOFjFXDp6KmTbhWTwIzqDtEQ-XM32DXt3JDj54uvoO9VSwvAZNm6Vn36ihcL1pTl-zVQcYD-VCA=s1600-w480",
+        "insurance_accepted": null,
+        "languages": null,
+        "license_warning": null,
+        "limited_reviews": false,
+        "name": "Firehouse Subs",
+        "phone": "(505) 792-6903",
+        "price_range": "$$",
+        "rank": 5,
+        "rating": 4.5,
+        "review_count": 975,
+        "review_source": "Google",
+        "reviews": [
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "Reviewers call the steak and cheese melt amazing and worth every penny, and they name the Firehouse Hero and the Turkey Bacon Ranch among the most ordered subs."
+          },
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "Reviewers like the hot toasted rolls and the fast counter service, though one notes the drink selection is thin for a shop this size."
+          }
+        ],
+        "services": [
+          "Firehouse Meatball",
+          "Hook & Ladder",
+          "Italian",
+          "Turkey Bacon Ranch",
+          "Smokehouse Beef & Cheddar Brisket",
+          "Firehouse Hero",
+          "Spicy Cajun Chicken",
+          "Steak & Cheese Melt"
+        ],
+        "specialty": "Hot sub chain known for steamed subs and a firefighter theme",
+        "website": "https://www.firehousesubs.com/store-locator/store/731/4411-san-mateo-blvd-ne---albuquerque--new-mexico--87109",
+        "why_it_ranks": "A 4.5 rating across 975 Google reviews at its Montgomery Plaza shop for a hot sub chain where the steamed Firehouse Meatball and the Hook & Ladder lead the menu.",
+        "years_experience": null
+      },
+      {
+        "address": "2220 Unser Blvd NW Ste B, Albuquerque, NM 87120",
+        "best_for": "Monster slices and Philly cheesesteaks",
+        "doctor": null,
+        "hours": "Tue to Sun 11:00 AM to 8:00 PM; closed Monday",
+        "image_url": "https://i0.wp.com/wanderingweathers.com/wp-content/uploads/2019/08/BD5823FF-C837-45FC-B608-09D3A239572B.jpeg?resize=1140%2C987&ssl=1",
+        "insurance_accepted": null,
+        "languages": null,
+        "license_warning": null,
+        "limited_reviews": false,
+        "name": "Richie B's Pizza, Subs & Salads",
+        "phone": "(505) 312-8579",
+        "price_range": "$$",
+        "rank": 6,
+        "rating": 4.4,
+        "review_count": 1037,
+        "review_source": "Google",
+        "reviews": [
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "Reviewers say the New York style slices are big and the crust is a standout, and they call the prices fair for the portion sizes."
+          },
+          {
+            "source": "Google",
+            "summary": false,
+            "text": "This place is amazing! The monster slice is exactly that! Reasonable prices! Best pozza crust ever! Definitely making this my new pizza restaurant!"
+          }
+        ],
+        "services": [
+          "Philly Cheesesteak",
+          "Meatball Sub",
+          "Monster Slice",
+          "Garden House Salad",
+          "Green House Salad",
+          "Chicken Wings",
+          "New York Style Cheesecake",
+          "Cannoli"
+        ],
+        "specialty": "New York style pizza, subs and salads",
+        "website": "http://www.richiebsabq.com/",
+        "why_it_ranks": "A 4.4 rating across 1,037 Google reviews for a west side shop where the subs share the menu with the famous monster slice.",
+        "years_experience": null
+      },
+      {
+        "address": "6600 Menaul Blvd NE Ste 1000, Albuquerque, NM 87110",
+        "best_for": "Reliable sandwiches on the go",
+        "doctor": null,
+        "hours": "Mon to Sat 7:00 AM to 9:00 PM; Sun 8:00 AM to 8:00 PM",
+        "image_url": "https://cdn6.localdatacdn.com/images/716381/m_panera_bread_photo.jpg?q=69ea23f7425ea",
+        "insurance_accepted": null,
+        "languages": null,
+        "license_warning": null,
+        "limited_reviews": false,
+        "name": "Panera Bread",
+        "phone": "(505) 884-3040",
+        "price_range": "$$",
+        "rank": 7,
+        "rating": 4.2,
+        "review_count": 1421,
+        "review_source": "Google",
+        "reviews": [
+          {
+            "source": "Google",
+            "summary": false,
+            "text": "At mall location at perfect corner where there isn't a lot of traffic. Soup and sandwich combo was cost effective and filling. Use kiosk or in person ordering."
+          },
+          {
+            "source": "Google",
+            "summary": false,
+            "text": "Strawberry Poppy chicken Salad is the best thing I've ever had here.. best salad in bakery.."
+          }
+        ],
+        "services": [
+          "Deli Sandwiches",
+          "Soup and Sandwich Combos",
+          "Salads",
+          "Soups",
+          "Mac and Cheese",
+          "Bakery Items",
+          "Coffee and Drinks",
+          "Catering"
+        ],
+        "specialty": "Bakery cafe chain",
+        "website": "https://www.panerabread.com/en-us/cafe/locations/nm/albuquerque/6600-menaul-blvd-ne",
+        "why_it_ranks": "A 4.2 rating across 1,421 Google reviews, the third largest review base here, for a bakery cafe where the soup and sandwich combo is the workhorse order.",
+        "years_experience": null
+      },
+      {
+        "address": "1425 San Mateo Blvd NE a, Albuquerque, NM 87110",
+        "best_for": "Giant Italian subs and the meatball sub",
+        "doctor": null,
+        "hours": "Tue to Fri 9:00 AM to 5:30 PM; Sat 9:00 AM to 5:00 PM; closed Sunday and Monday",
+        "image_url": "https://assets.sagemenu.com/tullys-italian-deli-albuquerque-2/gallery/gallery02-2.webp",
+        "insurance_accepted": null,
+        "languages": null,
+        "license_warning": null,
+        "limited_reviews": false,
+        "name": "Tully's Italian Deli",
+        "phone": "(505) 255-5370",
+        "price_range": "$$",
+        "rank": 8,
+        "rating": 4.6,
+        "review_count": 743,
+        "review_source": "Google",
+        "reviews": [
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "Reviewers call the meatball sub great and the portions huge, with a half sub more than most people can finish in one sitting."
+          },
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "Reviewers love the imported Italian goods and the bakery case, and they warn that sandwich service stops at 3 in the afternoon, so come early."
+          }
+        ],
+        "services": [
+          "Meatball Sub",
+          "The Sicilian",
+          "The Al Pacino",
+          "The Godfather",
+          "The Sinatra",
+          "The Joe D'Maggio",
+          "Chicken Parmesan Sub",
+          "Cannoli"
+        ],
+        "specialty": "East Coast Italian deli and market since 1970",
+        "website": "https://www.tullysdeli.com",
+        "why_it_ranks": "A 4.6 rating across 743 Google reviews for a family run Italian deli in business since 1970, where the meatball sub and the Sicilian lead a board of subs named for Italian American legends.",
+        "years_experience": 56
+      },
+      {
+        "address": "2679 Louisiana Blvd NE, Albuquerque, NM 87110",
+        "best_for": "Homemade sandwiches and the Big Apple",
+        "doctor": null,
+        "hours": "Mon to Fri 10:30 AM to 3:00 PM; Sat 10:30 AM to 2:30 PM; closed Sunday",
+        "image_url": "https://lh5.googleusercontent.com/p/AF1QipM8MIGyI4z_ysUq3SIoBno5_jl2Z1pvy9yA7ndY=w800-h500-k-no",
+        "insurance_accepted": null,
+        "languages": null,
+        "license_warning": null,
+        "limited_reviews": false,
+        "name": "Cheese and Coffee",
+        "phone": "(505) 883-1226",
+        "price_range": "$$",
+        "rank": 9,
+        "rating": 4.7,
+        "review_count": 640,
+        "review_source": "Google",
+        "reviews": [
+          {
+            "source": "Google",
+            "summary": false,
+            "text": "Excellent sandwiches and soup. I recommend the Big Apple Sandwich. Reasonable prices, fun local atmosphere. Get there early to avoid crowd."
+          },
+          {
+            "source": "Google",
+            "summary": false,
+            "text": "The absolute best lunch place in New Mexico. It's a 505 treasure, the twin sisters treat everyone like they are in their home eating at the table."
+          }
+        ],
+        "services": [
+          "Big Apple Sandwich",
+          "Egg Salad Sandwich",
+          "French Dip",
+          "Chicken Salad",
+          "Apple Waldorf Salad",
+          "Greek Salad",
+          "Creamy Green Chile Chicken Soup",
+          "Cinnamon Roll"
+        ],
+        "specialty": "Family lunch cafe known for sandwiches, soup and salads",
+        "website": "https://cheeseandcoffee.com/",
+        "why_it_ranks": "A 4.7 rating across 640 Google reviews, the highest rating on this list, for a family lunch cafe where the Big Apple sandwich is the signature order.",
+        "years_experience": null
+      },
+      {
+        "address": "3100 Carlisle Blvd NE A, Albuquerque, NM 87110",
+        "best_for": "Classic sandwiches and the Chunky Chicken",
+        "doctor": null,
+        "hours": null,
+        "image_url": "https://s3-media0.fl.yelpcdn.com/bphoto/bLqJUeiqj1q13mMcghAwRA/l.jpg",
+        "insurance_accepted": null,
+        "languages": null,
+        "license_warning": null,
+        "limited_reviews": false,
+        "name": "The Sandwich Company",
+        "phone": "(505) 881-0956",
+        "price_range": "$$",
+        "rank": 10,
+        "rating": 4.6,
+        "review_count": 709,
+        "review_source": "Google",
+        "reviews": [
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "Reviewers call it a beloved old school spot where most diners in line order New Mexican breakfasts, with the Company Grande Burrito a favorite."
+          },
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "Reviewers praise the generous sandwiches and the soup and salad bar, though the 1970s building shows its age and you order at a counter queue."
+          }
+        ],
+        "services": [
+          "Chunky Chicken",
+          "The Famous BLT",
+          "Rio Grande Club",
+          "Albuquerque Turkey",
+          "Company Rueben",
+          "Philly Cheese Steak",
+          "Green Chile Stew",
+          "Navajo Taco"
+        ],
+        "specialty": "Old school diner serving sandwiches and New Mexican breakfast since 1971",
+        "website": null,
+        "why_it_ranks": "A 4.6 rating across 709 Google reviews for a Carlisle Boulevard diner serving Albuquerque since 1971, where the Chunky Chicken and the Famous BLT share a lunch menu with green chile stew and a Navajo taco.",
+        "years_experience": 55
+      }
+    ],
+    "keyword": "best sandwich in albuquerque",
+    "ratings_pulled": "2026-12-01",
+    "slug": "best-sandwich-in-albuquerque"
+  }
+]

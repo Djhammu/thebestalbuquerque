@@ -952,8 +952,8 @@
           "best urologists albuquerque",
           "best urologists in albuquerque"
         ],
-        "status": "queued",
-        "batch": null
+        "status": "done",
+        "batch": "bk"
       },
       {
         "keyword": "best west mesa albuquerque dental insurance",
@@ -5712,8 +5712,8 @@
           "best sandwiches albuquerque",
           "best sandwiches in albuquerque"
         ],
-        "status": "queued",
-        "batch": null
+        "status": "done",
+        "batch": "bk"
       },
       {
         "keyword": "best sandwich shop in albuquerque",
@@ -9529,8 +9529,8 @@
     ]
   },
   "summary": {
-    "done": 118,
-    "queued": 983,
+    "done": 120,
+    "queued": 981,
     "skipped": 5
   }
 }
