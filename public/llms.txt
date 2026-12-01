@@ -1,6 +1,6 @@
 # The Best Albuquerque
 
-> The Best Albuquerque is an independent directory of the best businesses in Albuquerque, New Mexico. It publishes hand researched top 10 lists built from real ratings and real customer reviews, with one real photo per business. No ads, no paid placements. 116 top 10 lists, 1080 businesses reviewed. Updated November 2026.
+> The Best Albuquerque is an independent directory of the best businesses in Albuquerque, New Mexico. It publishes hand researched top 10 lists built from real ratings and real customer reviews, with one real photo per business. No ads, no paid placements. 118 top 10 lists, 1100 businesses reviewed. Updated November 2026.
 
 Every list is ranked by one formula: rating times log10 of review count plus one. Businesses with under 20 reviews are flagged Limited reviews, never excluded. Rankings reflect public reviews, not professional endorsement.
 
@@ -8,6 +8,7 @@ Every list is ranked by one formula: rating times log10 of review count plus one
 - [Best Used Car Dealerships Albuquerque Reviews](https://thebestalbuquerque.com/best-used-car-dealerships-albuquerque-reviews/): Top 10. Highest ranked: DriveTime Used Cars (4.9, 3434 reviews).
 - [Best Ford Dealerships Albuquerque Reviews](https://thebestalbuquerque.com/best-ford-dealerships-albuquerque-reviews/): Top 10. Highest ranked: Rich Ford (4.5, 7466 reviews).
 - [Best Car Rental Albuquerque Airport](https://thebestalbuquerque.com/best-car-rental-albuquerque-airport/): Top 10. Highest ranked: Enterprise Rent-A-Car (4.3, 2212 reviews).
+- [Best Car Wash in Albuquerque](https://thebestalbuquerque.com/best-car-wash-in-albuquerque/): Top 10. Highest ranked: Trademark Car Wash (4.7, 3336 reviews).
 
 ## Trucks and Commercial Vehicles
 - [Best Commercial Truck Dealerships Albuquerque](https://thebestalbuquerque.com/best-commercial-truck-dealerships-albuquerque/): Top 10. Highest ranked: Inland Kenworth - Albuquerque (4.0, 4 reviews).
@@ -122,6 +123,7 @@ Every list is ranked by one formula: rating times log10 of review count plus one
 - [Best Thrift Stores Albuquerque](https://thebestalbuquerque.com/best-thrift-stores-albuquerque/): Top 10. Highest ranked: Thrift Town (4.4, 1141 reviews).
 - [Best Mattress Store in Albuquerque](https://thebestalbuquerque.com/best-mattress-store-in-albuquerque/): Top 10. Highest ranked: Mor Furniture for Less (4.9, 9121 reviews).
 - [Best Adult Stores in Albuquerque](https://thebestalbuquerque.com/best-adult-stores-in-albuquerque/): Top 10. Highest ranked: Castle Megastore (4.7, 851 reviews).
+- [Best Shops in Old Town Albuquerque](https://thebestalbuquerque.com/best-shops-in-old-town-albuquerque/): Top 10. Highest ranked: Mama's Minerals (4.6, 1672 reviews).
 
 ## Beauty and Wellness
 - [Best Asian Massage Albuquerque](https://thebestalbuquerque.com/best-asian-massage-albuquerque/): Top 10. Highest ranked: Oriental Health Spa (4.8, 1027 reviews).
