@@ -1239,8 +1239,8 @@
         "aliases": [
           "best motorcycle accident attorney albuquerque"
         ],
-        "status": "queued",
-        "batch": null
+        "status": "done",
+        "batch": "ap"
       },
       {
         "keyword": "best nursing home abuse lawyer albuquerque",
@@ -1289,8 +1289,8 @@
           "top 10 best albuquerque personal injury lawyers",
           "top 10 best personal injury lawyers in albuquerque"
         ],
-        "status": "queued",
-        "batch": null
+        "status": "done",
+        "batch": "ap"
       },
       {
         "keyword": "best personal injury lawyersin albuquerque",
@@ -7485,8 +7485,8 @@
     ]
   },
   "summary": {
-    "done": 76,
-    "queued": 735,
+    "done": 78,
+    "queued": 733,
     "skipped": 3
   }
 }

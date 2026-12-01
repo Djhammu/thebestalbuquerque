@@ -25,7 +25,7 @@ BUILD_DATE_STR = _BUILD_TODAY.strftime("%B %d, %Y").replace(" 0", " ")
 ROOT = Path(__file__).resolve().parent.parent
 DATA_DIR = ROOT / "data"
 OUT = ROOT / "public"
-BATCHES = ["batch-%s" % c for c in "abcdefghijklmnopqrstuvwxyz"] + ["batch-aa", "batch-ab", "batch-ac", "batch-ad", "batch-ae", "batch-af", "batch-ag", "batch-ah", "batch-ai", "batch-aj", "batch-ak", "batch-al", "batch-am", "batch-an", "batch-ao"]
+BATCHES = ["batch-%s" % c for c in "abcdefghijklmnopqrstuvwxyz"] + ["batch-aa", "batch-ab", "batch-ac", "batch-ad", "batch-ae", "batch-af", "batch-ag", "batch-ah", "batch-ai", "batch-aj", "batch-ak", "batch-al", "batch-am", "batch-an", "batch-ao", "batch-ap"]
 SITE_NAME = "The Best Albuquerque"
 DOMAIN = "https://thebestalbuquerque.com"
 UPDATED = "November 2026"
@@ -131,7 +131,9 @@ CATEGORIES = [
      "tag": "Lawyers with strong client reviews",
      "desc": ("When you need a lawyer, you need a good one. These firms have "
               "the strongest client reviews in the city."),
-     "keywords": ["best lawyers in albuquerque"]},
+     "keywords": ["best lawyers in albuquerque",
+                  "best motorcycle accident lawyer albuquerque",
+                  "best personal injury lawyers albuquerque"]},
     {"slug": "shopping-and-gifts", "name": "Shopping and Gifts",
      "tag": "Local shops, thoughtful gifts",
      "desc": ("Flowers and thoughtful gifts from local shops. Small "
@@ -225,7 +227,9 @@ LATEST_KEYWORDS = ["best commercial truck dealerships albuquerque",
                    "best roofing albuquerque",
                    "best salads in albuquerque",
                    "best biscochitos in albuquerque",
-                   "best public golf courses in albuquerque"]
+                   "best public golf courses in albuquerque",
+                   "best motorcycle accident lawyer albuquerque",
+                   "best personal injury lawyers albuquerque"]
 
 # ---------------------------------------------------------------- helpers
 def slugify(keyword: str) -> str:
