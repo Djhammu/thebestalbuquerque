@@ -1,0 +1,965 @@
+[
+  {
+    "businesses": [
+      {
+        "address": "2000 Carlisle Blvd NE F, Albuquerque, NM 87110",
+        "best_for": "Retro parlor fun with kids",
+        "doctor": null,
+        "hours": "Monday to Sunday 12:00 PM to 9:00 PM",
+        "image_url": "https://albuquerquerecycling.net/img/i-scream-ice-cream-in-altura-addition-albuquerque.jpg",
+        "insurance_accepted": null,
+        "languages": null,
+        "license_warning": null,
+        "limited_reviews": false,
+        "name": "I Scream Ice Cream",
+        "phone": "(505) 268-0139",
+        "price_range": "$",
+        "rank": 1,
+        "rating": 4.9,
+        "review_count": 1673,
+        "review_source": "Google",
+        "reviews": [
+          {
+            "source": "Google",
+            "summary": false,
+            "text": "Great little ice cream shop with a lot of nostalgia to see! Great flavors, toppings and prices. My new go to place for a banana split, float or a bowl of ice cream. Very friendly staff! Thanks Addison for great service!!"
+          },
+          {
+            "source": "Google",
+            "summary": false,
+            "text": "My boys absolutely love this place. The decor is out of this world. The staff is so friendly and they have toys and games the kids and or adults can play with. They have a ton of different toppings you can get and a large variety of ice-cream flavors. They have a bunch of machines that take quarters as well that the kids love. I am super impressed by this place every time we go. Definitely have to give it a try if you have kids."
+          }
+        ],
+        "services": [
+          "Banana splits",
+          "Sundaes",
+          "Milkshakes",
+          "Malts",
+          "Root beer floats",
+          "Superman ice cream",
+          "Blue Bell scoops",
+          "Coffee"
+        ],
+        "specialty": "Ice cream shop",
+        "website": "https://iscreamicecreamabq.my.canva.site/",
+        "why_it_ranks": "A 4.9 rating on 1,673 Google reviews, the largest review base on this list, for a retro parlor with 35 Blue Bell flavors.",
+        "years_experience": null
+      },
+      {
+        "address": "3107 Eubank Blvd NE Ste 18, Albuquerque, NM 87111",
+        "best_for": "Old fashioned sundaes and banana splits",
+        "doctor": null,
+        "hours": "Monday and Tuesday Closed; Wednesday to Thursday 1:00 PM to 8:00 PM; Friday 1:00 PM to 8:30 PM; Saturday 12:00 PM to 8:30 PM; Sunday 12:00 PM to 8:00 PM",
+        "image_url": "https://images.familydestinationsguide.com/wp-content/uploads/2025/05/1.-The-Best-Sundaes-In-New-Mexico-Are-Hiding-Inside-This-Old-Fashioned-Ice-Cream-Shop.jpg",
+        "insurance_accepted": null,
+        "languages": null,
+        "license_warning": null,
+        "limited_reviews": false,
+        "name": "Mrs. Sprinkles Ice Cream",
+        "phone": "(505) 489-6137",
+        "price_range": "$$",
+        "rank": 2,
+        "rating": 4.9,
+        "review_count": 1000,
+        "review_source": "Google",
+        "reviews": [
+          {
+            "source": "Google",
+            "summary": false,
+            "text": "Love this place, love the vibe, love the choices."
+          },
+          {
+            "source": "Google",
+            "summary": false,
+            "text": "Staff very bright and helpful. The custom banana splits were just right!"
+          }
+        ],
+        "services": [
+          "Peach pie sundae",
+          "Superman ice cream",
+          "Ice cream tacos",
+          "Banana splits",
+          "Mint chocolate chip malts",
+          "Vegan ice cream",
+          "Shaved ice",
+          "Ice cream parfaits"
+        ],
+        "specialty": "Ice cream shop",
+        "website": null,
+        "why_it_ranks": "A 4.9 rating on 1,000 Google reviews and the winner of the 2025 KRQE poll for best ice cream in Albuquerque.",
+        "years_experience": null
+      },
+      {
+        "address": "2201 Q St NE #9a, Albuquerque, NM 87110",
+        "best_for": "Authentic Italian gelato at Uptown",
+        "doctor": null,
+        "hours": "Sunday to Thursday 11:00 AM to 10:00 PM; Friday to Saturday 11:00 AM to 11:00 PM",
+        "image_url": "https://lh5.googleusercontent.com/p/AF1QipOF6-v8H65lS-tmQOpWn4TwESij2cp2dkivAU44=w800-h500-k-no",
+        "insurance_accepted": null,
+        "languages": null,
+        "license_warning": null,
+        "limited_reviews": false,
+        "name": "Frost Gelato ABQ Uptown",
+        "phone": "(505) 883-2522",
+        "price_range": "$",
+        "rank": 3,
+        "rating": 4.6,
+        "review_count": 1393,
+        "review_source": "Google",
+        "reviews": [
+          {
+            "source": "Google",
+            "summary": false,
+            "text": "Beautiful and enchanting are their gelato displays. I didn't know you could order a gelato tree to get a bite of almost all of their flavors. Their staff offered all of their sit down guests a cup of water from a tray they carried around. What excellent service."
+          },
+          {
+            "source": "Google",
+            "summary": false,
+            "text": "Our first time there was lovely! It's a small, clean place with outdoor tables. I especially loved the almond and pistachio flavors. It's so easy to choose with all the gelato on display. We'll definitely be back!"
+          }
+        ],
+        "services": [
+          "Pistachio gelato",
+          "Almond gelato",
+          "Dark chocolate gelato",
+          "Strawberry sorbet",
+          "Blackberry sorbet",
+          "Gelato trees",
+          "Frostbites",
+          "Coffee drinks"
+        ],
+        "specialty": "Gelato shop",
+        "website": "https://frostgelato.com/",
+        "why_it_ranks": "A 4.6 rating on 1,393 Google reviews for Italian gelato made fresh daily at Uptown.",
+        "years_experience": null
+      },
+      {
+        "address": "2325 San Pedro Dr NE #1J, Albuquerque, NM 87110",
+        "best_for": "Build your own chocolate dipped paletas",
+        "doctor": null,
+        "hours": "Sunday 12:00 PM to 9:00 PM; Monday to Thursday 12:00 PM to 8:00 PM; Friday to Saturday 12:00 PM to 9:00 PM",
+        "image_url": "https://cdn7.localdatacdn.com/nm/albuquerque/3853256/original/ZdgbOFlfLm.jpg",
+        "insurance_accepted": null,
+        "languages": null,
+        "license_warning": null,
+        "limited_reviews": false,
+        "name": "The Paleta Bar",
+        "phone": "(505) 884-0049",
+        "price_range": "$",
+        "rank": 4,
+        "rating": 4.7,
+        "review_count": 1066,
+        "review_source": "Google",
+        "reviews": [
+          {
+            "source": "Google",
+            "summary": false,
+            "text": "LOVE THIS PLACE!!! Horchata is FIRE!!! The ice cream bar half dipped with oreo and coconut was absolutely DELICIOUS!! Prices are great too!! Not too expensive at all!! Will absolutely be returning over and over again!!!"
+          },
+          {
+            "source": "Google",
+            "summary": false,
+            "text": "Some of the sweetest staff I've ever met. Give them all a raise! They deserve it! My only complaint was that I didn't get the chance to try every flavor they had. Pistachio with white chocolate was super good! Definitely also recommend taro and the pumpkin spice when in season. Very worth the price. And they don't skimp on the chamoy!"
+          }
+        ],
+        "services": [
+          "Pistachio paletas",
+          "Horchata paletas",
+          "Chocolate dipped paletas",
+          "Taro paletas",
+          "Frescas con crema",
+          "Dubai chocolate strawberries",
+          "Paletas with toppings",
+          "Ice cream bars"
+        ],
+        "specialty": "Paleta and dessert shop",
+        "website": "https://www.thepaletabar.com/",
+        "why_it_ranks": "A 4.7 rating on 1,066 Google reviews for build your own chocolate dipped paletas at the original San Pedro shop.",
+        "years_experience": null
+      },
+      {
+        "address": "6500 Zuni Rd SE, Albuquerque, NM 87108",
+        "best_for": "Mexican paletas and tres leches ice cream",
+        "doctor": null,
+        "hours": "Monday to Thursday 11:00 AM to 8:30 PM; Friday to Sunday 11:00 AM to 9:00 PM",
+        "image_url": "https://lh5.googleusercontent.com/p/AF1QipM1Zef7KU2cDCddlEbaXlhCrgILbjytL6pChCna",
+        "insurance_accepted": null,
+        "languages": null,
+        "license_warning": null,
+        "limited_reviews": false,
+        "name": "La Michoacana De Paquime",
+        "phone": "(505) 266-3408",
+        "price_range": "$",
+        "rank": 5,
+        "rating": 4.4,
+        "review_count": 976,
+        "review_source": "Google",
+        "reviews": [
+          {
+            "source": "Google",
+            "summary": false,
+            "text": "Came to ABQ to see all the Breaking Bad & Better Call Saul sites! This place is so good, my husband got a frozen banana dipped in chocolate, I got fresas con crema, and we shared nachos. YUM!"
+          },
+          {
+            "source": "Google",
+            "summary": false,
+            "text": "Great food, highly suggest the Elote with hot cheetos and the melon drink. The banana split was great too!"
+          }
+        ],
+        "services": [
+          "Paletas",
+          "Tres leches ice cream",
+          "Fresas con crema",
+          "Banana splits",
+          "Aguas frescas",
+          "Elote",
+          "Frozen bananas",
+          "Churros"
+        ],
+        "specialty": "Mexican ice cream and paleta shop",
+        "website": "https://facebook.com/lamichoacanadepaquimeabq/",
+        "why_it_ranks": "A 4.4 rating on 976 Google reviews for the mural covered Zuni Road paleteria with dozens of paletas and tres leches ice cream.",
+        "years_experience": null
+      },
+      {
+        "address": "1 Central Ave NW Ste D, Albuquerque, NM 87102",
+        "best_for": "Late night mini donuts and milkshakes",
+        "doctor": null,
+        "hours": "Sunday 12:00 PM to 9:00 PM; Monday Closed; Tuesday to Thursday 12:00 PM to 9:00 PM; Friday to Saturday 12:00 PM to 12:00 AM",
+        "image_url": "https://s3-media0.fl.yelpcdn.com/bphoto/OJOvBJ-ll_hL4NH75GHe0g/l.jpg",
+        "insurance_accepted": null,
+        "languages": null,
+        "license_warning": null,
+        "limited_reviews": false,
+        "name": "Yummy's Mini Donuts and Ice Cream",
+        "phone": "(505) 308-3571",
+        "price_range": "$",
+        "rank": 6,
+        "rating": 4.9,
+        "review_count": 446,
+        "review_source": "Google",
+        "reviews": [
+          {
+            "source": "Google",
+            "summary": false,
+            "text": "Best milkshake I've ever had. The staff is cool as hell"
+          },
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "Reviewers praise the warm mini donuts made to order, the pistachio ice cream and the friendly staff."
+          }
+        ],
+        "services": [
+          "Mini donuts",
+          "Pistachio ice cream",
+          "Milkshakes",
+          "Ice cream scoops",
+          "Glazed donuts",
+          "Nutella mini donuts",
+          "Coffee milkshakes",
+          "Ice cream sundaes"
+        ],
+        "specialty": "Mini donut and ice cream shop",
+        "website": "http://yummysabq.square.site/",
+        "why_it_ranks": "A 4.9 rating on 446 Google reviews for mini donuts fried to order with pistachio ice cream and thick milkshakes.",
+        "years_experience": null
+      },
+      {
+        "address": "3427 Vassar Dr NE, Albuquerque, NM 87107",
+        "best_for": "Gourmet small batch flavors and flights",
+        "doctor": null,
+        "hours": "Sunday 12:00 PM to 7:00 PM; Monday and Tuesday Closed; Wednesday to Thursday 12:00 PM to 7:00 PM; Friday to Saturday 12:00 PM to 8:00 PM",
+        "image_url": "https://assets.ace.aaa.com/is/image/aceaaa/Heidi4:hero-full-width-1200x800",
+        "insurance_accepted": null,
+        "languages": null,
+        "license_warning": null,
+        "limited_reviews": false,
+        "name": "Heidi's Ice Cream Shop",
+        "phone": "(505) 898-1784",
+        "price_range": "$$",
+        "rank": 7,
+        "rating": 4.9,
+        "review_count": 395,
+        "review_source": "Google",
+        "reviews": [
+          {
+            "source": "Google",
+            "summary": false,
+            "text": "Delightful destination for gourmet, freshly crafted premium ice cream and sorbet. They offer a baklava sundae and floats. They also sell jams to-go. You can taste 2 flavors (choose wisely). We enjoyed a scoop of strawberry mint sorbet and Yuzu caramel black sesame ice cream: 2 thumbs up! They have fancy dipped wafer cones and some toppings (including honeycomb candy bits). There's an outdoor shade structure for partaking outside if the few indoor tables are full. There's 2 handicapped parking spots off street, and everyone else needs street parking. Pet friendly for the well-behaved. Customers and staff were kind to each other. It's off the beaten path but worth the visit."
+          },
+          {
+            "source": "Google",
+            "summary": false,
+            "text": "I took myself out on an ice cream date and I was so excited by everything in here! The girls were so helpful and sweet!"
+          }
+        ],
+        "services": [
+          "Brown Butter Pinon ice cream",
+          "Earl Grey ice cream",
+          "Ice cream flights",
+          "Raspberry sorbet",
+          "Baklava sundaes",
+          "Root beer floats",
+          "Waffle cones",
+          "Jams to go"
+        ],
+        "specialty": "Ice cream shop",
+        "website": "https://heidisjamfactory.com/",
+        "why_it_ranks": "A 4.9 rating on 395 Google reviews for small batch gourmet flavors and tasting flights.",
+        "years_experience": null
+      },
+      {
+        "address": "2536 Alvarado Dr NE, Albuquerque, NM 87110",
+        "best_for": "Small batch soft serve sundaes",
+        "doctor": null,
+        "hours": "Sunday 12:00 PM to 8:30 PM; Monday 12:00 PM to 8:00 PM; Tuesday Closed; Wednesday to Thursday 1:00 PM to 8:00 PM; Friday 1:00 PM to 9:00 PM; Saturday 12:00 PM to 9:00 PM",
+        "image_url": "https://s3-media0.fl.yelpcdn.com/bphoto/qd_pdEoaAV93DQAyE_aokA/o.jpg",
+        "insurance_accepted": null,
+        "languages": null,
+        "license_warning": null,
+        "limited_reviews": false,
+        "name": "Pink Pony Soft Serve",
+        "phone": "(772) 633-7775",
+        "price_range": "$",
+        "rank": 8,
+        "rating": 4.7,
+        "review_count": 407,
+        "review_source": "Google",
+        "reviews": [
+          {
+            "source": "Google",
+            "summary": false,
+            "text": "Had the key lime pie sundae and banana pudding sundae, both amazing! My go-to is the cherry dipped cone. I'm not really a dessert person and this is the only treat place I think of when I want something sweet! Highly recommend. Can't wait until they open their new location closer to downtown."
+          },
+          {
+            "source": "Google",
+            "summary": false,
+            "text": "Very tasty, creamy soft serve, although a bit small for the price $8+. I like the topping selection and the specialty sundaes sounded really good but I don't know how they'd fit in these tiny cups. I went with a classic hot fudge sundae this time. The hot fudge was good and so was the cherry (not marachino). One downside is this place is very small. It felt awkward to stand inside while waiting to order because it was very cramped. I would not plan on eating inside. There are only a couple chairs outside and they were occupied. We ate in the car."
+          }
+        ],
+        "services": [
+          "Vanilla soft serve",
+          "Chocolate soft serve",
+          "Italiano sundae",
+          "Key lime pie sundae",
+          "Banana pudding sundae",
+          "Cherry dipped cones",
+          "Homemade marshmallows",
+          "Coffee drinks"
+        ],
+        "specialty": "Soft serve ice cream shop",
+        "website": "http://www.pinkponysoftserve.com/",
+        "why_it_ranks": "A 4.7 rating on 407 Google reviews for small batch soft serve made with local dairy.",
+        "years_experience": null
+      },
+      {
+        "address": "1916 Central Ave SE Ste E, Albuquerque, NM 87106",
+        "best_for": "Warm cookies with ice cream sandwiches",
+        "doctor": null,
+        "hours": null,
+        "image_url": "https://assets.simpleviewinc.com/simpleview/image/upload/c_limit,h_1200,q_75,w_1200/v1/crm/newmexico/unspecified-9_66FC74F1-59CB-46AB-B45854ADD80E071F_d07e68c7-bb8e-4f9c-9bf60128add7d77e.jpg",
+        "insurance_accepted": null,
+        "languages": null,
+        "license_warning": null,
+        "limited_reviews": false,
+        "name": "Rude Boy Cookies",
+        "phone": "(505) 200-2235",
+        "price_range": "$",
+        "rank": 9,
+        "rating": 4.5,
+        "review_count": 520,
+        "review_source": "Google",
+        "reviews": [
+          {
+            "source": "Google",
+            "summary": false,
+            "text": "Amazing cookies. My partner liked all of them. I liked the oatmeal and usually don't even eat cookies. Tasted like they used good ingredients"
+          },
+          {
+            "source": "Google",
+            "summary": false,
+            "text": "The deconstructed ice cream sandwich is the way to go"
+          }
+        ],
+        "services": [
+          "Ice cream sandwiches",
+          "Oatmeal toffee cookies",
+          "Peanut butter cookies",
+          "Red velvet cookies",
+          "Chocolate chip cookies",
+          "Custom cookies",
+          "Deconstructed ice cream sandwiches",
+          "Gluten free cookies"
+        ],
+        "specialty": "Cookie and ice cream shop",
+        "website": "https://rudeboycookies.square.site/",
+        "why_it_ranks": "A 4.5 rating on 520 Google reviews for warm oversized cookies and ice cream sandwiches near the university.",
+        "years_experience": null
+      },
+      {
+        "address": "10660 Unser Blvd NW Ste D, Albuquerque, NM 87114",
+        "best_for": "Handmade ice cream and chocolate gifts",
+        "doctor": null,
+        "hours": "Sunday 12:00 PM to 9:00 PM; Monday 12:00 PM to 9:00 PM; Tuesday Closed; Wednesday to Thursday 12:00 PM to 9:00 PM; Friday 12:00 PM to 6:00 PM; Saturday 12:00 PM to 9:00 PM",
+        "image_url": "https://assets.sagemenu.com/chocglitz-and-cream-albuquerque/gallery/gallery06-2.webp",
+        "insurance_accepted": null,
+        "languages": null,
+        "license_warning": null,
+        "limited_reviews": false,
+        "name": "ChocGlitz & Cream",
+        "phone": "(505) 898-4589",
+        "price_range": "$$",
+        "rank": 10,
+        "rating": 4.6,
+        "review_count": 376,
+        "review_source": "Google",
+        "reviews": [
+          {
+            "source": "Google",
+            "summary": false,
+            "text": "ChocGlitz & Cream is a must stop for us when in Albuquerque. I love the fancy strawberries and unique flavors of ice cream. They make the best ever caramel corn. Staff is so friendly and helpful."
+          },
+          {
+            "source": "Google",
+            "summary": false,
+            "text": "We were introduced to their wares at Cliff's Food in a Stick day a few years ago. We've been to their shop a few times more to get our fix. I love the chocolate covered bananas and caramel apples, and the rest of the family lives the chocolate covered cheesecake. You really can't go wrong here!"
+          }
+        ],
+        "services": [
+          "German chocolate ice cream",
+          "Raspberry red chile ice cream",
+          "Salted caramel ice cream",
+          "Caramel apples",
+          "Handmade chocolates",
+          "Fudge",
+          "Chocolate covered strawberries",
+          "Caramel corn"
+        ],
+        "specialty": "Chocolate and ice cream shop",
+        "website": "http://chocglitzandcream.com",
+        "why_it_ranks": "A 4.6 rating on 376 Google reviews for handmade ice cream, chocolates and caramel apples on the west side.",
+        "years_experience": null
+      }
+    ],
+    "keyword": "best ice cream in albuquerque",
+    "ratings_pulled": "2026-12-01",
+    "slug": "best-ice-cream-in-albuquerque"
+  },
+  {
+    "keyword": "best rheumatologist in albuquerque",
+    "slug": "best-rheumatologist-in-albuquerque",
+    "ratings_pulled": "2026-12-01",
+    "businesses": [
+      {
+        "address": "1501 San Pedro Dr SE, Albuquerque, NM 87108",
+        "best_for": "Veterans care and long term rheumatology",
+        "doctor": "Dr. Vijayalakshmi Kumar, MD",
+        "hours": null,
+        "image_url": null,
+        "insurance_accepted": [
+          "Aetna",
+          "Blue Cross Blue Shield of New Mexico",
+          "Cigna",
+          "Humana",
+          "Medicare",
+          "Medicaid",
+          "Optum Health",
+          "Presbyterian Health Plan",
+          "Tricare",
+          "UnitedHealthcare"
+        ],
+        "languages": [
+          "English"
+        ],
+        "license_warning": null,
+        "limited_reviews": false,
+        "name": "Dr. Vijayalakshmi Kumar, MD",
+        "phone": "(505) 265-1711",
+        "price_range": null,
+        "rank": 1,
+        "rating": 4.5,
+        "review_count": 42,
+        "review_source": "WebMD",
+        "reviews": [
+          {
+            "source": "WebMD",
+            "summary": false,
+            "text": "She is wonderful. One of the best providers in Rheumatology. Very thoughtful and compassionate physician."
+          },
+          {
+            "source": "WebMD",
+            "summary": false,
+            "text": "She is really wonderful, and her staff is the best."
+          }
+        ],
+        "services": [
+          "Rheumatoid arthritis care",
+          "Lupus care",
+          "Osteoarthritis care",
+          "Joint pain care",
+          "Gout care",
+          "Psoriatic arthritis care",
+          "Bone density testing",
+          "Infusion therapy"
+        ],
+        "specialty": "Rheumatology",
+        "website": null,
+        "why_it_ranks": "4.5 stars across 42 WebMD ratings, the largest review base of any rheumatologist on this list, with 34 years of experience at the Raymond G. Murphy VA Medical Center and an active New Mexico license through 2028.",
+        "years_experience": 34
+      },
+      {
+        "address": "8300 Constitution Ave NE Bldg D, Albuquerque, NM 87110",
+        "best_for": "Long experience in rheumatoid arthritis and autoimmune care",
+        "doctor": "Dr. Eddie Benge, MD",
+        "hours": "Monday 8:00 AM to 5:00 PM; Tuesday 8:00 AM to 5:00 PM; Wednesday 8:00 AM to 5:00 PM; Thursday 8:00 AM to 5:00 PM; Friday 8:00 AM to 5:00 PM; Saturday and Sunday Closed",
+        "image_url": "https://images-staging.everydayhealth.care/images/care/providers/ddc/111977-Eddie_Benge.jpg?width=2048&quality=75&auto=webp&optimize=medium",
+        "insurance_accepted": [
+          "Aetna",
+          "Blue Cross Blue Shield of New Mexico",
+          "Medicare",
+          "UnitedHealthcare"
+        ],
+        "languages": [
+          "English",
+          "Spanish"
+        ],
+        "license_warning": null,
+        "limited_reviews": false,
+        "name": "Dr. Eddie Benge, MD",
+        "phone": "(505) 291-2222",
+        "price_range": null,
+        "rank": 2,
+        "rating": 5.0,
+        "review_count": 28,
+        "review_source": "WebMD",
+        "reviews": [
+          {
+            "source": "WebMD",
+            "summary": true,
+            "text": "WebMD raters gave Dr. Benge 5.0 stars across 28 ratings, with every rater who answered saying staff were courteous and scheduling was flexible, and no written review text was published on WebMD."
+          }
+        ],
+        "services": [
+          "Rheumatoid arthritis care",
+          "Lupus care",
+          "Systemic sclerosis care",
+          "Scleroderma care",
+          "Osteoarthritis care",
+          "Joint pain care",
+          "Gout care",
+          "Infusion therapy"
+        ],
+        "specialty": "Rheumatology",
+        "website": null,
+        "why_it_ranks": "5.0 stars across 28 WebMD ratings, with 54 years of experience in rheumatology and internal medicine at Presbyterian, a University of New Mexico School of Medicine graduate.",
+        "years_experience": 54
+      },
+      {
+        "address": "3820 Masthead St NE, Albuquerque, NM 87109",
+        "best_for": "Rheumatoid arthritis and patient education",
+        "doctor": "Dr. Andres Peisajovich, MD",
+        "hours": "Monday 8:00 AM to 4:00 PM; Tuesday 8:00 AM to 4:00 PM; Wednesday 8:00 AM to 4:00 PM; Thursday 8:00 AM to 4:00 PM; Friday 8:00 AM to 12:00 PM; Saturday and Sunday Closed",
+        "image_url": null,
+        "insurance_accepted": [
+          "Medicare"
+        ],
+        "languages": [
+          "English",
+          "Spanish"
+        ],
+        "license_warning": "WebMD lists Dr. Peisajovich's New Mexico medical license as expired in 2026. Confirm his current license before booking.",
+        "limited_reviews": false,
+        "name": "Dr. Andres Peisajovich, MD",
+        "phone": "(505) 205-1313",
+        "price_range": null,
+        "rank": 3,
+        "rating": 5.0,
+        "review_count": 26,
+        "review_source": "WebMD",
+        "reviews": [
+          {
+            "source": "Google",
+            "summary": false,
+            "text": "I have been going to Dr. Peisajovich for nearly 8 years and have been absolutely happy with his care and the efficiency and friendliness of his staff. The Dr. always answers all of my questions thoughtfully and sincerely. He gave me my initial diagnosis and has treated me successfully."
+          },
+          {
+            "source": "Google",
+            "summary": false,
+            "text": "Absolutely love Dr Peisajovich. He has been a lifesaver. He has been my mom's rheumatologist for several years now and has talked to her after hours, made himself available for urgent visits when she was in pain, and truly cares about her and his other patients. I don't know what we would do without him."
+          }
+        ],
+        "services": [
+          "Rheumatoid arthritis care",
+          "Osteoarthritis care",
+          "Gout care",
+          "Psoriatic arthritis care",
+          "Lupus care",
+          "Joint pain care",
+          "Bone density testing",
+          "Infusion therapy"
+        ],
+        "specialty": "Rheumatology",
+        "website": null,
+        "why_it_ranks": "5.0 stars across 26 WebMD ratings, with 25 years of experience at Sandia Rheumatology, board certified in internal medicine and rheumatology, and a certified clinical densitometrist. Note: Zocdoc lists his New Mexico license as active through July 2029, a newer figure than WebMD's expired 2026 flag.",
+        "years_experience": 25
+      },
+      {
+        "address": "2211 Lomas Blvd NE, Albuquerque, NM 87106",
+        "best_for": "Lupus, osteoarthritis and complex autoimmune disease",
+        "doctor": "Dr. Nicole Emil, MD",
+        "hours": null,
+        "image_url": null,
+        "insurance_accepted": null,
+        "languages": [
+          "English",
+          "Spanish",
+          "Vietnamese"
+        ],
+        "license_warning": "WebMD lists Dr. Emil's New Mexico medical license as expired in 2026. Confirm her current license before booking.",
+        "limited_reviews": false,
+        "name": "Dr. Nicole Emil, MD",
+        "phone": "(505) 272-2111",
+        "price_range": null,
+        "rank": 4,
+        "rating": 4.5,
+        "review_count": 24,
+        "review_source": "WebMD",
+        "reviews": [
+          {
+            "source": "WebMD",
+            "summary": true,
+            "text": "WebMD raters gave Dr. Emil 4.5 stars across 24 ratings, with every rater who answered saying staff were courteous and scheduling was flexible, and no written review text was published on WebMD."
+          }
+        ],
+        "services": [
+          "Lupus care",
+          "Osteoarthritis care",
+          "Rheumatoid arthritis care",
+          "Granulomatosis with polyangiitis care",
+          "Systemic sclerosis care",
+          "Joint pain care",
+          "Soft tissue injections",
+          "Infusion therapy"
+        ],
+        "specialty": "Rheumatology",
+        "website": null,
+        "why_it_ranks": "4.5 stars across 24 WebMD ratings, with 22 years of experience in rheumatology at University of New Mexico Hospital and board certified in rheumatology.",
+        "years_experience": 22
+      },
+      {
+        "address": "4901 Lang Ave NE, Albuquerque, NM 87109",
+        "best_for": "Rheumatoid arthritis and infusion care",
+        "doctor": "Dr. James Steier, MD",
+        "hours": "Monday 8:00 AM to 5:00 PM; Tuesday 8:00 AM to 5:00 PM; Wednesday 8:00 AM to 5:00 PM; Thursday 8:00 AM to 5:00 PM; Friday 8:00 AM to 5:00 PM; Saturday and Sunday Closed",
+        "image_url": "https://dims.healthgrades.com/dims3/MMH/48cabaf/2147483647/strip/true/crop/768x1075+0+0/resize/768x1075!/quality/75/?url=https%3A%2F%2Fucmscdn.healthgrades.com%2F08%2F8a%2Fb76624b94ee8a4eea86d502b9f8b%2F2f7r7-drcom-api-11-21-2024.jpeg",
+        "insurance_accepted": [
+          "Aetna",
+          "Blue Cross Blue Shield of New Mexico",
+          "Cigna",
+          "Humana",
+          "Medicare",
+          "Medicaid",
+          "Molina Healthcare",
+          "Presbyterian Health Plan",
+          "Tricare",
+          "UnitedHealthcare"
+        ],
+        "languages": [
+          "English",
+          "Spanish"
+        ],
+        "license_warning": null,
+        "limited_reviews": false,
+        "name": "Dr. James Steier, MD",
+        "phone": "(505) 822-1309",
+        "price_range": null,
+        "rank": 5,
+        "rating": 4.0,
+        "review_count": 35,
+        "review_source": "WebMD",
+        "reviews": [
+          {
+            "source": "WebMD",
+            "summary": false,
+            "text": "Excellent Rheumatologist . I will miss him as my Doctor. I was his patient for almost 19 years. I would highly recommend him"
+          },
+          {
+            "source": "WebMD",
+            "summary": false,
+            "text": "It is ALWAYS good to see Dr Steier! He is kind and compassionate and I have been blessed for many years being his patient! His staff is also wonderful!!"
+          }
+        ],
+        "services": [
+          "Rheumatoid arthritis care",
+          "Osteoarthritis care",
+          "Ankylosing spondylitis care",
+          "Joint pain care",
+          "Gout care",
+          "Lupus care",
+          "Infusion therapy",
+          "Intravenous therapy"
+        ],
+        "specialty": "Rheumatology",
+        "website": null,
+        "why_it_ranks": "4.0 stars across 35 WebMD ratings, the second largest review base on this list, with 28 years of experience at the New Mexico Arthritis Center, a Georgetown University School of Medicine graduate.",
+        "years_experience": 28
+      },
+      {
+        "address": "1617 University Blvd NE, Albuquerque, NM 87102",
+        "best_for": "Rheumatoid arthritis, lupus and juvenile arthritis care",
+        "doctor": "Dr. Leroy Pacheco, MD",
+        "hours": "Monday 8:00 AM to 4:30 PM; Tuesday 8:00 AM to 4:30 PM; Wednesday 8:00 AM to 4:30 PM; Thursday 8:00 AM to 4:30 PM; Friday Closed; Saturday and Sunday Closed",
+        "image_url": "https://abqrheum.com/wp-content/uploads/2022/11/Pacheco-Leroy-0458-CROPPED-2.jpg",
+        "insurance_accepted": [
+          "Aetna",
+          "Blue Cross Blue Shield of New Mexico",
+          "Cigna",
+          "Humana",
+          "Medicaid",
+          "Medicare",
+          "Optum Health",
+          "Presbyterian Health Plan",
+          "UnitedHealthcare"
+        ],
+        "languages": [
+          "English",
+          "Spanish"
+        ],
+        "license_warning": null,
+        "limited_reviews": false,
+        "name": "Dr. Leroy Pacheco, MD",
+        "phone": "(505) 341-4148",
+        "price_range": null,
+        "rank": 6,
+        "rating": 4.5,
+        "review_count": 23,
+        "review_source": "WebMD",
+        "reviews": [
+          {
+            "source": "WebMD",
+            "summary": false,
+            "text": "Dr. Pacheco's office is extremely bad about renewing prescriptions. I have had to wait longer than one week to get an Rx filled that I have been taking for almost 10 years. This office does not seem to have an interest in their patient's welfare."
+          },
+          {
+            "source": "WebMD",
+            "summary": true,
+            "text": "WebMD raters gave Dr. Pacheco 4.5 stars across 23 ratings, with staff courtesy rated highly by every rater who answered, and only one written review was published on WebMD."
+          }
+        ],
+        "services": [
+          "Rheumatoid arthritis care",
+          "Lupus care",
+          "Juvenile arthritis care",
+          "Osteoarthritis care",
+          "Osteoporosis care",
+          "Joint pain care",
+          "Gout care",
+          "Infusion therapy"
+        ],
+        "specialty": "Rheumatology",
+        "website": null,
+        "why_it_ranks": "4.5 stars across 23 WebMD ratings, with 40 years of experience at Albuquerque Center for Rheumatology and an active New Mexico license through 2028.",
+        "years_experience": 40
+      },
+      {
+        "address": "1617 University Blvd NE, Albuquerque, NM 87102",
+        "best_for": "Rheumatoid arthritis and drug allergy care",
+        "doctor": "Dr. Jacqueline Dean, MD",
+        "hours": "Monday 8:00 AM to 4:30 PM; Tuesday 8:00 AM to 4:30 PM; Wednesday 8:00 AM to 4:30 PM; Thursday 8:00 AM to 4:30 PM; Friday Closed; Saturday and Sunday Closed",
+        "image_url": "https://images-staging.everydayhealth.care/images/care/providers/ddc/432852-Dr.%20Jacqueline%20Kim%20Dean.jpg?width=2048&auto=webp&quality=75&optimize=medium",
+        "insurance_accepted": [
+          "Medicare"
+        ],
+        "languages": [
+          "English",
+          "Spanish"
+        ],
+        "license_warning": "WebMD lists Dr. Dean's New Mexico medical license as expired in 2026. Confirm her current license before booking.",
+        "limited_reviews": true,
+        "name": "Dr. Jacqueline Dean, MD",
+        "phone": "(505) 341-4148",
+        "price_range": null,
+        "rank": 7,
+        "rating": 4.5,
+        "review_count": 17,
+        "review_source": "WebMD",
+        "reviews": [
+          {
+            "source": "WebMD",
+            "summary": false,
+            "text": "Dr Dean listens carefully and with respect. She is also on top of current natural supplements to use in conjunction with prescription medical. I was diagnosed with rheumatoid arthritis over 35 years ago and have seen my share of rheumatologists. Dr Dean is top 3. The other 2 were on the east coast (NYC)."
+          },
+          {
+            "source": "WebMD",
+            "summary": true,
+            "text": "WebMD raters gave Dr. Dean 4.5 stars across 17 ratings, with staff courtesy rated highly by every rater who answered, and only one written review was published on WebMD."
+          }
+        ],
+        "services": [
+          "Rheumatoid arthritis care",
+          "Drug allergy care",
+          "Osteoarthritis care",
+          "Osteoporosis care",
+          "Joint pain care",
+          "Hand arthritis care",
+          "Back pain care",
+          "Infusion therapy"
+        ],
+        "specialty": "Rheumatology",
+        "website": null,
+        "why_it_ranks": "4.5 stars across 17 WebMD ratings, with 36 years of experience at Albuquerque Center for Rheumatology, a University of Louisville School of Medicine graduate.",
+        "years_experience": 36
+      },
+      {
+        "address": "8200 Louisiana Blvd NE, Albuquerque, NM 87113",
+        "best_for": "Joint pain, knee pain and rheumatoid arthritis",
+        "doctor": "Dr. Peter Rosandich, MD",
+        "hours": "Monday 8:30 AM to 5:00 PM; Tuesday 8:30 AM to 5:00 PM; Wednesday 8:30 AM to 5:00 PM; Thursday 8:30 AM to 5:00 PM; Friday 8:30 AM to 5:00 PM; Saturday and Sunday Closed",
+        "image_url": "https://img.lb.wbmdstatic.com/lhd/provider/1699876_767496aa-a81c-433d-89ef-33bfd0b87e70.jpg",
+        "insurance_accepted": [
+          "Aetna",
+          "Blue Cross Blue Shield of New Mexico",
+          "Cigna",
+          "Humana",
+          "Medicaid",
+          "Medicare",
+          "Molina Healthcare",
+          "Presbyterian Health Plan",
+          "UnitedHealthcare"
+        ],
+        "languages": [
+          "English"
+        ],
+        "license_warning": null,
+        "limited_reviews": true,
+        "name": "Dr. Peter Rosandich, MD",
+        "phone": "(505) 828-2400",
+        "price_range": null,
+        "rank": 8,
+        "rating": 4.0,
+        "review_count": 19,
+        "review_source": "WebMD",
+        "reviews": [
+          {
+            "source": "WebMD",
+            "summary": true,
+            "text": "WebMD raters gave Dr. Rosandich 4.0 stars across 19 ratings, with every rater who answered saying staff were courteous and scheduling was flexible, and no written review text was published on WebMD."
+          }
+        ],
+        "services": [
+          "Joint pain care",
+          "Knee pain care",
+          "Rheumatoid arthritis care",
+          "Psoriatic arthritis care",
+          "Osteoarthritis care",
+          "Spondyloarthropathy care",
+          "Gout care",
+          "Infusion therapy"
+        ],
+        "specialty": "Rheumatology",
+        "website": null,
+        "why_it_ranks": "4.0 stars across 19 WebMD ratings, with 28 years of experience at New Mexico Rheumatology, a University of California, Davis School of Medicine graduate, with a New Mexico license listed as active through 2028 on Doximity.",
+        "years_experience": 28
+      },
+      {
+        "address": "1501 San Pedro Dr SE, Albuquerque, NM 87108",
+        "best_for": "Rheumatoid arthritis care for veterans",
+        "doctor": "Dr. Kimberly Reiter, MD",
+        "hours": null,
+        "image_url": "https://doximity-res.cloudinary.com/images/f_auto,q_auto,t_public_profile_photo_320x320/fyyo6sjt7byvmnksckv8/kimberly-reiter-md-albuquerque-nm.jpg?noindex=true",
+        "insurance_accepted": null,
+        "languages": [
+          "English"
+        ],
+        "license_warning": "WebMD lists Dr. Reiter's New Mexico medical license as expired in 2026. Confirm her current license before booking.",
+        "limited_reviews": true,
+        "name": "Dr. Kimberly Reiter, MD",
+        "phone": "(505) 265-1711",
+        "price_range": null,
+        "rank": 9,
+        "rating": 4.5,
+        "review_count": 13,
+        "review_source": "WebMD",
+        "reviews": [
+          {
+            "source": "WebMD",
+            "summary": true,
+            "text": "WebMD raters gave Dr. Reiter 4.5 stars across 13 ratings, with every rater who answered saying staff were courteous and scheduling was flexible, and no written review text was published on WebMD."
+          }
+        ],
+        "services": [
+          "Rheumatoid arthritis care",
+          "Lupus care",
+          "Osteoarthritis care",
+          "Joint pain care",
+          "Gout care",
+          "Psoriatic arthritis care",
+          "Physical therapy",
+          "Strength training"
+        ],
+        "specialty": "Rheumatology",
+        "website": null,
+        "why_it_ranks": "4.5 stars across 13 WebMD ratings, with 22 years of experience at the Raymond G. Murphy VA Medical Center, a University of New Mexico School of Medicine graduate. Note: Zocdoc lists her New Mexico license as active through July 2029, a newer figure than WebMD's expired 2026 flag.",
+        "years_experience": 22
+      },
+      {
+        "address": "8200 Louisiana Blvd NE, Albuquerque, NM 87113",
+        "best_for": "Antiphospholipid syndrome and lupus related care",
+        "doctor": "Dr. Juliet Coquia, MD",
+        "hours": "Monday 9:00 AM to 5:00 PM; Tuesday 9:00 AM to 5:00 PM; Wednesday 9:00 AM to 5:00 PM; Thursday 9:00 AM to 5:00 PM; Friday 9:00 AM to 5:00 PM; Saturday and Sunday Closed",
+        "image_url": "https://doximity-res.cloudinary.com/images/f_auto,q_auto,t_public_profile_photo_320x320/ojyztlaikdeb9fsm0mji/juliet-coquia-md-albuquerque-nm.jpg",
+        "insurance_accepted": [
+          "Aetna",
+          "Blue Cross Blue Shield of New Mexico",
+          "Cigna",
+          "Humana",
+          "Medicaid",
+          "Medicare",
+          "Molina Healthcare",
+          "Presbyterian Health Plan",
+          "Tricare",
+          "UnitedHealthcare"
+        ],
+        "languages": [
+          "English"
+        ],
+        "license_warning": null,
+        "limited_reviews": false,
+        "name": "Dr. Juliet Coquia, MD",
+        "phone": "(505) 828-2400",
+        "price_range": null,
+        "rank": 10,
+        "rating": 3.5,
+        "review_count": 25,
+        "review_source": "WebMD",
+        "reviews": [
+          {
+            "source": "WebMD",
+            "summary": false,
+            "text": "I was referred to Dr Coquia by my primary. The referral was sent and I called for an appointment a couple days later. No one answered the phone so I left a message. Over one week later I still did not receive a call so I called back. After being on hold for 10 minutes I hung up and called back. The female on the phone told me they received my referral and the doctor decided not to see me. I never received a call back letting me know this information. The least they could have done was call me so I could go elsewhere!"
+          },
+          {
+            "source": "WebMD",
+            "summary": true,
+            "text": "WebMD raters gave Dr. Coquia 3.5 stars across 25 ratings, with staff courtesy rated highly by every rater who answered, and only one written review was published on WebMD."
+          }
+        ],
+        "services": [
+          "Antiphospholipid syndrome care",
+          "Lupus care",
+          "Rheumatoid arthritis care",
+          "Joint pain care",
+          "Osteoarthritis care",
+          "Gout care",
+          "Infusion therapy",
+          "Intravenous therapy"
+        ],
+        "specialty": "Rheumatology",
+        "website": null,
+        "why_it_ranks": "3.5 stars across 25 WebMD ratings, with 28 years of experience at New Mexico Rheumatology and an active New Mexico license through 2027.",
+        "years_experience": 28
+      }
+    ]
+  }
+]

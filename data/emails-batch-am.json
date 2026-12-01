@@ -1,0 +1,89 @@
+[
+  {
+    "keyword": "best psychologist in albuquerque",
+    "slug": "best-psychologist-in-albuquerque",
+    "businesses": [
+      {
+        "name": "Walsh Counseling Services",
+        "email": "peter@walshnm.com",
+        "source": "ThreeBestRated 3 Best Therapists in Albuquerque, NM (crawled 5 days ago): contact block lists peter@walshnm.com with the 2155 Louisiana Blvd NE Suite 4200 address and (505) 266-0441. Caveat: the clinical director Peter Walsh work email on the practice alternate domain walshnm.com (own site privacy page says the notice is available at walshnm.com); own site walshcounseling.com itself publishes no email, contact is via form only. Golden Pride precedent: a personal email published by ThreeBestRated as the business contact is accepted."
+      },
+      {
+        "name": "Thrive Counseling Services",
+        "email": "admin@thrivecounselingabq.com",
+        "source": "Own site thrivecounselingabq.com/careers (fetched directly): mailto:admin@thrivecounselingabq.com, also shown as a contact button on the site. Caveat: the address appears on the Careers page (resume submissions); it is the practice admin email on its own domain, no general contact email is published elsewhere on the site."
+      },
+      {
+        "name": "Healthy Families of Albuquerque LLC",
+        "email": "Mgmt@HealthyFamiliesABQ.com",
+        "source": "Own site healthyfamiliesabq.com (fetched directly): JSON-LD structured data lists \"email\": \"Mgmt@HealthyFamiliesABQ.com\" for Healthy Families of Albuquerque, LLC. Corroborated by ThreeBestRated 3 Best Therapists in Albuquerque, which lists mgmt@healthyfamiliesabq.com for the same practice."
+      },
+      {
+        "name": "Dr. Vicki Handfield, PsyD",
+        "email": "vhandfield@gmail.com",
+        "source": "Own site drvickihandfield.com (fetched directly): JSON-LD structured data lists \"email\": \"vhandfield@gmail.com\" and \"contactEmail\": \"vhandfield@gmail.com\" for the practice at 1100 Alameda Blvd Ste 1. Judgment call: solo practitioner, this is the contact her own professional site publishes; it is a Gmail, not a practice-domain address, and it is the individual clinician own contact rather than a practice-level address."
+      },
+      {
+        "name": "Thriveworks Counseling & Therapy Albuquerque",
+        "email": null,
+        "source": "Own site thriveworks.com Albuquerque location pages list the 6200 Seagull St NE Suite C address and (505) 596-4314 with a booking form only - no published email for this location; corporate contact is form/phone-only, so null."
+      }
+    ]
+  },
+  {
+    "keyword": "best roofing albuquerque",
+    "slug": "best-roofing-albuquerque",
+    "businesses": [
+      {
+        "name": "Ridgeview Roofing & Restoration",
+        "email": "nm@ridgeviewroofs.com",
+        "source": "Business own official Instagram account @nm.ridgeviewroofs (Apr 10, 2025 ad, 2500 Central Ave SW address): contact block lists email nm@ridgeviewroofs.com with the 2500 Central SW Suite C-103 address and phone. Sadie precedent: an email published by the business itself on its own social account is accepted. Own site ridgeviewroofs.com publishes no email (form/phone only)."
+      },
+      {
+        "name": "Premium Roofing",
+        "email": "contact@premiumroofingnm.com",
+        "source": "Own site premiumroofingnm.com (fetched directly): mailto:contact@premiumroofingnm.com in the site header/contact block."
+      },
+      {
+        "name": "Custom Roofing Consulting and Construction",
+        "email": "Admin@teamcustomus.com",
+        "source": "Own site teamcustomus.com/terms-and-conditions (fetched directly, last updated Sep 18, 2024): \"If you have any questions about these Terms and Conditions, You can contact us: By email: Admin@teamcustomus.com\". Rejected: Prospeo email-format page (broker, not a published contact)."
+      },
+      {
+        "name": "INVigorate Roofing",
+        "email": null,
+        "source": "Own site invroofing.com (homepage, contact, contact-us, privacy-policy, terms pages fetched): no email published anywhere, contact via phone/form only. BBB profile and Google listing also phone-only. Rejected: Prospeo (email-format broker page), so null."
+      },
+      {
+        "name": "National Roofing",
+        "email": "Info@NationalRoofing.com",
+        "source": "Own site nationalroofing.com (fetched directly): mailto:Info@NationalRoofing.com on the homepage. Caveat: company-wide general contact, not ABQ-specific - the Albuquerque office (6821 Academy Pkwy W NE) is the listed location in batch-am. Lee Michaels precedent: a company-wide address published on the own site is accepted with the caveat noted."
+      },
+      {
+        "name": "Doyle Roof Masters Inc",
+        "email": null,
+        "source": "Own site doyleroofmasters.com (homepage, contact, contact-us, FAQ, testimonials fetched): phone (505) 242-9447 and quote form only, no email published anywhere. Owens Corning profile shows an \"Email\" link that opens a quote form, not an address; directories (FourBest, OpenBook Local) phone-only, so null."
+      },
+      {
+        "name": "Elevation Roofing & Solar",
+        "email": "elevationroofingcompany@gmail.com",
+        "source": "Own site elevationroofingnm.com (fetched directly): mailto:elevationroofingcompany@gmail.com?subject=Free Quote Request in the contact block."
+      },
+      {
+        "name": "Paramount Roofing",
+        "email": "office@paramountroofingnm.com",
+        "source": "Own site paramountroofingnm.com (fetched directly): JSON-LD structured data lists \"email\": \"office@paramountroofingnm.com\" and the footer links mailto:office@paramountroofingnm.com."
+      },
+      {
+        "name": "All Seasons Roofing Albuquerque",
+        "email": "info@allseasonsroofingandcontracting.com",
+        "source": "Own site allseasonsroofer.com (verified via search index of the own site contact block): \"Contact / 6312 Edith Blvd NE ste a, Albuquerque, NM 87107 / 505-307-6777 / info@allseasonsroofingandcontracting.com\", repeated on the Albuquerque, Angel Fire and Los Lunas pages. Note: the email domain (allseasonsroofingandcontracting.com) differs from the site domain (allseasonsroofer.com) but it is the company own published address."
+      },
+      {
+        "name": "Roof Repair Today",
+        "email": "mb@roofrepair-today.com",
+        "source": "Own site roofrepairtoday.com (fetched directly): homepage contact button links mailto:mb@roofrepair-today.com. Address on the business own domain; presented as the site contact button."
+      }
+    ]
+  }
+]

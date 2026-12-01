@@ -1,0 +1,114 @@
+[
+  {
+    "businesses": [
+      {
+        "article": "<p>I Scream Ice Cream tops this list with 4.9 stars across 1,673 Google reviews, the largest review base of any ice cream shop here. The Carlisle Boulevard parlor has poured Blue Bell scoops for 20 years, with 35 flavors from Superman to Southern Blackberry Cobbler, plus banana splits, malts, floats and sundaes. The room is pure retro fun, with vintage toys, arcade games and a play area that keeps kids busy. Reviewers praise the friendly staff and the first topping free. It suits families and anyone chasing a nostalgic night out. One honest drawback is that the scoops come from a Texas brand rather than being churned in house, so purists may find some flavors familiar rather than surprising.</p>",
+        "best_for": "Retro parlor fun with kids",
+        "name": "I Scream Ice Cream"
+      },
+      {
+        "article": "<p>Mrs. Sprinkles Ice Cream holds 4.9 stars across 1,000 Google reviews and won the 2025 KRQE poll for best ice cream in Albuquerque. The mint green parlor on Eubank feels like a 1950s time capsule, with a checkered floor, a pink sign and a pet friendly patio. Blue Bell scoops anchor the menu, with peach pie sundaes, Superman ice cream, ice cream tacos, banana splits and house made vegan flavors. Reviewers praise the kind staff and the allergy aware service, with clean scoops for sensitive kids. It suits families and date nights alike. One honest drawback is the short week, since the shop stays closed Monday and Tuesday and opens late on weekdays.</p>",
+        "best_for": "Old fashioned sundaes and banana splits",
+        "name": "Mrs. Sprinkles Ice Cream"
+      },
+      {
+        "article": "<p>Frost Gelato ABQ Uptown holds 4.6 stars across 1,393 Google reviews, the second largest review base on this list. The Uptown shop makes Italian gelato and sorbet fresh daily from imported Italian ingredients, with pistachio, almond, dark chocolate and bright fruit sorbets, plus gelato trees that let you taste nearly every flavor and coffee drinks on the side. Reviewers praise the smooth texture, the beautiful displays and staff who hand out samples and water to seated guests. It suits gelato lovers and groups who want to share a tasting. One honest drawback is that service and cleanliness draw mixed comments, so a busy night can feel less polished than the gelato deserves.</p>",
+        "best_for": "Authentic Italian gelato at Uptown",
+        "name": "Frost Gelato ABQ Uptown"
+      },
+      {
+        "article": "<p>The Paleta Bar holds 4.7 stars across 1,066 Google reviews at its San Pedro shop, the original Albuquerque location of a chain that started here. You pick a paleta, then dip it in milk, dark or white chocolate and roll it in toppings from crushed cookies to gummy bears and Fruity Pebbles. Horchata and pistachio are the flavors reviewers name most, with taro and seasonal pumpkin spice close behind, plus frescas con crema and Dubai chocolate strawberries. It suits anyone who loves building their own treat. One honest drawback is the price, since a loaded paleta can pass 11 dollars, and a few reviewers found the service rushed when the line runs long.</p>",
+        "best_for": "Build your own chocolate dipped paletas",
+        "name": "The Paleta Bar"
+      },
+      {
+        "article": "<p>La Michoacana De Paquime holds 4.4 stars across 976 Google reviews at its Zuni Road shop, the mural covered original that appeared on Better Call Saul. The colorful paleteria pours aguas frescas and scoops tres leches ice cream alongside dozens of fruit and cream paletas, fresas con crema, frozen chocolate dipped bananas and banana splits, with elote, tortas and frito pie for the savory crowd. Reviewers praise the huge selection and the friendly bilingual staff. It suits families who want a little of everything in one stop. One honest drawback is that the room is a busy snack shop rather than a quiet parlor, and a few reviewers found the elote dry and the service uneven on crowded nights.</p>",
+        "best_for": "Mexican paletas and tres leches ice cream",
+        "name": "La Michoacana De Paquime"
+      },
+      {
+        "article": "<p>Yummy's Mini Donuts and Ice Cream holds 4.9 stars across 446 Google reviews in downtown Albuquerque. The tiny shop fries mini donuts to order and lets you pick the glaze and toppings, from Nutella to Fruity Pebbles, then pairs them with Blue Bell scoops and thick milkshakes. Pistachio ice cream is the flavor reviewers call out most, and the milkshakes come crowned with a mini donut on the straw. The owner, a former Lobo basketball player, wins praise for treating kids like regulars. It suits late night dessert runs, since the shop stays open till midnight on Fridays and Saturdays. One honest drawback is the price, since a box of minis plus a shake adds up fast for a family.</p>",
+        "best_for": "Late night mini donuts and milkshakes",
+        "name": "Yummy's Mini Donuts and Ice Cream"
+      },
+      {
+        "article": "<p>Heidi's Ice Cream Shop holds 4.9 stars across 395 Google reviews in a low key industrial spot off Vassar Drive. The small batch shop churns inventive flavors like Brown Butter Pinon, Earl Grey, Adobe Road with red chile and Yuzu caramel black sesame, plus raspberry sorbet and a baklava sundae, with fresh waffle cones and flights of four half scoops for tasting. Reviewers praise the smooth texture and the owner Dimitri, who talks through flavors with real passion. It suits adventurous eaters and dessert lovers. One honest drawback is the location, since the shop hides in an industrial area with street parking only, and it stays closed Monday and Tuesday.</p>",
+        "best_for": "Gourmet small batch flavors and flights",
+        "name": "Heidi's Ice Cream Shop"
+      },
+      {
+        "article": "<p>Pink Pony Soft Serve holds 4.7 stars across 407 Google reviews from a tiny walk up shop near Menaul Boulevard. The menu stays simple, with vanilla, chocolate or twist soft serve made from local Rasband Dairy milk and cream, then lifted by creative toppings and sundaes like the Italiano with roasted hazelnuts, olive oil and sea salt, plus key lime pie and banana pudding sundaes and homemade marshmallows. Reviewers call it the best soft serve in town. It suits anyone who loves a classic swirl done properly. One honest drawback is the size, since the shop has almost no seating, so most visitors eat in the car, and the sundaes run past eight dollars.</p>",
+        "best_for": "Small batch soft serve sundaes",
+        "name": "Pink Pony Soft Serve"
+      },
+      {
+        "article": "<p>Rude Boy Cookies holds 4.5 stars across 520 Google reviews on Central Avenue near the university. The big chill bakery is known for warm oversized cookies in flavors like oatmeal toffee, peanut butter and red velvet, and for ice cream sandwiches built from them, including a deconstructed version reviewers love. The room has plenty of seating and a relaxed ska themed vibe, with custom cookies for events and gluten free options on the menu. It suits students and groups who want dessert and a place to hang out. One honest drawback is that the shop has moved locations over the years, so check before you go, and the cookies run pricey for a casual snack.</p>",
+        "best_for": "Warm cookies with ice cream sandwiches",
+        "name": "Rude Boy Cookies"
+      },
+      {
+        "article": "<p>ChocGlitz and Cream holds 4.6 stars across 376 Google reviews on Unser Boulevard on the far west side. The cheerful shop makes its own ice cream in about a dozen rotating flavors, with German chocolate, raspberry red chile and salted caramel among the favorites, plus fair trade chocolates, fudge, caramel apples and chocolate covered strawberries. Reviewers praise the smooth ice cream and the friendly staff, and call the caramel corn the best ever. It suits west side families and anyone hunting for a giftable treat. One honest drawback is the drive for most of the city, and the shop closes early on Fridays and stays closed on Tuesdays, so check the hours first.</p>",
+        "best_for": "Handmade ice cream and chocolate gifts",
+        "name": "ChocGlitz & Cream"
+      }
+    ],
+    "keyword": "best ice cream in albuquerque",
+    "slug": "best-ice-cream-in-albuquerque"
+  },
+  {
+    "keyword": "best rheumatologist in albuquerque",
+    "slug": "best-rheumatologist-in-albuquerque",
+    "businesses": [
+      {
+        "name": "Dr. Vijayalakshmi Kumar, MD",
+        "best_for": "Veterans care and long term rheumatology",
+        "article": "<p>Dr. Vijayalakshmi Kumar leads this list with 4.5 stars across 42 WebMD ratings, the largest review base of any rheumatologist here. She sees patients at the Raymond G. Murphy VA Medical Center, and she brings 34 years of experience caring for people with rheumatoid arthritis, lupus and other autoimmune conditions. Reviewers call her wonderful and thoughtful, and praise her staff as the best they have dealt with. She suits veterans who want steady long term care from a doctor who knows their history. One honest drawback is that VA care is mainly for veterans, so most civilians will need to look further down this list for a clinic that can take them.</p>"
+      },
+      {
+        "name": "Dr. Eddie Benge, MD",
+        "best_for": "Long experience in rheumatoid arthritis and autoimmune care",
+        "article": "<p>Dr. Eddie Benge holds a perfect 5.0 stars across 28 WebMD ratings, backed by 54 years in rheumatology and internal medicine at Presbyterian. He is a University of New Mexico School of Medicine graduate who still sees patients at Presbyterian Medical Group Rheumatology on Constitution Avenue. Patients rate his staff as courteous and his scheduling as flexible, with no rater reporting a problem on either point. He suits anyone who values deep experience and a calm steady hand with a difficult autoimmune condition. One honest drawback is that WebMD is not sure whether he is taking new patients, so call the office first before you plan a visit.</p>"
+      },
+      {
+        "name": "Dr. Andres Peisajovich, MD",
+        "best_for": "Rheumatoid arthritis and patient education",
+        "article": "<p>Dr. Andres Peisajovich holds a perfect 5.0 stars across 26 WebMD ratings at his own clinic, Sandia Rheumatology, on Masthead Street. He trained in Argentina and at the University of New Mexico, and he is certified as a clinical densitometrist, so bone density care sits naturally alongside his arthritis work. Patients praise his patience, his clear explanations and the time he gives each visit, with one long term patient saying her quality of life has significantly improved under his care. He suits people newly diagnosed with rheumatoid arthritis who want a doctor who teaches as he treats. One honest drawback is the Friday hours, since the clinic closes at noon that day.</p>"
+      },
+      {
+        "name": "Dr. Nicole Emil, MD",
+        "best_for": "Lupus, osteoarthritis and complex autoimmune disease",
+        "article": "<p>Dr. Nicole Emil earns 4.5 stars across 24 WebMD ratings at University of New Mexico Hospital, where she also trained in rheumatology. She speaks English, Spanish and Vietnamese, which makes her an easy fit for many Albuquerque families, and her work covers lupus, osteoarthritis and complex conditions like granulomatosis with polyangiitis. WebMD raters gave her high marks for answering questions and for providing follow up as needed. She suits anyone who needs hospital based specialist care for a complicated autoimmune illness. One honest drawback is that a big hospital clinic can mean longer waits for a first appointment, so book early if you can.</p>"
+      },
+      {
+        "name": "Dr. James Steier, MD",
+        "best_for": "Rheumatoid arthritis and infusion care",
+        "article": "<p>Dr. James Steier holds 4.0 stars across 35 WebMD ratings at the New Mexico Arthritis Center on Lang Avenue, the second largest review base on this list. He trained at Georgetown and completed residencies at SUNY Stony Brook and Morris Hospital, and he now treats rheumatoid arthritis with infusion care on site. One patient who saw him for almost 19 years calls him an excellent rheumatologist and says she will miss him as her doctor, while another praises his kind and compassionate manner. He suits long term patients who want a familiar face for years of care. One honest drawback is that his 4.0 rating trails the leaders above, with some raters marking follow up as needing improvement.</p>"
+      },
+      {
+        "name": "Dr. Leroy Pacheco, MD",
+        "best_for": "Rheumatoid arthritis, lupus and juvenile arthritis care",
+        "article": "<p>Dr. Leroy Pacheco earns 4.5 stars across 23 WebMD ratings at Albuquerque Center for Rheumatology, where he has practiced for 40 years. He trained at the University of Illinois at Chicago and speaks English and Spanish, and his work covers rheumatoid arthritis, lupus and juvenile arthritis alongside osteoporosis care. Patients rate his staff as courteous and his scheduling as flexible, and he holds an active New Mexico license through 2028. He suits families who want an experienced doctor for both adult and younger patients with joint disease. One honest drawback is that one reviewer found prescription renewals slow at his office, so plan refills well ahead of time.</p>"
+      },
+      {
+        "name": "Dr. Jacqueline Dean, MD",
+        "best_for": "Rheumatoid arthritis and drug allergy care",
+        "article": "<p>Dr. Jacqueline Dean holds 4.5 stars across 17 WebMD ratings at Albuquerque Center for Rheumatology, the same University Boulevard clinic as Dr. Pacheco. She trained at the University of Louisville, speaks English and Spanish, and has 36 years in rheumatology, with a focus on rheumatoid arthritis and drug allergy. One patient who has seen many rheumatologists over 35 years calls her one of the top three she has ever had, praising how carefully she listens. She suits people who want a thoughtful doctor who also keeps up with natural supplements alongside prescription care. One honest drawback is that the clinic is closed on Fridays, so weekday visits need to fit Monday to Thursday.</p>"
+      },
+      {
+        "name": "Dr. Peter Rosandich, MD",
+        "best_for": "Joint pain, knee pain and rheumatoid arthritis",
+        "article": "<p>Dr. Peter Rosandich holds 4.0 stars across 19 WebMD ratings at New Mexico Rheumatology on Louisiana Boulevard. He trained at the University of California, Davis and completed his rheumatology fellowship at Emory, and he now focuses on joint pain, knee pain and rheumatoid arthritis. Patients rate his staff as courteous and his scheduling as flexible, with every rater who answered saying both went well. He suits anyone with aching joints who wants a doctor who takes time to explain blood tests and medicine choices. One honest drawback is that some raters marked his answers to questions as needing improvement, so bring a written list to your visit.</p>"
+      },
+      {
+        "name": "Dr. Kimberly Reiter, MD",
+        "best_for": "Rheumatoid arthritis care for veterans",
+        "article": "<p>Dr. Kimberly Reiter holds 4.5 stars across 13 WebMD ratings at the Raymond G. Murphy VA Medical Center. She is a University of New Mexico School of Medicine graduate with 22 years in rheumatology and internal medicine, with rheumatoid arthritis as the condition she treats most often. Patients rate her staff as courteous and her scheduling as flexible, and she is listed as accepting new patients. She suits veterans who want a rheumatologist inside the VA system who knows their service related health history. One honest drawback is the small review base, with only 13 ratings so far, and VA care is mainly for veterans.</p>"
+      },
+      {
+        "name": "Dr. Juliet Coquia, MD",
+        "best_for": "Antiphospholipid syndrome and lupus related care",
+        "article": "<p>Dr. Juliet Coquia holds 3.5 stars across 25 WebMD ratings at New Mexico Rheumatology on Louisiana Boulevard, where she has practiced for 28 years. She trained at the University of Santo Tomas in the Philippines and completed her residency in New Jersey, and her work covers antiphospholipid syndrome, lupus and other autoimmune conditions. She holds an active New Mexico license through 2027, and patients rate her staff as courteous and her scheduling as flexible. She suits people with complex blood related autoimmune problems who need steady specialist care. One honest drawback is her 3.5 rating, the lowest on this list, with one reviewer describing a referral that went nowhere after weeks of waiting.</p>"
+      }
+    ]
+  }
+]

@@ -25,7 +25,7 @@ BUILD_DATE_STR = _BUILD_TODAY.strftime("%B %d, %Y").replace(" 0", " ")
 ROOT = Path(__file__).resolve().parent.parent
 DATA_DIR = ROOT / "data"
 OUT = ROOT / "public"
-BATCHES = ["batch-%s" % c for c in "abcdefghijklmnopqrstuvwxyz"] + ["batch-aa", "batch-ab", "batch-ac", "batch-ad", "batch-ae", "batch-af", "batch-ag", "batch-ah", "batch-ai", "batch-aj"]
+BATCHES = ["batch-%s" % c for c in "abcdefghijklmnopqrstuvwxyz"] + ["batch-aa", "batch-ab", "batch-ac", "batch-ad", "batch-ae", "batch-af", "batch-ag", "batch-ah", "batch-ai", "batch-aj", "batch-ak", "batch-am", "batch-an"]
 SITE_NAME = "The Best Albuquerque"
 DOMAIN = "https://thebestalbuquerque.com"
 UPDATED = "November 2026"
@@ -103,12 +103,15 @@ CATEGORIES = [
                   "best acupuncture in albuquerque",
                   "best allergists in albuquerque",
                   "best assisted living in albuquerque",
-                  "best cancer hospital in albuquerque"]},
+                  "best cancer hospital in albuquerque",
+                  "best rheumatologist in albuquerque",
+                  "best psychologist in albuquerque"]},
     {"slug": "home-services", "name": "Home Services",
      "tag": "Pros who show up and do it right",
      "desc": ("When something breaks at home, you want someone who shows up "
               "and does it right. These are the pros locals recommend most."),
-     "keywords": ["best plumbers in albuquerque"]},
+     "keywords": ["best plumbers in albuquerque",
+                  "best roofing albuquerque"]},
     {"slug": "restaurants-and-hotels", "name": "Restaurants and Hotels",
      "tag": "Eat well, sleep well",
      "desc": ("From green chile breakfasts to date night dinners, and a good "
@@ -119,7 +122,9 @@ CATEGORIES = [
                   "best breakfast burrito albuquerque",
                   "best donuts in albuquerque",
                   "best happy hour albuquerque",
-                  "best tamales in albuquerque"]},
+                  "best tamales in albuquerque",
+                  "best coffee in albuquerque",
+                  "best ice cream in albuquerque"]},
     {"slug": "legal-services", "name": "Legal Services",
      "tag": "Lawyers with strong client reviews",
      "desc": ("When you need a lawyer, you need a good one. These firms have "
@@ -130,7 +135,8 @@ CATEGORIES = [
      "desc": ("Flowers and thoughtful gifts from local shops. Small "
               "businesses, real reviews, easy choices."),
      "keywords": ["best florist in albuquerque",
-                 "best jewelry stores albuquerque"]},
+                 "best jewelry stores albuquerque",
+                 "best thrift stores albuquerque"]},
     {"slug": "beauty-and-wellness", "name": "Beauty and Wellness",
      "tag": "Look good, feel good",
      "desc": ("Salons, spas, barbers and wellness studios, ranked by what "
@@ -203,7 +209,13 @@ LATEST_KEYWORDS = ["best commercial truck dealerships albuquerque",
                    "best donuts in albuquerque",
                    "best happy hour albuquerque",
                    "best jewelry stores albuquerque",
-                   "best tamales in albuquerque"]
+                   "best tamales in albuquerque",
+                   "best thrift stores albuquerque",
+                   "best coffee in albuquerque",
+                   "best ice cream in albuquerque",
+                   "best rheumatologist in albuquerque",
+                   "best psychologist in albuquerque",
+                   "best roofing albuquerque"]
 
 # ---------------------------------------------------------------- helpers
 def slugify(keyword: str) -> str:
@@ -532,8 +544,8 @@ h2 a:hover { color: var(--terra); }
   max-width: 1140px; margin: 0 auto; padding: 0.75rem 1.25rem;
   display: flex; align-items: center; justify-content: space-between; gap: 1rem;
 }
-.brand { font-family: var(--serif); font-size: 1.35rem; font-weight: 700; color: var(--ink); letter-spacing: -0.01em; }
-.brand span { color: var(--terra); }
+.brand { display: flex; align-items: center; }
+.brand-logo { height: 46px; width: auto; display: block; }
 .brand:hover { text-decoration: none; }
 .nav-links { display: flex; gap: 1.3rem; font-size: 0.95rem; }
 .nav-links a { color: var(--muted); font-weight: 600; }
@@ -970,7 +982,7 @@ JS = """// Homepage keyword search for thebestalbuquerque.com
 # ---------------------------------------------------------------- shared HTML
 def nav():
     return """<header class="site-nav"><div class="nav-inner">
-<a class="brand" href="/">The Best <span>Albuquerque</span></a>
+<a class="brand" href="/"><img class="brand-logo" src="https://pub-dc669bd1e6bf4574818b6df3ec05b0b1.r2.dev/logo-full.png" alt="The Best Albuquerque" height="46"></a>
 <nav class="nav-links">
 <a href="/categories/">Categories</a>
 <a href="/how-we-rank/">How We Rank</a>
@@ -1039,6 +1051,8 @@ def page_shell(title, description, slug_path, body_html, extra_head=""):
 <meta name="description" content="{esc(description)}">
 <link rel="canonical" href="{canon}">
 <link rel="stylesheet" href="/assets/style.css?v={CSS_HASH}">
+<link rel="icon" type="image/png" sizes="32x32" href="https://pub-dc669bd1e6bf4574818b6df3ec05b0b1.r2.dev/favicon-32.png">
+<link rel="apple-touch-icon" sizes="180x180" href="https://pub-dc669bd1e6bf4574818b6df3ec05b0b1.r2.dev/apple-touch-icon-180.png">
 {extra_head}</head>
 <body>
 {nav()}

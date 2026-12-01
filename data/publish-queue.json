@@ -868,8 +868,8 @@
         "keyword": "best psychologist in albuquerque",
         "slug": "best-psychologist-in-albuquerque",
         "aliases": [],
-        "status": "queued",
-        "batch": null
+        "status": "done",
+        "batch": "am"
       },
       {
         "keyword": "best pulmonologist in albuquerque",
@@ -907,8 +907,8 @@
         "aliases": [
           "best rheumatologists in albuquerque"
         ],
-        "status": "queued",
-        "batch": null
+        "status": "done",
+        "batch": "an"
       },
       {
         "keyword": "best sports medicine specialists in albuquerque",
@@ -2060,8 +2060,8 @@
         "keyword": "best roofing albuquerque",
         "slug": "best-roofing-albuquerque",
         "aliases": [],
-        "status": "queued",
-        "batch": null
+        "status": "done",
+        "batch": "am"
       },
       {
         "keyword": "best roofing company albuquerque",
@@ -3383,8 +3383,8 @@
           "best coffee albuquerque nm",
           "best coffee in albuquerque nm"
         ],
-        "status": "queued",
-        "batch": null
+        "status": "done",
+        "batch": "ak"
       },
       {
         "keyword": "best coffee places in albuquerque",
@@ -4130,8 +4130,8 @@
           "best ice cream albuquerque",
           "best ice cream in albuquerque nm"
         ],
-        "status": "queued",
-        "batch": null
+        "status": "done",
+        "batch": "an"
       },
       {
         "keyword": "best indian buffet albuquerque",
@@ -6723,8 +6723,8 @@
           "best thrift stores in albuquerque",
           "best thrift stores in albuquerque nm"
         ],
-        "status": "queued",
-        "batch": null
+        "status": "done",
+        "batch": "ak"
       },
       {
         "keyword": "best thrift stores for home decor albuquerque",
@@ -7485,8 +7485,8 @@
     ]
   },
   "summary": {
-    "done": 67,
-    "queued": 744,
+    "done": 73,
+    "queued": 738,
     "skipped": 3
   }
 }

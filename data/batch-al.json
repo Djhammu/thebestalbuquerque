@@ -1,0 +1,449 @@
+[
+  {
+    "keyword": "best salads in albuquerque",
+    "slug": "best-salads-in-albuquerque",
+    "ratings_pulled": "2026-12-01",
+    "businesses": [
+      {
+        "address": "11000 Central Ave SE, Albuquerque, NM 87123",
+        "best_for": "Salads and pizza in one stop",
+        "doctor": null,
+        "hours": "Daily 10:30 AM to 10:00 PM",
+        "image_url": "https://assets.benable.com/rec_object_photos/61243137/full_size/ef7a26a53e77845a774a.jpeg",
+        "insurance_accepted": null,
+        "languages": null,
+        "license_warning": null,
+        "limited_reviews": false,
+        "name": "Dion's Pizza",
+        "phone": "(505) 296-0771",
+        "price_range": "$",
+        "rank": 1,
+        "rating": 4.5,
+        "review_count": 3355,
+        "review_source": "Google",
+        "reviews": [
+          {
+            "source": "Google",
+            "summary": false,
+            "text": "The staff here goes above and beyond. The pizzas, subs and salads are excellent. Nice flavorful chewy crust on the pizza. Perfectly decorated pizzas with just the right amount of toppings and cheese were expertly baked."
+          },
+          {
+            "source": "Google",
+            "summary": false,
+            "text": "The best pizza in town and a great Greek salad and great personnel, personable, and kind. Jesse was very helpful today. And kind and explanatory.!"
+          }
+        ],
+        "services": [
+          "Chicken Pecan Salad",
+          "Greek Salad",
+          "Chef Salad",
+          "Crunchy Spinach Salad",
+          "Pastrami Salad",
+          "Pepperoni Pizza",
+          "Italian Sub",
+          "Ranch Dressing"
+        ],
+        "specialty": "Local pizza chain famous for salads and ranch dressing",
+        "website": "https://www.dions.com/",
+        "why_it_ranks": "It pairs the highest Google review count on this list with a strong 4.5 rating and salads that reviewers call out by name.",
+        "years_experience": null
+      },
+      {
+        "address": "7308 Jefferson St NE, Albuquerque, NM 87109",
+        "best_for": "Greek salad with breakfast",
+        "doctor": null,
+        "hours": "Mon to Fri 6:30 AM to 3:00 PM; Sat to Sun 7:00 AM to 2:00 PM",
+        "image_url": "https://lh3.googleusercontent.com/p/AF1QipNDgGfRhV7Lx14sOsKNlp7G6Zyow3DzroMlHkna=w1200-h630-k-n-rw",
+        "insurance_accepted": null,
+        "languages": null,
+        "license_warning": null,
+        "limited_reviews": false,
+        "name": "Milly's",
+        "phone": "(505) 345-9200",
+        "price_range": "$",
+        "rank": 2,
+        "rating": 4.5,
+        "review_count": 1932,
+        "review_source": "Google",
+        "reviews": [
+          {
+            "source": "Google",
+            "summary": false,
+            "text": "They biscuits and gravy were amazing! The staff is second to none. Juliet best waitress"
+          },
+          {
+            "source": "Google",
+            "summary": false,
+            "text": "I absolutely loved it here! The food was great and staff were very friendly! I will be coming back!"
+          }
+        ],
+        "services": [
+          "Greek Salad",
+          "Huevos Rancheros",
+          "Breakfast Enchiladas",
+          "Green Chile Chicken Skillet",
+          "Southwest Skillet",
+          "Breakfast Burrito",
+          "Eggs Benedict",
+          "Biscuits and Gravy"
+        ],
+        "specialty": "Breakfast and lunch institution with a Greek salad regulars love",
+        "website": "http://www.millysrestaurants.com/",
+        "why_it_ranks": "A 4.5 rating across more than 1,900 Google reviews puts this breakfast institution near the top on volume alone.",
+        "years_experience": null
+      },
+      {
+        "address": "10700 Corrales Rd, Albuquerque, NM 87114",
+        "best_for": "Biggest salad menu in town",
+        "doctor": null,
+        "hours": "Mon to Sat 7:00 AM to 10:00 PM; Sun 7:00 AM to 9:00 PM",
+        "image_url": "https://d1bb1mccaihlpl.cloudfront.net/variants/99sd4v4xq4qe0v7bpz0kb4m9rv7p/1e6e6c5a403c0c70b7a1cd4909c3c3d85b1687fca4bda968c98c9f6fa5b31db5",
+        "insurance_accepted": null,
+        "languages": null,
+        "license_warning": null,
+        "limited_reviews": false,
+        "name": "Flying Star Cafe",
+        "phone": "(505) 938-4717",
+        "price_range": "$$",
+        "rank": 3,
+        "rating": 4.2,
+        "review_count": 3010,
+        "review_source": "Google",
+        "reviews": [
+          {
+            "source": "Google",
+            "summary": false,
+            "text": "Great place for breakfast! I like their salads especially the Asian salad, which can be ordered at breakfast time."
+          },
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "Reviewers say the food is delicious with a varied menu, the cafe is clean and well run, and the staff is helpful no matter what you need."
+          }
+        ],
+        "services": [
+          "Crave Salad",
+          "Chinese Crunch Salad",
+          "Tossed Cobb Salad",
+          "Chicken Mediterranean Salad",
+          "Athena Salad",
+          "Greens and Grains Salad",
+          "Garden of Greens Salad",
+          "Tossed Chicken Caesar Salad"
+        ],
+        "specialty": "Local cafe chain with a full fresh salads menu",
+        "website": "https://www.flyingstarcafe.com/locations/corrales/",
+        "why_it_ranks": "A 4.2 rating across more than 3,000 Google reviews plus a full fresh salads menu earns this cafe its high rank.",
+        "years_experience": null
+      },
+      {
+        "address": "5415 Academy Rd NE, Albuquerque, NM 87109",
+        "best_for": "Italian entree salads",
+        "doctor": null,
+        "hours": "Mon to Fri 4:00 PM to 9:00 PM; Sat 3:00 PM to 9:00 PM; Sun 3:00 PM to 8:00 PM",
+        "image_url": "https://lh3.googleusercontent.com/places/ANXAkqGL6mPy14FY9gSnFJJg3Ev0TTeKHfR8CzwKtXxq3XoujPOk1YNa4GFUQ-G7ZV-cfyvD8iraq5-qqPPsDD1oKF9I_asbwDsd8Q=s1600-w480",
+        "insurance_accepted": null,
+        "languages": null,
+        "license_warning": null,
+        "limited_reviews": false,
+        "name": "Trombino's Bistro Italiano",
+        "phone": "(505) 821-5974",
+        "price_range": "$$",
+        "rank": 4,
+        "rating": 4.4,
+        "review_count": 1954,
+        "review_source": "Google",
+        "reviews": [
+          {
+            "source": "Google",
+            "summary": false,
+            "text": "We ordered the fried zucchini and mushrooms to share with everyone choosing their own entree (all seafood). Everything was so good!"
+          },
+          {
+            "source": "Google",
+            "summary": false,
+            "text": "Trambino's offers a truly exceptional dining experience, providing a sophisticated atmosphere that is perfect for enjoying both a meal and a curated selection of drinks."
+          }
+        ],
+        "services": [
+          "Antipasto Salad",
+          "Grilled Salmon Salad",
+          "Trattoria Salad",
+          "Shrimp Brutus Salad",
+          "Brutus Salad",
+          "Little Italy Salad",
+          "Chopped Salad",
+          "House Tossed Salad"
+        ],
+        "specialty": "Classic Italian bistro with a full insalate menu",
+        "website": "http://www.bistroitaliano.com/",
+        "why_it_ranks": "A 4.4 rating across nearly 2,000 Google reviews plus a dedicated insalate menu puts this Italian bistro near the top.",
+        "years_experience": null
+      },
+      {
+        "address": "2105 Louisiana Blvd NE, Albuquerque, NM 87110",
+        "best_for": "Build your own salad bar",
+        "doctor": null,
+        "hours": "Daily 8:00 AM to 10:00 PM",
+        "image_url": "https://img.localitybiz.com/ANXAkqGNMWxp6AJp4wm-CebFGJa0uidPUDgEomDkTnmgQUpspnXMjrbqUGEnIS1LRiyrZg-j1KUcsdvk1bW1S6EaT1fXoD-4p0dTPg=s1600-w480",
+        "insurance_accepted": null,
+        "languages": null,
+        "license_warning": null,
+        "limited_reviews": false,
+        "name": "Jason's Deli",
+        "phone": "(505) 881-6700",
+        "price_range": "$$",
+        "rank": 5,
+        "rating": 4.4,
+        "review_count": 1257,
+        "review_source": "Google",
+        "reviews": [
+          {
+            "source": "Google",
+            "summary": false,
+            "text": "Counter girl pamela has a very good vibe its shocking these days to encounter good service from nice employees. Kitchen looked very clean."
+          },
+          {
+            "source": "Google",
+            "summary": false,
+            "text": "This Jason's Deli is the most amazing place! Although it's busy the staff moves everyone along quickly and they are super nice!"
+          }
+        ],
+        "services": [
+          "Salad Bar",
+          "Build Your Own Salad",
+          "California Club",
+          "Beefeater",
+          "Reuben",
+          "Muffuletta",
+          "Chicken Caprese Panini",
+          "Ranchero Wrap"
+        ],
+        "specialty": "Deli chain with a big build your own salad bar",
+        "website": "https://www.jasonsdeli.com/locations/nm/albuquerque/2105-b-louisiana-blvd-ne/",
+        "why_it_ranks": "A 4.4 rating across more than 1,250 Google reviews at its busiest Albuquerque location reflects a salad bar regulars keep returning to.",
+        "years_experience": null
+      },
+      {
+        "address": "2220 Unser Blvd NW Ste B, Albuquerque, NM 87120",
+        "best_for": "Salads next to monster slices",
+        "doctor": null,
+        "hours": "Tue to Sun 11:00 AM to 8:00 PM; closed Monday",
+        "image_url": "https://i0.wp.com/wanderingweathers.com/wp-content/uploads/2019/08/BD5823FF-C837-45FC-B608-09D3A239572B.jpeg?resize=1140%2C987&ssl=1",
+        "insurance_accepted": null,
+        "languages": null,
+        "license_warning": null,
+        "limited_reviews": false,
+        "name": "Richie B's Pizza, Subs & Salads",
+        "phone": "(505) 312-8579",
+        "price_range": "$$",
+        "rank": 6,
+        "rating": 4.4,
+        "review_count": 1037,
+        "review_source": "Google",
+        "reviews": [
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "Reviewers say the New York style slices are big and the crust is a standout, and they call the prices fair for the portion sizes."
+          },
+          {
+            "source": "Google",
+            "summary": false,
+            "text": "This place is amazing! The monster slice is exactly that! Reasonable prices! Best pozza crust ever! Definitely making this my new pizza restaurant!"
+          }
+        ],
+        "services": [
+          "Garden House Salad",
+          "Green House Salad",
+          "Monster Slice",
+          "Philly Cheesesteak",
+          "Meatball Sub",
+          "Chicken Wings",
+          "New York Style Cheesecake",
+          "Cannoli"
+        ],
+        "specialty": "New York style pizza, subs and salads",
+        "website": "http://www.richiebsabq.com/",
+        "why_it_ranks": "A 4.4 rating across more than 1,000 Google reviews and a menu that puts salads next to its famous pizza earns this spot its rank.",
+        "years_experience": null
+      },
+      {
+        "address": "6600 Menaul Blvd NE Ste 1000, Albuquerque, NM 87110",
+        "best_for": "Reliable salads on the go",
+        "doctor": null,
+        "hours": "Mon to Sat 7:00 AM to 9:00 PM; Sun 8:00 AM to 8:00 PM",
+        "image_url": "https://cdn6.localdatacdn.com/images/716381/m_panera_bread_photo.jpg?q=69ea23f7425ea",
+        "insurance_accepted": null,
+        "languages": null,
+        "license_warning": null,
+        "limited_reviews": false,
+        "name": "Panera Bread",
+        "phone": "(505) 884-3040",
+        "price_range": "$$",
+        "rank": 7,
+        "rating": 4.2,
+        "review_count": 1421,
+        "review_source": "Google",
+        "reviews": [
+          {
+            "source": "Google",
+            "summary": false,
+            "text": "At mall location at perfect corner where there isn't a lot of traffic. Soup and sandwich combo was cost effective and filling. Use kiosk or in person ordering."
+          },
+          {
+            "source": "Google",
+            "summary": false,
+            "text": "Strawberry Poppy chicken Salad is the best thing I've ever had here.. best salad in bakery.."
+          }
+        ],
+        "services": [
+          "Greek Salad",
+          "Caesar Salad",
+          "Strawberry Poppyseed Salad",
+          "Fuji Apple Chicken Salad",
+          "Green Goddess Cobb Salad",
+          "Southwest Chicken Salad",
+          "Broccoli Cheddar Soup",
+          "Mac and Cheese"
+        ],
+        "specialty": "Bakery cafe chain with a wide salad menu",
+        "website": "https://www.panerabread.com/en-us/cafe/locations/nm/albuquerque/6600-menaul-blvd-ne",
+        "why_it_ranks": "A 4.2 rating across more than 1,400 Google reviews at its busiest Albuquerque cafe reflects a wide salad menu people use weekly.",
+        "years_experience": null
+      },
+      {
+        "address": "8900 Holly Ave NE Ste B, Albuquerque, NM 87122",
+        "best_for": "Asian fusion salads",
+        "doctor": null,
+        "hours": "Daily 11:00 AM to 9:00 PM",
+        "image_url": "https://lh3.googleusercontent.com/places/ANXAkqEuKhIp5cicEgMfJuMtMHPau55rFOw0gipBNJJT1NFIU6FH117GAQDJiY2x2XW6JyTUQCaMOpYyU4JNv_CjkBHJ3MKIX6JrZQ=s1600-w480",
+        "insurance_accepted": null,
+        "languages": null,
+        "license_warning": null,
+        "limited_reviews": false,
+        "name": "Jinja Bar & Bistro NE Heights",
+        "phone": "(505) 856-1413",
+        "price_range": "$$",
+        "rank": 8,
+        "rating": 4.4,
+        "review_count": 1008,
+        "review_source": "Google",
+        "reviews": [
+          {
+            "source": "Google",
+            "summary": false,
+            "text": "This was the most amazing food experiences I have had in a long time. Total 5 star and our server Ilene awesome very professional."
+          },
+          {
+            "source": "Google",
+            "summary": false,
+            "text": "Jinja was a really wonderful experience. The service was impeccable."
+          }
+        ],
+        "services": [
+          "Chinese Chicken Salad",
+          "Caesar Salad with Shrimp",
+          "Tropical Cobb Salad",
+          "Side House Salad",
+          "Pad Thai",
+          "Singapore Noodles",
+          "Hoisin Glazed Barbecue Ribs",
+          "Imperial Lettuce Wraps"
+        ],
+        "specialty": "Asian fusion bistro with three entree salads",
+        "website": "http://jinjabistro.com/",
+        "why_it_ranks": "A 4.4 rating across more than 1,000 Google reviews and three named entree salads earn this bistro its place.",
+        "years_experience": null
+      },
+      {
+        "address": "2679 Louisiana Blvd NE, Albuquerque, NM 87110",
+        "best_for": "Homemade lunch salads",
+        "doctor": null,
+        "hours": "Mon to Fri 10:30 AM to 3:00 PM; Sat 10:30 AM to 2:30 PM; closed Sunday",
+        "image_url": "https://lh5.googleusercontent.com/p/AF1QipM8MIGyI4z_ysUq3SIoBno5_jl2Z1pvy9yA7ndY=w800-h500-k-no",
+        "insurance_accepted": null,
+        "languages": null,
+        "license_warning": null,
+        "limited_reviews": false,
+        "name": "Cheese and Coffee",
+        "phone": "(505) 883-1226",
+        "price_range": "$$",
+        "rank": 9,
+        "rating": 4.7,
+        "review_count": 640,
+        "review_source": "Google",
+        "reviews": [
+          {
+            "source": "Google",
+            "summary": false,
+            "text": "Excellent sandwiches and soup. I recommend the Big Apple Sandwich. Reasonable prices, fun local atmosphere. Get there early to avoid crowd."
+          },
+          {
+            "source": "Google",
+            "summary": false,
+            "text": "The absolute best lunch place in New Mexico. It's a 505 treasure, the twin sisters treat everyone like they are in their home eating at the table."
+          }
+        ],
+        "services": [
+          "Apple Waldorf Salad",
+          "Chicken Salad",
+          "Greek Salad",
+          "Egg Salad Sandwich",
+          "Big Apple Sandwich",
+          "Creamy Green Chile Chicken Soup",
+          "French Dip",
+          "Cinnamon Roll"
+        ],
+        "specialty": "Family lunch cafe known for salads, soup and sandwiches",
+        "website": "https://cheeseandcoffee.com/",
+        "why_it_ranks": "A 4.7 rating across 640 Google reviews is the highest rating on this list and its salads are the reason regulars return.",
+        "years_experience": null
+      },
+      {
+        "address": "8019 Menaul Blvd NE, Albuquerque, NM 87110",
+        "best_for": "Salads and slaw with sandwiches",
+        "doctor": null,
+        "hours": "Mon to Sat 10:30 AM to 4:00 PM; closed Sunday",
+        "image_url": "https://familydestinationsguide.com/wp-content/uploads/2025/11/3a.-Relish-Albuquerque.jpg",
+        "insurance_accepted": null,
+        "languages": null,
+        "license_warning": null,
+        "limited_reviews": false,
+        "name": "Relish",
+        "phone": "(505) 299-0001",
+        "price_range": "$$",
+        "rank": 10,
+        "rating": 4.5,
+        "review_count": 796,
+        "review_source": "Google",
+        "reviews": [
+          {
+            "source": "Google",
+            "summary": false,
+            "text": "Great selections will not go away hungry"
+          },
+          {
+            "source": "Google",
+            "summary": false,
+            "text": "Some of the best sandwiches in Albuquerque."
+          }
+        ],
+        "services": [
+          "Potato Salad",
+          "Green Apple Coleslaw",
+          "Pasta Salad",
+          "Cubano Sandwich",
+          "Single Decker Reuben",
+          "Muffaletta",
+          "Spicy Italiano",
+          "Albuquerque Turkey"
+        ],
+        "specialty": "Gourmet sandwich shop with beloved slaw and salads",
+        "website": "http://relishabq.com/",
+        "why_it_ranks": "A 4.5 rating across 796 Google reviews and sides like the green apple coleslaw that reviewers praise by name earn this sandwich shop its place.",
+        "years_experience": null
+      }
+    ]
+  }
+]
