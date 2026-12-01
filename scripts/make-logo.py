@@ -1,22 +1,29 @@
-"""Process the user's uploaded logo (workspace/user/media_library/image/image-c979e3a1.png).
+"""Process a user-supplied logo file into the site's transparent lockup +
+favicon PNGs.
 
-- Removes the cream background (flood fill from the image border, so enclosed
-  cream areas like the mountain facets and letter counters stay opaque) with
-  soft anti-aliased edges, and saves the tight-cropped transparent lockup as
-  public/assets/images/logo-full.png.
-- Crops the mountain + sun mark (the icon above the wordmark) into a square
-  centred on the sun and centre peak, and saves it as the favicon PNGs
-  (apple-touch-icon-180.png, favicon-32.png) with transparency.
+Usage:
+  python3 scripts/make-logo.py [src] [out_prefix]
+Defaults: src = the first (cream) logo, out_prefix = "" (logo-full.png).
+For the second (black-background, already-transparent) logo:
+  python3 scripts/make-logo.py ~/workspace/user/media_library/image/Untitled_design__1.png v2
+  -> public/assets/images/logo-full-v2.png, favicon-32-v2.png,
+     apple-touch-icon-180-v2.png
+
+- If the source is already transparent (alpha 0 at the corners), the alpha
+  channel is used as-is (no flood fill).
+- Otherwise the background is removed with a flood fill from the image
+  border (scipy), so enclosed areas like the mountain facets and letter
+  counters stay opaque, with soft anti-aliased edges.
 - The PNGs are uploaded to R2 (the GitHub push connector is text-only and
   cannot carry binaries) and referenced by R2 URL in build.py.
-
-Run: python3 scripts/make-logo.py
 """
+import sys
+
 import numpy as np
 from PIL import Image
 from scipy import ndimage
 
-SRC = "/home/hatch/workspace/user/media_library/image/image-c979e3a1.png"
+DEFAULT_SRC = "/home/hatch/workspace/user/media_library/image/image-c979e3a1.png"
 OUT_DIR = "public/assets/images"
 
 
@@ -52,15 +59,25 @@ def bbox_of(alpha: np.ndarray, thresh: float = 0.05) -> tuple:
 
 
 def main() -> None:
-    rgb = np.asarray(Image.open(SRC).convert("RGB"))
-    rgba = remove_bg(rgb)
+    src = sys.argv[1] if len(sys.argv) > 1 else DEFAULT_SRC
+    prefix = sys.argv[2] if len(sys.argv) > 2 else ""
+    suffix = f"-{prefix}" if prefix else ""
+    img = Image.open(src)
+    if img.mode == "RGBA" and np.asarray(img)[0, 0, 3] == 0:
+        # already transparent (e.g. the black-background export): use the
+        # alpha channel as-is, no flood fill
+        rgba = np.asarray(img)
+        rgb = rgba[:, :, :3]
+    else:
+        rgb = np.asarray(img.convert("RGB"))
+        rgba = remove_bg(rgb)
     alpha = rgba[:, :, 3]
     x0, y0, x1, y1 = bbox_of(alpha)
     pad = 6
     x0, y0 = max(0, x0 - pad), max(0, y0 - pad)
     x1, y1 = min(rgb.shape[1] - 1, x1 + pad), min(rgb.shape[0] - 1, y1 + pad)
     full = Image.fromarray(rgba[y0 : y1 + 1, x0 : x1 + 1], mode="RGBA")
-    full.save(f"{OUT_DIR}/logo-full.png")
+    full.save(f"{OUT_DIR}/logo-full{suffix}.png")
     print(f"full lockup: {full.size} (crop x{x0}-{x1} y{y0}-{y1})")
 
     # Icon block = rows from the top down to the FIRST near-empty band after
@@ -101,9 +118,9 @@ def main() -> None:
     mark = canvas
     mark512 = mark.resize((512, 512), Image.LANCZOS)
     mark512.resize((180, 180), Image.LANCZOS).save(
-        f"{OUT_DIR}/apple-touch-icon-180.png"
+        f"{OUT_DIR}/apple-touch-icon-180{suffix}.png"
     )
-    mark512.resize((32, 32), Image.LANCZOS).save(f"{OUT_DIR}/favicon-32.png")
+    mark512.resize((32, 32), Image.LANCZOS).save(f"{OUT_DIR}/favicon-32{suffix}.png")
     print(f"icon block: {icon.size}, favicon mark square: {mark.size}")
 
 

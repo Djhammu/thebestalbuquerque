@@ -5022,8 +5022,8 @@
           "best salads albuquerque",
           "the best salads in albuquerque"
         ],
-        "status": "queued",
-        "batch": null
+        "status": "done",
+        "batch": "al"
       },
       {
         "keyword": "best sandwich in albuquerque",
@@ -7485,8 +7485,8 @@
     ]
   },
   "summary": {
-    "done": 73,
-    "queued": 738,
+    "done": 74,
+    "queued": 737,
     "skipped": 3
   }
 }
