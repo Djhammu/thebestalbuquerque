@@ -1,0 +1,89 @@
+[
+  {
+    "businesses": [
+      {
+        "email": "info@frontierabq.com",
+        "name": "Frontier Restaurant",
+        "source": "Own site / ThreeBestRated contact block, re-verified across batches BB, BC, BG, BH"
+      },
+      {
+        "email": null,
+        "name": "El Modelo Mexican Foods",
+        "source": "No email anywhere; own site and directories phone only (reused null from batch BH)"
+      },
+      {
+        "email": "elpinto@elpinto.com",
+        "name": "El Pinto Restaurant & Cantina",
+        "source": "Own site contact page + Crunchbase, re-verified across batches BB, BC, BG, BH"
+      },
+      {
+        "email": "gilbert@sadiesofnewmexico.com",
+        "name": "Sadie's of New Mexico",
+        "source": "Business's own Oct 2, 2026 social posts; the owner's inbox, the restaurant's only published email (Sadie's precedent)"
+      },
+      {
+        "email": "originalcocinaazul@gmail.com",
+        "name": "The Original Cocina Azul",
+        "source": "Own site contact block (reused from batch BH)"
+      },
+      {
+        "email": null,
+        "name": "Mac's La Sierra Coffee Shop",
+        "source": "No email anywhere; phone only"
+      },
+      {
+        "email": null,
+        "name": "La Guelaguetza",
+        "source": "No email anywhere; phone only (reused null from batch BH)"
+      },
+      {
+        "email": "edklewicki@gmail.com",
+        "name": "Golden Pride",
+        "source": "ThreeBestRated contact block for the business (reused from batch AH, Golden Pride precedent: named inbox published by a reputable directory as the business's contact)"
+      },
+      {
+        "email": null,
+        "name": "Los Cuates",
+        "source": "No email anywhere; newmexico.org, Stay ABQ, Wanderlog and its own Instagram publish phone + website only (reused null from batch BH)"
+      },
+      {
+        "email": null,
+        "name": "El Paisa Taqueria",
+        "source": "No email anywhere; phone only (reused null from batch BH)"
+      }
+    ],
+    "keyword": "best mexican food in albuquerque",
+    "slug": "best-mexican-food-in-albuquerque"
+  },
+  {
+    "businesses": [
+      {
+        "email": "support@ezeefiber.com",
+        "name": "Ezee Fiber",
+        "source": "Company's own website (ezeefiber.com contact/past-due pages and blog list Email: support@ezeefiber.com) and its Broadband Internet Access Service Schedule; company-wide customer support inbox, chain-wide caveat"
+      },
+      {
+        "email": null,
+        "name": "AT&T",
+        "source": "AT&T publishes no customer service email; support is phone/chat/form only (Elliott Report, cabletv.com, cellularnews.com)"
+      },
+      {
+        "email": null,
+        "name": "Xfinity",
+        "source": "Comcast/Xfinity publishes no general customer service email; support is phone (1-800-XFINITY), chat or form only (Elliott Report, gbtimes.com, phonenumbers.org); accessibility@comcast.com is a department-specific accessibility inbox, correctly not used"
+      },
+      {
+        "email": null,
+        "name": "Verizon",
+        "source": "Verizon publishes no universal general consumer customer-service email on its official support pages (itechguides.com, gbtimes.com); support is phone/chat/form only"
+      },
+      {
+        "email": null,
+        "name": "T-Mobile",
+        "source": "T-Mobile publishes no general customer service email; support is phone/app/chat only (Elliott Report, Nov 2026)"
+      }
+    ],
+    "keyword": "best internet provider in albuquerque",
+    "slug": "best-internet-provider-in-albuquerque"
+  }
+]

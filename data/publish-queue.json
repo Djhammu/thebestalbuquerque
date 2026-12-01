@@ -2025,8 +2025,8 @@
           "best internet providers albuquerque",
           "best internet providers albuquerque nm 2026"
         ],
-        "status": "queued",
-        "batch": null
+        "status": "done",
+        "batch": "bi"
       },
       {
         "keyword": "best internet service in albuquerque",
@@ -5093,8 +5093,8 @@
           "best mexican restaurants in albuquerque",
           "best mexican restaurants in albuquerque nm"
         ],
-        "status": "queued",
-        "batch": null
+        "status": "done",
+        "batch": "bi"
       },
       {
         "keyword": "best mexican food in albuquerque revealed",
@@ -9529,8 +9529,8 @@
     ]
   },
   "summary": {
-    "done": 114,
-    "queued": 987,
+    "done": 116,
+    "queued": 985,
     "skipped": 5
   }
 }

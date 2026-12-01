@@ -2,8 +2,8 @@
 
 - Raw keywords in the list: **2060** (matches the user's Google Sheet albuquerque_refined_keywords, verified 2026-11-29 — identical lists)
 - Canonical pages after dedup: **814**
-- Already published (done): **114**
-- Still to publish (queued): **987**
+- Already published (done): **116**
+- Still to publish (queued): **985**
 - Skipped: **5**
 
 ## Pages per category
@@ -12,10 +12,10 @@
 |---|---:|---:|---:|
 | Doctors and Health | 124 | 56 | 65 |
 | Legal Services | 63 | 5 | 58 |
-| Home Services | 119 | 4 | 115 |
+| Home Services | 119 | 5 | 114 |
 | Cars and Dealerships | 55 | 3 | 52 |
 | Trucks and Commercial Vehicles | 33 | 4 | 28 |
-| Restaurants and Hotels | 305 | 28 | 276 |
+| Restaurants and Hotels | 305 | 29 | 275 |
 | Real Estate | 32 | 2 | 30 |
 | Financial Services | 37 | 1 | 36 |
 | Beauty and Wellness | 77 | 2 | 75 |

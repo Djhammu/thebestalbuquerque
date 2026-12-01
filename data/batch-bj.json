@@ -1,0 +1,862 @@
+[
+  {
+    "businesses": [
+      {
+        "address": "2500 12th St NW Ste F, Albuquerque, NM 87104",
+        "best_for": "Rocks, crystals and beads in the Southwest's largest rock shop",
+        "doctor": null,
+        "hours": "Monday to Saturday 10:00 AM to 6:00 PM; Sunday 11:00 AM to 6:00 PM",
+        "image_url": null,
+        "insurance_accepted": null,
+        "languages": null,
+        "license_warning": null,
+        "limited_reviews": false,
+        "name": "Mama's Minerals",
+        "phone": "(505) 266-8443",
+        "price_range": "$",
+        "rank": 1,
+        "rating": 4.6,
+        "review_count": 1672,
+        "review_source": "Google",
+        "reviews": [
+          {
+            "source": "TripAdvisor",
+            "summary": false,
+            "text": "I love visiting Mama's Minerals! I usually pick up eucalyptus, white sage, and Palo Santo, and they have a great selection of crystals and beads too. The staff is always pleasant and welcoming, which makes browsing the store even more enjoyable. A fun and relaxing place to explore!"
+          },
+          {
+            "source": "TripAdvisor",
+            "summary": false,
+            "text": "Really awesome shop with a great selection and fair pricing. The employees were super friendly and knowledgeable."
+          }
+        ],
+        "services": [
+          "Minerals and crystals",
+          "Fossils",
+          "Beads and jewelry",
+          "Metal detectors",
+          "Prospecting supplies",
+          "Metaphysical supplies",
+          "Free geology classes",
+          "Rock tumbling supplies"
+        ],
+        "specialty": "Rock and mineral shop",
+        "website": "https://www.mamasminerals.com/",
+        "why_it_ranks": "A 4.6 rating on 1,672 Google reviews, the largest review base of any Old Town shop here, for a rock and bead store run by the same owner since 1985.",
+        "years_experience": 41
+      },
+      {
+        "address": "2047 S Plaza St NW, Albuquerque, NM 87104",
+        "best_for": "Breaking Bad and Better Call Saul merch and props",
+        "doctor": null,
+        "hours": "Monday to Sunday 10:00 AM to 5:00 PM",
+        "image_url": null,
+        "insurance_accepted": null,
+        "languages": null,
+        "license_warning": null,
+        "limited_reviews": false,
+        "name": "The Breaking Bad Store ABQ",
+        "phone": "(505) 524-5684",
+        "price_range": "$",
+        "rank": 2,
+        "rating": 4.9,
+        "review_count": 1035,
+        "review_source": "Google",
+        "reviews": [
+          {
+            "source": "TripAdvisor",
+            "summary": false,
+            "text": "This is a fun store with a little museum that costs $5 a person to tour. Lots of autographed photos and movie memorabilia almost all is authenticated which is pretty cool. Worth the price of admission to get to ring Hector's bell and photo ops from Los pollos hermanos and Saul's office."
+          },
+          {
+            "source": "TripAdvisor",
+            "summary": false,
+            "text": "Excellent store for merchandise of the Breaking bad series. Many great items and a small museum of props and clothing from the series"
+          }
+        ],
+        "services": [
+          "Breaking Bad merchandise",
+          "Better Call Saul merchandise",
+          "Museum tours",
+          "Autographed memorabilia",
+          "Photo ops",
+          "Los Pollos Hermanos counter",
+          "Saul Goodman office",
+          "Blue Sky rock candy"
+        ],
+        "specialty": "TV show gift shop and museum",
+        "website": "https://breakingbadstoreabq.com/",
+        "why_it_ranks": "A 4.9 rating on 1,035 Google reviews, the second largest review base on this list, for the first store of its kind devoted only to Breaking Bad and Better Call Saul merchandise.",
+        "years_experience": 6
+      },
+      {
+        "address": "202 San Felipe St NW, Albuquerque, NM 87104",
+        "best_for": "Live rattlesnakes and a specialist gift shop",
+        "doctor": null,
+        "hours": "Tuesday to Saturday 11:30 AM to 5:30 PM; Monday and Sunday closed",
+        "image_url": null,
+        "insurance_accepted": null,
+        "languages": null,
+        "license_warning": null,
+        "limited_reviews": false,
+        "name": "Rattlesnake Museum & Gift Shop",
+        "phone": "(505) 242-6569",
+        "price_range": "$8 to $10",
+        "rank": 3,
+        "rating": 4.7,
+        "review_count": 1057,
+        "review_source": "Google",
+        "reviews": [
+          {
+            "source": "TripAdvisor",
+            "summary": false,
+            "text": "Found this by accident and glad we did. This is a really cool museum with so many beautiful snakes and other creatures. It wasn't crowded when we were there and we had plenty of time to look at the snakes. For only about $9 admission, this is totally worth your time. Has a cute gift shop too."
+          },
+          {
+            "source": "TripAdvisor",
+            "summary": false,
+            "text": "A hidden gem in Albuquerque's Old Town - so many cool snakes and all kinds of other reptiles. There's a lot of fascinating information available, and the owner is so kind and answered all of my questions. Excellent gift shop, too! Highly highly recommend."
+          }
+        ],
+        "services": [
+          "Live rattlesnake exhibits",
+          "Educational films",
+          "Gift shop",
+          "Certificate of Bravery",
+          "Tortoises and lizards",
+          "Scorpions and tarantulas",
+          "Private tours",
+          "Snake themed souvenirs"
+        ],
+        "specialty": "Rattlesnake museum and gift shop",
+        "website": "https://www.rattlesnakes.com/",
+        "why_it_ranks": "A 4.7 rating on 1,057 Google reviews for the museum with the world's largest collection of live rattlesnake species.",
+        "years_experience": null
+      },
+      {
+        "address": "423 San Felipe St NW Ste B, Albuquerque, NM 87104",
+        "best_for": "Fine handmade jewelry and custom rings in Old Town",
+        "doctor": null,
+        "hours": "Wednesday to Monday 10:15 AM to 5:00 PM; Tuesday closed",
+        "image_url": null,
+        "insurance_accepted": null,
+        "languages": null,
+        "license_warning": null,
+        "limited_reviews": false,
+        "name": "Teko Gallery",
+        "phone": "(505) 810-1728",
+        "price_range": null,
+        "rank": 4,
+        "rating": 5.0,
+        "review_count": 137,
+        "review_source": "Google",
+        "reviews": [
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "Google reviewers give Teko Gallery a perfect 5.0 stars across 137 reviews, praising the one of a kind handmade jewelry and the staff who help shape custom pieces."
+          },
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "Reviewers note the gallery shows work from more than 30 artisans, and that the in house repair bench keeps favorite pieces wearable."
+          }
+        ],
+        "services": [
+          "Handmade fine jewelry",
+          "Custom engagement rings",
+          "In house jewelry repair",
+          "Independent designer jewelry",
+          "Jewelry commissions"
+        ],
+        "specialty": "Fine handmade jewelry gallery",
+        "website": "https://tekogallery.com/",
+        "why_it_ranks": "A perfect 5.0 rating on 137 Google reviews for a fine jewelry gallery with work from more than 30 artisans in the heart of Old Town.",
+        "years_experience": null
+      },
+      {
+        "address": "116 San Felipe St NW, Albuquerque, NM 87104",
+        "best_for": "Authentic Native American turquoise jewelry since 1976",
+        "doctor": null,
+        "hours": null,
+        "image_url": null,
+        "insurance_accepted": null,
+        "languages": null,
+        "license_warning": null,
+        "limited_reviews": false,
+        "name": "Silver Sun",
+        "phone": "(505) 246-9692",
+        "price_range": null,
+        "rank": 5,
+        "rating": 4.9,
+        "review_count": 69,
+        "review_source": "Google",
+        "reviews": [
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "Google reviewers give Silver Sun 4.9 stars across 69 reviews, praising the authentic handmade turquoise jewelry and the knowledgeable owner."
+          },
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "Reviewers note the shop works with Navajo and Pueblo artists, and that custom orders are welcome for one of a kind pieces."
+          }
+        ],
+        "services": [
+          "Handmade turquoise jewelry",
+          "Rings and bracelets",
+          "Necklaces and earrings",
+          "Custom orders",
+          "Wholesale turquoise jewelry"
+        ],
+        "specialty": "Native American turquoise jewelry shop",
+        "website": null,
+        "why_it_ranks": "A 4.9 rating on 69 Google reviews for an Indigenous woman owned turquoise jewelry shop serving Old Town since 1976.",
+        "years_experience": 50
+      },
+      {
+        "address": "205 San Felipe St NW Unit C, Albuquerque, NM 87104",
+        "best_for": "Hats for everyone plus belts, scarves and bags",
+        "doctor": null,
+        "hours": null,
+        "image_url": null,
+        "insurance_accepted": null,
+        "languages": null,
+        "license_warning": null,
+        "limited_reviews": false,
+        "name": "The Old Town Hat Shop & Accessory Boutique",
+        "phone": "(505) 242-4019",
+        "price_range": null,
+        "rank": 6,
+        "rating": 4.4,
+        "review_count": 84,
+        "review_source": "Google",
+        "reviews": [
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "Google reviewers give The Old Town Hat Shop and Accessory Boutique 4.4 stars across 84 reviews, praising the wide selection of hats for men, women and children."
+          },
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "Reviewers note the belts, scarves, shawls and handbags round out the visit, and that prices stay affordable."
+          }
+        ],
+        "services": [
+          "Hats for men, women and children",
+          "Belts and scarves",
+          "Shawls",
+          "Handbags",
+          "Apparel and jackets",
+          "Purses and jewelry"
+        ],
+        "specialty": "Hat and accessory boutique",
+        "website": "https://www.oldtownhats.com/",
+        "why_it_ranks": "A 4.4 rating on 84 Google reviews for a hat shop with an extensive selection for men, women and children plus accessories.",
+        "years_experience": null
+      },
+      {
+        "address": "326 San Felipe St NW, Albuquerque, NM 87104",
+        "best_for": "Bold Native American art, originals and prints",
+        "doctor": null,
+        "hours": null,
+        "image_url": null,
+        "insurance_accepted": null,
+        "languages": null,
+        "license_warning": null,
+        "limited_reviews": false,
+        "name": "David Behrens Gallery",
+        "phone": "(505) 503-8042",
+        "price_range": null,
+        "rank": 7,
+        "rating": 4.8,
+        "review_count": 56,
+        "review_source": "Google",
+        "reviews": [
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "Google reviewers give David Behrens Gallery 4.8 stars across 56 reviews, praising the striking original paintings and the stories behind them."
+          },
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "Reviewers note the prints, tiles and mugs make the art affordable to take home, and that the staff talk through each piece."
+          }
+        ],
+        "services": [
+          "Original oil paintings",
+          "Lithographs and prints",
+          "Puzzles and tiles",
+          "Coasters and magnets",
+          "Apparel",
+          "Native American jewelry and pottery"
+        ],
+        "specialty": "Native American and New Mexican art gallery",
+        "website": "https://www.davidbehrensgallery.com/",
+        "why_it_ranks": "A 4.8 rating on 56 Google reviews for a gallery where David Behrens blends Native American images with New Mexico history and folklore.",
+        "years_experience": null
+      },
+      {
+        "address": "326 San Felipe St NW Ste D, Albuquerque, NM 87104",
+        "best_for": "Handcrafted wooden puzzles, brain teasers and games",
+        "doctor": null,
+        "hours": "Monday 11:00 AM to 5:00 PM; Tuesday and Wednesday 11:00 AM to 3:00 PM; Thursday to Sunday 11:00 AM to 5:00 PM",
+        "image_url": null,
+        "insurance_accepted": null,
+        "languages": null,
+        "license_warning": null,
+        "limited_reviews": false,
+        "name": "Puzzled",
+        "phone": "(505) 226-3126",
+        "price_range": null,
+        "rank": 8,
+        "rating": 5.0,
+        "review_count": 45,
+        "review_source": "Google",
+        "reviews": [
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "Google reviewers give Puzzled a perfect 5.0 stars across 45 reviews, praising the handcrafted wooden puzzles and the way visitors stop to play."
+          },
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "Reviewers note the Albuquerque themed jigsaws make memorable gifts, and that the shop suits families and collectors alike."
+          }
+        ],
+        "services": [
+          "Handcrafted wooden brain teasers",
+          "Jigsaw puzzles",
+          "Classic games",
+          "Wooden toys",
+          "Chess sets"
+        ],
+        "specialty": "Puzzle and game shop",
+        "website": "https://www.puzzledabq.com/",
+        "why_it_ranks": "A perfect 5.0 rating on 45 Google reviews for a shop devoted entirely to handcrafted wooden puzzles, brain teasers and games.",
+        "years_experience": null
+      },
+      {
+        "address": "1919 Old Town Rd NW Ste 2, Albuquerque, NM 87104",
+        "best_for": "Bulk herbs, tinctures and teas from a traditional apothecary",
+        "doctor": null,
+        "hours": "Daily 10:00 AM to 6:00 PM",
+        "image_url": null,
+        "insurance_accepted": null,
+        "languages": null,
+        "license_warning": null,
+        "limited_reviews": false,
+        "name": "Old Town Herbal",
+        "phone": "(505) 289-1142",
+        "price_range": null,
+        "rank": 9,
+        "rating": 5.0,
+        "review_count": 42,
+        "review_source": "Google",
+        "reviews": [
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "Google reviewers give Old Town Herbal a perfect 5.0 stars across 42 reviews, praising the calm shop, the wide herb selection and the helpful staff."
+          },
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "Reviewers note the lavender sweetgrass lotion and the Rooibos Chai Blend tea, and that the workshops teach real herbal skills."
+          }
+        ],
+        "services": [
+          "Bulk herbs, roots and spices",
+          "Tinctures and salves",
+          "Herbal teas",
+          "Workshops and classes",
+          "Products from local makers"
+        ],
+        "specialty": "Traditional herbal apothecary",
+        "website": "https://www.oldtownherbal.com/",
+        "why_it_ranks": "A perfect 5.0 rating on 42 Google reviews for a traditional apothecary with a clinical herbalist on staff and more than 200 bulk herbs.",
+        "years_experience": null
+      },
+      {
+        "address": "303 Romero St NW Ste 107, Albuquerque, NM 87104",
+        "best_for": "Contemporary Southwestern art and handmade gifts",
+        "doctor": null,
+        "hours": "Monday to Thursday 10:00 AM to 6:00 PM; Friday and Saturday 10:00 AM to 8:30 PM; Sunday 10:00 AM to 6:00 PM",
+        "image_url": null,
+        "insurance_accepted": null,
+        "languages": null,
+        "license_warning": null,
+        "limited_reviews": false,
+        "name": "Lapis Room",
+        "phone": "(505) 508-2733",
+        "price_range": null,
+        "rank": 10,
+        "rating": 4.8,
+        "review_count": 48,
+        "review_source": "Google",
+        "reviews": [
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "Google reviewers give Lapis Room 4.8 stars across 48 reviews, praising the contemporary local art and the welcoming gift shop."
+          },
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "Reviewers note the rotating shows keep the walls fresh, and that the shop beside the winery makes a relaxed stop."
+          }
+        ],
+        "services": [
+          "Original art",
+          "Artist prints",
+          "Handmade jewelry",
+          "Gift shop",
+          "Local artisan goods"
+        ],
+        "specialty": "Contemporary art gallery and gift shop",
+        "website": "https://lapisroom.com/",
+        "why_it_ranks": "A 4.8 rating on 48 Google reviews for a contemporary art gallery and gift shop with work from local artists, open since 2021.",
+        "years_experience": 5
+      }
+    ],
+    "keyword": "best shops in old town albuquerque",
+    "ratings_pulled": "2026-12-01",
+    "slug": "best-shops-in-old-town-albuquerque"
+  },
+  {
+    "businesses": [
+      {
+        "address": "500 Coors Blvd NW, Albuquerque, NM 87121",
+        "best_for": "Fast express washes with free vacuums on Coors",
+        "doctor": null,
+        "hours": "Monday to Saturday 7:00 AM to 8:00 PM; Sunday 8:00 AM to 6:00 PM",
+        "image_url": null,
+        "insurance_accepted": null,
+        "languages": null,
+        "license_warning": null,
+        "limited_reviews": false,
+        "name": "Trademark Car Wash",
+        "phone": "(505) 322-2929",
+        "price_range": "$10 to $25",
+        "rank": 1,
+        "rating": 4.7,
+        "review_count": 3336,
+        "review_source": "Google",
+        "reviews": [
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "Google reviewers give Trademark Car Wash 4.7 stars across 3,336 reviews, praising the fast tunnel wash and the clean finish."
+          },
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "Reviewers note the free vacuums, towels and glass cleaner, and that the unlimited monthly plan pays off for regulars."
+          }
+        ],
+        "services": [
+          "Express car wash",
+          "Unlimited wash club",
+          "Ceramic coating",
+          "Rain repel",
+          "Free vacuums",
+          "Tire shine",
+          "Underbody rinse",
+          "Hot wax"
+        ],
+        "specialty": "Express car wash",
+        "website": "https://trademarkcarwash.com/",
+        "why_it_ranks": "A 4.7 rating on 3,336 Google reviews, the largest review base on this list by far, for an express wash with a 100 percent satisfaction guarantee.",
+        "years_experience": null
+      },
+      {
+        "address": "2300 4th St NW, Albuquerque, NM 87102",
+        "best_for": "Unlimited washes and free vacuums on 4th Street",
+        "doctor": null,
+        "hours": "Monday to Saturday 7:00 AM to 7:00 PM; Sunday 8:00 AM to 6:00 PM",
+        "image_url": null,
+        "insurance_accepted": null,
+        "languages": null,
+        "license_warning": null,
+        "limited_reviews": false,
+        "name": "Mister Car Wash",
+        "phone": "(505) 242-1553",
+        "price_range": "$8 to $30",
+        "rank": 2,
+        "rating": 4.2,
+        "review_count": 1239,
+        "review_source": "Google",
+        "reviews": [
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "Google reviewers give Mister Car Wash 4.2 stars across 1,239 reviews, praising the friendly staff and the quick pass through the tunnel."
+          },
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "Reviewers note regulars stop in three or four times a week, and that the free vacuums and Unlimited Wash Club add value."
+          }
+        ],
+        "services": [
+          "Express car wash",
+          "Unlimited Wash Club",
+          "Free self service vacuums",
+          "Air hoses",
+          "Mat clips",
+          "Titanium wash",
+          "HotShine carnauba wax"
+        ],
+        "specialty": "Express car wash chain",
+        "website": "https://mistercarwash.com/",
+        "why_it_ranks": "A 4.2 rating on 1,239 Google reviews, the second largest review base on this list, for an express wash with free vacuums and an unlimited club.",
+        "years_experience": null
+      },
+      {
+        "address": "10705 Central Ave NE, Albuquerque, NM 87123",
+        "best_for": "Family owned tunnel wash with a monthly plan",
+        "doctor": null,
+        "hours": "Monday to Sunday 8:00 AM to 7:00 PM",
+        "image_url": null,
+        "insurance_accepted": null,
+        "languages": null,
+        "license_warning": null,
+        "limited_reviews": false,
+        "name": "Champion Xpress Carwash",
+        "phone": "(833) 808-2876",
+        "price_range": null,
+        "rank": 3,
+        "rating": 4.1,
+        "review_count": 1077,
+        "review_source": "Google",
+        "reviews": [
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "Google reviewers give Champion Xpress Carwash 4.1 stars across 1,077 reviews, praising the quick touchless entry and the clean result."
+          },
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "Reviewers note the free vacuums and the monthly plan that works at any Champion location."
+          }
+        ],
+        "services": [
+          "Automated tunnel wash",
+          "Monthly wash plan",
+          "Free vacuums",
+          "License plate recognition",
+          "Military discount",
+          "Touchless entry"
+        ],
+        "specialty": "Automated tunnel car wash",
+        "website": "https://champxpress.com/",
+        "why_it_ranks": "A 4.1 rating on 1,077 Google reviews for a family owned automated tunnel wash with free vacuums and a monthly plan that works at any location.",
+        "years_experience": 5
+      },
+      {
+        "address": "111 Wyoming Blvd SE, Albuquerque, NM 87108",
+        "best_for": "Coatings, tinting and heavy interiors at a shop",
+        "doctor": null,
+        "hours": "Monday to Saturday 8:00 AM to 7:00 PM; Sunday by appointment only",
+        "image_url": null,
+        "insurance_accepted": null,
+        "languages": null,
+        "license_warning": null,
+        "limited_reviews": false,
+        "name": "1 Perfection Auto Spa",
+        "phone": "(505) 717-6092",
+        "price_range": "$40 to $279",
+        "rank": 4,
+        "rating": 4.8,
+        "review_count": 358,
+        "review_source": "Google",
+        "reviews": [
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "Google reviewers give 1 Perfection Auto Spa 4.8 stars across 358 reviews, praising badly soiled interiors, including dog hair and a biohazard cleanup, coming back like new, and the free ride home while the work is done."
+          },
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "Reviewers note the shop takes walk ins when the schedule allows, and that the detailer is upfront when a stain such as sprinkler water spots may not come out."
+          }
+        ],
+        "services": [
+          "Ceramic coating",
+          "Paint correction",
+          "Paint protection film",
+          "Window tinting",
+          "Auto detailing",
+          "Auto glass",
+          "Hand wash maintenance",
+          "Vehicle pickup and delivery"
+        ],
+        "specialty": "Auto detailing and ceramic coating shop",
+        "website": "https://1perfectionautospa.com/",
+        "why_it_ranks": "A 4.8 rating on 358 Google reviews for a shop serving Albuquerque for over 22 years.",
+        "years_experience": 22
+      },
+      {
+        "address": "429 Pennsylvania St NE, Albuquerque, NM 87108",
+        "best_for": "Mobile interior details at your driveway",
+        "doctor": null,
+        "hours": null,
+        "image_url": null,
+        "insurance_accepted": null,
+        "languages": null,
+        "license_warning": null,
+        "limited_reviews": false,
+        "name": "Apex Mobile Car Clean",
+        "phone": "(505) 305-9336",
+        "price_range": null,
+        "rank": 5,
+        "rating": 5.0,
+        "review_count": 218,
+        "review_source": "Google",
+        "reviews": [
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "Google reviewers give Apex Mobile Car Clean a perfect 5.0 stars across 218 reviews, praising punctuality, clear communication and pet hair, spilled coffee and toddler crumbs cleaned out of family vehicles."
+          },
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "Reviewers note same day bookings happen, and that a Jeep and a Highlander both came back looking new, while one long job arrived late with an interior left unfinished."
+          }
+        ],
+        "services": [
+          "Full detailing",
+          "Interior detailing",
+          "Exterior detailing",
+          "Ceramic coating",
+          "Paint correction",
+          "Eco friendly products",
+          "Online booking"
+        ],
+        "specialty": "Mobile auto detailing service",
+        "website": "https://apexmobilecarclean.com/",
+        "why_it_ranks": "A perfect 5.0 rating on 218 Google reviews for a mobile detailer that comes to your driveway.",
+        "years_experience": null
+      },
+      {
+        "address": "10512 Olympic St NW, Albuquerque, NM 87114",
+        "best_for": "Ceramic coating on a new vehicle",
+        "doctor": null,
+        "hours": null,
+        "image_url": null,
+        "insurance_accepted": null,
+        "languages": null,
+        "license_warning": null,
+        "limited_reviews": false,
+        "name": "Hampton Auto Detailing",
+        "phone": "(505) 585-2057",
+        "price_range": null,
+        "rank": 6,
+        "rating": 4.9,
+        "review_count": 218,
+        "review_source": "Google",
+        "reviews": [
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "Google reviewers give Hampton Auto Detailing 4.9 stars across 218 reviews, praising decontamination and polishing before a five year ceramic coating on new vehicles, plus quick text replies and easy online booking."
+          },
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "Reviewers note the team walks through the options and what to expect before starting, and that jobs finish at the promised time."
+          }
+        ],
+        "services": [
+          "Interior cleaning",
+          "Washing and waxing",
+          "Polishing",
+          "Engine detailing",
+          "Headlight restoration",
+          "Paint correction",
+          "Ceramic coating"
+        ],
+        "specialty": "Mobile auto detailing service",
+        "website": "https://hamptonautodetailing.com/",
+        "why_it_ranks": "A 4.9 rating on 218 Google reviews for a mobile detailer known for five year ceramic coatings on new vehicles.",
+        "years_experience": null
+      },
+      {
+        "address": "5801 Eubank Blvd NE, Albuquerque, NM 87111",
+        "best_for": "Patient mobile detailing for pet hair and leather",
+        "doctor": null,
+        "hours": "Monday to Saturday 8:00 AM to 6:00 PM",
+        "image_url": null,
+        "insurance_accepted": null,
+        "languages": null,
+        "license_warning": null,
+        "limited_reviews": false,
+        "name": "Sparkling Mobile Detailing",
+        "phone": "(505) 550-6435",
+        "price_range": null,
+        "rank": 7,
+        "rating": 5.0,
+        "review_count": 195,
+        "review_source": "Google",
+        "reviews": [
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "Google reviewers give Sparkling Mobile Detailing a perfect 5.0 stars across 195 reviews, praising long careful jobs, five hours on a Honda and four and a half on a dog hair car, with tan leather seats cleaned to look new."
+          },
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "Reviewers note next day appointments happen, and praise the communication when an appointment has to move."
+          }
+        ],
+        "services": [
+          "Interior detailing",
+          "Clay bar treatment",
+          "Engine degreasing",
+          "Headlight restoration",
+          "Paint correction",
+          "Ceramic coating",
+          "Steam restoration",
+          "Mobile service"
+        ],
+        "specialty": "Mobile auto detailing service",
+        "website": "https://sparklingmobiledetailing.com/",
+        "why_it_ranks": "A perfect 5.0 rating on 195 Google reviews for a fully mobile detailer that brings its own water and power.",
+        "years_experience": null
+      },
+      {
+        "address": "1209 San Mateo Blvd NE, Albuquerque, NM 87110",
+        "best_for": "Self serve bays and an automatic wash on San Mateo",
+        "doctor": null,
+        "hours": null,
+        "image_url": null,
+        "insurance_accepted": null,
+        "languages": null,
+        "license_warning": null,
+        "limited_reviews": false,
+        "name": "Rocky Mountain Car Wash",
+        "phone": null,
+        "price_range": null,
+        "rank": 8,
+        "rating": 4.2,
+        "review_count": 519,
+        "review_source": "Google",
+        "reviews": [
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "Google reviewers give Rocky Mountain Car Wash 4.2 stars across 519 reviews, making it one of the most reviewed self serve washes in the city."
+          },
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "Reviewers note the San Mateo location offers both self serve bays and an automatic in bay wash."
+          }
+        ],
+        "services": [
+          "Self serve wash bays",
+          "Automatic in bay wash"
+        ],
+        "specialty": "Self serve and automatic car wash",
+        "website": null,
+        "why_it_ranks": "A 4.2 rating on 519 Google reviews for a self serve and automatic wash on San Mateo Boulevard.",
+        "years_experience": null
+      },
+      {
+        "address": "2323 Wyoming Blvd NE, Albuquerque, NM 87112",
+        "best_for": "Touchless washes open around the clock",
+        "doctor": null,
+        "hours": "Open 24 hours",
+        "image_url": null,
+        "insurance_accepted": null,
+        "languages": null,
+        "license_warning": null,
+        "limited_reviews": false,
+        "name": "Whale of a Wash",
+        "phone": "(505) 292-5326",
+        "price_range": null,
+        "rank": 9,
+        "rating": 4.2,
+        "review_count": 486,
+        "review_source": "Google",
+        "reviews": [
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "Google reviewers give Whale of a Wash 4.2 stars across 486 reviews, praising the touchless wash and the helpful manager."
+          },
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "Reviewers note the self serve bays help with spots the tunnel misses, and that the wash suits tonneau covers and trucks."
+          }
+        ],
+        "services": [
+          "Automatic touchless wash",
+          "Rain X protectant",
+          "Self serve hand wash bays",
+          "Undercarriage wash"
+        ],
+        "specialty": "Touchless automatic car wash",
+        "website": null,
+        "why_it_ranks": "A 4.2 rating on 486 Google reviews for a touchless automatic wash with self serve bays, open 24 hours.",
+        "years_experience": null
+      },
+      {
+        "address": "8100 Wyoming Blvd NE Ste M4, Albuquerque, NM 87113",
+        "best_for": "Odors and driveway convenience",
+        "doctor": null,
+        "hours": null,
+        "image_url": null,
+        "insurance_accepted": null,
+        "languages": null,
+        "license_warning": null,
+        "limited_reviews": false,
+        "name": "Platinum Mobile Detailing",
+        "phone": "(505) 307-8955",
+        "price_range": null,
+        "rank": 10,
+        "rating": 5.0,
+        "review_count": 169,
+        "review_source": "Google",
+        "reviews": [
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "Google reviewers give Platinum Mobile Detailing a perfect 5.0 stars across 169 reviews, praising skunk and animal smells removed from a car used to haul farm supplies, and a 24 year old car left looking new inside."
+          },
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "Reviewers note the crew comes to the home or workplace, spends more time than quoted, and makes booking simple and responsive."
+          }
+        ],
+        "services": [
+          "Full detailing",
+          "Interior detailing",
+          "Exterior detailing",
+          "Ceramic coating",
+          "Paint correction",
+          "Paint protection film",
+          "Window tinting",
+          "Odor removal"
+        ],
+        "specialty": "Mobile auto detailing service",
+        "website": "https://abqplatinumdetail.com/",
+        "why_it_ranks": "A perfect 5.0 rating on 169 Google reviews for a mobile detailer praised for odor removal.",
+        "years_experience": null
+      }
+    ],
+    "keyword": "best car wash in albuquerque",
+    "ratings_pulled": "2026-12-01",
+    "slug": "best-car-wash-in-albuquerque"
+  }
+]
