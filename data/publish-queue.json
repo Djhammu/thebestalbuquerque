@@ -2846,8 +2846,8 @@
           "best albuquerque car wash",
           "best car wash in albuquerque"
         ],
-        "status": "queued",
-        "batch": null
+        "status": "done",
+        "batch": "bj"
       },
       {
         "keyword": "best car wrap shop albuquerque",
@@ -7752,8 +7752,8 @@
         "keyword": "best shops in old town albuquerque",
         "slug": "best-shops-in-old-town-albuquerque",
         "aliases": [],
-        "status": "queued",
-        "batch": null
+        "status": "done",
+        "batch": "bj"
       },
       {
         "keyword": "best stores in albuquerque",
@@ -9529,8 +9529,8 @@
     ]
   },
   "summary": {
-    "done": 116,
-    "queued": 985,
+    "done": 118,
+    "queued": 983,
     "skipped": 5
   }
 }

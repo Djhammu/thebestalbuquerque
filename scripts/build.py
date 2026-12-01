@@ -25,7 +25,7 @@ BUILD_DATE_STR = _BUILD_TODAY.strftime("%B %d, %Y").replace(" 0", " ")
 ROOT = Path(__file__).resolve().parent.parent
 DATA_DIR = ROOT / "data"
 OUT = ROOT / "public"
-BATCHES = ["batch-%s" % c for c in "abcdefghijklmnopqrstuvwxyz"] + ["batch-aa", "batch-ab", "batch-ac", "batch-ad", "batch-ae", "batch-af", "batch-ag", "batch-ah", "batch-ai", "batch-aj", "batch-ak", "batch-al", "batch-am", "batch-an", "batch-ao", "batch-ap", "batch-aq", "batch-ar", "batch-as", "batch-at", "batch-au", "batch-av", "batch-aw", "batch-ax", "batch-ay", "batch-az", "batch-ba", "batch-bb", "batch-bc", "batch-bd", "batch-be", "batch-bf", "batch-bg", "batch-bh", "batch-bi"]
+BATCHES = ["batch-%s" % c for c in "abcdefghijklmnopqrstuvwxyz"] + ["batch-aa", "batch-ab", "batch-ac", "batch-ad", "batch-ae", "batch-af", "batch-ag", "batch-ah", "batch-ai", "batch-aj", "batch-ak", "batch-al", "batch-am", "batch-an", "batch-ao", "batch-ap", "batch-aq", "batch-ar", "batch-as", "batch-at", "batch-au", "batch-av", "batch-aw", "batch-ax", "batch-ay", "batch-az", "batch-ba", "batch-bb", "batch-bc", "batch-bd", "batch-be", "batch-bf", "batch-bg", "batch-bh", "batch-bi", "batch-bj"]
 SITE_NAME = "The Best Albuquerque"
 DOMAIN = "https://thebestalbuquerque.com"
 UPDATED = "November 2026"
@@ -44,7 +44,8 @@ CATEGORIES = [
               "dealerships customers actually trust, ranked by real reviews."),
      "keywords": ["best used car dealerships albuquerque reviews",
                   "best ford dealerships albuquerque reviews",
-                  "best car rental albuquerque airport"]},
+                  "best car rental albuquerque airport",
+                  "best car wash in albuquerque"]},
     {"slug": "trucks-and-commercial-vehicles", "name": "Trucks and Commercial Vehicles",
      "tag": "Rigs, work trucks and the shops that keep them running",
      "desc": ("Work trucks, box trucks and heavy duty rigs. The dealers and "
@@ -172,7 +173,8 @@ CATEGORIES = [
                  "best jewelry stores albuquerque",
                  "best thrift stores albuquerque",
                  "best mattress store in albuquerque",
-                 "best adult stores in albuquerque"]},
+                 "best adult stores in albuquerque",
+                 "best shops in old town albuquerque"]},
     {"slug": "beauty-and-wellness", "name": "Beauty and Wellness",
      "tag": "Look good, feel good",
      "desc": ("Salons, spas, barbers and wellness studios, ranked by what "
@@ -317,7 +319,9 @@ LATEST_KEYWORDS = ["best commercial truck dealerships albuquerque",
                    "best authentic mexican food in albuquerque",
                    "best storage units in albuquerque",
                    "best mexican food in albuquerque",
-                   "best internet provider in albuquerque"]
+                   "best internet provider in albuquerque",
+                   "best shops in old town albuquerque",
+                   "best car wash in albuquerque"]
 
 # ---------------------------------------------------------------- helpers
 def slugify(keyword: str) -> str:
