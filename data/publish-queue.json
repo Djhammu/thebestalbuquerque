@@ -4473,8 +4473,8 @@
           "best food truck albuquerque",
           "best food trucks albuquerque"
         ],
-        "status": "queued",
-        "batch": null
+        "status": "done",
+        "batch": "bl"
       },
       {
         "keyword": "best french restaurant in albuquerque",
@@ -5201,8 +5201,8 @@
           "best new restaurant albuquerque",
           "best new restaurants albuquerque"
         ],
-        "status": "queued",
-        "batch": null
+        "status": "done",
+        "batch": "bl"
       },
       {
         "keyword": "best night clubs in albuquerque",
@@ -9529,8 +9529,8 @@
     ]
   },
   "summary": {
-    "done": 120,
-    "queued": 981,
+    "done": 122,
+    "queued": 979,
     "skipped": 5
   }
 }

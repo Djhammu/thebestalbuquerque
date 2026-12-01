@@ -1,0 +1,842 @@
+[
+  {
+    "businesses": [
+      {
+        "address": "6300 San Mateo Blvd NE Ste I-1, Albuquerque, NM 87109",
+        "best_for": "Italian ice and exotic snacks",
+        "doctor": null,
+        "hours": null,
+        "image_url": "https://www.eventeny.com/users/pic/1089304-business-picture-737vr0rp0zvz1756508288-1200.jpg",
+        "insurance_accepted": null,
+        "languages": null,
+        "license_warning": null,
+        "limited_reviews": false,
+        "name": "Pop Pop's Italian Ice & Exotic Snacks",
+        "phone": "(505) 750-4726",
+        "price_range": "$",
+        "rank": 1,
+        "rating": 4.9,
+        "review_count": 751,
+        "review_source": "Google",
+        "reviews": [
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "Reviewers give Pop Pop's 4.9 stars across 751 Google reviews, the highest rating on this list, for Italian ice and exotic snacks near Coronado Center."
+          },
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "With 751 reviews behind it, Pop Pop's holds the second largest review base on this list, behind only Dogos V.I.P."
+          }
+        ],
+        "services": [
+          "Italian Ice",
+          "Exotic Snacks",
+          "Takeout"
+        ],
+        "specialty": "Italian ice and exotic snacks truck",
+        "website": null,
+        "why_it_ranks": "A 4.9 on 751 Google reviews, the highest rating and the second largest review base on this list, for an Italian ice and exotic snacks truck near Coronado Center.",
+        "years_experience": null
+      },
+      {
+        "address": "6125 Montgomery Blvd NE Ste 5, Albuquerque, NM 87109",
+        "best_for": "Sonoran hot dogs on Montgomery",
+        "doctor": null,
+        "hours": null,
+        "image_url": "https://cn-geo1.uber.com/image-proc/resize/eats/format=webp/width=550/height=440/quality=70/srcb64=aHR0cHM6Ly90Yi1zdGF0aWMudWJlci5jb20vcHJvZC9pbWFnZS1wcm9jL3Byb2Nlc3NlZF9pbWFnZXMvY2EzOWIzNTkxODEzZGM3NWE1MmM3Mzk2ZGFmNWM1ODQvYTE5YmIwOTY5MjMxMGRmZDQxZTQ5YTk2YzQyNGIzYTYuanBlZw==",
+        "insurance_accepted": null,
+        "languages": null,
+        "license_warning": null,
+        "limited_reviews": false,
+        "name": "Dogos V.I.P",
+        "phone": "(505) 492-2553",
+        "price_range": "$",
+        "rank": 2,
+        "rating": 4.6,
+        "review_count": 846,
+        "review_source": "Google",
+        "reviews": [
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "Reviewers give Dogos V.I.P 4.6 stars across 846 Google reviews, the largest review base of any food truck on this list, for Sonoran style hot dogs."
+          },
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "The Sonoran style dogs come bacon wrapped and loaded with beans, onions, tomato, mayo and mustard."
+          }
+        ],
+        "services": [
+          "Sonoran Hot Dogs",
+          "Bacon Wrapped Hot Dogs",
+          "Takeout"
+        ],
+        "specialty": "Sonoran hot dog truck",
+        "website": null,
+        "why_it_ranks": "A 4.6 on 846 Google reviews, the largest review base of any food truck here, for Sonoran style hot dogs on Montgomery Boulevard.",
+        "years_experience": null
+      },
+      {
+        "address": "4801 Central Ave NW, Albuquerque, NM 87105",
+        "best_for": "Late night tacos and tortas",
+        "doctor": null,
+        "hours": "Monday: Closed; Tuesday to Thursday 6:00 PM to 11:30 PM; Friday 6:00 PM to 1:30 AM; Saturday 2:30 PM to 2:30 AM; Sunday 2:30 PM to 11:00 PM",
+        "image_url": "https://bestfoodtrucks.mo.cloudinary.net/https://bft-production.storage.googleapis.com/resources/trucks/9110/images/original/-.jpg?1722757128&tx=f_auto,c_limit,g_center,w_3840,q_75&resource_type=image",
+        "insurance_accepted": null,
+        "languages": null,
+        "license_warning": null,
+        "limited_reviews": false,
+        "name": "Taco Bus",
+        "phone": "(505) 301-7512",
+        "price_range": "$",
+        "rank": 3,
+        "rating": 4.6,
+        "review_count": 705,
+        "review_source": "Google",
+        "reviews": [
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "Reviewers say the tacos and tortas taste like real Mexican street food, and the Fuego Burger gets named again and again as the thing to order."
+          },
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "People praise the friendly staff and the fun of eating inside a converted bus, which reviewers say is half the experience."
+          }
+        ],
+        "services": [
+          "Tacos",
+          "Tortas",
+          "Fuego Burger",
+          "Takeout",
+          "Delivery"
+        ],
+        "specialty": "Tacos",
+        "website": "https://tacobusnm.com",
+        "why_it_ranks": "A 4.6 on 705 Google reviews, the third largest review base on this list, for a converted bus serving tacos and tortas late into the night on Central Avenue.",
+        "years_experience": null
+      },
+      {
+        "address": "4545 Alameda Blvd NE, Albuquerque, NM 87113",
+        "best_for": "Tacos and Mexican street food",
+        "doctor": null,
+        "hours": null,
+        "image_url": "https://images.squarespace-cdn.com/content/v1/64d99ec1391a2520151054a5/1750117320357-OJJJYNUZO2G7WFFOIUQO/Rio_Tacos.JPEG?format=1500w",
+        "insurance_accepted": null,
+        "languages": null,
+        "license_warning": null,
+        "limited_reviews": false,
+        "name": "RioTacos Co",
+        "phone": "(505) 357-1408",
+        "price_range": "$",
+        "rank": 4,
+        "rating": 4.7,
+        "review_count": 590,
+        "review_source": "Google",
+        "reviews": [
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "Reviewers give RioTacos Co 4.7 stars across 590 Google reviews, one of the highest ratings on this list, for tacos and Mexican street food on Alameda Boulevard."
+          },
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "With 590 reviews behind it, RioTacos holds the fourth largest review base on this list."
+          }
+        ],
+        "services": [
+          "Tacos",
+          "Mexican Street Food",
+          "Takeout"
+        ],
+        "specialty": "Taco truck and Mexican street food",
+        "website": null,
+        "why_it_ranks": "A 4.7 on 590 Google reviews for a taco truck on Alameda Boulevard with one of the highest ratings on this list.",
+        "years_experience": null
+      },
+      {
+        "address": "6002 Edith Blvd NE, Albuquerque, NM 87107",
+        "best_for": "Chicken sandwiches and smash burgers",
+        "doctor": null,
+        "hours": null,
+        "image_url": "https://lh3.googleusercontent.com/p/AF1QipN9Lo4o4AsyBxrSPkKHfMk_TK08i6ENGjBakk7a=w1200-h630-k-n-rw",
+        "insurance_accepted": null,
+        "languages": null,
+        "license_warning": null,
+        "limited_reviews": false,
+        "name": "No Mames Chicken and Smash",
+        "phone": "(505) 720-0430",
+        "price_range": "$",
+        "rank": 5,
+        "rating": 4.8,
+        "review_count": 362,
+        "review_source": "Google",
+        "reviews": [
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "Reviewers give No Mames 4.8 stars across 362 Google reviews, tied for the second highest rating on this list, for chicken sandwiches and smash burgers."
+          },
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "With 362 reviews behind it, No Mames holds the seventh largest review base on this list."
+          }
+        ],
+        "services": [
+          "Chicken Sandwiches",
+          "Smash Burgers",
+          "Takeout"
+        ],
+        "specialty": "Chicken sandwiches and smash burgers truck",
+        "website": null,
+        "why_it_ranks": "A 4.8 on 362 Google reviews for a chicken and smash burger truck on Edith Boulevard, tied for the second highest rating on this list.",
+        "years_experience": null
+      },
+      {
+        "address": "3239 Girard Blvd NE, Albuquerque, NM 87107",
+        "best_for": "Hawaiian barbecue plate lunches",
+        "doctor": null,
+        "hours": null,
+        "image_url": "https://www.eventeny.com/users/pic/1089056-business-logo-3j7zy3rjclyl1730273550-1200.jpeg",
+        "insurance_accepted": null,
+        "languages": null,
+        "license_warning": null,
+        "limited_reviews": false,
+        "name": "Kimo's Hawaiian BBQ",
+        "phone": "(505) 582-2797",
+        "price_range": "$",
+        "rank": 6,
+        "rating": 4.4,
+        "review_count": 582,
+        "review_source": "Google",
+        "reviews": [
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "Reviewers give Kimo's Hawaiian BBQ 4.4 stars across 582 Google reviews, the fifth largest review base on this list, for Hawaiian plate lunches."
+          },
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "The plate lunches pair grilled meat with rice and macaroni salad, the classic Hawaiian format."
+          }
+        ],
+        "services": [
+          "Hawaiian Barbecue",
+          "Plate Lunches",
+          "Takeout"
+        ],
+        "specialty": "Hawaiian barbecue truck",
+        "website": null,
+        "why_it_ranks": "A 4.4 on 582 Google reviews for a Hawaiian barbecue truck on Girard Boulevard, with the fifth largest review base on this list.",
+        "years_experience": null
+      },
+      {
+        "address": "8020 Central Ave SE, Albuquerque, NM 87108",
+        "best_for": "Tacos on Central Avenue",
+        "doctor": null,
+        "hours": null,
+        "image_url": "https://lh3.googleusercontent.com/places/ANXAkqHNS6g47uCHe6tobVgL1TwgTfP-FTK44NYR73oK_7El3oJn08ZVhbM2mUReCJPEumoVPZu8MgkCsJOMJ_oSZkk7lsL-k3gGRw=s1600-w480",
+        "insurance_accepted": null,
+        "languages": null,
+        "license_warning": null,
+        "limited_reviews": false,
+        "name": "Sanchez Tacos #1",
+        "phone": "(505) 489-7194",
+        "price_range": "$",
+        "rank": 7,
+        "rating": 4.2,
+        "review_count": 556,
+        "review_source": "Google",
+        "reviews": [
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "Reviewers give Sanchez Tacos #1 4.2 stars across 556 Google reviews, the sixth largest review base on this list, for straightforward tacos on Central Avenue SE."
+          },
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "The truck keeps a simple menu of classic tacos with the usual fillings and salsas."
+          }
+        ],
+        "services": [
+          "Tacos",
+          "Takeout"
+        ],
+        "specialty": "Taco truck",
+        "website": null,
+        "why_it_ranks": "A 4.2 on 556 Google reviews for a taco truck on Central Avenue SE, with the sixth largest review base on this list.",
+        "years_experience": null
+      },
+      {
+        "address": "616 Lomas Blvd NW Ste B, Albuquerque, NM 87102",
+        "best_for": "Mexican street food downtown",
+        "doctor": null,
+        "hours": null,
+        "image_url": "https://assets.sagemenu.com/vamos-con-gloria-albuquerque/header/header00-2.webp",
+        "insurance_accepted": null,
+        "languages": null,
+        "license_warning": null,
+        "limited_reviews": false,
+        "name": "vamos con Gloria",
+        "phone": "(505) 600-2045",
+        "price_range": "$",
+        "rank": 8,
+        "rating": 4.8,
+        "review_count": 195,
+        "review_source": "Google",
+        "reviews": [
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "Reviewers give vamos con Gloria 4.8 stars across 195 Google reviews, tied for the second highest rating on this list, for Mexican street food on Lomas Boulevard."
+          },
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "With 195 reviews behind it, vamos con Gloria holds the smallest review base in the top 10 here."
+          }
+        ],
+        "services": [
+          "Tacos",
+          "Mexican Street Food",
+          "Takeout"
+        ],
+        "specialty": "Mexican street food truck",
+        "website": null,
+        "why_it_ranks": "A 4.8 on 195 Google reviews for a Mexican street food truck on Lomas Boulevard, tied for the second highest rating on this list.",
+        "years_experience": null
+      },
+      {
+        "address": "2130 Juan Tabo Blvd NE, Albuquerque, NM 87112",
+        "best_for": "Street tacos on Juan Tabo",
+        "doctor": null,
+        "hours": null,
+        "image_url": "https://lh3.googleusercontent.com/places/ANXAkqE5lCuHxpNPQTZWlwExdQMhAnTrE36RAGhwyqxSUfFCOqzMf8erMPq86C2uHwr-ngHL4cvzwefDASIwGHIcSR4iXjS9gDWYbg=s1600-w480",
+        "insurance_accepted": null,
+        "languages": null,
+        "license_warning": null,
+        "limited_reviews": false,
+        "name": "Tacos la Mordida",
+        "phone": "(505) 850-8871",
+        "price_range": "$",
+        "rank": 9,
+        "rating": 4.4,
+        "review_count": 307,
+        "review_source": "Google",
+        "reviews": [
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "Reviewers give Tacos la Mordida 4.4 stars across 307 Google reviews for street tacos on Juan Tabo Boulevard."
+          },
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "With 307 reviews behind it, Tacos la Mordida holds the eighth largest review base on this list."
+          }
+        ],
+        "services": [
+          "Tacos",
+          "Takeout"
+        ],
+        "specialty": "Street taco truck",
+        "website": null,
+        "why_it_ranks": "A 4.4 on 307 Google reviews for a street taco truck on Juan Tabo Boulevard.",
+        "years_experience": null
+      },
+      {
+        "address": "529 Adams St NE, Albuquerque, NM 87108",
+        "best_for": "Indian street food on Adams Street",
+        "doctor": null,
+        "hours": null,
+        "image_url": "https://assets.sagemenu.com/tikka-spice-desi-street-food-truck-albuquerque-2/gallery/gallery06-2.webp",
+        "insurance_accepted": null,
+        "languages": null,
+        "license_warning": null,
+        "limited_reviews": false,
+        "name": "Tikka Spice + Kukri",
+        "phone": "(505) 706-2068",
+        "price_range": "$",
+        "rank": 10,
+        "rating": 4.2,
+        "review_count": 237,
+        "review_source": "Google",
+        "reviews": [
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "Reviewers give Tikka Spice + Kukri 4.2 stars across 237 Google reviews for Indian street food on Adams Street."
+          },
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "With 237 reviews behind it, Tikka Spice holds the ninth largest review base on this list."
+          }
+        ],
+        "services": [
+          "Indian Street Food",
+          "Tikka Dishes",
+          "Takeout"
+        ],
+        "specialty": "Indian street food truck",
+        "website": null,
+        "why_it_ranks": "A 4.2 on 237 Google reviews for an Indian street food truck on Adams Street.",
+        "years_experience": null
+      }
+    ],
+    "keyword": "best food trucks in albuquerque",
+    "ratings_pulled": "2026-12-01",
+    "slug": "best-food-trucks-in-albuquerque"
+  },
+  {
+    "businesses": [
+      {
+        "address": "8050 Academy Rd NE #101, Albuquerque, NM 87111",
+        "best_for": "Personal hot pots and boba tea",
+        "doctor": null,
+        "hours": "Sun to Thu 12:00 PM to 9:00 PM; Fri to Sat 12:00 PM to 9:30 PM",
+        "image_url": "https://d1w7312wesee68.cloudfront.net/XIWToy7Ka5huvkDufhKxyKQH0QujdblkfoS5RM9Y5bY/ext:webp/quality:85/plain/s3://toast-sites-resources-prod/restaurantImages/a178a171-c624-4fc5-b832-3444fd9e353f/JM_05040.jpg",
+        "insurance_accepted": null,
+        "languages": null,
+        "license_warning": null,
+        "limited_reviews": false,
+        "name": "Tasty Pot",
+        "phone": "(505) 717-2190",
+        "price_range": "$$",
+        "rank": 1,
+        "rating": 4.5,
+        "review_count": 1023,
+        "review_source": "Google",
+        "reviews": [
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "Reviewers call the food fresh and authentic tasting and praise the staff, and the cat faced robot Bella delivers food to tables."
+          },
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "With 1,023 reviews behind it, Tasty Pot holds the largest review base on this list."
+          }
+        ],
+        "services": [
+          "Signature Ramen Hot Pot",
+          "Sichuan Hot Pot",
+          "Taiwanese Supreme Hot Pot",
+          "Beef Hot Pot",
+          "Pork Fried Dumplings",
+          "Tiger Pearl Milk Tea",
+          "Boba Tea",
+          "Sizzling Plates"
+        ],
+        "specialty": "Taiwanese single serve hot pot and boba",
+        "website": "https://tastypotnm.com",
+        "why_it_ranks": "A 4.5 on 1,023 Google reviews, the largest review base on this list, for a Taiwanese hot pot spot that opened on Academy Road in 2025.",
+        "years_experience": null
+      },
+      {
+        "address": "125 2nd St NW, Albuquerque, NM 87102",
+        "best_for": "Upscale New Mexican dinner downtown",
+        "doctor": null,
+        "hours": null,
+        "image_url": "https://assets.simpleviewinc.com/simpleview/image/upload/c_fill,h_768,q_75,w_810/v1/crm/albuquerque/G-Toti-Patio-2---Photo-by-Will-Adams_81B292B2-DD5E-0CA0-F0C33D693D9DD889-81b27366dc724fd_81b2be49-b2cc-9c0f-dac6ff46f0dbf704.jpg",
+        "insurance_accepted": null,
+        "languages": null,
+        "license_warning": null,
+        "limited_reviews": false,
+        "name": "CHAR",
+        "phone": "(505) 923-9080",
+        "price_range": "$$$",
+        "rank": 2,
+        "rating": 4.7,
+        "review_count": 521,
+        "review_source": "Google",
+        "reviews": [
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "Reviewers praise the live fire cooking on the Josper grill and the rooftop lounge upstairs."
+          },
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "With 521 reviews behind it, CHAR holds the second largest review base on this list."
+          }
+        ],
+        "services": [
+          "Josper Grilled Steaks",
+          "Roasted Bone Marrow",
+          "Mushroom Tostadas",
+          "Grilled Shrimp",
+          "Craft Cocktails",
+          "Rooftop Lounge"
+        ],
+        "specialty": "Modern New Mexican dining in Hotel Andaluz",
+        "website": "https://hotelandaluz.com/dine-and-drink/",
+        "why_it_ranks": "A 4.7 on 521 Google reviews for a modern New Mexican restaurant inside Hotel Andaluz that opened in March 2025.",
+        "years_experience": null
+      },
+      {
+        "address": "7200 Montgomery Blvd NE Ste A2, Albuquerque, NM 87109",
+        "best_for": "Quick Korean gimbap lunch",
+        "doctor": null,
+        "hours": null,
+        "image_url": "https://iprsoftwaremedia.com/175/files/20255/684ae0e63d6332f7f4d5b35c_SeoulGimbap_Thumbnail/SeoulGimbap_Thumbnail_hero.png",
+        "insurance_accepted": null,
+        "languages": null,
+        "license_warning": null,
+        "limited_reviews": false,
+        "name": "Seoul Gimbap",
+        "phone": "(585) 284-7775",
+        "price_range": "$",
+        "rank": 3,
+        "rating": 4.9,
+        "review_count": 250,
+        "review_source": "Google",
+        "reviews": [
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "Customers call the bulgogi beef and gochujang chicken gimbap the flavors to try first, and praise the quick grab and go format."
+          },
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "With 250 reviews behind it, Seoul Gimbap holds the fifth largest review base on this list."
+          }
+        ],
+        "services": [
+          "Bulgogi Beef Gimbap",
+          "Spicy Tuna Mayo Gimbap",
+          "Gochujang Chicken Gimbap",
+          "Spicy K-BBQ Pork Gimbap",
+          "Buldak Chicken Mayo Gimbap",
+          "Miso Soup",
+          "Mango Iced Tea",
+          "Combo Meals"
+        ],
+        "specialty": "Korean triangle gimbap shop",
+        "website": "https://seoulgimbap.com",
+        "why_it_ranks": "A 4.9 on 250 Google reviews, the highest rating on this list, for a Korean gimbap shop whose first brick and mortar store opened in September 2026.",
+        "years_experience": null
+      },
+      {
+        "address": "5021 Pan American Fwy NE, Albuquerque, NM 87109",
+        "best_for": "Detroit style pizza and family dinner",
+        "doctor": null,
+        "hours": "Sun to Thu 11:00 AM to 9:00 PM; Fri to Sat 11:00 AM to 10:00 PM",
+        "image_url": "https://images.getbento.com/accounts/9d94e245822eaa4ff133df155beacc02/media/images/51215Tula-s_Sunset.jpg?w=1200&fit=crop&auto=compress,format&cs=origin&h=600",
+        "insurance_accepted": null,
+        "languages": null,
+        "license_warning": null,
+        "limited_reviews": false,
+        "name": "Tula's Kitchen",
+        "phone": "(505) 985-5599",
+        "price_range": "$$",
+        "rank": 4,
+        "rating": 4.4,
+        "review_count": 449,
+        "review_source": "Google",
+        "reviews": [
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "Reviewers call the Pan American room warm and lovely, and say the food is great at both Tula's locations."
+          },
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "With 449 reviews behind it, Tula's holds the third largest review base on this list."
+          }
+        ],
+        "services": [
+          "Detroit Style Pizza",
+          "Grilled Chicken Skewers",
+          "Flatbread Pizza",
+          "Grilled Cheese",
+          "Berry Patch Salad",
+          "Chicken Pita",
+          "Steak Skewers",
+          "Craft Cocktails"
+        ],
+        "specialty": "Modern casual restaurant and Detroit style pizza",
+        "website": "https://www.tulaskitchen.com/location/pan-american-jefferson/",
+        "why_it_ranks": "A 4.4 on 449 Google reviews for the second Tula's Kitchen, on Pan American Freeway, which opened in January 2025.",
+        "years_experience": null
+      },
+      {
+        "address": "10660 Unser Blvd NW, Albuquerque, NM 87114",
+        "best_for": "Japanese breakfast and souffle pancakes",
+        "doctor": null,
+        "hours": "Daily 8:00 AM to 3:00 PM",
+        "image_url": "https://b4385483.assetcdn.net/2.0/4385483/wp-content/uploads/2026/09/ShokuHouse05.png?lossy=2&strip=1&webp=1",
+        "insurance_accepted": null,
+        "languages": null,
+        "license_warning": null,
+        "limited_reviews": false,
+        "name": "Shoku House",
+        "phone": "(505) 361-1824",
+        "price_range": "$$",
+        "rank": 5,
+        "rating": 4.5,
+        "review_count": 291,
+        "review_source": "Google",
+        "reviews": [
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "Reviewers call it the best breakfast place they have tried, praising the souffle pancakes and the steak sando."
+          },
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "With 291 reviews behind it, Shoku House holds the fourth largest review base on this list."
+          }
+        ],
+        "services": [
+          "Japanese Souffle Pancakes",
+          "Shokupan Sandos",
+          "Steak Sando",
+          "Omurice",
+          "Agedashi Tofu",
+          "Kyoto Dream Matcha",
+          "Egg Salad Sandwich",
+          "Matcha Drinks"
+        ],
+        "specialty": "Japanese cafe for breakfast and lunch",
+        "website": null,
+        "why_it_ranks": "A 4.5 on 291 Google reviews for a Japanese breakfast and lunch cafe on Unser Boulevard that opened in August 2026.",
+        "years_experience": null
+      },
+      {
+        "address": "414 Central Ave SE, Albuquerque, NM 87102",
+        "best_for": "Natural wine and adventurous small plates",
+        "doctor": null,
+        "hours": "Wed to Sun 4:00 PM to 10:00 PM; closed Monday and Tuesday",
+        "image_url": "https://assets.simpleviewinc.com/simpleview/image/upload/c_fill,h_768,q_75,w_810/v1/crm/albuquerque/DRU04541_3B0CA83F-37DF-4F3B-876203159C848958_8e2d62f1-3d5d-426c-893a77c0d168c72f.jpg",
+        "insurance_accepted": null,
+        "languages": null,
+        "license_warning": null,
+        "limited_reviews": false,
+        "name": "Wolf 'n' Swallow",
+        "phone": null,
+        "price_range": "$$",
+        "rank": 6,
+        "rating": 4.6,
+        "review_count": 122,
+        "review_source": "Google",
+        "reviews": [
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "Reviewers praise the caviar flight and the natural wines, and call the room funky and artistic."
+          },
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "With 122 reviews behind it, Wolf 'n' Swallow holds the seventh largest review base on this list."
+          }
+        ],
+        "services": [
+          "Caviar",
+          "Deviled Eggs",
+          "Steak Frites",
+          "Natural Wine",
+          "Small Plates",
+          "Tinned Fish",
+          "Fried Chicken Sandwich",
+          "Charcuterie"
+        ],
+        "specialty": "Natural wine bar and chaos cuisine",
+        "website": "https://wolfnswallow.com",
+        "why_it_ranks": "A 4.6 on 122 Google reviews for a natural wine bar on Central Avenue that opened in late August 2025.",
+        "years_experience": null
+      },
+      {
+        "address": "700 1st St NW, Albuquerque, NM 87102",
+        "best_for": "Gourmet grilled cheese and tomato soup",
+        "doctor": null,
+        "hours": null,
+        "image_url": "http://www.nmgastronome.com/wp-content/uploads/2026/11/SayCheese04.png",
+        "insurance_accepted": null,
+        "languages": null,
+        "license_warning": null,
+        "limited_reviews": false,
+        "name": "Say Cheese Downtown",
+        "phone": "(505) 226-2887",
+        "price_range": "$",
+        "rank": 7,
+        "rating": 4.7,
+        "review_count": 106,
+        "review_source": "Google",
+        "reviews": [
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "Reviewers praise the tomato soup and the grilled cheese, and call the cheese themed room a fun stop."
+          },
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "With 106 reviews behind it, Say Cheese holds the ninth largest review base on this list."
+          }
+        ],
+        "services": [
+          "Grilled Cheese Sandwiches",
+          "Tomato Soup",
+          "Tater Tots",
+          "Fried Cheese Curds",
+          "Parmesan Chips",
+          "Mama Mia Melt",
+          "Cheesecake Balls",
+          "Berry Cheesy Affair"
+        ],
+        "specialty": "Gourmet grilled cheese sandwiches",
+        "website": null,
+        "why_it_ranks": "A 4.7 on 106 Google reviews for a grilled cheese restaurant on First Street that opened in December 2025.",
+        "years_experience": null
+      },
+      {
+        "address": "5750 McMahon Blvd NW, Albuquerque, NM 87114",
+        "best_for": "Poke bowls and sushi on the west side",
+        "doctor": null,
+        "hours": "Daily 12:00 PM to 9:00 PM",
+        "image_url": "https://static.spotapps.co/new_website_videos/147707_videos/147707_video_desktop_v1.jpg",
+        "insurance_accepted": null,
+        "languages": null,
+        "license_warning": null,
+        "limited_reviews": false,
+        "name": "Ohana Hut",
+        "phone": "(505) 200-9897",
+        "price_range": "$$",
+        "rank": 8,
+        "rating": 4.0,
+        "review_count": 204,
+        "review_source": "Google",
+        "reviews": [
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "Reviewers praise the poke bowls and the sushi rolls, with the Hawaiian Japanese mix the draw."
+          },
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "With 204 reviews behind it, Ohana Hut holds the sixth largest review base on this list."
+          }
+        ],
+        "services": [
+          "Poke Bowls",
+          "Sushi",
+          "Sashimi",
+          "Spam Musubi",
+          "Oxtail Ramen",
+          "Chicken Teriyaki Bowl",
+          "Pot Stickers",
+          "Squid Salad"
+        ],
+        "specialty": "Hawaiian sushi and ramen",
+        "website": "https://ohanahutabq.com/",
+        "why_it_ranks": "A 4.0 on 204 Google reviews for a Hawaiian sushi and ramen spot whose first standalone restaurant opened at McMahon Marketplace in July 2026.",
+        "years_experience": null
+      },
+      {
+        "address": "105 Harvard Dr SE, Albuquerque, NM 87106",
+        "best_for": "Green chile cheeseburgers in the Bricklight District",
+        "doctor": null,
+        "hours": null,
+        "image_url": "https://media.bizj.us/view/img/12255327/outside-laguna-burger*1200xx4032-2268-0-378.jpg",
+        "insurance_accepted": null,
+        "languages": null,
+        "license_warning": null,
+        "limited_reviews": false,
+        "name": "Laguna Burger",
+        "phone": "(505) 352-8286",
+        "price_range": null,
+        "rank": 9,
+        "rating": 4.2,
+        "review_count": 152,
+        "review_source": "Google",
+        "reviews": [
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "Early reviewers rate the new Bricklight District location well, with the green chile cheeseburger the order most visitors name first."
+          },
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "Reviewers like the bright modern room and the patio, and note the location is still building its review base after opening in February 2025."
+          }
+        ],
+        "services": [
+          "Green Chile Cheeseburger",
+          "Certified Angus Beef Burgers",
+          "Milkshakes",
+          "Breakfast",
+          "Full Bar",
+          "Patio Seating"
+        ],
+        "specialty": "Burger joint in the Bricklight District, opened February 2025",
+        "website": "https://thelagunaburger.com",
+        "why_it_ranks": "A 4.2 on 152 Google reviews for the new Bricklight District location, opened February 2025, serving the same half pound green chile cheeseburger that made the original famous.",
+        "years_experience": null
+      },
+      {
+        "address": "40 Tramway Rd NE, Albuquerque, NM 87122",
+        "best_for": "Breakfast and lunch with a tram view",
+        "doctor": null,
+        "hours": null,
+        "image_url": "https://stephabegg.com/wp-content/uploads/2026/10/20261011_Estrellada_007.jpg",
+        "insurance_accepted": null,
+        "languages": null,
+        "license_warning": null,
+        "limited_reviews": false,
+        "name": "The Homestead Cafe",
+        "phone": "(505) 339-7142",
+        "price_range": "$$",
+        "rank": 10,
+        "rating": 4.0,
+        "review_count": 118,
+        "review_source": "Google",
+        "reviews": [
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "Reviewers praise the green chile BLT and the specialty lattes, and call the patio view over the city the real draw."
+          },
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "With 118 reviews behind it, The Homestead Cafe holds the eighth largest review base on this list."
+          }
+        ],
+        "services": [
+          "Green Chile BLT",
+          "Green Chile Cheeseburger",
+          "Chef's Salad",
+          "Specialty Lattes",
+          "S'mores Latte",
+          "Sunday Brunch",
+          "Cocktails",
+          "Coffee Flights"
+        ],
+        "specialty": "New Mexico bistro and cafe at the tram base",
+        "website": "https://homesteadabq.com",
+        "why_it_ranks": "A 4.0 on 118 Google reviews for a New Mexico bistro at the base of the Sandia Peak Tram that opened in August 2025.",
+        "years_experience": null
+      }
+    ],
+    "keyword": "best new restaurants in albuquerque",
+    "ratings_pulled": "2026-12-01",
+    "slug": "best-new-restaurants-in-albuquerque"
+  }
+]
