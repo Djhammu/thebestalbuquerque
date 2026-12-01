@@ -1,6 +1,6 @@
 # The Best Albuquerque
 
-> The Best Albuquerque is an independent directory of the best businesses in Albuquerque, New Mexico. It publishes hand researched top 10 lists built from real ratings and real customer reviews, with one real photo per business. No ads, no paid placements. 74 top 10 lists, 716 businesses reviewed. Updated November 2026.
+> The Best Albuquerque is an independent directory of the best businesses in Albuquerque, New Mexico. It publishes hand researched top 10 lists built from real ratings and real customer reviews, with one real photo per business. No ads, no paid placements. 76 top 10 lists, 727 businesses reviewed. Updated November 2026.
 
 Every list is ranked by one formula: rating times log10 of review count plus one. Businesses with under 20 reviews are flagged Limited reviews, never excluded. Rankings reflect public reviews, not professional endorsement.
 
@@ -81,6 +81,7 @@ Every list is ranked by one formula: rating times log10 of review count plus one
 - [Best Coffee in Albuquerque](https://thebestalbuquerque.com/best-coffee-in-albuquerque/): Top 10. Highest ranked: Zendo Coffee (4.7, 1381 reviews).
 - [Best Salads in Albuquerque](https://thebestalbuquerque.com/best-salads-in-albuquerque/): Top 10. Highest ranked: Dion's Pizza (4.5, 3355 reviews).
 - [Best Ice Cream in Albuquerque](https://thebestalbuquerque.com/best-ice-cream-in-albuquerque/): Top 10. Highest ranked: I Scream Ice Cream (4.9, 1673 reviews).
+- [Best Biscochitos in Albuquerque](https://thebestalbuquerque.com/best-biscochitos-in-albuquerque/): Top 10. Highest ranked: Golden Crown Panaderia (4.6, 2063 reviews).
 
 ## Legal Services
 - [Best Lawyers in Albuquerque](https://thebestalbuquerque.com/best-lawyers-in-albuquerque/): Top 10. Highest ranked: Glenn Smith Valdez (5.0, 2594 reviews).
@@ -95,6 +96,9 @@ Every list is ranked by one formula: rating times log10 of review count plus one
 
 ## Real Estate
 - [Best Affordable Apartments in Albuquerque](https://thebestalbuquerque.com/best-affordable-apartments-in-albuquerque/): Top 10. Highest ranked: Eagle Point Apartments (3.8, 387 reviews).
+
+## Events and Entertainment
+- [Best Public Golf Courses in Albuquerque](https://thebestalbuquerque.com/best-public-golf-courses-in-albuquerque/): Top 10. Highest ranked: Sandia Golf Club (4.5, 507 reviews).
 
 ## About this site
 - [About](https://thebestalbuquerque.com/about/): What this site is and how it stays independent.
