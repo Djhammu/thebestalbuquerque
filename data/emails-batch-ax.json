@@ -1,0 +1,59 @@
+[
+  {
+    "businesses": [
+      {
+        "email": "aidensautorepair04@gmail.com",
+        "name": "Aiden's Diesel & Auto Repair",
+        "source": "Own site aidensdieselautorepair.com Contact & Location block lists aidensautorepair04@gmail.com alongside (505) 242-0669 and 1515 Coors Blvd NW; corroborated by the business's own Facebook ads (2026-05-19, 2026-06-02) publishing the same address. Gmail, but the business's only published email on its own site (same class as the Sadie's gilbert@ precedent)"
+      },
+      {
+        "email": "btbautomotiverepair@gmail.com",
+        "name": "By The Book Diesel & Auto Repair",
+        "source": "Own site btbautomotive.com contact block (fetched directly): btbautomotiverepair@gmail.com with (505) 299-3421 and 2401 Wyoming Blvd NE, matching the batch entry's address and phone. NOTE: bythebookrepairs.com (the URL in batch-ax.json) shows a different address/phone (8400 Washington St NE, (505) 344-7758) and a different email bythebookrepairs@gmail.com \u2014 that site looks stale/moved; the btbautomotive.com contact matches the listed business, so it is used. Parent may want to update the website field in batch-ax.json to btbautomotive.com"
+      },
+      {
+        "email": null,
+        "name": "On-Site Diesel Truck & Trailer Repair",
+        "source": "Own site roadrescueabq.com (fetched directly, homepage): phone (505) 400-4958 only, no email anywhere. Google Business profile phone-only; Facebook page (Onsite Fleet Services) phone-only. No email published anywhere"
+      }
+    ],
+    "keyword": "best truck repair in albuquerque",
+    "slug": "best-truck-repair-in-albuquerque"
+  },
+  {
+    "keyword": "best pet stores in albuquerque",
+    "slug": "best-pet-stores-in-albuquerque",
+    "businesses": [
+      {
+        "email": null,
+        "name": "PetSmart",
+        "source": "No verifiable customer email: ThreeBestRated lists cs@petsmart.com but Elliott.org lists customercare@petsmart.com, and PetSmart's own corporate contact page publishes no customer email (phone/form only) \u2014 conflicting, so neither used"
+      },
+      {
+        "email": "contact@clarkspets.com",
+        "name": "Clark's Pet Emporium",
+        "source": "ThreeBestRated listing for the ABQ store (contact@clarkspets.com with 4914 Lomas Blvd NE and both phones); own site clarkspets.com is form-only (contact page fetched directly, no email string)"
+      },
+      {
+        "email": null,
+        "name": "Long Leash On Life",
+        "source": "Own site homepage + about page fetched directly: phone (505) 299-8800 / online store only, no email anywhere; targeted search found no published email (Prospeo result was a different org, New Leash on Life USA)"
+      },
+      {
+        "email": "info@boofysbest.com",
+        "name": "Boofy's Best for Pets",
+        "source": "Own site boofysbest.com homepage, mailto link, fetched directly"
+      },
+      {
+        "email": null,
+        "name": "Three Dog Bakery",
+        "source": "Own site 3dogbakeryabq.com (http + https) loads, no email anywhere; voofla shows a masked placeholder only; hiring-notice email masked by Cloudflare protection, not recovered or guessed"
+      },
+      {
+        "email": "customerrelations@petco.com",
+        "name": "Petco",
+        "source": "Petco's own site (SMS Terms & Conditions, petco.com): 'contact Petco customer service at 877-738-6742 or customerrelations@petco.com'; corroborated by headquarterlocation, querysprout and donotpay"
+      }
+    ]
+  }
+]

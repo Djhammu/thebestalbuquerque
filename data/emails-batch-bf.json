@@ -1,0 +1,114 @@
+[
+  {
+    "businesses": [
+      {
+        "email": "2foolstavern@gmail.com",
+        "name": "Two Fools Tavern",
+        "source": "Own website 2foolstavern.com contact page (fetched via search index): 'Contact Us - 3211 Central Ave NE, (505) 265-7447, 2foolstavern@gmail.com'; ThreeBestRated pubs in Albuquerque contact block agrees (2foolstavern@gmail.com, 2foolstavern.com, (505) 265-7447)"
+      },
+      {
+        "email": "comments@lescombeswinery.com",
+        "name": "D.H. Lescombes Winery & Bistro",
+        "source": "Published by the business itself in its own TripAdvisor management response to a review of D.H. Lescombes Winery & Bistro Albuquerque: 'would you reach out to us at your leisure via email at comments@lescombeswinery.com' (same class as the Isleta/Los Poblanos TripAdvisor management-response precedent). Own site lescombeswinery.com contact page lists only department inboxes (hospitality@, wineclub@, shipping@, tastingroom@) and named individuals, all rejected. Rejected: eventscw@lescombeswinery.com (events inbox for the Cottonwood location) and marisol@lescombeswinery.com (named tour manager)"
+      },
+      {
+        "email": null,
+        "name": "La Reforma Brewery",
+        "source": "Own website lareforma.net and all directory listings publish phone (505) 717-1361 only, no email address published. Rejected: Prospeo and ZoomInfo email-format pages (pattern-guessing brokers, never used), so null (same finding as batch AH)"
+      },
+      {
+        "email": null,
+        "name": "O'Niell's Irish Pub",
+        "source": "Own website oniells.com (homepage and /contact fetched directly) publishes a contact form and phone (505) 293-1122 only, no email address anywhere; all directory listings publish phone only, so null"
+      },
+      {
+        "email": null,
+        "name": "Sister",
+        "source": "No email published anywhere (same finding as batches AZ and BA): ticket site sisterthebar.com publishes no email and its /contact path 404s; no email in any directory listing, so null"
+      },
+      {
+        "email": null,
+        "name": "Nexus Brewery & Restaurant",
+        "source": "Own site nexusbrewery.com publishes no general email. Rejected: Ken@nexusbrewery.com (named individual, owner Ken Carson Jr, from the business's own press release) and events@nexusbrewery.com (department-specific events inbox on the restaurant and smokehouse sites), so null"
+      },
+      {
+        "name": "Marble Brewery",
+        "email": "info@marblebrewery.com",
+        "source": "Crunchbase Contact Email (own site is contact-form only; directory-only caveat)"
+      },
+      {
+        "name": "Ex Novo Brewing Company",
+        "email": null,
+        "source": "No general contact email anywhere; own site is form-based; only events_abq@exnovobrew.com (private-events inbox, department-specific) and named-individual inboxes (joel@, dave@) exist, all rejected per precedent"
+      },
+      {
+        "name": "La Cumbre Brewing Co.",
+        "email": "beer@lacumbrebrewing.com",
+        "source": "Own site JSON-LD structured data on lacumbrebrewing.com (legalName block with matching address and phone)"
+      },
+      {
+        "name": "The 377 Brewery",
+        "email": null,
+        "source": "No email published anywhere; own site the377brewery.net bot-blocks fetches; the377brewery.com is a hijacked Thai slot site, not the brewery; phone only"
+      }
+    ],
+    "keyword": "best bars albuquerque",
+    "slug": "best-bars-albuquerque"
+  },
+  {
+    "businesses": [
+      {
+        "email": "originalcocinaazul@gmail.com",
+        "name": "The Original Cocina Azul",
+        "source": "Own website cocinaazul.com (fetched directly, re-verified 2026-12-01): 'Write us at originalcocinaazul@gmail.com' in the Contact us section for The Original Cocina Azul, 1134 Mountain Rd NW, alongside phone (505) 831-2500"
+      },
+      {
+        "email": null,
+        "name": "Church Street Cafe",
+        "source": "Own website churchstreetcafe.com (contact page fetched via search index) has a contact form only, no email address published anywhere; all directory listings publish phone (505) 247-8522 only, so null"
+      },
+      {
+        "email": "compadresabq@gmail.com",
+        "name": "Los Compadres Restaurant",
+        "source": "Own website compadresabq.com (fetched via search index): 'Call us at (505)-452-8091, Write us at compadresabq@gmail.com'"
+      },
+      {
+        "email": "comments@lescombeswinery.com",
+        "name": "D.H. Lescombes Winery & Bistro",
+        "source": "Published by the business itself in its own TripAdvisor management response to a review of D.H. Lescombes Winery & Bistro Albuquerque: 'would you reach out to us at your leisure via email at comments@lescombeswinery.com' (same class as the Isleta/Los Poblanos TripAdvisor management-response precedent). Own site lescombeswinery.com contact page lists only department inboxes (hospitality@, wineclub@, shipping@, tastingroom@) and named individuals, all rejected. Rejected: eventscw@lescombeswinery.com (events inbox for the Cottonwood location) and marisol@lescombeswinery.com (named tour manager)"
+      },
+      {
+        "email": null,
+        "name": "High Noon Restaurant & Saloon",
+        "source": "Own website highnoonrestaurant.com publishes only events@highnoonrestaurant.com (a 'Private Event Inquiry' button) - a department-specific events inbox, rejected per the reservations/meetings/catering precedent, so null (same finding as batch BD)"
+      },
+      {
+        "email": null,
+        "name": "Antiquity Restaurant",
+        "source": "Own website antiquityrestaurant.com homepage and contact page publish no email address anywhere. Rejected: impallari@gmail.com in the site HTML is the Dancing Script font author's license credit, not the restaurant's, so null (same finding as batches BD and E)"
+      },
+      {
+        "email": "dine@sixtysixacres.com",
+        "name": "Sixty-Six Acres",
+        "source": "Own site sixtysixacres.com (fetched directly, re-verified 2026-12-01): the business's only published email, shown in the footer on every page alongside the address and phone. Caveat: the 'dine@' label is dining-facing, but it is the restaurant's only published email and the dining inbox is the customer contact (same finding as batch AZ)"
+      },
+      {
+        "email": "info@duransrx.com",
+        "name": "Duran Central Pharmacy",
+        "source": "Own website duransrx.com (fetched directly): mailto link info@duransrx.com on the site; Cylex listing for Duran Central Pharmacy agrees (info@duransrx.com, reputable directory precedent, same finding as batch E). The site also lists info@durancentralpharmacy.com; info@duransrx.com is the one Cylex publishes and the shorter published address"
+      },
+      {
+        "email": "tablao@nifnm.org",
+        "name": "Tablao Flamenco Albuquerque",
+        "source": "Own website tablaoflamenco.org (fetched directly and via search index): 'For the fastest response, we recommend emailing us at tablao@nifnm.org' and the site footer lists 'tablao@nifnm.org | (505) 624-8241' - the venue's published general contact email, operated by the National Institute of Flamenco"
+      },
+      {
+        "email": null,
+        "name": "Ben Michaels",
+        "source": "No website of its own (Facebook page only); Facebook and all directory listings publish phone (505) 267-6827 only, no email address published anywhere, so null"
+      }
+    ],
+    "keyword": "best restaurants old town albuquerque",
+    "slug": "best-restaurants-old-town-albuquerque"
+  }
+]

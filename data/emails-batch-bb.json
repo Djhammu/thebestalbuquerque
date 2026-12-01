@@ -1,0 +1,99 @@
+[
+  {
+    "businesses": [
+      {
+        "email": "info@fogo.com",
+        "name": "Fogo de Ch\u00e3o Brazilian Steakhouse",
+        "source": "Fogo de Ch\u00e3o's own FAQ page (fogome.com/faq.html, fetched via search): 'email us at info@fogo.com for questions' and 'contact us at info@fogo.com' - the chain's published general contact email. ThreeBestRated lists info@fogo.com as the contact email for Fogo locations in San Antonio, Sterling Heights, Carrollton, Jacksonville, New Orleans, San Jose, San Diego, Naperville, Berkeley and Portland. Caveat: chain-wide general inbox, not Albuquerque-specific (same class as Frost Gelato contact@ and Morgan & Morgan contact@). The Albuquerque location page and contact page publish no email (form only)"
+      },
+      {
+        "email": "info@frontierabq.com",
+        "name": "Frontier Restaurant",
+        "source": "Re-verified for batch BB: ThreeBestRated '3 Best Mexican Restaurants in Albuquerque, NM' contact block (fetched directly) still lists info@frontierabq.com, (505) 266-0550 - same published contact as batches AH/AJ/AQ. Own site frontierrestaurant.com publishes phone only"
+      },
+      {
+        "email": "albuquerque@twinpeaksrestaurant.com",
+        "name": "Twin Peaks",
+        "source": "Re-verified for batch BB: ThreeBestRated '3 Best Sports Bars in Albuquerque, NM' contact block (crawled 2 days ago) lists 'Online Order, albuquerque@twinpeaksrestaurant.com, twinpeaksrestaurant.com/location..., (505) 343-8500' for 4441 The 25 Way NE - the location-specific published contact email (reputable directory precedent, same as batch AI)"
+      },
+      {
+        "email": null,
+        "name": "Texas Roadhouse",
+        "source": "No published store email verifiable in full. ThreeBestRated '3 Best Steak Houses in Albuquerque, NM' shows a truncated 'store_albuquerquenm@texasroadhou...' and the raw page HTML truncates it the same way, so the full address cannot be confirmed without guessing. Rejected: accessibility@texasroadhouse.com (chain-wide accessibility inbox, not the store's); worldlocationmap.com masked '[email protected]' placeholder; the chain's contact is via web form (texasroadhouse.com/contact-us/form)"
+      },
+      {
+        "email": null,
+        "name": "El Modelo Mexican Foods",
+        "source": "Own website elmodelomexicanfood.com (menu page): phone 505-242-1843 only, no email address published anywhere on the site, so null (same as batch AH)"
+      },
+      {
+        "email": "creed@pappas.com",
+        "name": "Pappadeaux Seafood Kitchen",
+        "source": "ThreeBestRated '3 Best Seafood Restaurants in Albuquerque, NM' contact block (fetched directly, raw HTML): 'Reservations, creed@pappas.com, pappadeaux.com/locations/albuque..., (505) 345-0240' for 5011 Pan American Fwy NE - the only published email for this location anywhere (reputable directory precedent). Caveat: appears to be a named inbox on the parent company (Pappas Restaurants) domain; accepted per the Golden Pride precedent (owner's personal Gmail published by the directory as the business's contact). Own site pappadeaux.com location page publishes phone only"
+      },
+      {
+        "email": "elpinto@elpinto.com",
+        "name": "El Pinto Restaurant & Cantina",
+        "source": "Verified for batch AZ: own site elpinto.com contact page (the restaurant's only published email) and ThreeBestRated contact block; corroborated by Crunchbase company profile 'Contact Email elpinto@elpinto.com'. Rejected: reservations@elpinto.com (catering-specific)"
+      },
+      {
+        "email": null,
+        "name": "66 Diner",
+        "source": "No published email anywhere. Own site 66diner.com (fetched) shows no email; newmexico.org listing shows phone (505) 247-1421 and an 'Email Us' link with no address exposed; Visit Albuquerque, Roadfood, TripAdvisor, Restaurantji and all directories publish phone only (same as batch AQ)"
+      },
+      {
+        "email": "gilbert@sadiesofnewmexico.com",
+        "name": "Sadie's of New Mexico",
+        "source": "Re-verified for batch AQ: Sadie's own Oct 2, 2026 Instagram post and same-day Facebook post both instruct 'email gilbert@sadiesofnewmexico.com' - same published contact as batches AH/AI/AJ"
+      },
+      {
+        "email": null,
+        "name": "Mac's La Sierra Coffee Shop",
+        "source": "No published email anywhere. Own site macslasierraabq.com (fetched) shows no email; Stay ABQ, Apple Maps, TripAdvisor, Restaurantji, nmgastronome and all directories publish phone (505) 836-1212 only (same as batch AQ)"
+      }
+    ],
+    "keyword": "best places to eat in albuquerque",
+    "slug": "best-places-to-eat-in-albuquerque"
+  },
+  {
+    "keyword": "best adult stores in albuquerque",
+    "slug": "best-adult-stores-in-albuquerque",
+    "businesses": [
+      {
+        "name": "Castle Megastore",
+        "email": "customerservice@castlemegastore.com",
+        "source": "Own site castlemegastore.com Contact Us page (fetched directly): 'Email: customerservice@castlemegastore.com'. Corroborated by Trustpilot's castlemegastore.com profile contact block. Caveat: chain-wide general customer service inbox, not Albuquerque-specific (same class as Frost Gelato contact@ / Fogo info@fogo.com). Rejected: recruiter@castlemegastore.com (careers inbox); LBoles@castlemegastore.com (individual press contact); Prospeo email-format pages (banned broker class)."
+      },
+      {
+        "name": "Hustler Hollywood",
+        "email": "customercare@hustlerhollywood.com",
+        "source": "Own site hustlerhollywood.com contact page (fetched directly): the contact form forwards to customercare@hustlerhollywood.com for In Store Experience, Returns/Exchanges and Product Questions. Caveat: chain-wide customer care inbox, not Albuquerque-specific (same class as Frost Gelato contact@ / Fogo info@fogo.com). Rejected: ContactOut/RocketReach/Prospeo email-format pages (banned broker class); postmaster@hustlerhollywood.com (2002 domain-dispute filing contact, not a published customer inbox)."
+      },
+      {
+        "name": "Love Etc",
+        "email": null,
+        "source": "No published email anywhere. Own site loveetc.com does not load from this VM (HTTP 000) and is policy-blocked in the page fetcher, so it could not be checked directly; three targeted searches (own domain, Cylex/directory angle, social) surfaced no email on any directory or social profile - only unrelated businesses (Lovely Etc, Love Inc nonprofit, Choice Recovery Path). Phone only."
+      },
+      {
+        "name": "Self Serve Sexuality Resource Center",
+        "email": "info@selfservetoys.com",
+        "source": "The shop's own podcast 'Show & Tell Sex' (produced by Self Serve Toys in collaboration with KUNM, Albuquerque public radio) repeatedly publishes 'Email us at info@selfservetoys.com' - the business's own published general inbox (same class as Sadie's own-social precedent). The current own site selfservetoys.com is form-only for general contact. Rejected: outreach@selfservetoys.com (own site contact page, but only for speaking requests, toy party requests and sponsorship requests - department-specific); askselfserve@gmail.com (Q&A inbox for the sex-educator advice column, not the shop's general contact); ZoomInfo (email-format broker, banned)."
+      },
+      {
+        "name": "Video MaXXX",
+        "email": null,
+        "source": "No published email anywhere. Own site intimategiftideas.com (fetched directly) is a near-empty page with no email address - just the 'Intimate Gift Ideas' heading and a 2022 copyright line. Two targeted searches surfaced no email on any directory or social profile. Phone only."
+      },
+      {
+        "name": "2nd Street News & Video",
+        "email": null,
+        "source": "No published email anywhere. The business has no website; edan.io listing and all directories publish phone (505) 344-9662 only. No email in any search result."
+      },
+      {
+        "name": "Pussycat Video",
+        "email": null,
+        "source": "No published email anywhere. The business has no website; searches surfaced no email on any directory or social profile (results were unrelated escort spam). Phone only."
+      }
+    ]
+  }
+]

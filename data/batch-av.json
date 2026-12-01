@@ -1,0 +1,716 @@
+[
+  {
+    "businesses": [
+      {
+        "address": "7788 Jefferson St NE, Albuquerque, NM 87109",
+        "best_for": "Colonoscopy and Crohn's disease care",
+        "doctor": "Dr. Gabrielle Marie Adams, MD",
+        "hours": "Monday to Friday 8:00 AM to 5:00 PM",
+        "image_url": "https://static.wixstatic.com/media/d8a66d_12975e1b44744c399813f1d156b64513~mv2.jpg/v1/fill/w_590,h_590,al_c,lg_1,q_80,usm_1.20_1.00_0.01/Adams_250.jpg",
+        "insurance_accepted": [
+          "Aetna",
+          "Blue Cross Blue Shield of New Mexico",
+          "Cigna",
+          "Humana",
+          "Medicare",
+          "Medicaid",
+          "Optum Health",
+          "Tricare",
+          "UnitedHealthcare"
+        ],
+        "languages": [
+          "English",
+          "Spanish"
+        ],
+        "license_warning": null,
+        "limited_reviews": false,
+        "name": "Dr. Gabrielle Marie Adams, MD",
+        "phone": "(505) 563-8018",
+        "price_range": null,
+        "rank": 1,
+        "rating": 5.0,
+        "review_count": 125,
+        "review_source": "WebMD",
+        "reviews": [
+          {
+            "source": "WebMD",
+            "summary": false,
+            "text": "My experience with my colonoscopy is always a breeze with Dr Gabrielle Adams. She is always pleasant and professional and listens to my questions carefully. The staff is always supportive and kind as well as efficient. They take away my worries with humor and professional knowledge."
+          },
+          {
+            "source": "WebMD",
+            "summary": false,
+            "text": "I feel entire staff including Dr Adams are very friendly and professional every time I have to go through the dread of a colonoscopy. Their professionalism is very much appreciated."
+          }
+        ],
+        "services": [
+          "Colonoscopy",
+          "Upper GI Endoscopy",
+          "Crohn's Disease care",
+          "Dysphagia care",
+          "Colon Polyp care",
+          "GERD care",
+          "Ulcerative Colitis care",
+          "Abdominal Pain care"
+        ],
+        "specialty": "Gastroenterology",
+        "website": "https://southwestgi.com",
+        "why_it_ranks": "A perfect 5.0 on 125 WebMD ratings, the largest review base of any gastroenterologist here, for a board certified doctor with 36 years in practice.",
+        "years_experience": 36
+      },
+      {
+        "address": "7788 Jefferson St NE, Albuquerque, NM 87109",
+        "best_for": "Ulcerative colitis and Crohn's disease care",
+        "doctor": "Dr. Howard K. Gogel, MD",
+        "hours": "Monday to Friday 8:00 AM to 5:00 PM",
+        "image_url": "https://static.wixstatic.com/media/d8a66d_fe27002e02f745b5879bd954796a4b47~mv2.jpg/v1/fill/w_590,h_590,al_c,lg_1,q_80,usm_1.20_1.00_0.01/d8a66d_fe27002e02f745b5879bd954796a4b47~mv2.jpg",
+        "insurance_accepted": [
+          "Aetna",
+          "Blue Cross Blue Shield of New Mexico",
+          "Cigna",
+          "Humana",
+          "Medicare",
+          "Medicaid",
+          "Molina Healthcare",
+          "Optum Health",
+          "Tricare",
+          "UnitedHealthcare"
+        ],
+        "languages": [
+          "English",
+          "Spanish"
+        ],
+        "license_warning": null,
+        "limited_reviews": false,
+        "name": "Dr. Howard K. Gogel, MD",
+        "phone": "(505) 563-8018",
+        "price_range": null,
+        "rank": 2,
+        "rating": 5.0,
+        "review_count": 119,
+        "review_source": "WebMD",
+        "reviews": [
+          {
+            "source": "WebMD",
+            "summary": false,
+            "text": "Dr. Gogel is the best! He's been my doctor for over 25 years. I totally trust him. I will miss him when he retires."
+          },
+          {
+            "source": "WebMD",
+            "summary": false,
+            "text": "I am deeply grateful for the privilege of being a patient of Dr Gogel."
+          }
+        ],
+        "services": [
+          "Colonoscopy",
+          "Upper GI Endoscopy",
+          "Lower GI Endoscopy",
+          "Ulcerative Colitis care",
+          "Crohn's Disease care",
+          "GERD care",
+          "Hiatal Hernia care",
+          "Abdominal Pain care"
+        ],
+        "specialty": "Gastroenterology",
+        "website": "https://southwestgi.com",
+        "why_it_ranks": "A perfect 5.0 on 119 WebMD ratings, with 107 written reviews, for a doctor with 49 years in gastroenterology.",
+        "years_experience": 49
+      },
+      {
+        "address": "7788 Jefferson St NE, Albuquerque, NM 87109",
+        "best_for": "Friendly explanations and shared decisions",
+        "doctor": "Dr. Nikki Lynn Parker-Ray, MD",
+        "hours": "Monday to Friday 8:00 AM to 5:00 PM",
+        "image_url": "https://static.wixstatic.com/media/d8a66d_9fe4ef8b739d4fc6b286525bf93f04ec~mv2.jpg/v1/fill/w_590,h_590,al_c,lg_1,q_80,usm_1.20_1.00_0.01/n_parker-ray_edited.jpg",
+        "insurance_accepted": [
+          "Medicare",
+          "Medicaid"
+        ],
+        "languages": [
+          "English",
+          "Spanish"
+        ],
+        "license_warning": "WebMD lists Dr. Parker-Ray's New Mexico medical license as expired in 2026. Confirm her current license before booking.",
+        "limited_reviews": false,
+        "name": "Dr. Nikki Lynn Parker-Ray, MD",
+        "phone": "(505) 563-8018",
+        "price_range": null,
+        "rank": 3,
+        "rating": 5.0,
+        "review_count": 119,
+        "review_source": "WebMD",
+        "reviews": [
+          {
+            "source": "WebMD",
+            "summary": false,
+            "text": "Dr. Parker-Ray is the best!"
+          },
+          {
+            "source": "WebMD",
+            "summary": false,
+            "text": "Dr. Parker-Ray is great. She's friendly, explains medical criteria well, and seeks patient input. She also has years of experience."
+          }
+        ],
+        "services": [
+          "Colonoscopy",
+          "Upper GI Endoscopy",
+          "Ulcerative Colitis care",
+          "Crohn's Disease care",
+          "GERD care",
+          "Abdominal Pain care",
+          "Colon Polyp care",
+          "Dysphagia care"
+        ],
+        "specialty": "Gastroenterology",
+        "website": "https://southwestgi.com",
+        "why_it_ranks": "A perfect 5.0 on 119 WebMD ratings, tied for the second largest review base on this list, for a doctor with 25 years in practice.",
+        "years_experience": 25
+      },
+      {
+        "address": "7788 Jefferson St NE, Albuquerque, NM 87109",
+        "best_for": "Colonoscopy and endoscopy care",
+        "doctor": "Dr. Angelina Adelida Villas-Adams, MD",
+        "hours": "Monday to Friday 8:00 AM to 5:00 PM",
+        "image_url": "https://static.wixstatic.com/media/d8a66d_01e35ce28fd04ad98e89c4f5702f9ede~mv2.jpg/v1/fill/w_590,h_590,al_c,lg_1,q_80,usm_1.20_1.00_0.01/villas-adams_250_edited.jpg",
+        "insurance_accepted": null,
+        "languages": [
+          "English",
+          "Spanish"
+        ],
+        "license_warning": null,
+        "limited_reviews": false,
+        "name": "Dr. Angelina Adelida Villas-Adams, MD",
+        "phone": "(505) 563-8018",
+        "price_range": null,
+        "rank": 4,
+        "rating": 5.0,
+        "review_count": 111,
+        "review_source": "WebMD",
+        "reviews": [
+          {
+            "source": "WebMD",
+            "summary": false,
+            "text": "Everything went extremely well. The staff were all very nice and explained everything thoroughly. After care was perfect with explanations and care."
+          },
+          {
+            "source": "WebMD",
+            "summary": false,
+            "text": "I thought she was very professional and friendly. Explained everything clearly. I would definitely recommend her to my family."
+          }
+        ],
+        "services": [
+          "Colonoscopy",
+          "Upper GI Endoscopy",
+          "GERD care",
+          "Abdominal Pain care",
+          "Colon Polyp care",
+          "Ulcerative Colitis care",
+          "Crohn's Disease care",
+          "Dysphagia care"
+        ],
+        "specialty": "Gastroenterology",
+        "website": "https://southwestgi.com",
+        "why_it_ranks": "A perfect 5.0 on 111 WebMD ratings, every one of them a written review, for a doctor practicing in Albuquerque since 2011.",
+        "years_experience": 21
+      },
+      {
+        "address": "7788 Jefferson St NE, Albuquerque, NM 87109",
+        "best_for": "Liver disease and colonoscopy care",
+        "doctor": "Dr. Lindsay A. Uribe, MD",
+        "hours": "Monday to Thursday 7:30 AM to 5:00 PM; Friday 7:30 AM to 12:00 PM",
+        "image_url": "https://static.wixstatic.com/media/d8a66d_4c152975e0ba4f2cbb7c73389acbd541~mv2.jpg/v1/crop/x_276,y_0,w_2397,h_2400/fill/w_590,h_590,al_c,q_80,usm_1.20_1.00_0.01/SWGA%206860.jpg",
+        "insurance_accepted": [
+          "Medicare",
+          "Medicaid"
+        ],
+        "languages": [
+          "English",
+          "Spanish"
+        ],
+        "license_warning": "WebMD lists Dr. Uribe's New Mexico medical license as expired in 2026. Confirm her current license before booking.",
+        "limited_reviews": false,
+        "name": "Dr. Lindsay A. Uribe, MD",
+        "phone": "(505) 563-8018",
+        "price_range": null,
+        "rank": 5,
+        "rating": 5.0,
+        "review_count": 95,
+        "review_source": "WebMD",
+        "reviews": [
+          {
+            "source": "WebMD",
+            "summary": false,
+            "text": "Dr Uribe is attentive to her patients needs. I am very happy to have her as my Gastroenterologist."
+          },
+          {
+            "source": "WebMD",
+            "summary": false,
+            "text": "Dr. Uribe was very knowledgeable & professional. She explained the process & procedure with ease. The assisting staff were just as knowledgeable & exceptional!! I highly recommend Dr. Uribe & their staff."
+          }
+        ],
+        "services": [
+          "Colonoscopy",
+          "Upper GI Endoscopy",
+          "Liver Disease care",
+          "Cirrhosis care",
+          "Colon Polyp care",
+          "Diverticular Disease care",
+          "Gallstone care",
+          "Abdominal Pain care"
+        ],
+        "specialty": "Gastroenterology",
+        "website": "https://southwestgi.com",
+        "why_it_ranks": "A perfect 5.0 on 95 WebMD ratings for a liver focused gastroenterologist trained at Penn, Stanford and UCSF.",
+        "years_experience": 15
+      },
+      {
+        "address": "7788 Jefferson St NE, Albuquerque, NM 87109",
+        "best_for": "Clear explanations and gentle bedside manner",
+        "doctor": "Dr. Azadeh F. Fotouhie, MD",
+        "hours": "Monday to Thursday 7:30 AM to 5:00 PM; Friday 7:30 AM to 12:00 PM",
+        "image_url": "https://static.wixstatic.com/media/d8a66d_d24fc0e11a7949409774e7f9c7b49f6e~mv2.jpg/v1/crop/x_878,y_0,w_2397,h_2400/fill/w_590,h_590,al_c,q_80,usm_1.20_1.00_0.01/SWGA%20Fotouhie%208638.jpg",
+        "insurance_accepted": null,
+        "languages": null,
+        "license_warning": null,
+        "limited_reviews": false,
+        "name": "Dr. Azadeh F. Fotouhie, MD",
+        "phone": "(505) 563-8018",
+        "price_range": null,
+        "rank": 6,
+        "rating": 5.0,
+        "review_count": 93,
+        "review_source": "WebMD",
+        "reviews": [
+          {
+            "source": "WebMD",
+            "summary": false,
+            "text": "Dr. Fotouhie is an amazing doctor, very conscientious, thoughtful and has excellent bedside manner. She gave my a full explanation of the procedure and set me up for a follow up to discuss any findings from biopsies. I've been a patient of Dr. Fotouhie for sometime now and I couldn't see myself going to anyone else"
+          },
+          {
+            "source": "WebMD",
+            "summary": false,
+            "text": "Absolutely great and reassuring. Great bedside manner. Made me feel welcome and comfortable. Highly recommended"
+          }
+        ],
+        "services": [
+          "Colonoscopy",
+          "Upper GI Endoscopy",
+          "GERD care",
+          "Abdominal Pain care",
+          "Colon Polyp care",
+          "Ulcerative Colitis care",
+          "Crohn's Disease care",
+          "Dysphagia care"
+        ],
+        "specialty": "Gastroenterology",
+        "website": "https://southwestgi.com",
+        "why_it_ranks": "A perfect 5.0 on 93 WebMD ratings for a doctor patients praise for bedside manner and clear explanations.",
+        "years_experience": 12
+      },
+      {
+        "address": "7788 Jefferson St NE, Albuquerque, NM 87109",
+        "best_for": "Liver disease and inflammatory bowel disease",
+        "doctor": "Dr. Lance Trent Taylor, MD",
+        "hours": "Monday to Friday 8:00 AM to 5:00 PM",
+        "image_url": "https://static.wixstatic.com/media/d8a66d_fcb00636969d482faaf619703c77a6ce~mv2.jpg/v1/fill/w_590,h_590,al_c,lg_1,q_80,usm_1.20_1.00_0.01/LTaylor-250x250-32oe99y0yw29fh83xrun7k.jpg",
+        "insurance_accepted": null,
+        "languages": [
+          "English",
+          "Spanish"
+        ],
+        "license_warning": null,
+        "limited_reviews": false,
+        "name": "Dr. Lance Trent Taylor, MD",
+        "phone": "(505) 563-8018",
+        "price_range": null,
+        "rank": 7,
+        "rating": 5.0,
+        "review_count": 89,
+        "review_source": "WebMD",
+        "reviews": [
+          {
+            "source": "WebMD",
+            "summary": false,
+            "text": "Dr. Taylor was a true professional in every sense of the word! Knowledge, thorough and very kind! Just an outstanding experience for what it was for."
+          },
+          {
+            "source": "WebMD",
+            "summary": false,
+            "text": "Very good. He was very calming in the way he spoke. Very Friendly and Professional."
+          }
+        ],
+        "services": [
+          "Colonoscopy",
+          "Upper GI Endoscopy",
+          "Liver Disease care",
+          "Cirrhosis care",
+          "Hepatitis care",
+          "Ulcerative Colitis care",
+          "Crohn's Disease care",
+          "GERD care"
+        ],
+        "specialty": "Gastroenterology",
+        "website": "https://southwestgi.com",
+        "why_it_ranks": "A perfect 5.0 on 89 WebMD ratings for a liver disease and inflammatory bowel disease specialist with 23 years in practice.",
+        "years_experience": 23
+      },
+      {
+        "address": "7788 Jefferson St NE, Albuquerque, NM 87109",
+        "best_for": "Colonoscopy with a calm bedside manner",
+        "doctor": "Dr. Mitchal Aric Schreiner, MD",
+        "hours": "Monday to Friday 8:00 AM to 5:00 PM",
+        "image_url": "https://static.wixstatic.com/media/d8a66d_0f95fc2c69a64b67b4597f1bcdbf3df8~mv2.jpg/v1/fill/w_590,h_590,al_c,lg_1,q_80,usm_1.20_1.00_0.01/schreiner_250.jpg",
+        "insurance_accepted": null,
+        "languages": [
+          "English",
+          "Spanish"
+        ],
+        "license_warning": null,
+        "limited_reviews": false,
+        "name": "Dr. Mitchal Aric Schreiner, MD",
+        "phone": "(505) 563-8018",
+        "price_range": null,
+        "rank": 8,
+        "rating": 5.0,
+        "review_count": 79,
+        "review_source": "WebMD",
+        "reviews": [
+          {
+            "source": "WebMD",
+            "summary": false,
+            "text": "I was so pleased with every part of this experience. The doctor was very professional, had a good sense of humor and excellent bedside manner. Everything that was going to happen and a review of everything that did was presented in terms that I could understand and gave me a true feeling of my condition. I would recommend him and that facility to everyone."
+          },
+          {
+            "source": "WebMD",
+            "summary": false,
+            "text": "Dr. Schreiner is skilled, assuring and confident - he explained everything in detail before and after the two procedures I've had with him. Excellent surgeon, instills a lot of trust and I highly recommend him!"
+          }
+        ],
+        "services": [
+          "Colonoscopy",
+          "Upper GI Endoscopy",
+          "GERD care",
+          "Abdominal Pain care",
+          "Colon Polyp care",
+          "Ulcerative Colitis care",
+          "Crohn's Disease care",
+          "Liver Disease care"
+        ],
+        "specialty": "Gastroenterology",
+        "website": "https://southwestgi.com",
+        "why_it_ranks": "A perfect 5.0 on 79 WebMD ratings, with patients praising his thorough explanations and sense of humor during colonoscopy.",
+        "years_experience": 24
+      },
+      {
+        "address": "7788 Jefferson St NE, Albuquerque, NM 87109",
+        "best_for": "Complex liver and digestive conditions",
+        "doctor": "Dr. Antoine F. Jakiche, MD",
+        "hours": "Monday to Friday 8:00 AM to 5:00 PM",
+        "image_url": "https://static.wixstatic.com/media/d8a66d_8aa3e236e3b84074b1b44a5a34c963ae~mv2.jpg/v1/fill/w_590,h_590,al_c,lg_1,q_80,usm_1.20_1.00_0.01/Jakiche2cRita-9509_edited_edited-e1584044713953-3ahzo62fsnnsg860vgrocg%402x.jpg",
+        "insurance_accepted": null,
+        "languages": [
+          "English",
+          "Spanish"
+        ],
+        "license_warning": "WebMD lists Dr. Jakiche's New Mexico medical license as expired in 2026. Confirm his current license before booking.",
+        "limited_reviews": false,
+        "name": "Dr. Antoine F. Jakiche, MD",
+        "phone": "(505) 563-8018",
+        "price_range": null,
+        "rank": 9,
+        "rating": 5.0,
+        "review_count": 70,
+        "review_source": "WebMD",
+        "reviews": [
+          {
+            "source": "WebMD",
+            "summary": false,
+            "text": "Dr. Jakiche has been my gastro go-to for many years. He's friendly, professional, and knowledgeable. Staff is awesome."
+          },
+          {
+            "source": "WebMD",
+            "summary": false,
+            "text": "Dr. Jakiche was very thorough, he discussed my conditions, provide information, options and gave great advice. Thank you"
+          }
+        ],
+        "services": [
+          "Ascites care",
+          "Malabsorption care",
+          "Short Bowel Syndrome care",
+          "Colonoscopy",
+          "Upper GI Endoscopy",
+          "Liver Disease care",
+          "GERD care",
+          "Abdominal Pain care"
+        ],
+        "specialty": "Gastroenterology",
+        "website": "https://southwestgi.com",
+        "why_it_ranks": "A perfect 5.0 on 70 WebMD ratings for a hepatology specialist with 37 years in practice and advanced endoscopy training.",
+        "years_experience": 37
+      },
+      {
+        "address": "7788 Jefferson St NE, Albuquerque, NM 87109",
+        "best_for": "Unhurried visits and clear answers",
+        "doctor": "Dr. Archish Kataria, MD",
+        "hours": null,
+        "image_url": null,
+        "insurance_accepted": null,
+        "languages": [
+          "English",
+          "Hindi"
+        ],
+        "license_warning": null,
+        "limited_reviews": false,
+        "name": "Dr. Archish Kataria, MD",
+        "phone": "(505) 999-1600",
+        "price_range": null,
+        "rank": 10,
+        "rating": 5.0,
+        "review_count": 66,
+        "review_source": "WebMD",
+        "reviews": [
+          {
+            "source": "WebMD",
+            "summary": false,
+            "text": "He made me feel at ease. He answered all my questions."
+          },
+          {
+            "source": "WebMD",
+            "summary": true,
+            "text": "WebMD raters give Dr. Kataria 5.0 stars across 66 ratings, and reviewers praise how thoroughly he answers questions and how much extra time he takes with each patient."
+          }
+        ],
+        "services": [
+          "Colonoscopy",
+          "Upper GI Endoscopy",
+          "GERD care",
+          "Abdominal Pain care",
+          "Colon Polyp care",
+          "Ulcerative Colitis care",
+          "Crohn's Disease care",
+          "Liver Disease care"
+        ],
+        "specialty": "Gastroenterology",
+        "website": "https://southwestgi.com",
+        "why_it_ranks": "A perfect 5.0 on 66 WebMD ratings for a doctor patients praise for putting them at ease and answering every question.",
+        "years_experience": 13
+      }
+    ],
+    "keyword": "best gastroenterologist in albuquerque",
+    "ratings_pulled": "2026-12-01",
+    "slug": "best-gastroenterologist-in-albuquerque"
+  },
+  {
+    "businesses": [
+      {
+        "address": "6703 Academy Rd NE Ste A, Albuquerque, NM 87109",
+        "best_for": "Luxury homes and first time buyers",
+        "doctor": null,
+        "hours": null,
+        "image_url": "https://jeremynavarrorealtygroup.com/wp-content/uploads/2026/03/Jeremy2-768x512.jpg",
+        "insurance_accepted": null,
+        "languages": null,
+        "license_warning": null,
+        "limited_reviews": false,
+        "name": "Jeremy Navarro Realty Group",
+        "phone": "(505) 600-6525",
+        "price_range": null,
+        "rank": 1,
+        "rating": 5.0,
+        "review_count": 235,
+        "review_source": "Google",
+        "reviews": [
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "Google reviewers give the Jeremy Navarro Realty Group 5.0 stars across 235 reviews, the largest review base of any realtor on this list."
+          },
+          {
+            "source": "Zillow",
+            "summary": true,
+            "text": "Zillow reviewers praise the team's marketing, negotiation guidance and step by step help through complicated deals, with the team holding 5.0 stars across 133 Zillow reviews."
+          }
+        ],
+        "services": [
+          "Home buying",
+          "Home selling",
+          "Luxury homes",
+          "First time buyers",
+          "HOA sales",
+          "Home marketing",
+          "Negotiation guidance"
+        ],
+        "specialty": "Real estate team",
+        "website": "https://jeremynavarrorealtygroup.com",
+        "why_it_ranks": "A perfect 5.0 on 235 Google reviews, the largest review base of any realtor on this list, for a Keller Williams team led by Jeremy Navarro.",
+        "years_experience": 11
+      },
+      {
+        "address": "7441 Alameda Blvd NE Suite B, Albuquerque, NM 87113",
+        "best_for": "Luxury homes with an experienced broker",
+        "doctor": null,
+        "hours": null,
+        "image_url": "https://u.realgeeks.media/abqrealestateagent/Leland_Clean_whit_background_A.jpg",
+        "insurance_accepted": null,
+        "languages": null,
+        "license_warning": null,
+        "limited_reviews": false,
+        "name": "Albuquerque Realty",
+        "phone": "(505) 226-2083",
+        "price_range": null,
+        "rank": 2,
+        "rating": 5.0,
+        "review_count": 74,
+        "review_source": "Google",
+        "reviews": [
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "Google reviewers give Albuquerque Realty 5.0 stars across 74 reviews, with five star reviews stretching back to mid 2024."
+          },
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "The brokerage holds a perfect score with five star Google reviews since mid 2024, most recently in September 2025."
+          }
+        ],
+        "services": [
+          "Home buying",
+          "Home selling",
+          "Luxury homes",
+          "Relocation assistance"
+        ],
+        "specialty": "Real estate brokerage",
+        "website": "https://www.abqrealtysearch.com",
+        "why_it_ranks": "A perfect 5.0 on 74 Google reviews for a brokerage led by qualifying broker Leland Titus, with more than 20 years in real estate.",
+        "years_experience": 20
+      },
+      {
+        "address": null,
+        "best_for": "New construction and move up homes",
+        "doctor": null,
+        "hours": null,
+        "image_url": null,
+        "insurance_accepted": null,
+        "languages": null,
+        "license_warning": null,
+        "limited_reviews": false,
+        "name": "Steve Duran Real Estate Group",
+        "phone": "(505) 463-4377",
+        "price_range": null,
+        "rank": 3,
+        "rating": 5.0,
+        "review_count": 51,
+        "review_source": "Google",
+        "reviews": [
+          {
+            "source": "Google",
+            "summary": false,
+            "text": "I had an outstanding experience working with Steve! From start to finish, he went above and beyond to make the buying/selling process smooth and stress-free. Steve is incredibly knowledgeable about the market, quick to respond to questions, and always professional."
+          },
+          {
+            "source": "Google",
+            "summary": false,
+            "text": "Steve Duran has sold my house twice. He is great in what he does as a realtor. Very passionate and sincere. He has also help me buy 3 other homes as a realtor."
+          }
+        ],
+        "services": [
+          "Home buying",
+          "Home selling",
+          "New construction homes",
+          "First time buyers",
+          "Investment properties"
+        ],
+        "specialty": "Real estate agent",
+        "website": null,
+        "why_it_ranks": "A perfect 5.0 on 51 Google reviews for a metro wide agent with LPT Realty who sells new construction and resale homes from Albuquerque to Rio Rancho.",
+        "years_experience": null
+      },
+      {
+        "address": "6703 Academy Rd NE, Albuquerque, NM 87109",
+        "best_for": "First time buyers with a Keller Williams team",
+        "doctor": null,
+        "hours": null,
+        "image_url": null,
+        "insurance_accepted": null,
+        "languages": null,
+        "license_warning": null,
+        "limited_reviews": false,
+        "name": "ABQ Dream Homes",
+        "phone": "(505) 440-8956",
+        "price_range": null,
+        "rank": 4,
+        "rating": 4.9,
+        "review_count": 52,
+        "review_source": "Google",
+        "reviews": [
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "Google reviewers give ABQ Dream Homes 4.9 stars across 52 reviews, with every recent review leaving five stars."
+          },
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "The 4.9 average across 52 reviews means a handful of clients left less than five stars, while the most recent reviews are all five stars."
+          }
+        ],
+        "services": [
+          "Home buying",
+          "Home selling",
+          "First time buyers",
+          "Investment properties"
+        ],
+        "specialty": "Real estate team",
+        "website": "https://www.abqdreamhomes.com",
+        "why_it_ranks": "A 4.9 on 52 Google reviews for a Keller Williams team led by CEO Veronica Gonzales, based at the Academy Road office.",
+        "years_experience": null
+      },
+      {
+        "address": null,
+        "best_for": "First time buyers who want a small boutique brokerage",
+        "doctor": null,
+        "hours": null,
+        "image_url": "https://d33n85gzrwh0ic.cloudfront.net/profiles/250c1167-3e51-4e26-9794-634c58d7d29c/gallery-relentless-real-estate-albuquerque-nm-0-1794060965195-665f2493.jpg",
+        "insurance_accepted": null,
+        "languages": null,
+        "license_warning": null,
+        "limited_reviews": true,
+        "name": "Relentless Real Estate",
+        "phone": "(505) 312-4554",
+        "price_range": null,
+        "rank": 5,
+        "rating": 5.0,
+        "review_count": 5,
+        "review_source": "Google",
+        "reviews": [
+          {
+            "source": "Google",
+            "summary": false,
+            "text": "Great Experience with Evan! Evan has been a great real estate agent, very easy to work with and made everything go smoothly from beginning to end."
+          },
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "Google reviewers give Relentless Real Estate 5.0 stars across 5 reviews, a small base that reflects a brokerage founded in 2023."
+          }
+        ],
+        "services": [
+          "Home buying",
+          "Home selling",
+          "First time buyers",
+          "Investment properties",
+          "Land sales",
+          "Relocation assistance"
+        ],
+        "specialty": "Real estate brokerage",
+        "website": "https://relentlessrenm.com",
+        "why_it_ranks": "A perfect 5.0 on 5 Google reviews for a young boutique brokerage led by qualifying broker Evan Fraley, licensed since 2021.",
+        "years_experience": 5
+      }
+    ],
+    "keyword": "best realtors albuquerque",
+    "ratings_pulled": "2026-12-01",
+    "slug": "best-realtors-albuquerque"
+  }
+]

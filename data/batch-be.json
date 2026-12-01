@@ -1,0 +1,869 @@
+[
+  {
+    "businesses": [
+      {
+        "address": "8820 Horizon Blvd NE, Albuquerque, NM 87113",
+        "best_for": "Largest review base and full rehab services",
+        "doctor": null,
+        "hours": null,
+        "image_url": "https://seniorcarefindercdn.azureedge.net/photos/4c58d1a0-1e86-4316-9feb-71877ba8c23a.jpg?preset=585w",
+        "insurance_accepted": null,
+        "languages": null,
+        "license_warning": null,
+        "limited_reviews": false,
+        "name": "Fiesta Park Wellness and Rehabilitation",
+        "phone": "(505) 998-1551",
+        "price_range": null,
+        "rank": 1,
+        "rating": 3.9,
+        "review_count": 467,
+        "review_source": "Google",
+        "reviews": [
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "Families praise the clean building, the effective rehabilitation, especially for swallowing, and the friendly reception staff."
+          },
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "Other reviewers raise serious concerns about consistency of care, a split that shows up across the home's large review base."
+          }
+        ],
+        "services": [
+          "24 hour skilled nursing",
+          "Physical therapy",
+          "Occupational therapy",
+          "Speech therapy",
+          "Wound care",
+          "Orthopedic recovery",
+          "Palliative care",
+          "Respite care"
+        ],
+        "specialty": "Nursing home",
+        "website": "https://fiestaparkrehab.com",
+        "why_it_ranks": "A 3.9 rating on 467 Google reviews, the largest review base of any nursing home on this list, for a 105 bed home with 24 hour skilled nursing and full rehabilitation services.",
+        "years_experience": null
+      },
+      {
+        "address": "1509 University Blvd NE, Albuquerque, NM 87102",
+        "best_for": "Best inspection record near downtown",
+        "doctor": null,
+        "hours": null,
+        "image_url": "https://cdn.assistedlivingmagazine.com/cdn-cgi/image/width=1376,quality=80,format=auto,metadata=keep/wp-content/uploads/2026/03/22193534/odelia-jan-11-2023-abq-43470-1-2-scaled.jpg",
+        "insurance_accepted": null,
+        "languages": null,
+        "license_warning": null,
+        "limited_reviews": false,
+        "name": "Odelia Healthcare",
+        "phone": "(505) 243-2257",
+        "price_range": null,
+        "rank": 2,
+        "rating": 4.2,
+        "review_count": 281,
+        "review_source": "Google",
+        "reviews": [
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "Patients praise kind, attentive care and single out staff by name, including the therapy and dietary teams and the administrator."
+          },
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "Reviewers also praise the activities program, with one patient calling out how happy the activities made her stay."
+          }
+        ],
+        "services": [
+          "24 hour skilled nursing",
+          "Physical therapy",
+          "Occupational therapy",
+          "Speech therapy",
+          "Wound care",
+          "Orthopedic recovery",
+          "Palliative care",
+          "Respite care"
+        ],
+        "specialty": "Nursing home",
+        "website": "https://odeliahealthcare.com",
+        "why_it_ranks": "A 4.2 rating on 281 Google reviews, the second largest review base on this list, for a 119 bed home Medicare rates 5 of 5 stars overall.",
+        "years_experience": null
+      },
+      {
+        "address": "5900 Forest Hills Dr NE, Albuquerque, NM 87109",
+        "best_for": "Steady rehab care on Forest Hills Drive",
+        "doctor": null,
+        "hours": null,
+        "image_url": "https://cdn.assistedlivingmagazine.com/cdn-cgi/image/width=1376,quality=80,format=auto,metadata=keep/wp-content/uploads/2024/01/rahb-center-jpg.webp",
+        "insurance_accepted": null,
+        "languages": null,
+        "license_warning": null,
+        "limited_reviews": false,
+        "name": "The Rehabilitation Center of Albuquerque",
+        "phone": "(505) 822-6000",
+        "price_range": null,
+        "rank": 3,
+        "rating": 4.1,
+        "review_count": 219,
+        "review_source": "Google",
+        "reviews": [
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "Google reviewers give the home 4.1 stars across 219 reviews, a solid score that has held up across a large review base."
+          },
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "With 219 reviews behind it, the 4.1 star score reflects many families over time rather than a few recent stays."
+          }
+        ],
+        "services": [
+          "24 hour skilled nursing",
+          "Physical therapy",
+          "Occupational therapy",
+          "Speech therapy",
+          "Short term rehabilitation",
+          "Long term care"
+        ],
+        "specialty": "Nursing home",
+        "website": null,
+        "why_it_ranks": "A 4.1 rating on 219 Google reviews, the fourth largest review base on this list, for a rehabilitation center with round the clock skilled nursing.",
+        "years_experience": null
+      },
+      {
+        "address": "2701 Richmond Dr NE, Albuquerque, NM 87107",
+        "best_for": "Small post acute home with strong quality scores",
+        "doctor": null,
+        "hours": null,
+        "image_url": "https://www.ahcfacilities.com/wp-content/uploads/2024/04/AdvancedHealthCareofAlbuquerque_welcome-scaled.jpg",
+        "insurance_accepted": null,
+        "languages": null,
+        "license_warning": null,
+        "limited_reviews": false,
+        "name": "Advanced Health Care of Albuquerque",
+        "phone": "(505) 967-4200",
+        "price_range": null,
+        "rank": 4,
+        "rating": 4.2,
+        "review_count": 153,
+        "review_source": "Google",
+        "reviews": [
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "Families describe excellent care from dedicated nurses and therapists, with one neighbor rehabbing there for over three months and praising providers who went out of their way to help."
+          },
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "Other reviewers warn that aide response can be slow, with waits of 20 minutes or longer for help to the bathroom."
+          }
+        ],
+        "services": [
+          "24 hour skilled nursing",
+          "Physical therapy",
+          "Occupational therapy",
+          "Short term rehabilitation",
+          "Private suites",
+          "Fine dining"
+        ],
+        "specialty": "Nursing home",
+        "website": null,
+        "why_it_ranks": "A 4.2 rating on 153 Google reviews for a 47 bed post acute home Medicare rates 4 of 5 stars overall, with 5 of 5 for quality measures.",
+        "years_experience": null
+      },
+      {
+        "address": "5901 Ouray Rd NW, Albuquerque, NM 87120",
+        "best_for": "West side care close to home",
+        "doctor": null,
+        "hours": null,
+        "image_url": "https://cdn.assistedlivingmagazine.com/cdn-cgi/image/width=1376,quality=80,format=auto,metadata=keep/wp-content/uploads/2023/04/07001013/Ladera_NM_2013_12.jpg",
+        "insurance_accepted": null,
+        "languages": null,
+        "license_warning": null,
+        "limited_reviews": false,
+        "name": "Ladera Center",
+        "phone": "(505) 836-0023",
+        "price_range": null,
+        "rank": 5,
+        "rating": 4.1,
+        "review_count": 166,
+        "review_source": "Google",
+        "reviews": [
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "Google reviewers give the home 4.1 stars across 166 reviews, a solid score for a west side nursing home."
+          },
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "Families weighing the home note the gap between its 4.1 star Google score and Medicare's 2 of 5 star inspection rating."
+          }
+        ],
+        "services": [
+          "24 hour skilled nursing",
+          "Physical therapy",
+          "Occupational therapy",
+          "Speech therapy",
+          "Short term rehabilitation",
+          "Long term care"
+        ],
+        "specialty": "Nursing home",
+        "website": null,
+        "why_it_ranks": "A 4.1 rating on 166 Google reviews for a west side skilled nursing home with round the clock care.",
+        "years_experience": null
+      },
+      {
+        "address": "5123 Juan Tabo Blvd NE, Albuquerque, NM 87111",
+        "best_for": "Northeast heights rehab with a big review base",
+        "doctor": null,
+        "hours": null,
+        "image_url": "https://cdn.assistedlivingmagazine.com/cdn-cgi/image/width=1376,quality=80,metadata=keep/wp-content/uploads/2024/01/bear-jpg.webp",
+        "insurance_accepted": null,
+        "languages": null,
+        "license_warning": null,
+        "limited_reviews": false,
+        "name": "Bear Canyon Rehabilitation Center",
+        "phone": "(505) 292-3333",
+        "price_range": null,
+        "rank": 6,
+        "rating": 3.6,
+        "review_count": 232,
+        "review_source": "Google",
+        "reviews": [
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "Google reviewers give the home 3.6 stars across 232 reviews, the third largest review base on this list."
+          },
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "With 232 reviews behind it, the score reflects many families over time, and the mixed record shows up in the rating itself."
+          }
+        ],
+        "services": [
+          "24 hour skilled nursing",
+          "Physical therapy",
+          "Occupational therapy",
+          "Speech therapy",
+          "Short term rehabilitation",
+          "Long term care"
+        ],
+        "specialty": "Nursing home",
+        "website": null,
+        "why_it_ranks": "A 3.6 rating on 232 Google reviews, the third largest review base on this list, for a northeast heights rehabilitation center.",
+        "years_experience": null
+      },
+      {
+        "address": "2216 Lester Dr NE, Albuquerque, NM 87112",
+        "best_for": "Smaller home in the northeast heights",
+        "doctor": null,
+        "hours": null,
+        "image_url": "https://seniorcarefindercdn.azureedge.net/photos/21e8a9e5-eb0a-4d2c-b245-d1e8273c4355.jpg?preset=790w",
+        "insurance_accepted": null,
+        "languages": null,
+        "license_warning": null,
+        "limited_reviews": false,
+        "name": "Sandia Ridge Center",
+        "phone": "(505) 296-4808",
+        "price_range": null,
+        "rank": 7,
+        "rating": 3.9,
+        "review_count": 100,
+        "review_source": "Google",
+        "reviews": [
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "Google reviewers give the home 3.9 stars across 100 reviews, a mid list score for a northeast heights home."
+          },
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "Families weighing the home note the gap between its 3.9 star Google score and Medicare's 1 of 5 star inspection rating."
+          }
+        ],
+        "services": [
+          "24 hour skilled nursing",
+          "Physical therapy",
+          "Occupational therapy",
+          "Speech therapy",
+          "Short term rehabilitation",
+          "Long term care"
+        ],
+        "specialty": "Nursing home",
+        "website": null,
+        "why_it_ranks": "A 3.9 rating on 100 Google reviews for a northeast heights skilled nursing home.",
+        "years_experience": null
+      },
+      {
+        "address": "5201 Roma Ave NE, Albuquerque, NM 87108",
+        "best_for": "Smaller community style home",
+        "doctor": null,
+        "hours": null,
+        "image_url": "https://www.kithward.com/_next/image?url=https%3A%2F%2Fkithward.imgix.net%2Fv1%2Fcommunities%2F6224%2Fimages%2F28915%3Ffm%3Djpg%26h%3D650%26w%3D2000%26fit%3Dcrop%26q%3D50&w=1200&q=75",
+        "insurance_accepted": null,
+        "languages": null,
+        "license_warning": null,
+        "limited_reviews": false,
+        "name": "Manzano del Sol by Purehealth",
+        "phone": "(505) 262-2311",
+        "price_range": null,
+        "rank": 8,
+        "rating": 4.1,
+        "review_count": 78,
+        "review_source": "Google",
+        "reviews": [
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "Google reviewers give the home 4.1 stars across 78 reviews, matching the better scores on this list."
+          },
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "Families weighing the home note the gap between its 4.1 star Google score and Medicare's 1 of 5 star inspection rating."
+          }
+        ],
+        "services": [
+          "24 hour skilled nursing",
+          "Physical therapy",
+          "Occupational therapy",
+          "Speech therapy",
+          "Short term rehabilitation",
+          "Long term care"
+        ],
+        "specialty": "Nursing home",
+        "website": null,
+        "why_it_ranks": "A 4.1 rating on 78 Google reviews for a PureHealth senior living community with skilled nursing on Roma Avenue.",
+        "years_experience": null
+      },
+      {
+        "address": "8100 Palomas Ave NE, Albuquerque, NM 87109",
+        "best_for": "Northeast heights location",
+        "doctor": null,
+        "hours": null,
+        "image_url": "https://static.carescout.com/images/1200x/2dc52a4f7a6f7af5da50b0829f1144e1/Las%2520Palomas%2520Center_05.jpg",
+        "insurance_accepted": null,
+        "languages": null,
+        "license_warning": null,
+        "limited_reviews": false,
+        "name": "Las Palomas Center",
+        "phone": "(505) 821-4200",
+        "price_range": null,
+        "rank": 9,
+        "rating": 3.5,
+        "review_count": 147,
+        "review_source": "Google",
+        "reviews": [
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "Google reviewers give the home 3.5 stars across 147 reviews, the lowest score among the ranked homes here."
+          },
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "Families weighing the home note the gap between its 3.5 star Google score and Medicare's 1 of 5 star inspection rating."
+          }
+        ],
+        "services": [
+          "24 hour skilled nursing",
+          "Physical therapy",
+          "Occupational therapy",
+          "Speech therapy",
+          "Short term rehabilitation",
+          "Long term care"
+        ],
+        "specialty": "Nursing home",
+        "website": null,
+        "why_it_ranks": "A 3.5 rating on 147 Google reviews for a northeast heights nursing home.",
+        "years_experience": null
+      },
+      {
+        "address": "1629 Bowe Ln SW, Albuquerque, NM 87105",
+        "best_for": "Strongest inspection record in the South Valley",
+        "doctor": null,
+        "hours": null,
+        "image_url": "https://d1gexj5uv2g4gz.cloudfront.net/hero-5ace889793efd2372f987432-logo-south-valley-care-center-carelistings.jpeg",
+        "insurance_accepted": null,
+        "languages": null,
+        "license_warning": null,
+        "limited_reviews": false,
+        "name": "South Valley Care Center LLC",
+        "phone": "(505) 877-2200",
+        "price_range": null,
+        "rank": 10,
+        "rating": null,
+        "review_count": null,
+        "review_source": null,
+        "reviews": [],
+        "services": [
+          "24 hour skilled nursing",
+          "Physical therapy",
+          "Occupational therapy",
+          "Speech therapy",
+          "Short term rehabilitation",
+          "Long term care"
+        ],
+        "specialty": "Nursing home",
+        "website": null,
+        "why_it_ranks": "No public Google rating was available. Medicare rates South Valley Care Center 5 of 5 stars overall with zero fines in the last three years, the strongest inspection record on this list.",
+        "years_experience": null
+      }
+    ],
+    "keyword": "best nursing homes in albuquerque",
+    "ratings_pulled": "2026-12-01",
+    "slug": "best-nursing-homes-in-albuquerque"
+  },
+  {
+    "businesses": [
+      {
+        "address": "3211 Central Ave NE, Albuquerque, NM 87106",
+        "best_for": "Irish pub wings with a whiskey list",
+        "doctor": null,
+        "hours": "Monday to Thursday 11:00 AM to 10:00 PM; Friday to Saturday 11:00 AM to 11:00 PM; Sunday 11:00 AM to 9:00 PM",
+        "image_url": "https://images.canusa.de/img/regionen/usa/suedwesten/newmexico/albuquerque/two-fools-tavern.jpg",
+        "insurance_accepted": null,
+        "languages": null,
+        "license_warning": null,
+        "limited_reviews": false,
+        "name": "Two Fools Tavern",
+        "phone": "(505) 265-7447",
+        "price_range": "$$",
+        "rank": 1,
+        "rating": 4.6,
+        "review_count": 4079,
+        "review_source": "Google",
+        "reviews": [
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "Google reviewers give the pub 4.6 stars across more than 4,000 reviews and praise the hearty Irish food, the friendly staff and the Bakers Dozen wings with Guinness barbecue sauce."
+          },
+          {
+            "source": "TripAdvisor",
+            "summary": true,
+            "text": "TripAdvisor reviewers call the fish and chips a must order and praise the huge whiskey list and the cozy dark wood room."
+          }
+        ],
+        "services": [
+          "Bakers Dozen Wings",
+          "Fish and chips",
+          "Irish stew",
+          "Shepherds pie",
+          "Scotch eggs",
+          "Whiskey selection",
+          "Brunch",
+          "Live music"
+        ],
+        "specialty": "Irish pub",
+        "website": "https://www.2foolstavern.com",
+        "why_it_ranks": "A 4.6 rating on 4,079 Google reviews, the second largest review base on this list, for a Nob Hill Irish pub whose menu carries a full order of 13 wings with Guinness barbecue or hot sauce.",
+        "years_experience": null
+      },
+      {
+        "address": "4861 Pan American Fwy NE, Albuquerque, NM 87109",
+        "best_for": "Game day wings with the biggest crowd",
+        "doctor": null,
+        "hours": "Monday to Thursday 11:00 AM to 11:00 PM; Friday to Saturday 11:00 AM to 12:00 AM; Sunday 11:00 AM to 11:00 PM",
+        "image_url": "https://cdn10.localdatacdn.com/nm/albuquerque/3743821/original/neeCvSU7BS.jpg",
+        "insurance_accepted": null,
+        "languages": null,
+        "license_warning": null,
+        "limited_reviews": false,
+        "name": "Bubba's 33",
+        "phone": "(505) 344-7427",
+        "price_range": "$",
+        "rank": 2,
+        "rating": 4.3,
+        "review_count": 5619,
+        "review_source": "Google",
+        "reviews": [
+          {
+            "source": "DoorDash",
+            "summary": true,
+            "text": "Delivery reviewers call the burgers the best in town and praise the wings, the onion rings and the avocado chicken bacon club."
+          },
+          {
+            "source": "DoorDash",
+            "summary": true,
+            "text": "Some reviewers note the wings vary by visit, with one batch less crisp than usual, and a few call out chewy steak and dry burgers."
+          }
+        ],
+        "services": [
+          "Traditional wings",
+          "Boneless wings",
+          "Burgers",
+          "Pizza",
+          "Beer",
+          "Cocktails",
+          "Patio dining",
+          "Kids menu"
+        ],
+        "specialty": "American restaurant",
+        "website": "https://www.bubbas33.com",
+        "why_it_ranks": "A 4.3 rating on 5,619 Google reviews, the largest review base on this list, for a sports bar where the famous traditional wings come in orders of 6 or 12 with a choice of sauce or dry seasoning.",
+        "years_experience": null
+      },
+      {
+        "address": "3300 San Mateo Blvd NE B2, Albuquerque, NM 87110",
+        "best_for": "Mesquite grill wings and ribeye steak",
+        "doctor": null,
+        "hours": "Monday Closed; Tuesday to Saturday 11:00 AM to 8:00 PM; Sunday Closed",
+        "image_url": "https://lh3.googleusercontent.com/places/ANXAkqGsT7_xb5nTP59cb2XBUU_CcuWYpIymZWkX5uiCO6Z0R0LTjNSo0zZBhaybdAfEmbA4RiNcSdBKpT1JZWJ_rcDGSV5v2W-yrw=s1600-w480",
+        "insurance_accepted": null,
+        "languages": null,
+        "license_warning": null,
+        "limited_reviews": false,
+        "name": "The Grill on San Mateo",
+        "phone": "(505) 872-9772",
+        "price_range": "$",
+        "rank": 3,
+        "rating": 4.7,
+        "review_count": 2181,
+        "review_source": "Google",
+        "reviews": [
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "Reviewers praise the handmade feel of the food and the warm, welcoming room."
+          },
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "Regulars call out the mesquite grilled burgers and steaks, with the wings as a solid starter alongside the salsa bar."
+          }
+        ],
+        "services": [
+          "Mesquite grilled burgers",
+          "Ribeye steak",
+          "Chicken wings",
+          "Southwest chicken sandwich",
+          "Fries",
+          "Onion rings",
+          "Salsa bar",
+          "Live music Wednesdays"
+        ],
+        "specialty": "American restaurant",
+        "website": null,
+        "why_it_ranks": "A 4.7 rating on 2,181 Google reviews for a mesquite grill where the wings share a menu with ribeye steak and a Southwest chicken sandwich.",
+        "years_experience": null
+      },
+      {
+        "address": "8019 Menaul Blvd NE Ste A, Albuquerque, NM 87110",
+        "best_for": "Halal Korean fried chicken wings",
+        "doctor": null,
+        "hours": "Monday to Friday 11:00 AM to 2:30 PM, 4:30 PM to 8:00 PM; Saturday 11:00 AM to 8:00 PM; Sunday Closed",
+        "image_url": "https://www.kokiochicken.com/assets/gallery-4.jpg",
+        "insurance_accepted": null,
+        "languages": null,
+        "license_warning": null,
+        "limited_reviews": false,
+        "name": "Kokio Korean Fried Chicken",
+        "phone": "(505) 308-3179",
+        "price_range": "$",
+        "rank": 4,
+        "rating": 4.9,
+        "review_count": 1400,
+        "review_source": "Google",
+        "reviews": [
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "Reviewers call it the best fried chicken in Albuquerque and praise the crisp double fried coating and the bold sauces."
+          },
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "Regulars praise the family run service and the 100 percent halal menu, which makes it a go to for group orders."
+          }
+        ],
+        "services": [
+          "Jumbo wings",
+          "Whole fried chicken",
+          "Boneless chicken",
+          "Jumbo tenders",
+          "Jumbo drumsticks",
+          "Rice bowls",
+          "Korean sides",
+          "Catering"
+        ],
+        "specialty": "Korean fried chicken",
+        "website": "https://www.kokiochicken.com",
+        "why_it_ranks": "A 4.9 rating on more than 1,400 Google reviews, the highest rating on this list, for 100 percent halal Korean fried chicken in Uptown.",
+        "years_experience": null
+      },
+      {
+        "address": "400 Washington St SE, Albuquerque, NM 87108",
+        "best_for": "Soul food wings with chicken and waffles",
+        "doctor": null,
+        "hours": "Monday Closed; Tuesday to Sunday 11:00 AM to 8:00 PM",
+        "image_url": "https://assets.simpleviewinc.com/simpleview/image/upload/c_limit,h_1200,q_75,w_1200/v1/clients/nmmagazine/good_soul_1_2d94bf71-5d02-4df3-a05f-ef4a8da95054.jpg",
+        "insurance_accepted": null,
+        "languages": null,
+        "license_warning": null,
+        "limited_reviews": false,
+        "name": "Frank's Famous Chicken & Waffles",
+        "phone": "(505) 261-9458",
+        "price_range": "$",
+        "rank": 5,
+        "rating": 4.5,
+        "review_count": 2469,
+        "review_source": "Google",
+        "reviews": [
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "Reviewers praise the seasoned, crispy chicken and the fluffy waffles, calling it the closest thing to home cooked soul food in the city."
+          },
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "Regulars single out the fried ribs, candied yams and smoked turkey greens alongside the wings."
+          }
+        ],
+        "services": [
+          "Chicken and waffles",
+          "Buffalo wings",
+          "Nashville wings",
+          "Fried ribs",
+          "Catfish platter",
+          "Mac and cheese",
+          "Candied yams",
+          "Shrimp and grits"
+        ],
+        "specialty": "Chicken and waffles",
+        "website": "https://franksfamouschickenandwaffles.com",
+        "why_it_ranks": "A 4.5 rating on 2,469 Google reviews for a Nob Hill soul food spot featured on national television, where Buffalo wings share the menu with chicken and waffles.",
+        "years_experience": null
+      },
+      {
+        "address": "4601 San Mateo Blvd NE, Albuquerque, NM 87109",
+        "best_for": "Classic chain wings for game night",
+        "doctor": null,
+        "hours": "Sunday 11:00 AM to 10:00 PM; Monday to Thursday 11:00 AM to 11:00 PM; Friday to Saturday 11:00 AM to 12:00 AM",
+        "image_url": "https://photos.cinematreasures.org/production/photos/205987/1491265010/large.JPG?1491265010",
+        "insurance_accepted": null,
+        "languages": null,
+        "license_warning": null,
+        "limited_reviews": false,
+        "name": "Hooters",
+        "phone": "(505) 884-6600",
+        "price_range": "$$",
+        "rank": 6,
+        "rating": 4.0,
+        "review_count": 2900,
+        "review_source": "Google",
+        "reviews": [
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "Reviewers praise the hot honey naked wings, the 3 Mile Island heat and the fried pickles, with friendly servers keeping drinks filled."
+          },
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "Other reviewers report uneven service and occasional kitchen slip ups, including extra charges on card payments."
+          }
+        ],
+        "services": [
+          "Original wings",
+          "Naked wings",
+          "Boneless wings",
+          "Daytona Beach style wings",
+          "Smoked wings",
+          "Fried pickles",
+          "Buffalo shrimp",
+          "Curly fries"
+        ],
+        "specialty": "Sports bar",
+        "website": "https://hootersnm.com",
+        "why_it_ranks": "A 4.0 rating on 2,900 Google reviews, the third largest review base on this list, for the wing chain that built its name on Original, Daytona Beach style and smoked wings.",
+        "years_experience": null
+      },
+      {
+        "address": "3005 Eubank Blvd NE, Albuquerque, NM 87111",
+        "best_for": "Nashville hot wings with real heat",
+        "doctor": null,
+        "hours": "Monday to Sunday 11:00 AM to 8:00 PM",
+        "image_url": "https://lh5.googleusercontent.com/p/AF1QipNhclIIUF_3kghXTA7VZGrWnsi-L4gkLAr_H4pk=w1220-h920-k-no",
+        "insurance_accepted": null,
+        "languages": null,
+        "license_warning": null,
+        "limited_reviews": false,
+        "name": "Chile Chicken Nashville Hot Chicken",
+        "phone": "(505) 293-1700",
+        "price_range": "$",
+        "rank": 7,
+        "rating": 4.4,
+        "review_count": 1060,
+        "review_source": "Google",
+        "reviews": [
+          {
+            "source": "Google",
+            "summary": false,
+            "text": "This is the best fried chicken place in ABQ, hands down. Love it so much. My girl loved her catfish as well. I have tried the two hottest flavors, and I was not disappointed. The okra is so good as well."
+          },
+          {
+            "source": "Google",
+            "summary": false,
+            "text": "Great food! They offer a unique dining option in Albuquerque, and are certainly worth giving a try! We tried the sandwich at medium heat with the collard greens, and both were excellent!"
+          }
+        ],
+        "services": [
+          "Nashville hot chicken sandwich",
+          "Bone in wings",
+          "Chicken tenders",
+          "Chicken nuggets",
+          "Fried okra",
+          "Poutine",
+          "Mashed potatoes",
+          "Banana pudding"
+        ],
+        "specialty": "Nashville hot chicken",
+        "website": "http://chilechicken.com",
+        "why_it_ranks": "A 4.4 rating on 1,060 Google reviews for a family run Nashville hot chicken counter with five heat levels up to Cluckin' Hot and bone in wings on the menu.",
+        "years_experience": null
+      },
+      {
+        "address": "425 Eubank Blvd NE, Albuquerque, NM 87123",
+        "best_for": "Takeout wings in 11 flavors",
+        "doctor": null,
+        "hours": "Monday to Sunday 10:00 AM to 12:00 AM",
+        "image_url": "https://img.localitybiz.com/ANXAkqGlLBRP45SAruWRMl_olN2qlctQbAzV7xtyVM_Yk0NmN1jKtk1M1dK2GTy6ub4UJcBPPPntcPAnGoeCga3Mm-lmi0956GxRUg=s1600-w480",
+        "insurance_accepted": null,
+        "languages": null,
+        "license_warning": null,
+        "limited_reviews": false,
+        "name": "Wingstop",
+        "phone": "(505) 271-9464",
+        "price_range": "$",
+        "rank": 8,
+        "rating": 4.2,
+        "review_count": 1350,
+        "review_source": "Google",
+        "reviews": [
+          {
+            "source": "Google",
+            "summary": false,
+            "text": "Manager today made sure we didnt wait too long while somehow letting us get AMAZINGLY seasoned wings and fries."
+          },
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "Google reviewers give the Eubank store 4.2 stars across 1,350 reviews, the strongest Wingstop showing in the city."
+          }
+        ],
+        "services": [
+          "Classic wings",
+          "Boneless wings",
+          "Chicken tenders",
+          "Chicken sandwich",
+          "Seasoned fries",
+          "Cajun fried corn",
+          "Buffalo ranch fries",
+          "11 sauces and rubs"
+        ],
+        "specialty": "Chicken wings restaurant",
+        "website": "https://www.wingstop.com",
+        "why_it_ranks": "A 4.2 rating on 1,350 Google reviews, the highest count of any Wingstop in the city, for the wing chain built on 11 sauces from Lemon Pepper to Original Hot.",
+        "years_experience": null
+      },
+      {
+        "address": "6904 Menaul Blvd NE C, Albuquerque, NM 87110",
+        "best_for": "Wings and seafood boils in one stop",
+        "doctor": null,
+        "hours": "Monday to Sunday 11:00 AM to 9:30 PM",
+        "image_url": "https://lh3.googleusercontent.com/p/AF1QipN3e2EfvuBBaneZ08LJjTsfwNYwcokBDdWHiztO=w840-h474-n-no-v1",
+        "insurance_accepted": null,
+        "languages": null,
+        "license_warning": null,
+        "limited_reviews": false,
+        "name": "A1 Wings & Seafood",
+        "phone": "(505) 361-1690",
+        "price_range": "$",
+        "rank": 9,
+        "rating": 4.7,
+        "review_count": 557,
+        "review_source": "Google",
+        "reviews": [
+          {
+            "source": "Google",
+            "summary": false,
+            "text": "Overall a fast meal and decently priced. Flavor was 8/10 compared to a few other places. But I would come back. They have LOTS of options if someone doesn't do seafood."
+          },
+          {
+            "source": "Google",
+            "summary": false,
+            "text": "Good food, good service, the food is always fresh and hot. Got the Philly Cheesesteak, 2 10PC wings flavors were Spicy Honey Garlic, Honey Mild and Garlic Parm."
+          }
+        ],
+        "services": [
+          "Chicken wings",
+          "Seafood boil",
+          "Philly cheesesteak",
+          "Fried catfish",
+          "Crawfish",
+          "Crab legs",
+          "Hush puppies",
+          "Crinkle fries"
+        ],
+        "specialty": "Chicken wings and seafood",
+        "website": null,
+        "why_it_ranks": "A 4.7 rating on 557 Google reviews for a Menaul Boulevard counter pairing crispy wings in house sauces with seafood boils.",
+        "years_experience": null
+      },
+      {
+        "address": "6001 Iliff Rd NW, Albuquerque, NM 87121",
+        "best_for": "Sports bar wings for a big game",
+        "doctor": null,
+        "hours": "Monday to Wednesday 10:30 AM to 12:00 AM; Thursday to Saturday 10:30 AM to 1:00 AM; Sunday 10:30 AM to 12:00 AM",
+        "image_url": "https://img.localitybiz.com/ANXAkqGISqIstcX08Ug2y4ZlvMo7TOEsizCJW1n2Gvc6xKDlgFJPhOk6Of8BqL6POSWIQZ658Q1dSK4uEYiG_NZchfzkSO8k_CqE=s1600-w480",
+        "insurance_accepted": null,
+        "languages": null,
+        "license_warning": null,
+        "limited_reviews": false,
+        "name": "Buffalo Wild Wings",
+        "phone": "(505) 352-9464",
+        "price_range": "$$",
+        "rank": 10,
+        "rating": 3.4,
+        "review_count": 2503,
+        "review_source": "Google",
+        "reviews": [
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "One reviewer waited 55 minutes for an online order placed ahead of time, then waited 20 more minutes for a missing drink."
+          },
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "Other reviewers praise the game day atmosphere and the wing variety, though many call the service slow and the room unkempt."
+          }
+        ],
+        "services": [
+          "Bone in wings",
+          "Boneless wings",
+          "26 sauces and seasonings",
+          "Burgers",
+          "Beer",
+          "Big screen TVs",
+          "Full bar",
+          "Takeout"
+        ],
+        "specialty": "Sports bar",
+        "website": "https://www.buffalowildwings.com",
+        "why_it_ranks": "A 3.4 rating on 2,503 Google reviews for a west side sports bar built on 26 sauces and wall to wall screens.",
+        "years_experience": null
+      }
+    ],
+    "keyword": "best chicken wings albuquerque",
+    "ratings_pulled": "2026-12-01",
+    "slug": "best-chicken-wings-albuquerque"
+  }
+]

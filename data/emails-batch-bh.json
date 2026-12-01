@@ -1,0 +1,114 @@
+[
+  {
+    "businesses": [
+      {
+        "email": "info@frontierabq.com",
+        "name": "Frontier Restaurant",
+        "source": "Reused from batches BB/BC/BG (same business, verified three times): ThreeBestRated '3 Best Mexican Restaurants in Albuquerque, NM' contact block lists info@frontierabq.com, (505) 266-0550 - same published contact as batches AH/AJ/AQ. Own site frontierrestaurant.com publishes phone only"
+      },
+      {
+        "email": null,
+        "name": "El Modelo Mexican Foods",
+        "source": "Reused from batches AH/BB/BC/BG: own website elmodelomexicanfood.com (menu page): phone 505-242-1843 only, no email address published anywhere on the site, so null"
+      },
+      {
+        "email": "elpinto@elpinto.com",
+        "name": "El Pinto Restaurant & Cantina",
+        "source": "Reused from batches AZ/BB/BC/BG: own site elpinto.com contact page (the restaurant's only published email) and ThreeBestRated contact block; corroborated by Crunchbase company profile 'Contact Email elpinto@elpinto.com'. Rejected: reservations@elpinto.com (catering-specific)"
+      },
+      {
+        "email": "gilbert@sadiesofnewmexico.com",
+        "name": "Sadie's of New Mexico",
+        "source": "Reused from batches AH/AJ/AQ/BB/BC/BG: Sadie's own Oct 2, 2026 Instagram post and same-day Facebook post both instruct 'email gilbert@sadiesofnewmexico.com' - the business's only published email (Sadie's precedent)"
+      },
+      {
+        "email": "originalcocinaazul@gmail.com",
+        "name": "The Original Cocina Azul",
+        "source": "Reused from batches AH/AJ/AQ/BG: own site cocinaazul.com (fetched directly): 'Write us at originalcocinaazul@gmail.com' in the Contact us section for The Original Cocina Azul, 1134 Mountain Rd NW, alongside phone (505) 831-2500. Rejected: cocinaazulpaseo@gmail.com (the Paseo location's email, 5916 Holly Ave) and frankbarelajr@gmail.com (owner's personal email on a Facebook catering flyer, not the location's published contact)"
+      },
+      {
+        "email": null,
+        "name": "La Guelaguetza",
+        "source": "Reused from batch AH (tacos): own website laguelaguetza.shop and all directory listings publish phone (505) 916-0095 only, no email address published anywhere. Rejected: worldlocationmap.com shows a masked '[email protected]' placeholder, not a real address, so null"
+      },
+      {
+        "email": null,
+        "name": "Los Cuates",
+        "source": "No email published anywhere. newmexico.org listings for all four locations (Coors, Menaul, Lomas, Sandia Park), Stay ABQ pages for the Coors and Lomas locations, Wanderlog and the business's own Instagram (@loscuatesabq) publish phone and website (loscuates.restaurant) only; the own site publishes no email address in any search result, so null"
+      },
+      {
+        "email": null,
+        "name": "El Paisa Taqueria",
+        "source": "Reused from batch AH (tacos): own website elpaisataqueria.shop and all directory listings publish phone (505) 452-8997 only, no email address published anywhere. Rejected: worldlocationmap.com shows a masked '[email protected]' placeholder, not a real address, so null"
+      },
+      {
+        "email": null,
+        "name": "Padilla's Mexican Kitchen",
+        "source": "No email published anywhere. The restaurant has no website of its own; its printed menu, Gayot, nmgastronome, TripAdvisor, Restaurantji, foodeist and all directory listings publish phone (505) 262-0115 only. Rejected: worldlocationmap.com shows only a masked '[email protected]' placeholder, not a real address, so null"
+      },
+      {
+        "email": "info@taqueriamexicoabq.com",
+        "name": "Taqueria Mexico",
+        "source": "Reused from batch AJ (tamales): NEW vs batch AH (was null): own site taqueriamexicoabq.com 'Get In Touch With Us' block publishes 'Email: info@taqueriamexicoabq.com' - verified by direct curl fetch of the own site (HTTP 200, email appears twice on the page). Corroborated by Cylex listing for the same business"
+      }
+    ],
+    "keyword": "best authentic mexican food in albuquerque",
+    "slug": "best-authentic-mexican-food-in-albuquerque"
+  },
+  {
+    "businesses": [
+      {
+        "email": "customerservice@extraspace.com",
+        "name": "Extra Space Storage",
+        "source": "Company's own FAQ pages on extraspace.com (fetched via search): 'You can also call 888-523-0682 or email customerservice@extraspace.com with your details and requested changes' and 'send your information to customerservice@extraspace.com'. Caveat: chain-wide general customer service inbox, not Albuquerque-specific (same class as Fogo info@fogo.com / Morgan & Morgan contact@). Rejected: customerhelp@extraspace.com (a secondary help-desk address on the same FAQ pages); info@extraspace.com (press/awards inquiries only); arbitration.admin@extraspace.com (legal notices only)"
+      },
+      {
+        "name": "Nob Hill Storage",
+        "email": "office@nobhillstorage.com",
+        "source": "ThreeBestRated contact block for Nob Hill Storage, 4100 Central Ave SE, Albuquerque, NM 87108, (505) 585-4100 \u2014 facility's own-domain general inbox"
+      },
+      {
+        "email": "helpdesk@publicstorage.com",
+        "name": "Public Storage",
+        "source": "The support email on the company's official Google Play app listing ('Support email, helpdesk@publicstorage.com', Public Storage Operating Company) - same class as LongHorn guestrelations@ from the chain's own Google Play app listing. Caveat: chain-wide support inbox, not Albuquerque-specific; the company's own site is form-only for general contact. Note: Elliott.org lists customerservice@publicstorage.com, but no company source corroborates it, so the app-listing address is used instead"
+      },
+      {
+        "email": "tracey@xtremestoragenm.com",
+        "name": "Xtreme Storage",
+        "source": "Business's own site xtremestoragenm.com Contact Us block (every blog page): 'Xtreme Storage Albuquerque, 100 Trumbull Ave. SE, Albuquerque, NM 87102, (505) 888-2430, tracey@xtremestoragenm.com' - the business's ONLY published email on its own site, accepted per the Sadie's precedent (a named person's inbox that is the business's only published email). The own-site Terms of Service page masks the same address as [email protected]"
+      },
+      {
+        "email": null,
+        "name": "American Self Storage",
+        "source": "No email published anywhere. The 720 Candelaria Rd NE facility has no website of its own; StorageCafe, FindStorageFast and Cove listings show a 'Send Message' form and phone (505) 344-3566 only. Rejected: Prospeo email-format pages for a different 'American Self Storage' (Phoenix HQ, stormystuff.com) and 'A-American Self Storage' (aamericanselfstorage.com) - different companies, banned broker class, so null"
+      },
+      {
+        "email": "feedback@cubesmart.com",
+        "name": "CubeSmart Self Storage",
+        "source": "The support email on the company's official Google Play app listing ('Support email, feedback@cubesmart.com') - same class as LongHorn guestrelations@ from the chain's own Google Play app listing. Caveat: chain-wide support inbox, not Albuquerque-specific; the company's own site is form-only for general contact. Corroborated by the brand's own Instagram replies directing customers to help@cubesmart.com"
+      },
+      {
+        "email": "juantabo@storwise.com",
+        "name": "StorWise Self Storage",
+        "source": "Directory-only: the 'Comprehensive Self Storage Directory' (Scribd) lists 'juantabo@[storwise.com], 505-308-1155, 1733 Juan Tabo Blvd.' for the Juan Tabo facility with the correct address and phone. Caveat: single directory source; the company's own site (storwise.com location page, fetched directly) publishes phone only. The per-location inbox pattern is corroborated by the company's own Terms page, which publishes secondstreet@storwise.com for its 10130 2nd St NW facility. Accepted per the LDD directory-only precedent, with the caveat recorded"
+      },
+      {
+        "email": "abqstorage@comcast.net",
+        "name": "Albuquerque Self Storage",
+        "source": "Business's own site albuquerqueselfstorage.com footer on every page: 'Albuquerque Self Storage, 13041 Central Ave. N.E., Albuquerque, NM 87123, abqstorage@comcast.net, (505) 294-8884' - the facility's only published email"
+      },
+      {
+        "email": null,
+        "name": "AAA U-Lock-It Self Storage",
+        "source": "No email published anywhere. StorageCafe and RentCafe listings for all four locations (2200/3131 Candelaria, 2125 Moon, 1417 Cardenas) show 'Send Message' forms and phone only; the business has no website of its own. A StorageCafe reviewer notes management 'can not give out their info, not even a email', so null"
+      },
+      {
+        "email": null,
+        "name": "A-1 Self Storage",
+        "source": "The Baylor Dr SE location (2636 Baylor Dr SE, the ranked entry) publishes phone (505) 243-3464 only on the company's own site storeata1.com locations page. The company publishes per-location Gmails for other locations (A1sscentral@gmail.com, A1sshotelcircle@gmail.com, A1sstramway@gmail.com, A1ssriorancho@gmail.com), but no Baylor inbox is published anywhere, and the pattern was not guessed. Rejected: execmgra1ss@gmail.com (executive manager Greg Solano's individual inbox on the About page), so null"
+      }
+    ],
+    "keyword": "best storage units in albuquerque",
+    "slug": "best-storage-units-in-albuquerque"
+  }
+]

@@ -1,0 +1,114 @@
+[
+  {
+    "businesses": [
+      {
+        "email": "info@fogo.com",
+        "name": "Fogo de Ch\u00e3o Brazilian Steakhouse",
+        "source": "Chain's own FAQ page fogodechao.com/faq, direct fetch; chain-wide general inbox, not ABQ-specific (caveat). Rejected: afeldmann@fogo.com, an individual employee's inbox also on the FAQ page"
+      },
+      {
+        "email": null,
+        "name": "Texas Roadhouse",
+        "source": "Chain site is contact-form only; ThreeBestRated store email truncated ('store_albuquerquenm@texasroadhou\u2026'), correctly not guessed, so null"
+      },
+      {
+        "email": null,
+        "name": "Vernon's Speakeasy",
+        "source": "Own website yougottapassword.com publishes phone (505) 341-0831 only, no email anywhere on the site. Rejected: info@thehiddensteakhouse.com (ThreeBestRated) belongs to the sister restaurant The Hidden Steakhouse, not Vernon's; Prospeo email-format page banned, not used"
+      },
+      {
+        "email": null,
+        "name": "Monte Carlo Liquors & Steak House",
+        "source": "No website; phone (505) 836-9886 only everywhere (Facebook page, Yelp, Wanderlog, restaurantji). Rejected: worldlocationmap.com shows a masked '[email protected]' placeholder, not a real address, so null"
+      },
+      {
+        "email": "guestrelations@gr.longhornsteakhouse.com",
+        "name": "LongHorn Steakhouse",
+        "source": "Chain's own official Google Play app listing (Darden Restaurants) publishes this as the support email; chain-wide Guest Relations inbox, not ABQ-specific (caveat). Rejected: longhornsocial@longhornsteakhouse.com, a social-media inbox from a 2015 TripAdvisor reply"
+      },
+      {
+        "email": "abqmgr@tucanos.com",
+        "name": "Tucanos Brazilian Grill",
+        "source": "ThreeBestRated contact block for the Albuquerque location, re-verified by direct fetch of threebestrated.com/steak-houses-in-albuquerque-nm; Albuquerque location manager inbox on the company domain. Rejected: doug@tucanos.com, the owner's named individual inbox (TripAdvisor management replies + chain's own fine print)"
+      },
+      {
+        "email": null,
+        "name": "Outback Steakhouse",
+        "source": "Chain routes guests to the contact form on outback.com; no general customer email published. Rejected: news@outback.com, a press inbox used by Guest Relations managers in 2017/2020 TripAdvisor replies; dinerewards@bloominbrands.com (loyalty-only) and outbackgiftcardsupport@buyatab.com (gift-card-only) are department-specific"
+      },
+      {
+        "email": null,
+        "name": "High Noon Restaurant & Saloon",
+        "source": "Own website highnoonrestaurant.com publishes only events@highnoonrestaurant.com (a 'Private Event Inquiry' button) \u2014 a department-specific events inbox, rejected per the reservations/meetings/catering precedent, so null"
+      },
+      {
+        "email": null,
+        "name": "Antiquity Restaurant",
+        "source": "Own website antiquityrestaurant.com homepage and contact page publish no email address anywhere. Rejected: impallari@gmail.com in the site HTML is the Dancing Script font author's license credit, not the restaurant's email, so null"
+      },
+      {
+        "email": "guestrelations@blackangus.com",
+        "name": "Black Angus Steakhouse",
+        "source": "Crunchbase company profile lists it as the Contact Email, and the chain's own Guest Relations Manager publishes it in public review replies; chain-wide guest relations inbox, not ABQ-specific (caveat)"
+      }
+    ],
+    "keyword": "best steakhouse in albuquerque",
+    "slug": "best-steakhouse-in-albuquerque"
+  },
+  {
+    "businesses": [
+      {
+        "email": "whitney.alcantar@lovelace.com",
+        "name": "Dr. Jeffrey Mazer, MD",
+        "source": "Lovelace Health System's published media contact (Lovelace Medical Towers, 500 Walter St NE); re-verified on lovelace.com's own 2026 press releases (Feb and Apr 2026). AC/AU precedent; media contact, not a clinic inbox (caveat)"
+      },
+      {
+        "email": "whitney.alcantar@lovelace.com",
+        "name": "Dr. Lucie Griffin, DO",
+        "source": "Lovelace Health System's published media contact (Lovelace Medical Towers, 500 Walter St NE); re-verified on lovelace.com's own 2026 press releases. AC/AU precedent; media contact, not a clinic inbox (caveat)"
+      },
+      {
+        "email": "whitney.alcantar@lovelace.com",
+        "name": "Dr. Sri Rama Krishna Paruchuri, MD",
+        "source": "Lovelace Health System's published media contact (Lovelace Medical Towers, 500 Walter St NE); re-verified on lovelace.com's own 2026 press releases. AC/AU precedent; media contact, not a clinic inbox (caveat)"
+      },
+      {
+        "email": "whitney.alcantar@lovelace.com",
+        "name": "Dr. Souheil Samaha, MD",
+        "source": "Lovelace Health System's published media contact (Lovelace Medical Towers, 500 Walter St NE); re-verified on lovelace.com's own 2026 press releases. AC/AU precedent; media contact, not a clinic inbox (caveat)"
+      },
+      {
+        "email": "whitney.alcantar@lovelace.com",
+        "name": "Dr. Sivakumar Nagaraju, MD",
+        "source": "Lovelace Health System's published media contact (Lovelace Medical Towers, 500 Walter St NE); re-verified on lovelace.com's own 2026 press releases. AC/AU precedent; media contact, not a clinic inbox (caveat)"
+      },
+      {
+        "email": null,
+        "name": "Dr. Daniel Nazon, MD",
+        "source": "Adult Medicine Sunport (2901 Transport St SE) publishes no email address anywhere \u2014 no website or clinic email surfaced in any source, so null"
+      },
+      {
+        "email": null,
+        "name": "Dr. Robert Bloom, MD",
+        "source": "Presbyterian (5901 Harper Dr NE); info@phs.org deliberately NOT used per AG/AN/AU/AW precedent, and no clinic-published email exists, so null"
+      },
+      {
+        "email": null,
+        "name": "Dr. Cory Hicks, MD",
+        "source": "New Mexico Cancer Center (4901 Lang Ave NE) publishes no general contact email. Rejected: privacy@nmohc.com (HIPAA privacy officer inbox, department-specific) and the Foundation's named-individual inboxes (jessq@, alexandriah@nmohc.com), so null"
+      },
+      {
+        "email": "whitney.alcantar@lovelace.com",
+        "name": "Dr. Vesta Sandoval, MD",
+        "source": "Lovelace Health System's published media contact (Lovelace Medical Center, 601 Dr Martin Luther King Jr Ave NE); re-verified on lovelace.com's own 2026 press releases. AC/AU precedent; media contact, not a clinic inbox (caveat)"
+      },
+      {
+        "email": null,
+        "name": "Dr. Hedi Leistner, MD",
+        "source": "Presbyterian Hospital / UNM; info@phs.org deliberately NOT used per AG/AN/AU/AW precedent, and no clinic-published email exists, so null"
+      }
+    ],
+    "keyword": "best pulmonologist in albuquerque",
+    "slug": "best-pulmonologist-in-albuquerque"
+  }
+]

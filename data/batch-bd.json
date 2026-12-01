@@ -1,0 +1,920 @@
+[
+  {
+    "businesses": [
+      {
+        "address": "6600 Menaul Blvd NE Space M006, Albuquerque, NM 87110",
+        "best_for": "A special occasion meat feast",
+        "doctor": null,
+        "hours": "Monday to Thursday 11:30 AM to 9:30 PM; Friday 11:30 AM to 10:00 PM; Saturday 11:00 AM to 10:00 PM; Sunday 11:00 AM to 9:00 PM",
+        "image_url": "https://cdn.shopify.com/s/files/1/0994/3320/files/Fogo_Bright_L_1024x1024.jpg?v=1721940762",
+        "insurance_accepted": null,
+        "languages": null,
+        "license_warning": null,
+        "limited_reviews": false,
+        "name": "Fogo de Ch\u00e3o Brazilian Steakhouse",
+        "phone": "(505) 396-7200",
+        "price_range": "$$$$",
+        "rank": 1,
+        "rating": 4.7,
+        "review_count": 7513,
+        "review_source": "Google",
+        "reviews": [
+          {
+            "source": "Google",
+            "summary": false,
+            "text": "We love coming to this place, this was our 3rd visit and every time it never disappoints! The food is amazing and the service is phenomenal. Andres was our server and he made our experience even better. Can't wait to come back."
+          },
+          {
+            "source": "Google",
+            "summary": false,
+            "text": "I recommend this place. Their lunch staff was amazing and we received a lot of personal attention."
+          }
+        ],
+        "services": [
+          "Tableside carved meats",
+          "Picanha",
+          "Market table salad bar",
+          "Pao de queijo cheese bread",
+          "All day happy hour",
+          "Bar Fogo cocktails",
+          "Private dining",
+          "Weekend brunch"
+        ],
+        "specialty": "Brazilian steakhouse",
+        "website": "https://fogodechao.com/location/albuquerque/",
+        "why_it_ranks": "A 4.7 rating on 7,513 Google reviews, the second largest review base on this list, for a Brazilian steakhouse with tableside carved meats and a market table salad bar.",
+        "years_experience": null
+      },
+      {
+        "address": "5900 Pan American Fwy NE, Albuquerque, NM 87109",
+        "best_for": "Steak night without the splurge",
+        "doctor": null,
+        "hours": "Monday to Thursday 3:00 PM to 9:30 PM; Friday to Saturday 11:00 AM to 10:00 PM; Sunday 11:00 AM to 9:30 PM",
+        "image_url": "https://fooddiscoveryapp.com/_next/image?url=https%3A%2F%2Fd3azhvew791s0n.cloudfront.net%2Frestaurants%2Fgoogle-photo-1745884256045-AeeoHcI0pu-0.jpg&w=1536&q=70",
+        "insurance_accepted": null,
+        "languages": null,
+        "license_warning": null,
+        "limited_reviews": false,
+        "name": "Texas Roadhouse",
+        "phone": "(505) 856-2226",
+        "price_range": "$$",
+        "rank": 2,
+        "rating": 4.5,
+        "review_count": 7717,
+        "review_source": "Google",
+        "reviews": [
+          {
+            "source": "Google",
+            "summary": false,
+            "text": "Did the early dine. Chicken fried plate was excellent. I think the gravy (white) was a bit too salty. Daniel was a very nice, friendly, funny server."
+          },
+          {
+            "source": "Google",
+            "summary": false,
+            "text": "Good steaks as usual. The service was amazing. Everybody was very kind and attentive. Refills were fast and extra rolls were a plus."
+          }
+        ],
+        "services": [
+          "Chicken fried sirloin",
+          "Hand cut steaks",
+          "Fall off the bone ribs",
+          "Fresh baked rolls",
+          "Margaritas",
+          "Made from scratch sides",
+          "Takeout",
+          "Call ahead seating"
+        ],
+        "specialty": "Steakhouse",
+        "website": "https://www.texasroadhouse.com/",
+        "why_it_ranks": "A 4.5 rating on 7,717 Google reviews, the largest review base on this list, for a steakhouse whose hand cut steaks, fall off the bone ribs and fresh baked rolls draw the longest waits in the Northeast Heights.",
+        "years_experience": null
+      },
+      {
+        "address": "6855 4th St NW, Los Ranchos de Albuquerque, NM 87107",
+        "best_for": "Password only fine dining with live piano",
+        "doctor": null,
+        "hours": "Wednesday to Sunday 5:00 PM to 10:00 PM",
+        "image_url": "https://thevendry.com/cdn-cgi/image/height=1920,width=1920,fit=contain,metadata=none/https%3A%2F%2Fs3.us-east-1.amazonaws.com%2Fuploads.thevendry.co%2F24983%2F1679349240498_630f90188b98b459244b0b94_room-3.jpg",
+        "insurance_accepted": null,
+        "languages": null,
+        "license_warning": null,
+        "limited_reviews": false,
+        "name": "Vernon's Speakeasy",
+        "phone": "(505) 341-0831",
+        "price_range": "$$$$",
+        "rank": 3,
+        "rating": 4.7,
+        "review_count": 2575,
+        "review_source": "Google",
+        "reviews": [
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "Reviewers praise the hidden speakeasy experience, the live piano and the hand cut steaks, calling the room one of the city's best kept secrets."
+          },
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "Reviewers also note the password entry and the price, with a dinner for two running close to 500 dollars on a special night."
+          }
+        ],
+        "services": [
+          "Hand cut steaks",
+          "Green chile cheddar risotto",
+          "Private dining rooms",
+          "Live piano",
+          "Smoked cocktails",
+          "Burrata salad",
+          "Bacon wrapped asparagus",
+          "Chocolate cake"
+        ],
+        "specialty": "Steakhouse",
+        "website": "http://www.yougottapassword.com/",
+        "why_it_ranks": "A 4.7 rating on 2,575 Google reviews, tied for the highest rating on this list, for a password only speakeasy in Los Ranchos with hand cut steaks, live piano and private rooms.",
+        "years_experience": null
+      },
+      {
+        "address": "3916 Central Ave SW, Albuquerque, NM 87105",
+        "best_for": "Retro steakhouse dining on Central Avenue",
+        "doctor": null,
+        "hours": "Monday to Sunday 11:00 AM to 9:00 PM",
+        "image_url": "https://southwestcontemporary.com/wp-content/uploads/2023/05/4A4EC9D0-07DD-4E92-AAF9-84079AC97418.jpg",
+        "insurance_accepted": null,
+        "languages": null,
+        "license_warning": null,
+        "limited_reviews": false,
+        "name": "Monte Carlo Liquors & Steak House",
+        "phone": "(505) 836-9886",
+        "price_range": "$$",
+        "rank": 4,
+        "rating": 4.5,
+        "review_count": 3027,
+        "review_source": "Google",
+        "reviews": [
+          {
+            "source": "Google",
+            "summary": false,
+            "text": "Great place! First time here. Was not disappointed. Great steak, good salad and the atmosphere was just right. We will be back."
+          },
+          {
+            "source": "Google",
+            "summary": false,
+            "text": "Excellent place for steaks! Service was super friendly, just sorry I didn't get our waitresses name."
+          }
+        ],
+        "services": [
+          "Chicken fried steak lunch special",
+          "Prime rib",
+          "Rib eye steak",
+          "Louie's Special",
+          "Greek salad",
+          "Steak fingers",
+          "Shish kabob",
+          "Burgers"
+        ],
+        "specialty": "Steakhouse",
+        "website": null,
+        "why_it_ranks": "A 4.5 rating on 3,027 Google reviews for a retro steakhouse where the hand battered chicken fried steak lunch special with hand cut fries is a local favorite.",
+        "years_experience": null
+      },
+      {
+        "address": "9975 Coors Bypass NW, Albuquerque, NM 87114",
+        "best_for": "Chain steakhouse comfort on the west side",
+        "doctor": null,
+        "hours": "Sunday to Thursday 11:00 AM to 10:00 PM; Friday to Saturday 11:00 AM to 11:00 PM",
+        "image_url": "https://img.localitybiz.com/ANXAkqE8Xa51m4eGUCEj8LEfUFwjdd9WkZ6XVaKl2f3ikP52aLpj43DLyKxBsEw1jz8aDLW00UsqPUYorTbX5dbTtPstLBMorw0bJg=s1600-w480",
+        "insurance_accepted": null,
+        "languages": null,
+        "license_warning": null,
+        "limited_reviews": false,
+        "name": "LongHorn Steakhouse",
+        "phone": "(505) 897-0081",
+        "price_range": "$$",
+        "rank": 5,
+        "rating": 4.4,
+        "review_count": 3087,
+        "review_source": "Google",
+        "reviews": [
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "Reviewers praise the steaks and the service at the Cottonwood shop, with Flo's Filet the cut they name most."
+          },
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "Reviewers say the Cottonwood LongHorn is a solid pick for a family steak night, though the room feels like any other LongHorn in the chain."
+          }
+        ],
+        "services": [
+          "Flo's Filet",
+          "Outlaw Ribeye",
+          "Prime rib",
+          "Parmesan crusted chicken",
+          "Wild West shrimp",
+          "Fresh baked bread",
+          "Loaded baked potatoes",
+          "Takeout"
+        ],
+        "specialty": "Steakhouse",
+        "website": "https://www.longhornsteakhouse.com/locations/nm/albuquerque/albuquerque-cottonwood/5522",
+        "why_it_ranks": "A 4.4 rating on 3,087 Google reviews for the Cottonwood LongHorn, the west side entry for the chain, with hand cut steaks and the Flo's Filet regulars name most.",
+        "years_experience": null
+      },
+      {
+        "address": "110 Central Ave SW, Albuquerque, NM 87102",
+        "best_for": "All you can eat churrasco downtown",
+        "doctor": null,
+        "hours": "Monday to Thursday 4:00 PM to 10:00 PM; Friday to Saturday 11:00 AM to 11:00 PM; Sunday 11:00 AM to 9:00 PM",
+        "image_url": "https://b4385483.assetcdn.net/2.0/4385483/wp-content/uploads/2007/09/Tucanos05-scaled.jpeg?lossy=2&strip=1&webp=1",
+        "insurance_accepted": null,
+        "languages": null,
+        "license_warning": null,
+        "limited_reviews": false,
+        "name": "Tucanos Brazilian Grill",
+        "phone": "(505) 246-9900",
+        "price_range": "$$",
+        "rank": 6,
+        "rating": 4.1,
+        "review_count": 5519,
+        "review_source": "Google",
+        "reviews": [
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "Reviewers praise the endless skewers of grilled meats, the salad bar and the Brazilian lemonade, calling the room a fun and festive night out."
+          },
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "Reviewers also note the 2023 renovation and the attentive servers, with the caramelized pineapple and pao de queijo among the items they name most."
+          }
+        ],
+        "services": [
+          "Tableside churrasco",
+          "Salad bar",
+          "Pao de queijo",
+          "Fried bananas",
+          "Caramelized pineapple",
+          "Brazilian lemonade",
+          "Grilled shrimp",
+          "Private events"
+        ],
+        "specialty": "Brazilian steakhouse",
+        "website": "https://www.tucanos.com/",
+        "why_it_ranks": "A 4.1 rating on 5,519 Google reviews, the third largest review base on this list, for downtown churrasco carved tableside with a big salad bar.",
+        "years_experience": null
+      },
+      {
+        "address": "4921 Jefferson St NE, Albuquerque, NM 87109",
+        "best_for": "Casual steakhouse classics near Interstate 25",
+        "doctor": null,
+        "hours": "Monday to Saturday 11:00 AM to 10:00 PM; Sunday 11:00 AM to 9:00 PM",
+        "image_url": "https://lh5.googleusercontent.com/p/AF1QipNcSrTbtvfzDpOuQ0-af43EKCBzMb2vpHtmjTWN=w800-h500-k-no",
+        "insurance_accepted": null,
+        "languages": null,
+        "license_warning": null,
+        "limited_reviews": false,
+        "name": "Outback Steakhouse",
+        "phone": "(505) 884-8760",
+        "price_range": "$$",
+        "rank": 7,
+        "rating": 4.1,
+        "review_count": 4642,
+        "review_source": "Google",
+        "reviews": [
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "Reviewers praise the attentive service and the Center Cut Sirloin, with the French onion soup and the steak and shrimp pasta among the dishes they name most."
+          },
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "Reviewers also report mixed experiences, with some noting overcooked steaks and slow service on busy nights."
+          }
+        ],
+        "services": [
+          "Outback Center Cut Sirloin",
+          "Victoria's Filet Mignon",
+          "Bloomin Onion",
+          "Ribeye",
+          "Grilled shrimp",
+          "Steak and shrimp pasta",
+          "French onion soup",
+          "Carrot cake"
+        ],
+        "specialty": "Steakhouse",
+        "website": "https://locations.outback.com/new-mexico/albuquerque/4921-jefferson-northeast",
+        "why_it_ranks": "A 4.1 rating on 4,642 Google reviews for the Jefferson Outback, with the Center Cut Sirloin, Victoria's Filet and Bloomin Onion on the menu.",
+        "years_experience": null
+      },
+      {
+        "address": "425 San Felipe St NW, Albuquerque, NM 87104",
+        "best_for": "Hand cut steaks in a historic Old Town adobe",
+        "doctor": null,
+        "hours": "Monday Closed; Tuesday to Sunday 12:00 PM to 9:00 PM",
+        "image_url": "https://images.familydestinationsguide.com/wp-content/uploads/2022/09/High-Noon-Restaurant-Saloon.jpg",
+        "insurance_accepted": null,
+        "languages": null,
+        "license_warning": null,
+        "limited_reviews": false,
+        "name": "High Noon Restaurant & Saloon",
+        "phone": "(505) 765-1455",
+        "price_range": "$$",
+        "rank": 8,
+        "rating": 4.4,
+        "review_count": 2188,
+        "review_source": "Google",
+        "reviews": [
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "Reviewers praise the hand cut steaks and the historic adobe setting at the north end of Old Town."
+          },
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "Reviewers also name the blue corn enchiladas and the brie empanadas among the plates worth ordering."
+          }
+        ],
+        "services": [
+          "Hand cut steaks",
+          "Prime rib",
+          "Rib eye steaks",
+          "Blue corn enchiladas",
+          "Brie empanadas",
+          "New Mexican dishes",
+          "Full bar"
+        ],
+        "specialty": "Steakhouse",
+        "website": "https://highnoonrestaurant.com",
+        "why_it_ranks": "A 4.4 rating on 2,188 Google reviews for hand cut steaks and prime rib in a historic adobe at the north end of Old Town.",
+        "years_experience": null
+      },
+      {
+        "address": "112 Romero St NW, Albuquerque, NM 87104",
+        "best_for": "Old Town fine dining with charcoal grilled steaks",
+        "doctor": null,
+        "hours": "Tuesday to Thursday 5:00 PM to 9:00 PM; Friday to Saturday 5:00 PM to 10:00 PM; Monday and Sunday Closed",
+        "image_url": "https://itin-dev.wanderlogstatic.com/freeImage/s4VPbwIPGM6RFnMqB14tXTZcsRE2kKSn",
+        "insurance_accepted": null,
+        "languages": null,
+        "license_warning": null,
+        "limited_reviews": false,
+        "name": "Antiquity Restaurant",
+        "phone": "(505) 247-3545",
+        "price_range": "$$$$",
+        "rank": 9,
+        "rating": 4.6,
+        "review_count": 1212,
+        "review_source": "Google",
+        "reviews": [
+          {
+            "source": "TripAdvisor",
+            "summary": false,
+            "text": "Five stars, and Steve the manager is a big reason why."
+          },
+          {
+            "source": "TripAdvisor",
+            "summary": false,
+            "text": "First time in Albuquerque and had a amazing experience dinning with my wife at Antiquity Restaurant in Albuquerque. Historic setting in Old Town Albuquerque."
+          }
+        ],
+        "services": [
+          "Charcoal grilled steaks",
+          "Henry IV steak",
+          "Chateaubriand for two",
+          "Fresh seafood",
+          "American classics",
+          "Historic Old Town setting"
+        ],
+        "specialty": "Fine dining restaurant",
+        "website": "https://antiquityrestaurant.com",
+        "why_it_ranks": "A 4.6 rating on 1,212 Google reviews, the second highest rating on this list, for charcoal grilled steaks and Chateaubriand for two in a historic Old Town room.",
+        "years_experience": null
+      },
+      {
+        "address": "2290 Wyoming Blvd NE, Albuquerque, NM 87112",
+        "best_for": "Classic prime rib and old school steakhouse value",
+        "doctor": null,
+        "hours": "Monday to Thursday 3:00 PM to 9:00 PM; Friday to Saturday 12:00 PM to 10:00 PM; Sunday 11:00 AM to 9:00 PM; Brunch Friday to Saturday 11:00 AM to 3:00 PM",
+        "image_url": "https://cdn.checkle.com/venuePhotos/-NlW2dKT7h-Iqs9IymV3/83ee6179-540b-493d-ab7b-68a897c9c8c4_720x720",
+        "insurance_accepted": null,
+        "languages": null,
+        "license_warning": null,
+        "limited_reviews": false,
+        "name": "Black Angus Steakhouse",
+        "phone": "(505) 292-1911",
+        "price_range": "$$",
+        "rank": 10,
+        "rating": 4.1,
+        "review_count": 2804,
+        "review_source": "Google",
+        "reviews": [
+          {
+            "source": "Google",
+            "summary": false,
+            "text": "Prime Rib was not very good. The other Steaks were just ok. Lobster tails were good. Potato skins were great. Price was outrageous for low quality food."
+          },
+          {
+            "source": "Google",
+            "summary": false,
+            "text": "This was my first time dining here. Everything was perfectly cooked."
+          }
+        ],
+        "services": [
+          "Prime rib",
+          "Top sirloin",
+          "Ribeye",
+          "Lobster tails",
+          "Loaded potato skins",
+          "Wagon Wheel Sampler",
+          "Cowboy Cookie",
+          "Weekend brunch"
+        ],
+        "specialty": "Steakhouse",
+        "website": "http://www.blackangus.com/",
+        "why_it_ranks": "A 4.1 rating on 2,804 Google reviews for the Wyoming Boulevard Black Angus, with prime rib, lobster tails and the Wagon Wheel Sampler on the menu.",
+        "years_experience": null
+      }
+    ],
+    "keyword": "best steakhouse in albuquerque",
+    "ratings_pulled": "2026-12-01",
+    "slug": "best-steakhouse-in-albuquerque"
+  },
+  {
+    "businesses": [
+      {
+        "address": "500 Walter St NE, Albuquerque, NM 87102",
+        "best_for": "Thorough lung care with time for questions",
+        "doctor": "Dr. Jeffrey Mazer, MD",
+        "hours": "Monday 8:00 AM to 5:00 PM; Tuesday 8:00 AM to 5:00 PM; Wednesday 8:00 AM to 5:00 PM; Thursday 8:00 AM to 5:00 PM; Friday 8:00 AM to 5:00 PM; Saturday and Sunday Closed",
+        "image_url": "https://doximity-res.cloudinary.com/images/f_auto,q_auto,t_public_profile_photo_320x320/e9pajakbozv8wnxup8pu/jeffrey-mazer-md-albuquerque-nm.jpg",
+        "insurance_accepted": null,
+        "languages": null,
+        "license_warning": null,
+        "limited_reviews": false,
+        "name": "Dr. Jeffrey Mazer, MD",
+        "phone": "(505) 727-3170",
+        "price_range": null,
+        "rank": 1,
+        "rating": 5.0,
+        "review_count": 27,
+        "review_source": "WebMD",
+        "reviews": [
+          {
+            "source": "WebMD",
+            "summary": false,
+            "text": "Dr was not only interested in his specialty, but was actively concerned about my general health"
+          },
+          {
+            "source": "WebMD",
+            "summary": false,
+            "text": "Dr. Mazer is an excellent physician."
+          }
+        ],
+        "services": [
+          "COPD care",
+          "Asthma care",
+          "Chronic lung disease care",
+          "Lung function tests",
+          "Bronchoscopy",
+          "Sleep apnea care",
+          "Respiratory failure care",
+          "Pulmonary hypertension care"
+        ],
+        "specialty": "Pulmonology",
+        "website": null,
+        "why_it_ranks": "5.0 stars across 27 WebMD ratings, the largest review base of any pulmonologist on this list, with a WebMD Patients Choice Award at Lovelace Medical Towers.",
+        "years_experience": null
+      },
+      {
+        "address": "500 Walter St NE, Albuquerque, NM 87102",
+        "best_for": "Compassionate lung care patients recommend",
+        "doctor": "Dr. Lucie Griffin, DO",
+        "hours": "Monday 8:00 AM to 5:00 PM; Tuesday 8:00 AM to 5:00 PM; Wednesday 8:00 AM to 5:00 PM; Thursday 8:00 AM to 5:00 PM; Friday 8:00 AM to 5:00 PM; Saturday and Sunday Closed",
+        "image_url": null,
+        "insurance_accepted": null,
+        "languages": null,
+        "license_warning": null,
+        "limited_reviews": false,
+        "name": "Dr. Lucie Griffin, DO",
+        "phone": "(505) 727-3170",
+        "price_range": null,
+        "rank": 2,
+        "rating": 5.0,
+        "review_count": 22,
+        "review_source": "WebMD",
+        "reviews": [
+          {
+            "source": "WebMD",
+            "summary": false,
+            "text": "Dr. Griffin was very knowledgeable and provided me with medication changes to better address my symptoms."
+          },
+          {
+            "source": "WebMD",
+            "summary": false,
+            "text": "Dr Lucie Griffin is amazing and compassionate. Such a great person and doctor"
+          }
+        ],
+        "services": [
+          "COPD care",
+          "Asthma care",
+          "Chronic lung disease care",
+          "Lung function tests",
+          "Bronchoscopy",
+          "Sleep apnea care",
+          "Pulmonary hypertension care",
+          "Respiratory failure care"
+        ],
+        "specialty": "Pulmonology",
+        "website": null,
+        "why_it_ranks": "5.0 stars across 22 WebMD ratings, the second largest review base on this list, with a WebMD Patients Choice Award at Lovelace Medical Towers.",
+        "years_experience": null
+      },
+      {
+        "address": "500 Walter St NE, Albuquerque, NM 87102",
+        "best_for": "Attentive care that explains lungs in plain words",
+        "doctor": "Dr. Sri Rama Krishna Paruchuri, MD",
+        "hours": "Monday 8:00 AM to 5:00 PM; Tuesday 8:00 AM to 5:00 PM; Wednesday 8:00 AM to 5:00 PM; Thursday 8:00 AM to 5:00 PM; Friday 8:00 AM to 5:00 PM; Saturday and Sunday Closed",
+        "image_url": "https://cdn.ardenthealthservices.com/providers/1104057389.webp",
+        "insurance_accepted": null,
+        "languages": null,
+        "license_warning": null,
+        "limited_reviews": true,
+        "name": "Dr. Sri Rama Krishna Paruchuri, MD",
+        "phone": "(505) 727-3170",
+        "price_range": null,
+        "rank": 3,
+        "rating": 5.0,
+        "review_count": 13,
+        "review_source": "WebMD",
+        "reviews": [
+          {
+            "source": "WebMD",
+            "summary": false,
+            "text": "Dr. Paruchuri is one of the best doctors I've ever had. He listens and explains what is happening with my lungs in a way I can understand and I feel like I'm cared about very much with him"
+          },
+          {
+            "source": "WebMD",
+            "summary": false,
+            "text": "The doctor was extremely thorough. I have numerous conditions, and I am a complicated patient. Dr Paruchuri took the time needed to explain how everything fits together."
+          }
+        ],
+        "services": [
+          "COPD care",
+          "Asthma care",
+          "Chronic lung disease care",
+          "Lung function tests",
+          "Bronchoscopy",
+          "Sleep apnea care",
+          "Pulmonary hypertension care",
+          "Respiratory failure care"
+        ],
+        "specialty": "Pulmonology",
+        "website": null,
+        "why_it_ranks": "5.0 stars across 13 WebMD ratings, with 23 years of experience and a WebMD Patients Choice Award at Lovelace Medical Towers.",
+        "years_experience": 23
+      },
+      {
+        "address": "500 Walter St NE, Albuquerque, NM 87102",
+        "best_for": "Four decades of lung and COPD care",
+        "doctor": "Dr. Souheil Samaha, MD",
+        "hours": "Monday 8:00 AM to 5:00 PM; Tuesday 8:00 AM to 5:00 PM; Wednesday 8:00 AM to 5:00 PM; Thursday 8:00 AM to 5:00 PM; Friday 8:00 AM to 5:00 PM; Saturday and Sunday Closed",
+        "image_url": null,
+        "insurance_accepted": null,
+        "languages": [
+          "English"
+        ],
+        "license_warning": null,
+        "limited_reviews": true,
+        "name": "Dr. Souheil Samaha, MD",
+        "phone": "(505) 727-3170",
+        "price_range": null,
+        "rank": 4,
+        "rating": 4.5,
+        "review_count": 15,
+        "review_source": "WebMD",
+        "reviews": [
+          {
+            "source": "WebMD",
+            "summary": false,
+            "text": "He was wonderful! I'm really satisfied with my doctor. I'm very confident with his care."
+          },
+          {
+            "source": "WebMD",
+            "summary": false,
+            "text": "Dr. S. Was friendly, he listened and asked questions. I felt he was interested in helping me."
+          }
+        ],
+        "services": [
+          "Chronic lung disease care",
+          "COPD care",
+          "COPD flare up care",
+          "Pulmonary fibrosis care",
+          "Sleep apnea care",
+          "Lung function tests",
+          "Bronchoscopy",
+          "Pneumonia care"
+        ],
+        "specialty": "Pulmonology",
+        "website": null,
+        "why_it_ranks": "4.5 stars across 15 WebMD ratings, with 39 years of experience in pulmonology and critical care at Lovelace Medical Towers, board certified in internal medicine.",
+        "years_experience": 39
+      },
+      {
+        "address": "500 Walter St NE, Albuquerque, NM 87102",
+        "best_for": "Thorough sleep and lung care at Lovelace",
+        "doctor": "Dr. Sivakumar Nagaraju, MD",
+        "hours": "Monday 8:00 AM to 5:00 PM; Tuesday 8:00 AM to 5:00 PM; Wednesday 8:00 AM to 5:00 PM; Thursday 8:00 AM to 5:00 PM; Friday 8:00 AM to 5:00 PM; Saturday and Sunday Closed",
+        "image_url": "https://dims.healthgrades.com/dims3/MMH/6b97ce4/2147483647/strip/true/crop/768x1154+0+0/resize/768x1154!/quality/75/?url=https%3A%2F%2Fucmscdn.healthgrades.com%2F3b%2F25%2Fcaa0569847aa8c97cf40950e074b%2Fxt8bn-drcom-api-08-01-2026.jpeg",
+        "insurance_accepted": null,
+        "languages": [
+          "English"
+        ],
+        "license_warning": "WebMD lists Dr. Nagaraju's New Mexico medical license as expired in 2026. Confirm his current license before booking.",
+        "limited_reviews": true,
+        "name": "Dr. Sivakumar Nagaraju, MD",
+        "phone": "(505) 727-3170",
+        "price_range": null,
+        "rank": 5,
+        "rating": 5.0,
+        "review_count": 10,
+        "review_source": "WebMD",
+        "reviews": [
+          {
+            "source": "WebMD",
+            "summary": false,
+            "text": "Dr explain and he pay attention about how I felt and answer my questions. And the staffs treat me with care. Not just for me but for others there were there for their appointment. They introduced them self."
+          },
+          {
+            "source": "WebMD",
+            "summary": false,
+            "text": "Well informed and had reviewed recent tests, doctor notes and hospital notes and well informed on recent medical issues and reason for referral. Explained and discussed thoroughly his impression and theory as well as the next steps to be taken and the tests and reasoning for ordering them with me. He was well informed and assured I was well informed on his plan of treatment and next steps in diagnosing my condition."
+          }
+        ],
+        "services": [
+          "Chronic lung disease care",
+          "COPD care",
+          "Sleep apnea care",
+          "At home sleep studies",
+          "Polysomnogram sleep studies",
+          "Lung function tests",
+          "Bronchoscopy",
+          "Pulmonary hypertension care"
+        ],
+        "specialty": "Pulmonology",
+        "website": null,
+        "why_it_ranks": "5.0 stars across 10 WebMD ratings, board certified in internal medicine, with pulmonology and sleep medicine at Lovelace Medical Towers.",
+        "years_experience": null
+      },
+      {
+        "address": "2901 Transport St SE, Albuquerque, NM 87106",
+        "best_for": "Three language lung care near the Sunport",
+        "doctor": "Dr. Daniel Nazon, MD",
+        "hours": "Monday 8:00 AM to 5:00 PM; Tuesday 8:00 AM to 5:00 PM; Wednesday 8:00 AM to 5:00 PM; Thursday 8:00 AM to 5:00 PM; Friday 8:00 AM to 5:00 PM; Saturday and Sunday Closed",
+        "image_url": "https://healthspecialistsnm.com/wp-content/uploads/2023/10/NMCC-DrNazon.jpeg",
+        "insurance_accepted": [
+          "Aetna",
+          "Blue Cross Blue Shield of New Mexico",
+          "Cigna",
+          "Humana",
+          "Medicare",
+          "Medicaid",
+          "Molina Healthcare",
+          "Presbyterian Health Plan",
+          "Tricare",
+          "UnitedHealthcare"
+        ],
+        "languages": [
+          "English",
+          "French",
+          "Spanish"
+        ],
+        "license_warning": null,
+        "limited_reviews": true,
+        "name": "Dr. Daniel Nazon, MD",
+        "phone": "(505) 262-7110",
+        "price_range": null,
+        "rank": 6,
+        "rating": 4.0,
+        "review_count": 17,
+        "review_source": "WebMD",
+        "reviews": [
+          {
+            "source": "WebMD",
+            "summary": false,
+            "text": "This guy is a drug addict and is a know it all."
+          },
+          {
+            "source": "WebMD",
+            "summary": true,
+            "text": "WebMD raters gave Dr. Nazon 4.0 stars across 17 ratings, with every rater who answered saying staff were courteous and scheduling was flexible, and only one written review was published on WebMD."
+          }
+        ],
+        "services": [
+          "Respiratory failure care",
+          "Heart failure care",
+          "Asthma care",
+          "COPD care",
+          "Pulmonary fibrosis care",
+          "Lung function tests",
+          "Chest imaging",
+          "CT scan of the chest"
+        ],
+        "specialty": "Pulmonology",
+        "website": null,
+        "why_it_ranks": "4.0 stars across 17 WebMD ratings, with 35 years of experience at Adult Medicine Sunport and an active New Mexico license through 2028, seeing patients in English, French and Spanish.",
+        "years_experience": 35
+      },
+      {
+        "address": "5901 Harper Dr NE Ste 2400, Albuquerque, NM 87109",
+        "best_for": "Five decades of breathing and asthma care",
+        "doctor": "Dr. Robert Bloom, MD",
+        "hours": "Monday 8:00 AM to 5:00 PM; Tuesday 8:00 AM to 5:00 PM; Wednesday 8:00 AM to 5:00 PM; Thursday 8:00 AM to 5:00 PM; Friday 8:00 AM to 5:00 PM; Saturday and Sunday Closed",
+        "image_url": null,
+        "insurance_accepted": [
+          "Medicare",
+          "Medicaid"
+        ],
+        "languages": [
+          "English",
+          "Spanish"
+        ],
+        "license_warning": null,
+        "limited_reviews": false,
+        "name": "Dr. Robert Bloom, MD",
+        "phone": "(505) 823-8200",
+        "price_range": null,
+        "rank": 7,
+        "rating": 3.0,
+        "review_count": 23,
+        "review_source": "WebMD",
+        "reviews": [
+          {
+            "source": "WebMD",
+            "summary": true,
+            "text": "WebMD raters gave Dr. Bloom 3.0 stars across 23 ratings, with raters split on whether he answered questions and followed up, though every rater who answered said staff were courteous and scheduling was flexible, and no written review text was published on WebMD."
+          }
+        ],
+        "services": [
+          "Breathing problems care",
+          "Asthma care",
+          "Asthma in children care",
+          "COPD care",
+          "Lung function tests",
+          "Bronchodilator reversibility testing",
+          "Asthma challenge tests",
+          "Chest imaging"
+        ],
+        "specialty": "Pulmonology",
+        "website": null,
+        "why_it_ranks": "3.0 stars across 23 WebMD ratings, with 53 years of experience in pulmonology and critical care at Presbyterian, a Tufts University School of Medicine graduate.",
+        "years_experience": 53
+      },
+      {
+        "address": "4901 Lang Ave NE, Albuquerque, NM 87109",
+        "best_for": "Lung and critical care at the Cancer Center",
+        "doctor": "Dr. Cory Hicks, MD",
+        "hours": null,
+        "image_url": "https://doximity-res.cloudinary.com/images/f_auto,q_auto,t_public_profile_photo_320x320/wxh440uyj2ehrhttg2rp/cory-hicks-md-albuquerque-nm.jpg",
+        "insurance_accepted": [
+          "Medicare",
+          "Medicaid"
+        ],
+        "languages": [
+          "English",
+          "French",
+          "German",
+          "Spanish"
+        ],
+        "license_warning": "WebMD lists Dr. Hicks's New Mexico medical license as expired in 2026. Confirm his current license before booking.",
+        "limited_reviews": true,
+        "name": "Dr. Cory Hicks, MD",
+        "phone": null,
+        "price_range": null,
+        "rank": 8,
+        "rating": 4.0,
+        "review_count": 9,
+        "review_source": "WebMD",
+        "reviews": [
+          {
+            "source": "WebMD",
+            "summary": false,
+            "text": "Not good. He seemed annoyed by my presence."
+          },
+          {
+            "source": "WebMD",
+            "summary": true,
+            "text": "WebMD raters gave Dr. Hicks 4.0 stars across 9 ratings, with every rater who answered saying staff were courteous and scheduling was flexible, and only one written review was published on WebMD."
+          }
+        ],
+        "services": [
+          "Asthma care",
+          "Asthma in children care",
+          "Chronic lung disease care",
+          "COPD care",
+          "Lung function tests",
+          "Bronchoscopy",
+          "Pulmonary rehabilitation",
+          "Respiratory failure care"
+        ],
+        "specialty": "Pulmonology",
+        "website": null,
+        "why_it_ranks": "4.0 stars across 9 WebMD ratings, with 20 years of experience in pulmonology and critical care at the New Mexico Cancer Center, seeing patients in four languages.",
+        "years_experience": 20
+      },
+      {
+        "address": "601 Dr Martin Luther King Jr Ave NE, Albuquerque, NM 87102",
+        "best_for": "Critical care lung expertise at Lovelace",
+        "doctor": "Dr. Vesta Sandoval, MD",
+        "hours": null,
+        "image_url": "https://cdn.ardenthealthservices.com/lhs/wp-content/uploads/sites/8/2025/05/09101717/Sandoval_201113_20crop.png",
+        "insurance_accepted": null,
+        "languages": [
+          "English",
+          "Spanish"
+        ],
+        "license_warning": "WebMD lists Dr. Sandoval's New Mexico medical license as expired in 2026. Confirm her current license before booking.",
+        "limited_reviews": true,
+        "name": "Dr. Vesta Sandoval, MD",
+        "phone": "(505) 727-8000",
+        "price_range": null,
+        "rank": 9,
+        "rating": 3.5,
+        "review_count": 12,
+        "review_source": "WebMD",
+        "reviews": [
+          {
+            "source": "WebMD",
+            "summary": true,
+            "text": "WebMD raters gave Dr. Sandoval 3.5 stars across 12 ratings, with every rater who answered saying staff were courteous, though all 12 raters who answered said scheduling was not flexible, and no written review text was published on WebMD."
+          }
+        ],
+        "services": [
+          "Respiratory failure care",
+          "Critical care",
+          "Chronic lung disease care",
+          "COPD care",
+          "Lung function tests",
+          "Pulmonary hypertension care",
+          "Sleep apnea care",
+          "Asthma care"
+        ],
+        "specialty": "Pulmonology",
+        "website": null,
+        "why_it_ranks": "3.5 stars across 12 WebMD ratings, with 34 years of experience in critical care medicine and pulmonology at Lovelace Medical Center.",
+        "years_experience": 34
+      },
+      {
+        "address": "UNMH Admin 1 South, Albuquerque, NM 87131",
+        "best_for": "Five decades of lung care at UNM and Presbyterian",
+        "doctor": "Dr. Hedi Leistner, MD",
+        "hours": null,
+        "image_url": "https://images-staging.everydayhealth.care/images/care/providers/ddc/185799-Hedi_Leistner.jpg?width=2048&auto=webp&format=webp&quality=75&optimize=medium",
+        "insurance_accepted": [
+          "Blue Cross Blue Shield",
+          "Cigna"
+        ],
+        "languages": [
+          "English",
+          "Spanish"
+        ],
+        "license_warning": null,
+        "limited_reviews": true,
+        "name": "Dr. Hedi Leistner, MD",
+        "phone": "(505) 272-2111",
+        "price_range": null,
+        "rank": 10,
+        "rating": 4.0,
+        "review_count": 8,
+        "review_source": "WebMD",
+        "reviews": [
+          {
+            "source": "WebMD",
+            "summary": true,
+            "text": "WebMD raters gave Dr. Leistner 4.0 stars across 8 ratings, with every rater who answered saying staff were courteous, and no written review text was published on WebMD."
+          }
+        ],
+        "services": [
+          "Chronic lung disease care",
+          "COPD care",
+          "Asthma care",
+          "Lung function tests",
+          "Bronchodilator reversibility testing",
+          "Pulmonary rehabilitation",
+          "Respiratory failure care",
+          "Breathing problems care"
+        ],
+        "specialty": "Pulmonology",
+        "website": null,
+        "why_it_ranks": "4.0 stars across 8 WebMD ratings, with 53 years of experience in pulmonology at Presbyterian Hospital and UNM, a New York University School of Medicine graduate.",
+        "years_experience": 53
+      }
+    ],
+    "keyword": "best pulmonologist in albuquerque",
+    "ratings_pulled": "2026-12-01",
+    "slug": "best-pulmonologist-in-albuquerque"
+  }
+]

@@ -1,0 +1,900 @@
+[
+  {
+    "businesses": [
+      {
+        "address": "2400 Central Ave SE, Albuquerque, NM 87106",
+        "best_for": "Classic green chile cheeseburger any hour",
+        "doctor": null,
+        "hours": "Monday to Sunday 5:00 AM to 12:00 AM",
+        "image_url": "https://images.fineartamerica.com/images/artworkimages/mediumlarge/3/frontier-restaurant-albuquerque-new-mexico-usa-bob-pardue.jpg",
+        "insurance_accepted": null,
+        "languages": null,
+        "license_warning": null,
+        "limited_reviews": false,
+        "name": "Frontier Restaurant",
+        "phone": "(505) 266-0550",
+        "price_range": "$",
+        "rank": 1,
+        "rating": 4.5,
+        "review_count": 11110,
+        "review_source": "Google",
+        "reviews": [
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "Frontier holds 4.5 stars across 11,110 Google reviews, the largest review base on this list, for its green chile cheeseburger and New Mexican plates."
+          },
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "The Central Avenue restaurant opens at 5 in the morning and closes at midnight, seven days a week, with a dining room full of local art."
+          }
+        ],
+        "services": [
+          "Green chile cheeseburger",
+          "Breakfast burritos",
+          "Enchiladas",
+          "Carne adovada",
+          "Sopapillas",
+          "Huevos rancheros",
+          "Cinnamon rolls",
+          "Chicken fried steak"
+        ],
+        "specialty": "New Mexican restaurant",
+        "website": "https://www.frontierrestaurant.com/",
+        "why_it_ranks": "A 4.5 rating on 11,110 Google reviews, the largest review base on this list, for a Central Avenue institution open from 5 in the morning to midnight.",
+        "years_experience": null
+      },
+      {
+        "address": "1405 Central Ave NE, Albuquerque, NM 87106",
+        "best_for": "Route 66 nostalgia with a green chile burger",
+        "doctor": null,
+        "hours": "Sunday to Thursday 11:00 AM to 9:00 PM, Friday to Saturday 11:00 AM to 10:00 PM",
+        "image_url": "https://images.familydestinationsguide.com/wp-content/uploads/2025/04/2a.-66-Diner-Albuquerque.jpg",
+        "insurance_accepted": null,
+        "languages": null,
+        "license_warning": null,
+        "limited_reviews": false,
+        "name": "66 Diner",
+        "phone": "(505) 247-1421",
+        "price_range": "$$",
+        "rank": 2,
+        "rating": 4.5,
+        "review_count": 5779,
+        "review_source": "Google",
+        "reviews": [
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "66 Diner holds 4.5 stars across 5,779 Google reviews, the second largest review base on this list, for its Route 66 diner cooking."
+          },
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "The 1950s diner on Central Avenue pairs its green chile cheeseburger with hand spun milkshakes and onion rings."
+          }
+        ],
+        "services": [
+          "Green chile cheeseburger",
+          "Milkshakes",
+          "Onion rings",
+          "Breakfast all day",
+          "Classic burgers",
+          "Hand cut fries"
+        ],
+        "specialty": "Route 66 diner",
+        "website": "https://66diner.com/",
+        "why_it_ranks": "A 4.5 rating on 5,779 Google reviews for a Route 66 diner where the green chile cheeseburger sits alongside hand spun shakes.",
+        "years_experience": null
+      },
+      {
+        "address": "3300 San Mateo Blvd NE B2, Albuquerque, NM 87110",
+        "best_for": "Char grilled burgers with red or green chile",
+        "doctor": null,
+        "hours": "Monday Closed, Tuesday to Saturday 11:00 AM to 8:00 PM, Sunday Closed",
+        "image_url": "https://lh3.googleusercontent.com/places/ANXAkqGsT7_xb5nTP59cb2XBUU_CcuWYpIymZWkX5uiCO6Z0R0LTjNSo0zZBhaybdAfEmbA4RiNcSdBKpT1JZWJ_rcDGSV5v2W-yrw=s1600-w480",
+        "insurance_accepted": null,
+        "languages": null,
+        "license_warning": null,
+        "limited_reviews": false,
+        "name": "The Grill on San Mateo",
+        "phone": "(505) 872-9772",
+        "price_range": null,
+        "rank": 3,
+        "rating": 4.7,
+        "review_count": 2181,
+        "review_source": "Google",
+        "reviews": [
+          {
+            "source": "Google",
+            "summary": false,
+            "text": "The Papa burger here is hands down the best burger in Albuquerque."
+          },
+          {
+            "source": "Google",
+            "summary": false,
+            "text": "Holy smokes, this place has a killer burger. It's called 'The Grill' for a reason, their open-flamed and charred grill in the kitchen create one of the best burgers in the city."
+          }
+        ],
+        "services": [
+          "Green chile cheeseburger",
+          "The Papa burger",
+          "Char grilled burgers",
+          "Red or green chile",
+          "Fries",
+          "Onion rings"
+        ],
+        "specialty": "Burger grill",
+        "website": null,
+        "why_it_ranks": "A 4.7 rating on 2,181 Google reviews, the highest rating on this list, for an open flame grill where the green chile cheeseburger is the move.",
+        "years_experience": null
+      },
+      {
+        "address": "3916 Central Ave SW, Albuquerque, NM 87105",
+        "best_for": "Old school steak house burger and green chile",
+        "doctor": null,
+        "hours": "Monday to Sunday 11:00 AM to 9:00 PM",
+        "image_url": "https://southwestcontemporary.com/wp-content/uploads/2023/05/4A4EC9D0-07DD-4E92-AAF9-84079AC97418.jpg",
+        "insurance_accepted": null,
+        "languages": null,
+        "license_warning": null,
+        "limited_reviews": false,
+        "name": "Monte Carlo Liquors & Steak House",
+        "phone": "(505) 836-9886",
+        "price_range": "$$",
+        "rank": 4,
+        "rating": 4.5,
+        "review_count": 3027,
+        "review_source": "Google",
+        "reviews": [
+          {
+            "source": "Google",
+            "summary": false,
+            "text": "Such a staple of classic Albuquerque. The food is amazing. Steaks are incredible. But sometimes you just gotta get a burger and let me tell you it's an absolute home run. Do yourself a favor and if you're visiting Albuquerque make a stop by here. You will not regret it. Thank you Lou for the hospitality! Love the classic look of the building."
+          },
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "Wanderlog and TripAdvisor reviewers call the green chile burger a local favorite at the classic steak house."
+          }
+        ],
+        "services": [
+          "Green chile cheeseburger",
+          "Steaks",
+          "Prime rib",
+          "Seafood",
+          "Cocktails",
+          "Salads"
+        ],
+        "specialty": "Steak house",
+        "website": null,
+        "why_it_ranks": "A 4.5 rating on 3,027 Google reviews for a classic Central Avenue steak house where locals order the green chile burger alongside the steaks.",
+        "years_experience": null
+      },
+      {
+        "address": "800 Eubank Blvd NE, Albuquerque, NM 87123",
+        "best_for": "Famous green chile cheeseburgers and onion loaf",
+        "doctor": null,
+        "hours": "Monday to Thursday 7:30 AM to 8:00 PM, Friday to Saturday 7:00 AM to 8:30 PM, Sunday 7:00 AM to 7:00 PM",
+        "image_url": "https://images.familydestinationsguide.com/wp-content/uploads/2025/04/7b.-The-Owl-Cafe-Albuquerque.jpg",
+        "insurance_accepted": null,
+        "languages": null,
+        "license_warning": null,
+        "limited_reviews": false,
+        "name": "Owl Cafe",
+        "phone": "(505) 291-4900",
+        "price_range": null,
+        "rank": 5,
+        "rating": 4.3,
+        "review_count": 3856,
+        "review_source": "Google",
+        "reviews": [
+          {
+            "source": "Google",
+            "summary": false,
+            "text": "I ordered the Green Chile Cheeseburger w/ bacon, avocado, and extra onions! Onion rings, ranch, and a mayo-based dip that I wasn't too fond of; everything else was SOO DELICIOUS"
+          },
+          {
+            "source": "Google",
+            "summary": false,
+            "text": "I LOVE this place. Definitely going back the next time I visit Albuquerque! My husband and I had the green chile burger (husband had the double) and shared the onion loaf with my friends."
+          }
+        ],
+        "services": [
+          "Green chile cheeseburger",
+          "Onion loaf",
+          "Onion rings",
+          "Breakfast",
+          "Bacon avocado burger",
+          "Pies"
+        ],
+        "specialty": "Diner",
+        "website": "http://owlcafealbuquerque.com/",
+        "why_it_ranks": "A 4.3 rating on 3,856 Google reviews for a diner famous for its green chile cheeseburgers, fresh off winning a national best diner fan vote.",
+        "years_experience": null
+      },
+      {
+        "address": "1025 4th St NW, Albuquerque, NM 87102",
+        "best_for": "New Mexican comfort food and green chile burgers",
+        "doctor": null,
+        "hours": "Monday to Tuesday 10:00 AM to 8:00 PM, Wednesday Closed, Thursday to Saturday 10:00 AM to 8:00 PM, Sunday 9:00 AM to 8:00 PM",
+        "image_url": "https://monroeschile.com/images/design/slide1.webp",
+        "insurance_accepted": null,
+        "languages": null,
+        "license_warning": null,
+        "limited_reviews": false,
+        "name": "Monroe's Restaurant",
+        "phone": "(505) 242-1111",
+        "price_range": "$",
+        "rank": 6,
+        "rating": 4.4,
+        "review_count": 2977,
+        "review_source": "Google",
+        "reviews": [
+          {
+            "source": "Google",
+            "summary": false,
+            "text": "Just wanted to give a big thank you to Monroe's on 4th Street. We went in a little nervous about food allergies, but the staff completely put us at ease. They were so kind and careful."
+          },
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "Reviewers call the green chile cheeseburger a must try dish at the family run New Mexican restaurant."
+          }
+        ],
+        "services": [
+          "Green chile cheeseburger",
+          "Enchiladas",
+          "Carne adovada",
+          "Chile rellenos",
+          "Sopapillas",
+          "Breakfast burritos",
+          "Tacos",
+          "Posole"
+        ],
+        "specialty": "New Mexican restaurant",
+        "website": "https://monroeschile.com/",
+        "why_it_ranks": "A 4.4 rating on 2,977 Google reviews for a family run New Mexican restaurant whose green chile cheeseburger is a must try dish.",
+        "years_experience": null
+      },
+      {
+        "address": "2400 12th St NW, Albuquerque, NM 87102",
+        "best_for": "Pueblo style green chile burger on a half pound patty",
+        "doctor": null,
+        "hours": "Sunday to Thursday 11:00 AM to 8:00 PM, Friday to Saturday 11:00 AM to 9:00 PM",
+        "image_url": "https://cdn10.localdatacdn.com/nm/albuquerque/2329362/original/JWoeBlA4uP.jpg",
+        "insurance_accepted": null,
+        "languages": null,
+        "license_warning": null,
+        "limited_reviews": false,
+        "name": "Laguna Burger",
+        "phone": "(505) 352-8282",
+        "price_range": "$",
+        "rank": 7,
+        "rating": 4.1,
+        "review_count": 3529,
+        "review_source": "Google",
+        "reviews": [
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "Laguna Burger holds 4.1 stars across 3,529 Google reviews for its half pound patty with Hatch green chile."
+          },
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "Reviewers praise the juicy patty and the fiery but balanced green chile at the 12th Street spot."
+          }
+        ],
+        "services": [
+          "Green chile cheeseburger",
+          "Laguna Burger",
+          "Fries",
+          "Onion rings",
+          "Milkshakes"
+        ],
+        "specialty": "Burger restaurant",
+        "website": "https://thelagunaburger.com/",
+        "why_it_ranks": "A 4.1 rating on 3,529 Google reviews for the first off Pueblo Laguna Burger spot, where the signature half pound patty comes with Hatch green chile.",
+        "years_experience": null
+      },
+      {
+        "address": "700 Central Ave SE, Albuquerque, NM 87102",
+        "best_for": "Big burgers downtown, formerly Holy Cow",
+        "doctor": null,
+        "hours": "Monday to Sunday 11:00 AM to 9:00 PM",
+        "image_url": "https://b4385483.smushcdn.com/4385483/wp-content/uploads/2013/08/HolyCow15-scaled.jpeg?lossy=2&strip=1&webp=1",
+        "insurance_accepted": null,
+        "languages": null,
+        "license_warning": null,
+        "limited_reviews": false,
+        "name": "Holy Burger",
+        "phone": "(505) 242-2991",
+        "price_range": null,
+        "rank": 8,
+        "rating": 4.3,
+        "review_count": 2277,
+        "review_source": "Google",
+        "reviews": [
+          {
+            "source": "Google",
+            "summary": false,
+            "text": "Holy Cow! The Holy Cow Burger here is delicious! It looked so good, I dug right in and forgot to take a photo. The burgers are large. They come solo, but if you order fries, there's enough to share with a couple people. I would come here again for sure!"
+          },
+          {
+            "source": "Google",
+            "summary": false,
+            "text": "The menu has many appealing options, but we both chose the Holy Cow Burger, medium rare."
+          }
+        ],
+        "services": [
+          "Green chile cheeseburger",
+          "Holy Cow Burger",
+          "Fries",
+          "Milkshakes",
+          "Onion rings"
+        ],
+        "specialty": "Burger restaurant",
+        "website": "http://holycownm.com/",
+        "why_it_ranks": "A 4.3 rating on 2,277 Google reviews for a downtown burger spot, formerly Holy Cow, where the green chile cheeseburger runs $12.95.",
+        "years_experience": null
+      },
+      {
+        "address": "1945 Juan Tabo Blvd NE, Albuquerque, NM 87112",
+        "best_for": "Ranchero burger with green chile sauce",
+        "doctor": null,
+        "hours": "Monday to Saturday 9:00 AM to 8:00 PM, Sunday 10:00 AM to 8:00 PM",
+        "image_url": "https://stayabq.com/wp-content/uploads/2026/11/bob-s-burgers-juan-tabo-blvd-stayabq-1024x683.jpg",
+        "insurance_accepted": null,
+        "languages": null,
+        "license_warning": null,
+        "limited_reviews": false,
+        "name": "Bob's Burgers",
+        "phone": "(505) 299-0062",
+        "price_range": null,
+        "rank": 9,
+        "rating": 4.1,
+        "review_count": 1178,
+        "review_source": "Google",
+        "reviews": [
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "Bob's Burgers holds 4.1 stars across 1,178 Google reviews for the Juan Tabo spot, home of the Ranchero Burger."
+          },
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "Reviewers praise the green chile sauce on the Ranchero burger and the taco burger as local favorites."
+          }
+        ],
+        "services": [
+          "Green chile cheeseburger",
+          "Ranchero Burger",
+          "Taco burger",
+          "Fries",
+          "Onion rings",
+          "Milkshakes"
+        ],
+        "specialty": "Burger restaurant",
+        "website": "http://bobsburgersnewmexico.com/",
+        "why_it_ranks": "A 4.1 rating on 1,178 Google reviews for a family owned chain going since the 1960s, home of the Ranchero Burger with green chile sauce.",
+        "years_experience": null
+      },
+      {
+        "address": "3806 Montgomery Blvd NE, Albuquerque, NM 87109",
+        "best_for": "Classic Lotaburger with cheese and green chile",
+        "doctor": null,
+        "hours": "Monday to Saturday 6:00 AM to 10:00 PM, Sunday 7:00 AM to 10:00 PM",
+        "image_url": "https://dynamic-media.tacdn.com/media/photo-o/19/26/39/7b/blake-s-lotaburger.jpg",
+        "insurance_accepted": null,
+        "languages": null,
+        "license_warning": null,
+        "limited_reviews": false,
+        "name": "Blake's Lotaburger",
+        "phone": "(505) 883-7615",
+        "price_range": null,
+        "rank": 10,
+        "rating": 3.7,
+        "review_count": 1777,
+        "review_source": "Google",
+        "reviews": [
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "Blake's Lotaburger on Montgomery holds 3.7 stars across 1,777 Google reviews, the highest rated Blake's in town."
+          },
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "The Montgomery shop serves the classic Lotaburger with cheese and green chile from 6 in the morning to 10 at night."
+          }
+        ],
+        "services": [
+          "Green chile cheeseburger",
+          "Lotaburger",
+          "Breakfast burritos",
+          "Fries",
+          "Green chile fries",
+          "Milkshakes"
+        ],
+        "specialty": "Burger restaurant",
+        "website": "https://blakeslotaburger.olo.com/",
+        "why_it_ranks": "A 3.7 rating on 1,777 Google reviews, the highest rated Blake's in town, for the classic Lotaburger with cheese and green chile.",
+        "years_experience": null
+      }
+    ],
+    "keyword": "best green chili cheeseburger in albuquerque",
+    "ratings_pulled": "2026-12-01",
+    "slug": "best-green-chili-cheeseburger-in-albuquerque"
+  },
+  {
+    "businesses": [
+      {
+        "address": "6701 Jefferson St NE, Albuquerque, NM 87109",
+        "best_for": "Thyroid and bone health with 35 years of experience",
+        "doctor": "Dr. Kathleen Colleran, MD",
+        "hours": "Monday to Friday 8:00 AM to 5:00 PM",
+        "image_url": "https://dims.healthgrades.com/dims3/MMH/format/webp/?url=https:%2F%2Fphotos.healthgrades.com%2Fimg%2Fprov%2F3%2Fg%2Fc%2F3gc2b_w185h248_v4d92dac1a63b4c4bde385bd08d23fafa1b5202e2.jpg%3Fname%3DDr.%2520Kathleen%2520Colleran%252C%2520MD",
+        "insurance_accepted": null,
+        "languages": null,
+        "license_warning": null,
+        "limited_reviews": false,
+        "name": "Dr. Kathleen Colleran, MD",
+        "phone": "(505) 727-6200",
+        "price_range": null,
+        "rank": 1,
+        "rating": 5.0,
+        "review_count": 22,
+        "review_source": "WebMD",
+        "reviews": [
+          {
+            "source": "WebMD",
+            "summary": false,
+            "text": "Dr. Colleran is a life saver! She has really improved the quality of my life over-all and is so understanding, a great listener, and has an uplifting sense of humor. She knows her stuff but is not condescending at all and makes sure you comprehend what is happening with your own body."
+          },
+          {
+            "source": "WebMD",
+            "summary": false,
+            "text": "Dr. Colleran addressed all of my concerns and she listened to mine. She was very thorough in explaining my issue and answered my questions."
+          }
+        ],
+        "services": [
+          "Diabetes care",
+          "Thyroid care",
+          "Osteoporosis care",
+          "Bone density testing",
+          "Hormone care",
+          "Metabolism care"
+        ],
+        "specialty": "Endocrinology, Diabetes and Metabolism",
+        "website": null,
+        "why_it_ranks": "A perfect 5.0 across 22 WebMD ratings, the second largest review base of any endocrinologist here, with 35 years of experience and a WebMD Patients Choice Award.",
+        "years_experience": 35
+      },
+      {
+        "address": "6701 Jefferson St NE, Albuquerque, NM 87109",
+        "best_for": "Diabetes care with clear written follow up",
+        "doctor": "Dr. Namrata Jannareddy, MD",
+        "hours": "Monday to Friday 8:00 AM to 5:00 PM",
+        "image_url": "https://dims.healthgrades.com/dims3/MMH/format/webp/?url=https:%2F%2Fphotos.healthgrades.com%2Fimg%2Fprov%2Fg%2Fk%2Ff%2Fgkfepiv459_w185h248_vaee3a91917d626e074a1a467f06e628874167194.jpg%3Fname%3DDr.%2520Namrata%2520Jannareddy%252C%2520MD",
+        "insurance_accepted": null,
+        "languages": null,
+        "license_warning": null,
+        "limited_reviews": false,
+        "name": "Dr. Namrata Jannareddy, MD",
+        "phone": "(505) 727-5010",
+        "price_range": null,
+        "rank": 2,
+        "rating": 5.0,
+        "review_count": 20,
+        "review_source": "WebMD",
+        "reviews": [
+          {
+            "source": "WebMD",
+            "summary": false,
+            "text": "Doctor was very patient, kind, professional and concerned! I love her!"
+          },
+          {
+            "source": "WebMD",
+            "summary": false,
+            "text": "Dr Jannaredy is outstanding, knowledgeable, and very good at explaining treatment options. She is the best doctor I currently see."
+          }
+        ],
+        "services": [
+          "Diabetes care",
+          "Thyroid care",
+          "Hormone care",
+          "Metabolism care",
+          "Medication management",
+          "Patient education"
+        ],
+        "specialty": "Endocrinology, Diabetes and Metabolism",
+        "website": null,
+        "why_it_ranks": "A perfect 5.0 across 20 WebMD ratings with a WebMD Patients Choice Award, for a Lovelace endocrinologist praised for listening carefully and explaining options clearly.",
+        "years_experience": 13
+      },
+      {
+        "address": "100 Sun Ave NE Ste 650, Albuquerque, NM 87109",
+        "best_for": "Thyroid cancer and diabetes care",
+        "doctor": "Dr. Anita Sloan, MD",
+        "hours": "Monday Closed, Tuesday 10:00 AM to 6:00 PM, Wednesday 9:00 AM to 3:00 PM, Thursday 9:00 AM to 3:00 PM, Friday 9:00 AM to 12:00 PM, Saturday Closed, Sunday Closed",
+        "image_url": "https://doximity-res.cloudinary.com/images/f_auto,q_auto,t_public_profile_photo_320x320/ifjlkzjgqrsbph6c4yld/anita-sloan-md-albuquerque-nm.jpg?noindex=true",
+        "insurance_accepted": [
+          "Medicaid",
+          "Aetna",
+          "Blue Cross Blue Shield of New Mexico",
+          "Cigna",
+          "Humana",
+          "Medicare",
+          "Optum Health",
+          "Tricare",
+          "UnitedHealthcare"
+        ],
+        "languages": [
+          "English"
+        ],
+        "license_warning": null,
+        "limited_reviews": true,
+        "name": "Dr. Anita Sloan, MD",
+        "phone": "(505) 835-6767",
+        "price_range": null,
+        "rank": 3,
+        "rating": 5.0,
+        "review_count": 19,
+        "review_source": "WebMD",
+        "reviews": [
+          {
+            "source": "WebMD",
+            "summary": false,
+            "text": "She is the best. A kind, courteous, enthusiastic listener. She has put my body on the right road to holistic wellness!"
+          },
+          {
+            "source": "WebMD",
+            "summary": true,
+            "text": "WebMD raters gave Dr. Sloan 5.0 stars across 19 ratings, with every rater who answered saying staff were courteous and scheduling was flexible."
+          }
+        ],
+        "services": [
+          "Thyroid cancer care",
+          "Diabetes care",
+          "Thyroid blood tests",
+          "Metabolism care",
+          "Hormone care"
+        ],
+        "specialty": "Endocrinology, Diabetes and Metabolism",
+        "website": null,
+        "why_it_ranks": "A perfect 5.0 across 19 WebMD ratings for a University of Chicago trained endocrinologist who focuses on thyroid cancer, diabetes and metabolism.",
+        "years_experience": 25
+      },
+      {
+        "address": "6701 Jefferson St NE, Albuquerque, NM 87109",
+        "best_for": "Thyroid and osteoporosis care with 49 years of experience",
+        "doctor": "Dr. Marta Terlecki, MD",
+        "hours": "Monday to Friday 8:00 AM to 5:00 PM",
+        "image_url": "https://doximity-res.cloudinary.com/images/f_auto,q_auto,t_public_profile_photo_320x320/eqsbflxkwi2kemauyzqo/marta-terlecki-md-albuquerque-nm.jpg",
+        "insurance_accepted": [
+          "Aetna",
+          "Blue Cross Blue Shield of New Mexico",
+          "Cigna",
+          "Humana",
+          "Medicare",
+          "Medicaid",
+          "Molina Healthcare",
+          "Presbyterian Health Plan",
+          "Tricare",
+          "UnitedHealthcare"
+        ],
+        "languages": [
+          "English"
+        ],
+        "license_warning": null,
+        "limited_reviews": false,
+        "name": "Dr. Marta Terlecki, MD",
+        "phone": "(505) 727-6200",
+        "price_range": null,
+        "rank": 4,
+        "rating": 4.0,
+        "review_count": 40,
+        "review_source": "WebMD",
+        "reviews": [
+          {
+            "source": "WebMD",
+            "summary": true,
+            "text": "WebMD raters gave Dr. Terlecki 4.0 stars across 40 ratings, with every rater who answered saying staff were courteous and scheduling was flexible."
+          },
+          {
+            "source": "WebMD",
+            "summary": true,
+            "text": "Some raters said answers and follow up needed improvement, with 6 of 28 marking answers that way and 9 of 27 marking follow up that way."
+          }
+        ],
+        "services": [
+          "Thyroid care",
+          "Osteoporosis care",
+          "Thyroid ultrasound",
+          "Bone density testing",
+          "Fine needle biopsy",
+          "Diabetes care"
+        ],
+        "specialty": "Endocrinology, Diabetes and Metabolism",
+        "website": null,
+        "why_it_ranks": "A 4.0 across 40 WebMD ratings, the largest review base of any endocrinologist here, with 49 years of experience at Lovelace.",
+        "years_experience": 49
+      },
+      {
+        "address": "1100 Central Ave SE, Albuquerque, NM 87106",
+        "best_for": "Thyroid cancer and hypothyroidism care",
+        "doctor": "Dr. Ivan Pinon, MD",
+        "hours": "Monday to Friday 8:00 AM to 5:00 PM",
+        "image_url": "https://dims.healthgrades.com/dims3/MMH/format/webp/?url=https:%2F%2Fphotos.healthgrades.com%2Fimg%2Fprov%2Fy%2Fs%2Fg%2Fysgj5_w185h248_v193e089db63d9c90585140e34bc6f00c82fdcb78.jpg%3Fname%3DDr.%2520Ivan%2520Pinon%252C%2520MD",
+        "insurance_accepted": null,
+        "languages": [
+          "English",
+          "Spanish"
+        ],
+        "license_warning": null,
+        "limited_reviews": false,
+        "name": "Dr. Ivan Pinon, MD",
+        "phone": "(505) 841-1234",
+        "price_range": null,
+        "rank": 5,
+        "rating": 4.5,
+        "review_count": 25,
+        "review_source": "WebMD",
+        "reviews": [
+          {
+            "source": "WebMD",
+            "summary": true,
+            "text": "WebMD raters gave Dr. Pinon 4.5 stars across 25 ratings, with every rater who answered saying staff were courteous and scheduling was flexible."
+          },
+          {
+            "source": "WebMD",
+            "summary": true,
+            "text": "A few raters said follow up needed improvement, with 3 of 12 marking it that way, while every rater who answered said he answered questions well."
+          }
+        ],
+        "services": [
+          "Thyroid cancer care",
+          "Hypothyroidism care",
+          "Thyroid nodules care",
+          "Goiter care",
+          "Parathyroid care",
+          "Diabetes care"
+        ],
+        "specialty": "Endocrinology, Diabetes and Metabolism",
+        "website": null,
+        "why_it_ranks": "A 4.5 across 25 WebMD ratings for a Presbyterian endocrinologist with 34 years of experience focused on thyroid cancer, hypothyroidism and thyroid nodules.",
+        "years_experience": 34
+      },
+      {
+        "address": "6701 Jefferson St NE, Albuquerque, NM 87109",
+        "best_for": "Thorough diabetes and thyroid care",
+        "doctor": "Dr. Maisoon Torfah, MD",
+        "hours": "Monday to Friday 8:00 AM to 5:00 PM",
+        "image_url": "https://dims.healthgrades.com/dims3/MMH/format/webp/?url=https:%2F%2Fphotos.healthgrades.com%2Fimg%2Fprov%2Fx%2Fy%2Fn%2Fxynfqs4_w185h248_v216a628ae5bd25d1b72a60086b3d996646f14ab0.jpg%3Fname%3DDr.%2520Maisoon%2520Torfah%252C%2520MD",
+        "insurance_accepted": null,
+        "languages": null,
+        "license_warning": null,
+        "limited_reviews": false,
+        "name": "Dr. Maisoon Torfah, MD",
+        "phone": "(505) 727-5010",
+        "price_range": null,
+        "rank": 6,
+        "rating": 4.5,
+        "review_count": 20,
+        "review_source": "WebMD",
+        "reviews": [
+          {
+            "source": "WebMD",
+            "summary": false,
+            "text": "I appreciated Dr. Torfah's clear explanation of the proposed treatment plan and her efforts to assure that I was in agreement with it."
+          },
+          {
+            "source": "WebMD",
+            "summary": false,
+            "text": "While she has been helpful with certain topics, her bedside manner could use improvement. She is consistently very stern and straight to the point, with little to no warm or welcoming interaction. I understand she is not a primary care provider, but the lack of approachability can feel uncomfortable at times. After multiple visits, it seems this is simply her usual demeanor rather than an off day. At times, I've felt hesitant to ask questions, and appointments often feel rushed, as though the goal is to get patients in and out quickly. A calmer, more personable approach would greatly improve the overall experience."
+          }
+        ],
+        "services": [
+          "Diabetes care",
+          "Thyroid care",
+          "Parathyroid care",
+          "Hormone care",
+          "Metabolism care"
+        ],
+        "specialty": "Endocrinology, Diabetes and Metabolism",
+        "website": null,
+        "why_it_ranks": "A 4.5 across 20 WebMD ratings for a Lovelace endocrinologist praised for explaining diagnoses and treatment plans in plain language.",
+        "years_experience": 13
+      },
+      {
+        "address": "8300 Constitution Ave NE, Albuquerque, NM 87110",
+        "best_for": "Osteoporosis and diabetes care in English and Spanish",
+        "doctor": "Dr. Mansi Mehta, MD",
+        "hours": "Monday to Friday 8:00 AM to 5:00 PM",
+        "image_url": "https://doximity-res.cloudinary.com/images/f_auto,q_auto,t_public_profile_photo_320x320/v3fqlmjjfo16k5fzzuai/mansi-mehta-md-albuquerque-nm.jpg",
+        "insurance_accepted": null,
+        "languages": [
+          "English",
+          "Spanish"
+        ],
+        "license_warning": "WebMD lists Dr. Mehta's New Mexico medical license as expired in 2026. Confirm her current license before booking.",
+        "limited_reviews": true,
+        "name": "Dr. Mansi Mehta, MD",
+        "phone": "(505) 291-2200",
+        "price_range": null,
+        "rank": 7,
+        "rating": 5.0,
+        "review_count": 13,
+        "review_source": "WebMD",
+        "reviews": [
+          {
+            "source": "WebMD",
+            "summary": false,
+            "text": "Dr. Mehta is a wonderful physician. I've been seeing her for over a decade and she has always been compassionate, kind, and attentive. She always listens to every question and concern I bring to her and gives me the information that I need. I highly recommend her for her excellent knowledge and her gentleness."
+          },
+          {
+            "source": "WebMD",
+            "summary": true,
+            "text": "WebMD raters gave Dr. Mehta 5.0 stars across 13 ratings, with every rater who answered saying staff were courteous and scheduling was flexible, and only one written review was published on WebMD."
+          }
+        ],
+        "services": [
+          "Osteoporosis care",
+          "Diabetes care",
+          "Thyroid care",
+          "Bone density testing",
+          "Continuous glucose monitoring",
+          "Menopause care"
+        ],
+        "specialty": "Endocrinology, Diabetes and Metabolism",
+        "website": null,
+        "why_it_ranks": "A perfect 5.0 across 13 WebMD ratings for a Presbyterian endocrinologist with 20 years of experience in osteoporosis, diabetes and thyroid care.",
+        "years_experience": 20
+      },
+      {
+        "address": "6701 Jefferson St NE, Albuquerque, NM 87109",
+        "best_for": "Attentive thyroid and diabetes care",
+        "doctor": "Dr. Patil Balozian, MD",
+        "hours": "Monday to Friday 8:00 AM to 5:00 PM",
+        "image_url": "https://cdn.ardenthealthservices.com/providers/1992317879.webp",
+        "insurance_accepted": [
+          "Aetna",
+          "Anthem Blue Cross Federal Employees Program"
+        ],
+        "languages": [
+          "Arabic",
+          "Armenian",
+          "English"
+        ],
+        "license_warning": null,
+        "limited_reviews": true,
+        "name": "Dr. Patil Balozian, MD",
+        "phone": "(505) 727-5010",
+        "price_range": null,
+        "rank": 8,
+        "rating": 5.0,
+        "review_count": 12,
+        "review_source": "WebMD",
+        "reviews": [
+          {
+            "source": "WebMD",
+            "summary": false,
+            "text": "Dr Balozian is very compassionate and attentive."
+          },
+          {
+            "source": "WebMD",
+            "summary": false,
+            "text": "My doctor is amazing, she spent a good solid 30 minutes with me and that made me feel confident I have a great caring physician"
+          }
+        ],
+        "services": [
+          "Thyroid nodules care",
+          "Osteoporosis care",
+          "Diabetes care",
+          "Bone density testing",
+          "Continuous glucose monitoring",
+          "A1c testing"
+        ],
+        "specialty": "Endocrinology, Diabetes and Metabolism",
+        "website": null,
+        "why_it_ranks": "A perfect 5.0 across 12 WebMD ratings, all of them written reviews, with a WebMD Patients Choice Award and an active New Mexico license through 2028.",
+        "years_experience": 9
+      },
+      {
+        "address": "8300 Constitution Ave NE, Albuquerque, NM 87110",
+        "best_for": "Thyroid and osteoporosis care with 38 years of experience",
+        "doctor": "Dr. May Reyes, MD",
+        "hours": null,
+        "image_url": "https://threebestrated.com/images/MayReyesMDPRESBYTERIANMEDICALGROUPENDOCRINOLOGY-Albuquerque-NM.jpeg",
+        "insurance_accepted": null,
+        "languages": [
+          "English",
+          "Spanish"
+        ],
+        "license_warning": "WebMD lists Dr. Reyes's New Mexico medical license as expired in 2026. Confirm her current license before booking.",
+        "limited_reviews": true,
+        "name": "Dr. May Reyes, MD",
+        "phone": "(505) 291-2000",
+        "price_range": null,
+        "rank": 9,
+        "rating": 5.0,
+        "review_count": 12,
+        "review_source": "WebMD",
+        "reviews": [
+          {
+            "source": "WebMD",
+            "summary": true,
+            "text": "WebMD raters gave Dr. Reyes 5.0 stars across 12 ratings, with every rater who answered saying staff were courteous and scheduling was flexible, and no written review text was published on WebMD."
+          },
+          {
+            "source": "WebMD",
+            "summary": true,
+            "text": "Every rater who answered said she explained conditions well and answered questions well."
+          }
+        ],
+        "services": [
+          "Hypothyroidism care",
+          "Osteoporosis care",
+          "Diabetes care",
+          "Thyroid nodules care",
+          "High cholesterol care"
+        ],
+        "specialty": "Endocrinology, Diabetes and Metabolism",
+        "website": null,
+        "why_it_ranks": "A perfect 5.0 across 12 WebMD ratings for a Presbyterian endocrinologist with 38 years of experience in hypothyroidism, osteoporosis and diabetes.",
+        "years_experience": 38
+      },
+      {
+        "address": "2211 Lomas Blvd NE, Albuquerque, NM 87106",
+        "best_for": "Diabetes complications care at UNM Hospital",
+        "doctor": "Dr. Christina Lovato, MD",
+        "hours": null,
+        "image_url": null,
+        "insurance_accepted": null,
+        "languages": [
+          "English",
+          "Spanish",
+          "Vietnamese"
+        ],
+        "license_warning": null,
+        "limited_reviews": true,
+        "name": "Dr. Christina Lovato, MD",
+        "phone": "(505) 272-2111",
+        "price_range": null,
+        "rank": 10,
+        "rating": 4.5,
+        "review_count": 15,
+        "review_source": "WebMD",
+        "reviews": [
+          {
+            "source": "WebMD",
+            "summary": false,
+            "text": "Dr. Lovato is very knowledgeable, always takes the time to explain things thoroughly, and answers any questions I might have."
+          },
+          {
+            "source": "WebMD",
+            "summary": true,
+            "text": "The same reviewer noted her office is extremely busy and appointments can be spaced 3 to 4 months apart, though she orders more frequent bloodwork and follows up by message or phone when needed."
+          }
+        ],
+        "services": [
+          "Diabetes care",
+          "Hypothyroidism care",
+          "Diabetic neuropathy care",
+          "Diabetic kidney care",
+          "Obesity care",
+          "Continuous glucose monitoring"
+        ],
+        "specialty": "Endocrinology, Diabetes and Metabolism",
+        "website": null,
+        "why_it_ranks": "A 4.5 across 15 WebMD ratings for a UNM endocrinologist with 20 years of experience in diabetes, thyroid disorders and obesity care.",
+        "years_experience": 20
+      }
+    ],
+    "keyword": "best endocrinologist in albuquerque",
+    "ratings_pulled": "2026-12-01",
+    "slug": "best-endocrinologist-in-albuquerque"
+  }
+]

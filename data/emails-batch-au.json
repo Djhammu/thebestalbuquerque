@@ -1,0 +1,114 @@
+[
+  {
+    "keyword": "best green chili cheeseburger in albuquerque",
+    "slug": "best-green-chili-cheeseburger-in-albuquerque",
+    "businesses": [
+      {
+        "name": "Frontier Restaurant",
+        "email": "info@frontierabq.com",
+        "source": "Re-verified for batch AU: ThreeBestRated '3 Best Mexican Restaurants in Albuquerque, NM' contact block lists info@frontierabq.com, (505) 266-0550 - same published contact as batches AH/AJ/AQ. Own site frontierrestaurant.com/about-us still phone-only"
+      },
+      {
+        "name": "66 Diner",
+        "email": null,
+        "source": "Own site 66diner.com (fetched directly, homepage + contact page): no email published anywhere - phone (505) 247-1421 + contact form only. Same finding as batch AQ (phone only everywhere)"
+      },
+      {
+        "name": "The Grill on San Mateo",
+        "email": null,
+        "source": "No website of its own; Facebook page only, phone (505) 872-9772 only. Rejected: worldlocationmap.com masked '[email protected]' placeholder, so null"
+      },
+      {
+        "name": "Monte Carlo Liquors & Steak House",
+        "email": null,
+        "source": "No website; Facebook + phone (505) 836-9886 only. Same finding as batch AQ"
+      },
+      {
+        "name": "Owl Cafe",
+        "email": "corey@owlcafenm.com",
+        "source": "Own site owlcafenm.com 'Write us at corey@owlcafenm.com' - same published contact as batch AQ. Named inbox, but the cafe's only published email and presented by the business as its contact (same class as the Sadie's gilbert@ precedent). Note: batch AU lists the live website as owlcafealbuquerque.com (owlcafenm.com 301s to it)"
+      },
+      {
+        "name": "Monroe's Restaurant",
+        "email": "hello@monroeschile.com",
+        "source": "NEW vs batch AH (was null): own site monroeschile.com/contact (fetched directly): the Contact Us page meta description publishes 'hello@monroeschile.com' alongside both addresses and phones (1025 4th St NW (505) 242-1111 and 6051 Osuna Rd NE (505) 881-4224)"
+      },
+      {
+        "name": "Laguna Burger",
+        "email": null,
+        "source": "Own site thelagunaburger.com (fetched directly, homepage + contact pages): no email published anywhere - phone/form only"
+      },
+      {
+        "name": "Holy Burger",
+        "email": null,
+        "source": "Own site holycownm.com (fetched directly, homepage + contact page): no email published anywhere - phone/form only"
+      },
+      {
+        "name": "Bob's Burgers",
+        "email": null,
+        "source": "Own site bobsburgersnewmexico.com (fetched directly): no business email published. Rejected: support@spillover.com (the website platform vendor Spillover, not Bob's Burgers)"
+      },
+      {
+        "name": "Blake's Lotaburger",
+        "email": null,
+        "source": "Own site blakeslotaburger.com returns a 403 bot-check page; ordering site blakeslotaburger.olo.com is form-only. Rejected: jared@fuzzyduck.com (unrelated domain found in the bot-check page source, not a Blake's contact)"
+      }
+    ]
+  },
+  {
+    "keyword": "best endocrinologist in albuquerque",
+    "slug": "best-endocrinologist-in-albuquerque",
+    "businesses": [
+      {
+        "name": "Dr. Kathleen Colleran, MD",
+        "email": "whitney.alcantar@lovelace.com",
+        "source": "Lovelace Health System media contact, published on lovelace.com press releases (re-verified through 2026 releases, e.g. Nov 2026 Leapfrog announcement). Caveat: system media contact, not a clinic-specific inbox; same precedent as batch AC where all 10 Lovelace doctors used this contact. Lovelace Medical Group publishes no patient contact email (phone only, 505-727-2727)"
+      },
+      {
+        "name": "Dr. Namrata Jannareddy, MD",
+        "email": "whitney.alcantar@lovelace.com",
+        "source": "Lovelace Health System media contact, published on lovelace.com press releases (re-verified through 2026 releases, e.g. Nov 2026 Leapfrog announcement). Caveat: system media contact, not a clinic-specific inbox; same precedent as batch AC where all 10 Lovelace doctors used this contact. Lovelace Medical Group publishes no patient contact email (phone only, 505-727-2727)"
+      },
+      {
+        "name": "Dr. Anita Sloan, MD",
+        "email": null,
+        "source": "No own website or published email found; WebMD lists her location entity as Anesthesia Associates Of New Mexico Pc, 100 Sun Ave NE Ste 650, phone (505) 835-6767 only"
+      },
+      {
+        "name": "Dr. Marta Terlecki, MD",
+        "email": "whitney.alcantar@lovelace.com",
+        "source": "Lovelace Health System media contact, published on lovelace.com press releases (re-verified through 2026 releases, e.g. Nov 2026 Leapfrog announcement). Caveat: system media contact, not a clinic-specific inbox; same precedent as batch AC where all 10 Lovelace doctors used this contact. Lovelace Medical Group publishes no patient contact email (phone only, 505-727-2727)"
+      },
+      {
+        "name": "Dr. Ivan Pinon, MD",
+        "email": null,
+        "source": "Presbyterian Medical Group publishes no practice email; phs.org general contact info@phs.org rejected for individual doctors per the batch AN (Benge) / AG (Kaseman) precedent"
+      },
+      {
+        "name": "Dr. Maisoon Torfah, MD",
+        "email": "whitney.alcantar@lovelace.com",
+        "source": "Lovelace Health System media contact, published on lovelace.com press releases (re-verified through 2026 releases, e.g. Nov 2026 Leapfrog announcement). Caveat: system media contact, not a clinic-specific inbox; same precedent as batch AC where all 10 Lovelace doctors used this contact. Lovelace Medical Group publishes no patient contact email (phone only, 505-727-2727)"
+      },
+      {
+        "name": "Dr. Mansi Mehta, MD",
+        "email": null,
+        "source": "Presbyterian Medical Group publishes no practice email; phs.org general contact info@phs.org rejected for individual doctors per the batch AN (Benge) / AG (Kaseman) precedent"
+      },
+      {
+        "name": "Dr. Patil Balozian, MD",
+        "email": "whitney.alcantar@lovelace.com",
+        "source": "Lovelace Health System media contact, published on lovelace.com press releases (re-verified through 2026 releases, e.g. Nov 2026 Leapfrog announcement). Caveat: system media contact, not a clinic-specific inbox; same precedent as batch AC where all 10 Lovelace doctors used this contact. Lovelace Medical Group publishes no patient contact email (phone only, 505-727-2727)"
+      },
+      {
+        "name": "Dr. May Reyes, MD",
+        "email": null,
+        "source": "Presbyterian Medical Group publishes no practice email; phs.org general contact info@phs.org rejected for individual doctors per the batch AN (Benge) / AG (Kaseman) precedent"
+      },
+      {
+        "name": "Dr. Christina Lovato, MD",
+        "email": null,
+        "source": "UNM Health endocrinology pages publish phone only (505-272-4866 / 505-272-2111); no published email contact"
+      }
+    ]
+  }
+]

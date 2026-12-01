@@ -1,6 +1,6 @@
 {
   "total_raw": 2060,
-  "canonical_pages": 814,
+  "canonical_pages": 1106,
   "categories": {
     "Doctors and Health": [
       {
@@ -592,8 +592,8 @@
           "best endocrinologist albuquerque",
           "best endocrinologists in albuquerque"
         ],
-        "status": "queued",
-        "batch": null
+        "status": "done",
+        "batch": "au"
       },
       {
         "keyword": "best family medicine specialists in albuquerque",
@@ -609,8 +609,8 @@
           "best gastroenterologist albuquerque",
           "best gastroenterologists in albuquerque"
         ],
-        "status": "queued",
-        "batch": null
+        "status": "done",
+        "batch": "av"
       },
       {
         "keyword": "best hearing aids in albuquerque",
@@ -625,8 +625,8 @@
         "aliases": [
           "best heart hospital in albuquerque nm"
         ],
-        "status": "queued",
-        "batch": null
+        "status": "done",
+        "batch": "aw"
       },
       {
         "keyword": "best home care albuquerque",
@@ -705,8 +705,8 @@
         "keyword": "best nursing homes in albuquerque",
         "slug": "best-nursing-homes-in-albuquerque",
         "aliases": [],
-        "status": "queued",
-        "batch": null
+        "status": "done",
+        "batch": "be"
       },
       {
         "keyword": "best obgyn in albuquerque",
@@ -877,8 +877,8 @@
         "aliases": [
           "best pulmonologists in albuquerque"
         ],
-        "status": "queued",
-        "batch": null
+        "status": "done",
+        "batch": "bd"
       },
       {
         "keyword": "best registered dietitian in albuquerque",
@@ -958,6 +958,104 @@
       {
         "keyword": "best west mesa albuquerque dental insurance",
         "slug": "best-west-mesa-albuquerque-dental-insurance",
+        "aliases": [],
+        "status": "queued",
+        "batch": null
+      },
+      {
+        "keyword": "best dialysis centers in albuquerque",
+        "slug": "best-dialysis-centers-in-albuquerque",
+        "aliases": [],
+        "status": "queued",
+        "batch": null
+      },
+      {
+        "keyword": "best doulas in albuquerque",
+        "slug": "best-doulas-in-albuquerque",
+        "aliases": [],
+        "status": "queued",
+        "batch": null
+      },
+      {
+        "keyword": "best hormone therapy clinics in albuquerque",
+        "slug": "best-hormone-therapy-clinics-in-albuquerque",
+        "aliases": [],
+        "status": "queued",
+        "batch": null
+      },
+      {
+        "keyword": "best hospice care in albuquerque",
+        "slug": "best-hospice-care-in-albuquerque",
+        "aliases": [],
+        "status": "queued",
+        "batch": null
+      },
+      {
+        "keyword": "best hypnotherapy in albuquerque",
+        "slug": "best-hypnotherapy-in-albuquerque",
+        "aliases": [],
+        "status": "queued",
+        "batch": null
+      },
+      {
+        "keyword": "best imaging centers in albuquerque",
+        "slug": "best-imaging-centers-in-albuquerque",
+        "aliases": [],
+        "status": "queued",
+        "batch": null
+      },
+      {
+        "keyword": "best men's health clinics in albuquerque",
+        "slug": "best-mens-health-clinics-in-albuquerque",
+        "aliases": [],
+        "status": "queued",
+        "batch": null
+      },
+      {
+        "keyword": "best midwives in albuquerque",
+        "slug": "best-midwives-in-albuquerque",
+        "aliases": [],
+        "status": "queued",
+        "batch": null
+      },
+      {
+        "keyword": "best naturopathic doctors in albuquerque",
+        "slug": "best-naturopathic-doctors-in-albuquerque",
+        "aliases": [],
+        "status": "queued",
+        "batch": null
+      },
+      {
+        "keyword": "best occupational therapists in albuquerque",
+        "slug": "best-occupational-therapists-in-albuquerque",
+        "aliases": [],
+        "status": "queued",
+        "batch": null
+      },
+      {
+        "keyword": "best sleep clinics in albuquerque",
+        "slug": "best-sleep-clinics-in-albuquerque",
+        "aliases": [],
+        "status": "queued",
+        "batch": null
+      },
+      {
+        "keyword": "best speech therapists in albuquerque",
+        "slug": "best-speech-therapists-in-albuquerque",
+        "aliases": [],
+        "status": "queued",
+        "batch": null
+      },
+      {
+        "keyword": "best vein clinics in albuquerque",
+        "slug": "best-vein-clinics-in-albuquerque",
+        "aliases": [],
+        "status": "queued",
+        "batch": null
+      },
+      {
+        "keyword": "best weight loss clinics in albuquerque",
+        "slug": "best-weight-loss-clinics-in-albuquerque",
         "aliases": [],
         "status": "queued",
         "batch": null
@@ -1134,8 +1232,8 @@
         "keyword": "best employment lawyers in albuquerque",
         "slug": "best-employment-lawyers-in-albuquerque",
         "aliases": [],
-        "status": "queued",
-        "batch": null
+        "status": "done",
+        "batch": "bc"
       },
       {
         "keyword": "best estate attorney albuquerque",
@@ -1412,6 +1510,118 @@
       {
         "keyword": "best truck accident law firms albuquerque",
         "slug": "best-truck-accident-law-firms-albuquerque",
+        "aliases": [],
+        "status": "queued",
+        "batch": null
+      },
+      {
+        "keyword": "best adoption lawyers in albuquerque",
+        "slug": "best-adoption-lawyers-in-albuquerque",
+        "aliases": [],
+        "status": "queued",
+        "batch": null
+      },
+      {
+        "keyword": "best bail bonds in albuquerque",
+        "slug": "best-bail-bonds-in-albuquerque",
+        "aliases": [],
+        "status": "queued",
+        "batch": null
+      },
+      {
+        "keyword": "best business lawyers in albuquerque",
+        "slug": "best-business-lawyers-in-albuquerque",
+        "aliases": [],
+        "status": "queued",
+        "batch": null
+      },
+      {
+        "keyword": "best civil rights lawyers in albuquerque",
+        "slug": "best-civil-rights-lawyers-in-albuquerque",
+        "aliases": [],
+        "status": "queued",
+        "batch": null
+      },
+      {
+        "keyword": "best court reporters in albuquerque",
+        "slug": "best-court-reporters-in-albuquerque",
+        "aliases": [],
+        "status": "queued",
+        "batch": null
+      },
+      {
+        "keyword": "best elder law attorneys in albuquerque",
+        "slug": "best-elder-law-attorneys-in-albuquerque",
+        "aliases": [],
+        "status": "queued",
+        "batch": null
+      },
+      {
+        "keyword": "best expungement lawyers in albuquerque",
+        "slug": "best-expungement-lawyers-in-albuquerque",
+        "aliases": [],
+        "status": "queued",
+        "batch": null
+      },
+      {
+        "keyword": "best guardianship lawyers in albuquerque",
+        "slug": "best-guardianship-lawyers-in-albuquerque",
+        "aliases": [],
+        "status": "queued",
+        "batch": null
+      },
+      {
+        "keyword": "best intellectual property lawyers in albuquerque",
+        "slug": "best-intellectual-property-lawyers-in-albuquerque",
+        "aliases": [],
+        "status": "queued",
+        "batch": null
+      },
+      {
+        "keyword": "best landlord tenant lawyers in albuquerque",
+        "slug": "best-landlord-tenant-lawyers-in-albuquerque",
+        "aliases": [],
+        "status": "queued",
+        "batch": null
+      },
+      {
+        "keyword": "best mediation services in albuquerque",
+        "slug": "best-mediation-services-in-albuquerque",
+        "aliases": [],
+        "status": "queued",
+        "batch": null
+      },
+      {
+        "keyword": "best private investigators in albuquerque",
+        "slug": "best-private-investigators-in-albuquerque",
+        "aliases": [],
+        "status": "queued",
+        "batch": null
+      },
+      {
+        "keyword": "best probate lawyers in albuquerque",
+        "slug": "best-probate-lawyers-in-albuquerque",
+        "aliases": [],
+        "status": "queued",
+        "batch": null
+      },
+      {
+        "keyword": "best process servers in albuquerque",
+        "slug": "best-process-servers-in-albuquerque",
+        "aliases": [],
+        "status": "queued",
+        "batch": null
+      },
+      {
+        "keyword": "best tax attorneys in albuquerque",
+        "slug": "best-tax-attorneys-in-albuquerque",
+        "aliases": [],
+        "status": "queued",
+        "batch": null
+      },
+      {
+        "keyword": "best traffic ticket lawyers in albuquerque",
+        "slug": "best-traffic-ticket-lawyers-in-albuquerque",
         "aliases": [],
         "status": "queued",
         "batch": null
@@ -1775,8 +1985,8 @@
           "best hotel pools albuquerque",
           "best hotel pools in albuquerque"
         ],
-        "status": "queued",
-        "batch": null
+        "status": "done",
+        "batch": "aq"
       },
       {
         "keyword": "best hotels with pools in albuquerque",
@@ -2149,8 +2359,8 @@
         "keyword": "best storage units in albuquerque",
         "slug": "best-storage-units-in-albuquerque",
         "aliases": [],
-        "status": "queued",
-        "batch": null
+        "status": "done",
+        "batch": "bh"
       },
       {
         "keyword": "best stucco contractors albuquerque",
@@ -2197,6 +2407,195 @@
       {
         "keyword": "best window replacement companies albuquerque",
         "slug": "best-window-replacement-companies-albuquerque",
+        "aliases": [],
+        "status": "queued",
+        "batch": null
+      },
+      {
+        "keyword": "best air duct cleaning in albuquerque",
+        "slug": "best-air-duct-cleaning-in-albuquerque",
+        "aliases": [],
+        "status": "queued",
+        "batch": null
+      },
+      {
+        "keyword": "best artificial turf installers in albuquerque",
+        "slug": "best-artificial-turf-installers-in-albuquerque",
+        "aliases": [],
+        "status": "queued",
+        "batch": null
+      },
+      {
+        "keyword": "best bathroom remodelers in albuquerque",
+        "slug": "best-bathroom-remodelers-in-albuquerque",
+        "aliases": [],
+        "status": "queued",
+        "batch": null
+      },
+      {
+        "keyword": "best cabinet makers in albuquerque",
+        "slug": "best-cabinet-makers-in-albuquerque",
+        "aliases": [],
+        "status": "queued",
+        "batch": null
+      },
+      {
+        "keyword": "best chimney sweeps in albuquerque",
+        "slug": "best-chimney-sweeps-in-albuquerque",
+        "aliases": [],
+        "status": "queued",
+        "batch": null
+      },
+      {
+        "keyword": "best christmas light installers in albuquerque",
+        "slug": "best-christmas-light-installers-in-albuquerque",
+        "aliases": [],
+        "status": "queued",
+        "batch": null
+      },
+      {
+        "keyword": "best countertop installers in albuquerque",
+        "slug": "best-countertop-installers-in-albuquerque",
+        "aliases": [],
+        "status": "queued",
+        "batch": null
+      },
+      {
+        "keyword": "best deck builders in albuquerque",
+        "slug": "best-deck-builders-in-albuquerque",
+        "aliases": [],
+        "status": "queued",
+        "batch": null
+      },
+      {
+        "keyword": "best drywall contractors in albuquerque",
+        "slug": "best-drywall-contractors-in-albuquerque",
+        "aliases": [],
+        "status": "queued",
+        "batch": null
+      },
+      {
+        "keyword": "best ev charger installation in albuquerque",
+        "slug": "best-ev-charger-installation-in-albuquerque",
+        "aliases": [],
+        "status": "queued",
+        "batch": null
+      },
+      {
+        "keyword": "best flooring companies in albuquerque",
+        "slug": "best-flooring-companies-in-albuquerque",
+        "aliases": [],
+        "status": "queued",
+        "batch": null
+      },
+      {
+        "keyword": "best generator installers in albuquerque",
+        "slug": "best-generator-installers-in-albuquerque",
+        "aliases": [],
+        "status": "queued",
+        "batch": null
+      },
+      {
+        "keyword": "best gutter cleaning in albuquerque",
+        "slug": "best-gutter-cleaning-in-albuquerque",
+        "aliases": [],
+        "status": "queued",
+        "batch": null
+      },
+      {
+        "keyword": "best hardwood floor refinishing in albuquerque",
+        "slug": "best-hardwood-floor-refinishing-in-albuquerque",
+        "aliases": [],
+        "status": "queued",
+        "batch": null
+      },
+      {
+        "keyword": "best home organizers in albuquerque",
+        "slug": "best-home-organizers-in-albuquerque",
+        "aliases": [],
+        "status": "queued",
+        "batch": null
+      },
+      {
+        "keyword": "best insulation companies in albuquerque",
+        "slug": "best-insulation-companies-in-albuquerque",
+        "aliases": [],
+        "status": "queued",
+        "batch": null
+      },
+      {
+        "keyword": "best interior designers in albuquerque",
+        "slug": "best-interior-designers-in-albuquerque",
+        "aliases": [],
+        "status": "queued",
+        "batch": null
+      },
+      {
+        "keyword": "best kitchen remodelers in albuquerque",
+        "slug": "best-kitchen-remodelers-in-albuquerque",
+        "aliases": [],
+        "status": "queued",
+        "batch": null
+      },
+      {
+        "keyword": "best lawn care services in albuquerque",
+        "slug": "best-lawn-care-services-in-albuquerque",
+        "aliases": [],
+        "status": "queued",
+        "batch": null
+      },
+      {
+        "keyword": "best mold remediation in albuquerque",
+        "slug": "best-mold-remediation-in-albuquerque",
+        "aliases": [],
+        "status": "queued",
+        "batch": null
+      },
+      {
+        "keyword": "best pool builders in albuquerque",
+        "slug": "best-pool-builders-in-albuquerque",
+        "aliases": [],
+        "status": "queued",
+        "batch": null
+      },
+      {
+        "keyword": "best pool cleaners in albuquerque",
+        "slug": "best-pool-cleaners-in-albuquerque",
+        "aliases": [],
+        "status": "queued",
+        "batch": null
+      },
+      {
+        "keyword": "best pressure washing in albuquerque",
+        "slug": "best-pressure-washing-in-albuquerque",
+        "aliases": [],
+        "status": "queued",
+        "batch": null
+      },
+      {
+        "keyword": "best septic tank services in albuquerque",
+        "slug": "best-septic-tank-services-in-albuquerque",
+        "aliases": [],
+        "status": "queued",
+        "batch": null
+      },
+      {
+        "keyword": "best smart home installers in albuquerque",
+        "slug": "best-smart-home-installers-in-albuquerque",
+        "aliases": [],
+        "status": "queued",
+        "batch": null
+      },
+      {
+        "keyword": "best tree services in albuquerque",
+        "slug": "best-tree-services-in-albuquerque",
+        "aliases": [],
+        "status": "queued",
+        "batch": null
+      },
+      {
+        "keyword": "best water damage restoration in albuquerque",
+        "slug": "best-water-damage-restoration-in-albuquerque",
         "aliases": [],
         "status": "queued",
         "batch": null
@@ -2401,8 +2800,8 @@
         "aliases": [
           "best car rental albuquerque airport reviews"
         ],
-        "status": "queued",
-        "batch": null
+        "status": "done",
+        "batch": "at"
       },
       {
         "keyword": "best car rental companies albuquerque airport abq",
@@ -2569,6 +2968,90 @@
         ],
         "status": "queued",
         "batch": null
+      },
+      {
+        "keyword": "best auto parts stores in albuquerque",
+        "slug": "best-auto-parts-stores-in-albuquerque",
+        "aliases": [],
+        "status": "queued",
+        "batch": null
+      },
+      {
+        "keyword": "best car audio shops in albuquerque",
+        "slug": "best-car-audio-shops-in-albuquerque",
+        "aliases": [],
+        "status": "queued",
+        "batch": null
+      },
+      {
+        "keyword": "best ceramic coating in albuquerque",
+        "slug": "best-ceramic-coating-in-albuquerque",
+        "aliases": [],
+        "status": "queued",
+        "batch": null
+      },
+      {
+        "keyword": "best junkyards in albuquerque",
+        "slug": "best-junkyards-in-albuquerque",
+        "aliases": [],
+        "status": "queued",
+        "batch": null
+      },
+      {
+        "keyword": "best limo services in albuquerque",
+        "slug": "best-limo-services-in-albuquerque",
+        "aliases": [],
+        "status": "queued",
+        "batch": null
+      },
+      {
+        "keyword": "best motorcycle dealers in albuquerque",
+        "slug": "best-motorcycle-dealers-in-albuquerque",
+        "aliases": [],
+        "status": "queued",
+        "batch": null
+      },
+      {
+        "keyword": "best motorcycle repair in albuquerque",
+        "slug": "best-motorcycle-repair-in-albuquerque",
+        "aliases": [],
+        "status": "queued",
+        "batch": null
+      },
+      {
+        "keyword": "best oil change in albuquerque",
+        "slug": "best-oil-change-in-albuquerque",
+        "aliases": [],
+        "status": "queued",
+        "batch": null
+      },
+      {
+        "keyword": "best paintless dent repair in albuquerque",
+        "slug": "best-paintless-dent-repair-in-albuquerque",
+        "aliases": [],
+        "status": "queued",
+        "batch": null
+      },
+      {
+        "keyword": "best shuttle services in albuquerque",
+        "slug": "best-shuttle-services-in-albuquerque",
+        "aliases": [],
+        "status": "queued",
+        "batch": null
+      },
+      {
+        "keyword": "best tire shops in albuquerque",
+        "slug": "best-tire-shops-in-albuquerque",
+        "aliases": [],
+        "status": "queued",
+        "batch": null
+      },
+      {
+        "keyword": "best wheel alignment in albuquerque",
+        "slug": "best-wheel-alignment-in-albuquerque",
+        "aliases": [],
+        "status": "queued",
+        "batch": null
       }
     ],
     "Trucks and Commercial Vehicles": [
@@ -2606,6 +3089,202 @@
         "aliases": [
           "best albuquerque commercial vehicle insurance"
         ],
+        "status": "queued",
+        "batch": null
+      },
+      {
+        "keyword": "best boat storage in albuquerque",
+        "slug": "best-boat-storage-in-albuquerque",
+        "aliases": [],
+        "status": "queued",
+        "batch": null
+      },
+      {
+        "keyword": "best commercial tire shops in albuquerque",
+        "slug": "best-commercial-tire-shops-in-albuquerque",
+        "aliases": [],
+        "status": "queued",
+        "batch": null
+      },
+      {
+        "keyword": "best commercial vehicle inspections in albuquerque",
+        "slug": "best-commercial-vehicle-inspections-in-albuquerque",
+        "aliases": [],
+        "status": "queued",
+        "batch": null
+      },
+      {
+        "keyword": "best commercial vehicle leasing in albuquerque",
+        "slug": "best-commercial-vehicle-leasing-in-albuquerque",
+        "aliases": [],
+        "status": "queued",
+        "batch": null
+      },
+      {
+        "keyword": "best diesel mechanics in albuquerque",
+        "slug": "best-diesel-mechanics-in-albuquerque",
+        "aliases": [],
+        "status": "skipped",
+        "batch": null
+      },
+      {
+        "keyword": "best dump truck companies in albuquerque",
+        "slug": "best-dump-truck-companies-in-albuquerque",
+        "aliases": [],
+        "status": "queued",
+        "batch": null
+      },
+      {
+        "keyword": "best dump truck rental in albuquerque",
+        "slug": "best-dump-truck-rental-in-albuquerque",
+        "aliases": [],
+        "status": "queued",
+        "batch": null
+      },
+      {
+        "keyword": "best fleet services in albuquerque",
+        "slug": "best-fleet-services-in-albuquerque",
+        "aliases": [],
+        "status": "queued",
+        "batch": null
+      },
+      {
+        "keyword": "best forklift rental in albuquerque",
+        "slug": "best-forklift-rental-in-albuquerque",
+        "aliases": [],
+        "status": "queued",
+        "batch": null
+      },
+      {
+        "keyword": "best heavy equipment rental in albuquerque",
+        "slug": "best-heavy-equipment-rental-in-albuquerque",
+        "aliases": [],
+        "status": "queued",
+        "batch": null
+      },
+      {
+        "keyword": "best heavy equipment repair in albuquerque",
+        "slug": "best-heavy-equipment-repair-in-albuquerque",
+        "aliases": [],
+        "status": "queued",
+        "batch": null
+      },
+      {
+        "keyword": "best mobile truck repair in albuquerque",
+        "slug": "best-mobile-truck-repair-in-albuquerque",
+        "aliases": [],
+        "status": "queued",
+        "batch": null
+      },
+      {
+        "keyword": "best rv dealers in albuquerque",
+        "slug": "best-rv-dealers-in-albuquerque",
+        "aliases": [],
+        "status": "queued",
+        "batch": null
+      },
+      {
+        "keyword": "best rv storage in albuquerque",
+        "slug": "best-rv-storage-in-albuquerque",
+        "aliases": [],
+        "status": "queued",
+        "batch": null
+      },
+      {
+        "keyword": "best semi truck parking in albuquerque",
+        "slug": "best-semi-truck-parking-in-albuquerque",
+        "aliases": [],
+        "status": "queued",
+        "batch": null
+      },
+      {
+        "keyword": "best tractor dealers in albuquerque",
+        "slug": "best-tractor-dealers-in-albuquerque",
+        "aliases": [],
+        "status": "queued",
+        "batch": null
+      },
+      {
+        "keyword": "best trailer hitch installation in albuquerque",
+        "slug": "best-trailer-hitch-installation-in-albuquerque",
+        "aliases": [],
+        "status": "queued",
+        "batch": null
+      },
+      {
+        "keyword": "best trailer repair in albuquerque",
+        "slug": "best-trailer-repair-in-albuquerque",
+        "aliases": [],
+        "status": "queued",
+        "batch": null
+      },
+      {
+        "keyword": "best trailer sales in albuquerque",
+        "slug": "best-trailer-sales-in-albuquerque",
+        "aliases": [],
+        "status": "queued",
+        "batch": null
+      },
+      {
+        "keyword": "best truck bed liner installers in albuquerque",
+        "slug": "best-truck-bed-liner-installers-in-albuquerque",
+        "aliases": [],
+        "status": "queued",
+        "batch": null
+      },
+      {
+        "keyword": "best truck detailing in albuquerque",
+        "slug": "best-truck-detailing-in-albuquerque",
+        "aliases": [],
+        "status": "queued",
+        "batch": null
+      },
+      {
+        "keyword": "best truck driving schools in albuquerque",
+        "slug": "best-truck-driving-schools-in-albuquerque",
+        "aliases": [],
+        "status": "queued",
+        "batch": null
+      },
+      {
+        "keyword": "best truck parts stores in albuquerque",
+        "slug": "best-truck-parts-stores-in-albuquerque",
+        "aliases": [],
+        "status": "queued",
+        "batch": null
+      },
+      {
+        "keyword": "best truck rental in albuquerque",
+        "slug": "best-truck-rental-in-albuquerque",
+        "aliases": [],
+        "status": "queued",
+        "batch": null
+      },
+      {
+        "keyword": "best truck repair in albuquerque",
+        "slug": "best-truck-repair-in-albuquerque",
+        "aliases": [],
+        "status": "done",
+        "batch": "ax"
+      },
+      {
+        "keyword": "best truck stops in albuquerque",
+        "slug": "best-truck-stops-in-albuquerque",
+        "aliases": [],
+        "status": "queued",
+        "batch": null
+      },
+      {
+        "keyword": "best truck washes in albuquerque",
+        "slug": "best-truck-washes-in-albuquerque",
+        "aliases": [],
+        "status": "queued",
+        "batch": null
+      },
+      {
+        "keyword": "best trucking companies in albuquerque",
+        "slug": "best-trucking-companies-in-albuquerque",
+        "aliases": [],
         "status": "queued",
         "batch": null
       }
@@ -2751,8 +3430,8 @@
         "aliases": [
           "best authentic mexican food albuquerque"
         ],
-        "status": "queued",
-        "batch": null
+        "status": "done",
+        "batch": "bh"
       },
       {
         "keyword": "best authentic new mexican food in albuquerque",
@@ -2799,8 +3478,8 @@
           "best bars in albuquerque new mexico",
           "best bars in albuquerque nm"
         ],
-        "status": "queued",
-        "batch": null
+        "status": "done",
+        "batch": "bf"
       },
       {
         "keyword": "best bars downtown albuquerque",
@@ -3263,8 +3942,8 @@
           "best chicken fried steak albuquerque",
           "the best chicken fried steak in albuquerque"
         ],
-        "status": "queued",
-        "batch": null
+        "status": "done",
+        "batch": "aq"
       },
       {
         "keyword": "best chicken restaurant in albuquerque",
@@ -3291,8 +3970,8 @@
           "best chicken wings albuquerque nm",
           "best chicken wings in albuquerque"
         ],
-        "status": "queued",
-        "batch": null
+        "status": "done",
+        "batch": "be"
       },
       {
         "keyword": "best chile relleno in albuquerque",
@@ -3436,8 +4115,8 @@
           "best cupcakes albuquerque",
           "best cupcakes in albuquerque nm"
         ],
-        "status": "queued",
-        "batch": null
+        "status": "done",
+        "batch": "aw"
       },
       {
         "keyword": "best date night restaurants in albuquerque",
@@ -3543,8 +4222,8 @@
           "best dinner restaurants in albuquerque nm",
           "best restaurants in albuquerque for dinner"
         ],
-        "status": "queued",
-        "batch": null
+        "status": "done",
+        "batch": "bg"
       },
       {
         "keyword": "best dinner spots in albuquerque",
@@ -3745,8 +4424,8 @@
           "best nm food albuquerque",
           "best nm food in albuquerque"
         ],
-        "status": "queued",
-        "batch": null
+        "status": "done",
+        "batch": "bc"
       },
       {
         "keyword": "best food albuquerque airport",
@@ -3770,8 +4449,8 @@
         "aliases": [
           "best food places albuquerque"
         ],
-        "status": "queued",
-        "batch": null
+        "status": "done",
+        "batch": "bg"
       },
       {
         "keyword": "best food spots in albuquerque",
@@ -3829,8 +4508,8 @@
         "keyword": "best gay bars in albuquerque",
         "slug": "best-gay-bars-in-albuquerque",
         "aliases": [],
-        "status": "queued",
-        "batch": null
+        "status": "done",
+        "batch": "az"
       },
       {
         "keyword": "best german food in albuquerque",
@@ -3847,8 +4526,8 @@
           "best gluten free restaurants albuquerque",
           "best gluten free restaurants in albuquerque"
         ],
-        "status": "queued",
-        "batch": null
+        "status": "done",
+        "batch": "az"
       },
       {
         "keyword": "best gluten free bakery albuquerque",
@@ -3921,8 +4600,8 @@
         "keyword": "best green chili cheeseburger in albuquerque",
         "slug": "best-green-chili-cheeseburger-in-albuquerque",
         "aliases": [],
-        "status": "queued",
-        "batch": null
+        "status": "done",
+        "batch": "au"
       },
       {
         "keyword": "best green chili restaurant in albuquerque",
@@ -4067,8 +4746,8 @@
         "aliases": [
           "best hotels for families albuquerque"
         ],
-        "status": "queued",
-        "batch": null
+        "status": "done",
+        "batch": "ba"
       },
       {
         "keyword": "best hotels in albuquerque luxury",
@@ -4538,8 +5217,8 @@
         "aliases": [
           "best nightclubs in albuquerque"
         ],
-        "status": "queued",
-        "batch": null
+        "status": "done",
+        "batch": "ba"
       },
       {
         "keyword": "best nightlife in albuquerque",
@@ -4748,8 +5427,8 @@
           "best places to eat in albuquerque nm",
           "what are the best places to eat in albuquerque"
         ],
-        "status": "queued",
-        "batch": null
+        "status": "done",
+        "batch": "bb"
       },
       {
         "keyword": "best places to eat in albuquerque old town",
@@ -4917,8 +5596,8 @@
           "old town albuquerque best restaurants",
           "old town albuquerque restaurants best"
         ],
-        "status": "queued",
-        "batch": null
+        "status": "done",
+        "batch": "bf"
       },
       {
         "keyword": "best restaurants on central ave albuquerque",
@@ -5171,8 +5850,8 @@
         "aliases": [
           "best steak house albuquerque"
         ],
-        "status": "queued",
-        "batch": null
+        "status": "skipped",
+        "batch": "bd"
       },
       {
         "keyword": "best steak in albuquerque",
@@ -5212,8 +5891,8 @@
           "best steakhouses in albuquerque new mexico",
           "best steakhouses in albuquerque nm"
         ],
-        "status": "queued",
-        "batch": null
+        "status": "done",
+        "batch": "bd"
       },
       {
         "keyword": "best street tacos in albuquerque",
@@ -5451,6 +6130,104 @@
         "aliases": [],
         "status": "queued",
         "batch": null
+      },
+      {
+        "keyword": "best cake shops in albuquerque",
+        "slug": "best-cake-shops-in-albuquerque",
+        "aliases": [],
+        "status": "queued",
+        "batch": null
+      },
+      {
+        "keyword": "best cookies in albuquerque",
+        "slug": "best-cookies-in-albuquerque",
+        "aliases": [],
+        "status": "queued",
+        "batch": null
+      },
+      {
+        "keyword": "best distilleries in albuquerque",
+        "slug": "best-distilleries-in-albuquerque",
+        "aliases": [],
+        "status": "queued",
+        "batch": null
+      },
+      {
+        "keyword": "best empanadas in albuquerque",
+        "slug": "best-empanadas-in-albuquerque",
+        "aliases": [],
+        "status": "queued",
+        "batch": null
+      },
+      {
+        "keyword": "best falafel in albuquerque",
+        "slug": "best-falafel-in-albuquerque",
+        "aliases": [],
+        "status": "queued",
+        "batch": null
+      },
+      {
+        "keyword": "best farm to table restaurants in albuquerque",
+        "slug": "best-farm-to-table-restaurants-in-albuquerque",
+        "aliases": [],
+        "status": "queued",
+        "batch": null
+      },
+      {
+        "keyword": "best food halls in albuquerque",
+        "slug": "best-food-halls-in-albuquerque",
+        "aliases": [],
+        "status": "queued",
+        "batch": null
+      },
+      {
+        "keyword": "best frozen yogurt in albuquerque",
+        "slug": "best-frozen-yogurt-in-albuquerque",
+        "aliases": [],
+        "status": "queued",
+        "batch": null
+      },
+      {
+        "keyword": "best gelato in albuquerque",
+        "slug": "best-gelato-in-albuquerque",
+        "aliases": [],
+        "status": "queued",
+        "batch": null
+      },
+      {
+        "keyword": "best halal restaurants in albuquerque",
+        "slug": "best-halal-restaurants-in-albuquerque",
+        "aliases": [],
+        "status": "queued",
+        "batch": null
+      },
+      {
+        "keyword": "best irish pubs in albuquerque",
+        "slug": "best-irish-pubs-in-albuquerque",
+        "aliases": [],
+        "status": "queued",
+        "batch": null
+      },
+      {
+        "keyword": "best milkshakes in albuquerque",
+        "slug": "best-milkshakes-in-albuquerque",
+        "aliases": [],
+        "status": "queued",
+        "batch": null
+      },
+      {
+        "keyword": "best pie shops in albuquerque",
+        "slug": "best-pie-shops-in-albuquerque",
+        "aliases": [],
+        "status": "queued",
+        "batch": null
+      },
+      {
+        "keyword": "best wine bars in albuquerque",
+        "slug": "best-wine-bars-in-albuquerque",
+        "aliases": [],
+        "status": "queued",
+        "batch": null
       }
     ],
     "Real Estate": [
@@ -5566,8 +6343,8 @@
           "best realtors in albuquerque",
           "best realtors in albuquerque nm"
         ],
-        "status": "queued",
-        "batch": null
+        "status": "done",
+        "batch": "av"
       },
       {
         "keyword": "best website to find apartments in albuquerque",
@@ -5585,6 +6362,132 @@
           "best websites for apartments albuquerque nm",
           "best websites for apartments in albuquerque nm"
         ],
+        "status": "queued",
+        "batch": null
+      },
+      {
+        "keyword": "best 55 plus communities in albuquerque",
+        "slug": "best-55-plus-communities-in-albuquerque",
+        "aliases": [],
+        "status": "queued",
+        "batch": null
+      },
+      {
+        "keyword": "best commercial real estate brokers in albuquerque",
+        "slug": "best-commercial-real-estate-brokers-in-albuquerque",
+        "aliases": [],
+        "status": "queued",
+        "batch": null
+      },
+      {
+        "keyword": "best furnished apartments in albuquerque",
+        "slug": "best-furnished-apartments-in-albuquerque",
+        "aliases": [],
+        "status": "queued",
+        "batch": null
+      },
+      {
+        "keyword": "best home stagers in albuquerque",
+        "slug": "best-home-stagers-in-albuquerque",
+        "aliases": [],
+        "status": "queued",
+        "batch": null
+      },
+      {
+        "keyword": "best land developers in albuquerque",
+        "slug": "best-land-developers-in-albuquerque",
+        "aliases": [],
+        "status": "queued",
+        "batch": null
+      },
+      {
+        "keyword": "best land surveyors in albuquerque",
+        "slug": "best-land-surveyors-in-albuquerque",
+        "aliases": [],
+        "status": "queued",
+        "batch": null
+      },
+      {
+        "keyword": "best mobile home parks in albuquerque",
+        "slug": "best-mobile-home-parks-in-albuquerque",
+        "aliases": [],
+        "status": "queued",
+        "batch": null
+      },
+      {
+        "keyword": "best mortgage brokers in albuquerque",
+        "slug": "best-mortgage-brokers-in-albuquerque",
+        "aliases": [],
+        "status": "queued",
+        "batch": null
+      },
+      {
+        "keyword": "best new home builders in albuquerque",
+        "slug": "best-new-home-builders-in-albuquerque",
+        "aliases": [],
+        "status": "queued",
+        "batch": null
+      },
+      {
+        "keyword": "best new home communities in albuquerque",
+        "slug": "best-new-home-communities-in-albuquerque",
+        "aliases": [],
+        "status": "queued",
+        "batch": null
+      },
+      {
+        "keyword": "best pet friendly apartments in albuquerque",
+        "slug": "best-pet-friendly-apartments-in-albuquerque",
+        "aliases": [],
+        "status": "queued",
+        "batch": null
+      },
+      {
+        "keyword": "best real estate appraisers in albuquerque",
+        "slug": "best-real-estate-appraisers-in-albuquerque",
+        "aliases": [],
+        "status": "queued",
+        "batch": null
+      },
+      {
+        "keyword": "best real estate companies in albuquerque",
+        "slug": "best-real-estate-companies-in-albuquerque",
+        "aliases": [],
+        "status": "queued",
+        "batch": null
+      },
+      {
+        "keyword": "best real estate investment companies in albuquerque",
+        "slug": "best-real-estate-investment-companies-in-albuquerque",
+        "aliases": [],
+        "status": "queued",
+        "batch": null
+      },
+      {
+        "keyword": "best retirement communities in albuquerque",
+        "slug": "best-retirement-communities-in-albuquerque",
+        "aliases": [],
+        "status": "queued",
+        "batch": null
+      },
+      {
+        "keyword": "best senior apartments in albuquerque",
+        "slug": "best-senior-apartments-in-albuquerque",
+        "aliases": [],
+        "status": "queued",
+        "batch": null
+      },
+      {
+        "keyword": "best student apartments in albuquerque",
+        "slug": "best-student-apartments-in-albuquerque",
+        "aliases": [],
+        "status": "queued",
+        "batch": null
+      },
+      {
+        "keyword": "best title companies in albuquerque",
+        "slug": "best-title-companies-in-albuquerque",
+        "aliases": [],
         "status": "queued",
         "batch": null
       }
@@ -5606,8 +6509,8 @@
           "best banks in albuquerque",
           "best banks in albuquerque new mexico"
         ],
-        "status": "queued",
-        "batch": null
+        "status": "done",
+        "batch": "as"
       },
       {
         "keyword": "best business bank albuquerque",
@@ -5852,6 +6755,55 @@
       {
         "keyword": "companies with best life insurance in albuquerque",
         "slug": "companies-with-best-life-insurance-in-albuquerque",
+        "aliases": [],
+        "status": "queued",
+        "batch": null
+      },
+      {
+        "keyword": "best check cashing in albuquerque",
+        "slug": "best-check-cashing-in-albuquerque",
+        "aliases": [],
+        "status": "queued",
+        "batch": null
+      },
+      {
+        "keyword": "best coin dealers in albuquerque",
+        "slug": "best-coin-dealers-in-albuquerque",
+        "aliases": [],
+        "status": "queued",
+        "batch": null
+      },
+      {
+        "keyword": "best gold buyers in albuquerque",
+        "slug": "best-gold-buyers-in-albuquerque",
+        "aliases": [],
+        "status": "queued",
+        "batch": null
+      },
+      {
+        "keyword": "best health insurance brokers in albuquerque",
+        "slug": "best-health-insurance-brokers-in-albuquerque",
+        "aliases": [],
+        "status": "queued",
+        "batch": null
+      },
+      {
+        "keyword": "best medicare insurance agents in albuquerque",
+        "slug": "best-medicare-insurance-agents-in-albuquerque",
+        "aliases": [],
+        "status": "queued",
+        "batch": null
+      },
+      {
+        "keyword": "best payday loans in albuquerque",
+        "slug": "best-payday-loans-in-albuquerque",
+        "aliases": [],
+        "status": "queued",
+        "batch": null
+      },
+      {
+        "keyword": "best sba lenders in albuquerque",
+        "slug": "best-sba-lenders-in-albuquerque",
         "aliases": [],
         "status": "queued",
         "batch": null
@@ -6311,8 +7263,8 @@
           "best spas in albuquerque",
           "best spas in albuquerque nm"
         ],
-        "status": "queued",
-        "batch": null
+        "status": "done",
+        "batch": "as"
       },
       {
         "keyword": "best sports massage albuquerque",
@@ -6415,6 +7367,118 @@
         "aliases": [],
         "status": "queued",
         "batch": null
+      },
+      {
+        "keyword": "best brow lamination in albuquerque",
+        "slug": "best-brow-lamination-in-albuquerque",
+        "aliases": [],
+        "status": "queued",
+        "batch": null
+      },
+      {
+        "keyword": "best crossfit gyms in albuquerque",
+        "slug": "best-crossfit-gyms-in-albuquerque",
+        "aliases": [],
+        "status": "queued",
+        "batch": null
+      },
+      {
+        "keyword": "best cryotherapy in albuquerque",
+        "slug": "best-cryotherapy-in-albuquerque",
+        "aliases": [],
+        "status": "queued",
+        "batch": null
+      },
+      {
+        "keyword": "best curly hair salons in albuquerque",
+        "slug": "best-curly-hair-salons-in-albuquerque",
+        "aliases": [],
+        "status": "queued",
+        "batch": null
+      },
+      {
+        "keyword": "best hair braiding in albuquerque",
+        "slug": "best-hair-braiding-in-albuquerque",
+        "aliases": [],
+        "status": "queued",
+        "batch": null
+      },
+      {
+        "keyword": "best hair extensions in albuquerque",
+        "slug": "best-hair-extensions-in-albuquerque",
+        "aliases": [],
+        "status": "queued",
+        "batch": null
+      },
+      {
+        "keyword": "best kids haircuts in albuquerque",
+        "slug": "best-kids-haircuts-in-albuquerque",
+        "aliases": [],
+        "status": "queued",
+        "batch": null
+      },
+      {
+        "keyword": "best lash lifts in albuquerque",
+        "slug": "best-lash-lifts-in-albuquerque",
+        "aliases": [],
+        "status": "queued",
+        "batch": null
+      },
+      {
+        "keyword": "best makeup artists in albuquerque",
+        "slug": "best-makeup-artists-in-albuquerque",
+        "aliases": [],
+        "status": "queued",
+        "batch": null
+      },
+      {
+        "keyword": "best permanent makeup in albuquerque",
+        "slug": "best-permanent-makeup-in-albuquerque",
+        "aliases": [],
+        "status": "queued",
+        "batch": null
+      },
+      {
+        "keyword": "best prenatal massage in albuquerque",
+        "slug": "best-prenatal-massage-in-albuquerque",
+        "aliases": [],
+        "status": "queued",
+        "batch": null
+      },
+      {
+        "keyword": "best reflexology in albuquerque",
+        "slug": "best-reflexology-in-albuquerque",
+        "aliases": [],
+        "status": "queued",
+        "batch": null
+      },
+      {
+        "keyword": "best reiki in albuquerque",
+        "slug": "best-reiki-in-albuquerque",
+        "aliases": [],
+        "status": "queued",
+        "batch": null
+      },
+      {
+        "keyword": "best spin classes in albuquerque",
+        "slug": "best-spin-classes-in-albuquerque",
+        "aliases": [],
+        "status": "queued",
+        "batch": null
+      },
+      {
+        "keyword": "best tanning salons in albuquerque",
+        "slug": "best-tanning-salons-in-albuquerque",
+        "aliases": [],
+        "status": "queued",
+        "batch": null
+      },
+      {
+        "keyword": "best teeth whitening in albuquerque",
+        "slug": "best-teeth-whitening-in-albuquerque",
+        "aliases": [],
+        "status": "queued",
+        "batch": null
       }
     ],
     "Shopping and Gifts": [
@@ -6437,8 +7501,8 @@
         "aliases": [
           "top 5 best adult stores in albuquerque"
         ],
-        "status": "queued",
-        "batch": null
+        "status": "done",
+        "batch": "bb"
       },
       {
         "keyword": "best antique stores in albuquerque",
@@ -6620,8 +7684,8 @@
         "aliases": [
           "best mattress stores in albuquerque"
         ],
-        "status": "queued",
-        "batch": null
+        "status": "done",
+        "batch": "at"
       },
       {
         "keyword": "best pawn shop in albuquerque",
@@ -6746,6 +7810,216 @@
         "aliases": [
           "best women's fashion stores in albuquerque"
         ],
+        "status": "queued",
+        "batch": null
+      },
+      {
+        "keyword": "best appliance stores in albuquerque",
+        "slug": "best-appliance-stores-in-albuquerque",
+        "aliases": [],
+        "status": "queued",
+        "batch": null
+      },
+      {
+        "keyword": "best art supply stores in albuquerque",
+        "slug": "best-art-supply-stores-in-albuquerque",
+        "aliases": [],
+        "status": "queued",
+        "batch": null
+      },
+      {
+        "keyword": "best baby stores in albuquerque",
+        "slug": "best-baby-stores-in-albuquerque",
+        "aliases": [],
+        "status": "queued",
+        "batch": null
+      },
+      {
+        "keyword": "best candy stores in albuquerque",
+        "slug": "best-candy-stores-in-albuquerque",
+        "aliases": [],
+        "status": "queued",
+        "batch": null
+      },
+      {
+        "keyword": "best cbd stores in albuquerque",
+        "slug": "best-cbd-stores-in-albuquerque",
+        "aliases": [],
+        "status": "queued",
+        "batch": null
+      },
+      {
+        "keyword": "best cigar shops in albuquerque",
+        "slug": "best-cigar-shops-in-albuquerque",
+        "aliases": [],
+        "status": "queued",
+        "batch": null
+      },
+      {
+        "keyword": "best comic book stores in albuquerque",
+        "slug": "best-comic-book-stores-in-albuquerque",
+        "aliases": [],
+        "status": "queued",
+        "batch": null
+      },
+      {
+        "keyword": "best costume shops in albuquerque",
+        "slug": "best-costume-shops-in-albuquerque",
+        "aliases": [],
+        "status": "queued",
+        "batch": null
+      },
+      {
+        "keyword": "best craft stores in albuquerque",
+        "slug": "best-craft-stores-in-albuquerque",
+        "aliases": [],
+        "status": "queued",
+        "batch": null
+      },
+      {
+        "keyword": "best dollar stores in albuquerque",
+        "slug": "best-dollar-stores-in-albuquerque",
+        "aliases": [],
+        "status": "queued",
+        "batch": null
+      },
+      {
+        "keyword": "best electronics stores in albuquerque",
+        "slug": "best-electronics-stores-in-albuquerque",
+        "aliases": [],
+        "status": "queued",
+        "batch": null
+      },
+      {
+        "keyword": "best garden centers in albuquerque",
+        "slug": "best-garden-centers-in-albuquerque",
+        "aliases": [],
+        "status": "queued",
+        "batch": null
+      },
+      {
+        "keyword": "best gift shops in albuquerque",
+        "slug": "best-gift-shops-in-albuquerque",
+        "aliases": [],
+        "status": "queued",
+        "batch": null
+      },
+      {
+        "keyword": "best gun stores in albuquerque",
+        "slug": "best-gun-stores-in-albuquerque",
+        "aliases": [],
+        "status": "queued",
+        "batch": null
+      },
+      {
+        "keyword": "best hardware stores in albuquerque",
+        "slug": "best-hardware-stores-in-albuquerque",
+        "aliases": [],
+        "status": "queued",
+        "batch": null
+      },
+      {
+        "keyword": "best hobby shops in albuquerque",
+        "slug": "best-hobby-shops-in-albuquerque",
+        "aliases": [],
+        "status": "queued",
+        "batch": null
+      },
+      {
+        "keyword": "best kids clothing stores in albuquerque",
+        "slug": "best-kids-clothing-stores-in-albuquerque",
+        "aliases": [],
+        "status": "queued",
+        "batch": null
+      },
+      {
+        "keyword": "best mens clothing stores in albuquerque",
+        "slug": "best-mens-clothing-stores-in-albuquerque",
+        "aliases": [],
+        "status": "queued",
+        "batch": null
+      },
+      {
+        "keyword": "best music stores in albuquerque",
+        "slug": "best-music-stores-in-albuquerque",
+        "aliases": [],
+        "status": "queued",
+        "batch": null
+      },
+      {
+        "keyword": "best office supply stores in albuquerque",
+        "slug": "best-office-supply-stores-in-albuquerque",
+        "aliases": [],
+        "status": "queued",
+        "batch": null
+      },
+      {
+        "keyword": "best party supply stores in albuquerque",
+        "slug": "best-party-supply-stores-in-albuquerque",
+        "aliases": [],
+        "status": "queued",
+        "batch": null
+      },
+      {
+        "keyword": "best restaurant supply stores in albuquerque",
+        "slug": "best-restaurant-supply-stores-in-albuquerque",
+        "aliases": [],
+        "status": "queued",
+        "batch": null
+      },
+      {
+        "keyword": "best sneaker stores in albuquerque",
+        "slug": "best-sneaker-stores-in-albuquerque",
+        "aliases": [],
+        "status": "queued",
+        "batch": null
+      },
+      {
+        "keyword": "best sporting goods stores in albuquerque",
+        "slug": "best-sporting-goods-stores-in-albuquerque",
+        "aliases": [],
+        "status": "queued",
+        "batch": null
+      },
+      {
+        "keyword": "best toy stores in albuquerque",
+        "slug": "best-toy-stores-in-albuquerque",
+        "aliases": [],
+        "status": "queued",
+        "batch": null
+      },
+      {
+        "keyword": "best uniform stores in albuquerque",
+        "slug": "best-uniform-stores-in-albuquerque",
+        "aliases": [],
+        "status": "queued",
+        "batch": null
+      },
+      {
+        "keyword": "best vape shops in albuquerque",
+        "slug": "best-vape-shops-in-albuquerque",
+        "aliases": [],
+        "status": "queued",
+        "batch": null
+      },
+      {
+        "keyword": "best video game stores in albuquerque",
+        "slug": "best-video-game-stores-in-albuquerque",
+        "aliases": [],
+        "status": "queued",
+        "batch": null
+      },
+      {
+        "keyword": "best vintage clothing stores in albuquerque",
+        "slug": "best-vintage-clothing-stores-in-albuquerque",
+        "aliases": [],
+        "status": "queued",
+        "batch": null
+      },
+      {
+        "keyword": "best western wear stores in albuquerque",
+        "slug": "best-western-wear-stores-in-albuquerque",
+        "aliases": [],
         "status": "queued",
         "batch": null
       }
@@ -7021,6 +8295,111 @@
         ],
         "status": "queued",
         "batch": null
+      },
+      {
+        "keyword": "best after school programs in albuquerque",
+        "slug": "best-after-school-programs-in-albuquerque",
+        "aliases": [],
+        "status": "queued",
+        "batch": null
+      },
+      {
+        "keyword": "best art classes in albuquerque",
+        "slug": "best-art-classes-in-albuquerque",
+        "aliases": [],
+        "status": "queued",
+        "batch": null
+      },
+      {
+        "keyword": "best coding schools in albuquerque",
+        "slug": "best-coding-schools-in-albuquerque",
+        "aliases": [],
+        "status": "queued",
+        "batch": null
+      },
+      {
+        "keyword": "best colleges in albuquerque",
+        "slug": "best-colleges-in-albuquerque",
+        "aliases": [],
+        "status": "queued",
+        "batch": null
+      },
+      {
+        "keyword": "best cooking classes in albuquerque",
+        "slug": "best-cooking-classes-in-albuquerque",
+        "aliases": [],
+        "status": "queued",
+        "batch": null
+      },
+      {
+        "keyword": "best dance studios in albuquerque",
+        "slug": "best-dance-studios-in-albuquerque",
+        "aliases": [],
+        "status": "queued",
+        "batch": null
+      },
+      {
+        "keyword": "best gymnastics gyms in albuquerque",
+        "slug": "best-gymnastics-gyms-in-albuquerque",
+        "aliases": [],
+        "status": "queued",
+        "batch": null
+      },
+      {
+        "keyword": "best language schools in albuquerque",
+        "slug": "best-language-schools-in-albuquerque",
+        "aliases": [],
+        "status": "queued",
+        "batch": null
+      },
+      {
+        "keyword": "best music schools in albuquerque",
+        "slug": "best-music-schools-in-albuquerque",
+        "aliases": [],
+        "status": "queued",
+        "batch": null
+      },
+      {
+        "keyword": "best real estate schools in albuquerque",
+        "slug": "best-real-estate-schools-in-albuquerque",
+        "aliases": [],
+        "status": "queued",
+        "batch": null
+      },
+      {
+        "keyword": "best summer camps in albuquerque",
+        "slug": "best-summer-camps-in-albuquerque",
+        "aliases": [],
+        "status": "queued",
+        "batch": null
+      },
+      {
+        "keyword": "best swimming lessons in albuquerque",
+        "slug": "best-swimming-lessons-in-albuquerque",
+        "aliases": [],
+        "status": "queued",
+        "batch": null
+      },
+      {
+        "keyword": "best test prep in albuquerque",
+        "slug": "best-test-prep-in-albuquerque",
+        "aliases": [],
+        "status": "queued",
+        "batch": null
+      },
+      {
+        "keyword": "best trade schools in albuquerque",
+        "slug": "best-trade-schools-in-albuquerque",
+        "aliases": [],
+        "status": "queued",
+        "batch": null
+      },
+      {
+        "keyword": "best tutoring in albuquerque",
+        "slug": "best-tutoring-in-albuquerque",
+        "aliases": [],
+        "status": "queued",
+        "batch": null
       }
     ],
     "Business Services": [
@@ -7211,6 +8590,167 @@
         ],
         "status": "queued",
         "batch": null
+      },
+      {
+        "keyword": "best business brokers in albuquerque",
+        "slug": "best-business-brokers-in-albuquerque",
+        "aliases": [],
+        "status": "queued",
+        "batch": null
+      },
+      {
+        "keyword": "best business consultants in albuquerque",
+        "slug": "best-business-consultants-in-albuquerque",
+        "aliases": [],
+        "status": "queued",
+        "batch": null
+      },
+      {
+        "keyword": "best career counseling in albuquerque",
+        "slug": "best-career-counseling-in-albuquerque",
+        "aliases": [],
+        "status": "queued",
+        "batch": null
+      },
+      {
+        "keyword": "best commercial cleaning companies in albuquerque",
+        "slug": "best-commercial-cleaning-companies-in-albuquerque",
+        "aliases": [],
+        "status": "queued",
+        "batch": null
+      },
+      {
+        "keyword": "best courier services in albuquerque",
+        "slug": "best-courier-services-in-albuquerque",
+        "aliases": [],
+        "status": "queued",
+        "batch": null
+      },
+      {
+        "keyword": "best coworking spaces in albuquerque",
+        "slug": "best-coworking-spaces-in-albuquerque",
+        "aliases": [],
+        "status": "queued",
+        "batch": null
+      },
+      {
+        "keyword": "best data recovery services in albuquerque",
+        "slug": "best-data-recovery-services-in-albuquerque",
+        "aliases": [],
+        "status": "queued",
+        "batch": null
+      },
+      {
+        "keyword": "best equipment rental companies in albuquerque",
+        "slug": "best-equipment-rental-companies-in-albuquerque",
+        "aliases": [],
+        "status": "queued",
+        "batch": null
+      },
+      {
+        "keyword": "best fire protection companies in albuquerque",
+        "slug": "best-fire-protection-companies-in-albuquerque",
+        "aliases": [],
+        "status": "queued",
+        "batch": null
+      },
+      {
+        "keyword": "best hr consulting firms in albuquerque",
+        "slug": "best-hr-consulting-firms-in-albuquerque",
+        "aliases": [],
+        "status": "queued",
+        "batch": null
+      },
+      {
+        "keyword": "best logistics companies in albuquerque",
+        "slug": "best-logistics-companies-in-albuquerque",
+        "aliases": [],
+        "status": "queued",
+        "batch": null
+      },
+      {
+        "keyword": "best managed it services in albuquerque",
+        "slug": "best-managed-it-services-in-albuquerque",
+        "aliases": [],
+        "status": "done",
+        "batch": "ay"
+      },
+      {
+        "keyword": "best payroll services in albuquerque",
+        "slug": "best-payroll-services-in-albuquerque",
+        "aliases": [],
+        "status": "queued",
+        "batch": null
+      },
+      {
+        "keyword": "best print shops in albuquerque",
+        "slug": "best-print-shops-in-albuquerque",
+        "aliases": [],
+        "status": "queued",
+        "batch": null
+      },
+      {
+        "keyword": "best public relations firms in albuquerque",
+        "slug": "best-public-relations-firms-in-albuquerque",
+        "aliases": [],
+        "status": "queued",
+        "batch": null
+      },
+      {
+        "keyword": "best resume writing services in albuquerque",
+        "slug": "best-resume-writing-services-in-albuquerque",
+        "aliases": [],
+        "status": "queued",
+        "batch": null
+      },
+      {
+        "keyword": "best screen printing companies in albuquerque",
+        "slug": "best-screen-printing-companies-in-albuquerque",
+        "aliases": [],
+        "status": "queued",
+        "batch": null
+      },
+      {
+        "keyword": "best security guard services in albuquerque",
+        "slug": "best-security-guard-services-in-albuquerque",
+        "aliases": [],
+        "status": "queued",
+        "batch": null
+      },
+      {
+        "keyword": "best shredding services in albuquerque",
+        "slug": "best-shredding-services-in-albuquerque",
+        "aliases": [],
+        "status": "queued",
+        "batch": null
+      },
+      {
+        "keyword": "best sign companies in albuquerque",
+        "slug": "best-sign-companies-in-albuquerque",
+        "aliases": [],
+        "status": "queued",
+        "batch": null
+      },
+      {
+        "keyword": "best software companies in albuquerque",
+        "slug": "best-software-companies-in-albuquerque",
+        "aliases": [],
+        "status": "queued",
+        "batch": null
+      },
+      {
+        "keyword": "best translation services in albuquerque",
+        "slug": "best-translation-services-in-albuquerque",
+        "aliases": [],
+        "status": "queued",
+        "batch": null
+      },
+      {
+        "keyword": "best video production companies in albuquerque",
+        "slug": "best-video-production-companies-in-albuquerque",
+        "aliases": [],
+        "status": "queued",
+        "batch": null
       }
     ],
     "Pets and Animals": [
@@ -7304,6 +8844,160 @@
           "best vets albuquerque",
           "best vets in albuquerque"
         ],
+        "status": "queued",
+        "batch": null
+      },
+      {
+        "keyword": "best animal shelters in albuquerque",
+        "slug": "best-animal-shelters-in-albuquerque",
+        "aliases": [],
+        "status": "queued",
+        "batch": null
+      },
+      {
+        "keyword": "best cat boarding in albuquerque",
+        "slug": "best-cat-boarding-in-albuquerque",
+        "aliases": [],
+        "status": "queued",
+        "batch": null
+      },
+      {
+        "keyword": "best cat groomers in albuquerque",
+        "slug": "best-cat-groomers-in-albuquerque",
+        "aliases": [],
+        "status": "queued",
+        "batch": null
+      },
+      {
+        "keyword": "best dog bakeries in albuquerque",
+        "slug": "best-dog-bakeries-in-albuquerque",
+        "aliases": [],
+        "status": "queued",
+        "batch": null
+      },
+      {
+        "keyword": "best dog breeders in albuquerque",
+        "slug": "best-dog-breeders-in-albuquerque",
+        "aliases": [],
+        "status": "queued",
+        "batch": null
+      },
+      {
+        "keyword": "best dog daycare in albuquerque",
+        "slug": "best-dog-daycare-in-albuquerque",
+        "aliases": [],
+        "status": "queued",
+        "batch": null
+      },
+      {
+        "keyword": "best dog parks in albuquerque",
+        "slug": "best-dog-parks-in-albuquerque",
+        "aliases": [],
+        "status": "queued",
+        "batch": null
+      },
+      {
+        "keyword": "best dog walkers in albuquerque",
+        "slug": "best-dog-walkers-in-albuquerque",
+        "aliases": [],
+        "status": "queued",
+        "batch": null
+      },
+      {
+        "keyword": "best equine vets in albuquerque",
+        "slug": "best-equine-vets-in-albuquerque",
+        "aliases": [],
+        "status": "queued",
+        "batch": null
+      },
+      {
+        "keyword": "best exotic animal vets in albuquerque",
+        "slug": "best-exotic-animal-vets-in-albuquerque",
+        "aliases": [],
+        "status": "queued",
+        "batch": null
+      },
+      {
+        "keyword": "best horse boarding in albuquerque",
+        "slug": "best-horse-boarding-in-albuquerque",
+        "aliases": [],
+        "status": "queued",
+        "batch": null
+      },
+      {
+        "keyword": "best low cost vet clinics in albuquerque",
+        "slug": "best-low-cost-vet-clinics-in-albuquerque",
+        "aliases": [],
+        "status": "queued",
+        "batch": null
+      },
+      {
+        "keyword": "best mobile pet groomers in albuquerque",
+        "slug": "best-mobile-pet-groomers-in-albuquerque",
+        "aliases": [],
+        "status": "queued",
+        "batch": null
+      },
+      {
+        "keyword": "best mobile vets in albuquerque",
+        "slug": "best-mobile-vets-in-albuquerque",
+        "aliases": [],
+        "status": "queued",
+        "batch": null
+      },
+      {
+        "keyword": "best pet cremation services in albuquerque",
+        "slug": "best-pet-cremation-services-in-albuquerque",
+        "aliases": [],
+        "status": "queued",
+        "batch": null
+      },
+      {
+        "keyword": "best pet photographers in albuquerque",
+        "slug": "best-pet-photographers-in-albuquerque",
+        "aliases": [],
+        "status": "queued",
+        "batch": null
+      },
+      {
+        "keyword": "best pet sitters in albuquerque",
+        "slug": "best-pet-sitters-in-albuquerque",
+        "aliases": [],
+        "status": "queued",
+        "batch": null
+      },
+      {
+        "keyword": "best pet stores in albuquerque",
+        "slug": "best-pet-stores-in-albuquerque",
+        "aliases": [],
+        "status": "done",
+        "batch": "ax"
+      },
+      {
+        "keyword": "best pet waste removal services in albuquerque",
+        "slug": "best-pet-waste-removal-services-in-albuquerque",
+        "aliases": [],
+        "status": "queued",
+        "batch": null
+      },
+      {
+        "keyword": "best service dog training in albuquerque",
+        "slug": "best-service-dog-training-in-albuquerque",
+        "aliases": [],
+        "status": "queued",
+        "batch": null
+      },
+      {
+        "keyword": "best spay and neuter clinics in albuquerque",
+        "slug": "best-spay-and-neuter-clinics-in-albuquerque",
+        "aliases": [],
+        "status": "queued",
+        "batch": null
+      },
+      {
+        "keyword": "best veterinary specialists in albuquerque",
+        "slug": "best-veterinary-specialists-in-albuquerque",
+        "aliases": [],
         "status": "queued",
         "batch": null
       }
@@ -7453,6 +9147,132 @@
         ],
         "status": "queued",
         "batch": null
+      },
+      {
+        "keyword": "best arcades in albuquerque",
+        "slug": "best-arcades-in-albuquerque",
+        "aliases": [],
+        "status": "queued",
+        "batch": null
+      },
+      {
+        "keyword": "best art galleries in albuquerque",
+        "slug": "best-art-galleries-in-albuquerque",
+        "aliases": [],
+        "status": "queued",
+        "batch": null
+      },
+      {
+        "keyword": "best children's party venues in albuquerque",
+        "slug": "best-childrens-party-venues-in-albuquerque",
+        "aliases": [],
+        "status": "queued",
+        "batch": null
+      },
+      {
+        "keyword": "best disc golf courses in albuquerque",
+        "slug": "best-disc-golf-courses-in-albuquerque",
+        "aliases": [],
+        "status": "queued",
+        "batch": null
+      },
+      {
+        "keyword": "best djs in albuquerque",
+        "slug": "best-djs-in-albuquerque",
+        "aliases": [],
+        "status": "queued",
+        "batch": null
+      },
+      {
+        "keyword": "best event venues in albuquerque",
+        "slug": "best-event-venues-in-albuquerque",
+        "aliases": [],
+        "status": "done",
+        "batch": "ay"
+      },
+      {
+        "keyword": "best farmers markets in albuquerque",
+        "slug": "best-farmers-markets-in-albuquerque",
+        "aliases": [],
+        "status": "queued",
+        "batch": null
+      },
+      {
+        "keyword": "best horseback riding in albuquerque",
+        "slug": "best-horseback-riding-in-albuquerque",
+        "aliases": [],
+        "status": "queued",
+        "batch": null
+      },
+      {
+        "keyword": "best karaoke bars in albuquerque",
+        "slug": "best-karaoke-bars-in-albuquerque",
+        "aliases": [],
+        "status": "queued",
+        "batch": null
+      },
+      {
+        "keyword": "best live music venues in albuquerque",
+        "slug": "best-live-music-venues-in-albuquerque",
+        "aliases": [],
+        "status": "queued",
+        "batch": null
+      },
+      {
+        "keyword": "best parks in albuquerque",
+        "slug": "best-parks-in-albuquerque",
+        "aliases": [],
+        "status": "queued",
+        "batch": null
+      },
+      {
+        "keyword": "best performing arts theaters in albuquerque",
+        "slug": "best-performing-arts-theaters-in-albuquerque",
+        "aliases": [],
+        "status": "queued",
+        "batch": null
+      },
+      {
+        "keyword": "best public swimming pools in albuquerque",
+        "slug": "best-public-swimming-pools-in-albuquerque",
+        "aliases": [],
+        "status": "queued",
+        "batch": null
+      },
+      {
+        "keyword": "best shooting ranges in albuquerque",
+        "slug": "best-shooting-ranges-in-albuquerque",
+        "aliases": [],
+        "status": "queued",
+        "batch": null
+      },
+      {
+        "keyword": "best skate parks in albuquerque",
+        "slug": "best-skate-parks-in-albuquerque",
+        "aliases": [],
+        "status": "queued",
+        "batch": null
+      },
+      {
+        "keyword": "best tennis clubs in albuquerque",
+        "slug": "best-tennis-clubs-in-albuquerque",
+        "aliases": [],
+        "status": "queued",
+        "batch": null
+      },
+      {
+        "keyword": "best walking tours in albuquerque",
+        "slug": "best-walking-tours-in-albuquerque",
+        "aliases": [],
+        "status": "queued",
+        "batch": null
+      },
+      {
+        "keyword": "best wedding planners in albuquerque",
+        "slug": "best-wedding-planners-in-albuquerque",
+        "aliases": [],
+        "status": "queued",
+        "batch": null
       }
     ],
     "Other Services": [
@@ -7481,12 +9301,236 @@
         ],
         "status": "queued",
         "batch": null
+      },
+      {
+        "keyword": "best babysitting services in albuquerque",
+        "slug": "best-babysitting-services-in-albuquerque",
+        "aliases": [],
+        "status": "queued",
+        "batch": null
+      },
+      {
+        "keyword": "best baptist churches in albuquerque",
+        "slug": "best-baptist-churches-in-albuquerque",
+        "aliases": [],
+        "status": "queued",
+        "batch": null
+      },
+      {
+        "keyword": "best cemeteries in albuquerque",
+        "slug": "best-cemeteries-in-albuquerque",
+        "aliases": [],
+        "status": "queued",
+        "batch": null
+      },
+      {
+        "keyword": "best churches of christ in albuquerque",
+        "slug": "best-churches-of-christ-in-albuquerque",
+        "aliases": [],
+        "status": "queued",
+        "batch": null
+      },
+      {
+        "keyword": "best community centers in albuquerque",
+        "slug": "best-community-centers-in-albuquerque",
+        "aliases": [],
+        "status": "queued",
+        "batch": null
+      },
+      {
+        "keyword": "best cremation services in albuquerque",
+        "slug": "best-cremation-services-in-albuquerque",
+        "aliases": [],
+        "status": "queued",
+        "batch": null
+      },
+      {
+        "keyword": "best dmv in albuquerque",
+        "slug": "best-dmv-in-albuquerque",
+        "aliases": [],
+        "status": "queued",
+        "batch": null
+      },
+      {
+        "keyword": "best engraving shops in albuquerque",
+        "slug": "best-engraving-shops-in-albuquerque",
+        "aliases": [],
+        "status": "queued",
+        "batch": null
+      },
+      {
+        "keyword": "best episcopal churches in albuquerque",
+        "slug": "best-episcopal-churches-in-albuquerque",
+        "aliases": [],
+        "status": "queued",
+        "batch": null
+      },
+      {
+        "keyword": "best funeral homes in albuquerque",
+        "slug": "best-funeral-homes-in-albuquerque",
+        "aliases": [],
+        "status": "queued",
+        "batch": null
+      },
+      {
+        "keyword": "best laundromats in albuquerque",
+        "slug": "best-laundromats-in-albuquerque",
+        "aliases": [],
+        "status": "queued",
+        "batch": null
+      },
+      {
+        "keyword": "best lds churches in albuquerque",
+        "slug": "best-lds-churches-in-albuquerque",
+        "aliases": [],
+        "status": "queued",
+        "batch": null
+      },
+      {
+        "keyword": "best libraries in albuquerque",
+        "slug": "best-libraries-in-albuquerque",
+        "aliases": [],
+        "status": "queued",
+        "batch": null
+      },
+      {
+        "keyword": "best life coaches in albuquerque",
+        "slug": "best-life-coaches-in-albuquerque",
+        "aliases": [],
+        "status": "queued",
+        "batch": null
+      },
+      {
+        "keyword": "best lutheran churches in albuquerque",
+        "slug": "best-lutheran-churches-in-albuquerque",
+        "aliases": [],
+        "status": "queued",
+        "batch": null
+      },
+      {
+        "keyword": "best methodist churches in albuquerque",
+        "slug": "best-methodist-churches-in-albuquerque",
+        "aliases": [],
+        "status": "queued",
+        "batch": null
+      },
+      {
+        "keyword": "best nanny agencies in albuquerque",
+        "slug": "best-nanny-agencies-in-albuquerque",
+        "aliases": [],
+        "status": "queued",
+        "batch": null
+      },
+      {
+        "keyword": "best non denominational churches in albuquerque",
+        "slug": "best-non-denominational-churches-in-albuquerque",
+        "aliases": [],
+        "status": "queued",
+        "batch": null
+      },
+      {
+        "keyword": "best notary services in albuquerque",
+        "slug": "best-notary-services-in-albuquerque",
+        "aliases": [],
+        "status": "queued",
+        "batch": null
+      },
+      {
+        "keyword": "best orthodox churches in albuquerque",
+        "slug": "best-orthodox-churches-in-albuquerque",
+        "aliases": [],
+        "status": "queued",
+        "batch": null
+      },
+      {
+        "keyword": "best pentecostal churches in albuquerque",
+        "slug": "best-pentecostal-churches-in-albuquerque",
+        "aliases": [],
+        "status": "queued",
+        "batch": null
+      },
+      {
+        "keyword": "best piercing studios in albuquerque",
+        "slug": "best-piercing-studios-in-albuquerque",
+        "aliases": [],
+        "status": "queued",
+        "batch": null
+      },
+      {
+        "keyword": "best post offices in albuquerque",
+        "slug": "best-post-offices-in-albuquerque",
+        "aliases": [],
+        "status": "queued",
+        "batch": null
+      },
+      {
+        "keyword": "best presbyterian churches in albuquerque",
+        "slug": "best-presbyterian-churches-in-albuquerque",
+        "aliases": [],
+        "status": "queued",
+        "batch": null
+      },
+      {
+        "keyword": "best psychics in albuquerque",
+        "slug": "best-psychics-in-albuquerque",
+        "aliases": [],
+        "status": "queued",
+        "batch": null
+      },
+      {
+        "keyword": "best recycling centers in albuquerque",
+        "slug": "best-recycling-centers-in-albuquerque",
+        "aliases": [],
+        "status": "queued",
+        "batch": null
+      },
+      {
+        "keyword": "best senior centers in albuquerque",
+        "slug": "best-senior-centers-in-albuquerque",
+        "aliases": [],
+        "status": "queued",
+        "batch": null
+      },
+      {
+        "keyword": "best shipping centers in albuquerque",
+        "slug": "best-shipping-centers-in-albuquerque",
+        "aliases": [],
+        "status": "queued",
+        "batch": null
+      },
+      {
+        "keyword": "best shoe repair shops in albuquerque",
+        "slug": "best-shoe-repair-shops-in-albuquerque",
+        "aliases": [],
+        "status": "queued",
+        "batch": null
+      },
+      {
+        "keyword": "best tattoo removal in albuquerque",
+        "slug": "best-tattoo-removal-in-albuquerque",
+        "aliases": [],
+        "status": "queued",
+        "batch": null
+      },
+      {
+        "keyword": "best watch repair shops in albuquerque",
+        "slug": "best-watch-repair-shops-in-albuquerque",
+        "aliases": [],
+        "status": "queued",
+        "batch": null
+      },
+      {
+        "keyword": "best wedding officiants in albuquerque",
+        "slug": "best-wedding-officiants-in-albuquerque",
+        "aliases": [],
+        "status": "queued",
+        "batch": null
       }
     ]
   },
   "summary": {
-    "done": 80,
-    "queued": 731,
-    "skipped": 3
+    "done": 114,
+    "queued": 987,
+    "skipped": 5
   }
 }

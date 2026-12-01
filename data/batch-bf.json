@@ -1,0 +1,884 @@
+[
+  {
+    "businesses": [
+      {
+        "address": "3211 Central Ave NE, Albuquerque, NM 87106",
+        "best_for": "Irish pub with a huge whiskey list",
+        "doctor": null,
+        "hours": "Monday to Thursday 11:00 AM to 10:00 PM; Friday to Saturday 11:00 AM to 11:00 PM; Sunday 11:00 AM to 9:00 PM",
+        "image_url": "https://images.canusa.de/img/regionen/usa/suedwesten/newmexico/albuquerque/two-fools-tavern.jpg",
+        "insurance_accepted": null,
+        "languages": null,
+        "license_warning": null,
+        "limited_reviews": false,
+        "name": "Two Fools Tavern",
+        "phone": "(505) 265-7447",
+        "price_range": "$$",
+        "rank": 1,
+        "rating": 4.6,
+        "review_count": 4079,
+        "review_source": "Google",
+        "reviews": [
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "Google reviewers give the pub 4.6 stars across more than 4,000 reviews and praise the hearty Irish food, the friendly staff and the Bakers Dozen wings with Guinness barbecue sauce."
+          },
+          {
+            "source": "TripAdvisor",
+            "summary": true,
+            "text": "TripAdvisor reviewers call the fish and chips a must order and praise the huge whiskey list and the cozy dark wood room."
+          }
+        ],
+        "services": [
+          "Bakers Dozen Wings",
+          "Fish and chips",
+          "Irish stew",
+          "Shepherds pie",
+          "Scotch eggs",
+          "Whiskey selection",
+          "Brunch",
+          "Live music"
+        ],
+        "specialty": "Irish pub",
+        "website": "https://www.2foolstavern.com",
+        "why_it_ranks": "A 4.6 rating on 4,079 Google reviews, the largest review base on this list, for a Nob Hill Irish pub with a huge whiskey list, live music and a full order of 13 wings with Guinness barbecue sauce.",
+        "years_experience": null
+      },
+      {
+        "address": "901 Rio Grande Blvd NW B-100, Albuquerque, NM 87104",
+        "best_for": "New Mexico wine with a bistro menu in Old Town",
+        "doctor": null,
+        "hours": "Monday to Thursday 11:00 AM to 9:00 PM; Friday to Saturday 11:00 AM to 10:00 PM; Sunday 11:00 AM to 8:00 PM",
+        "image_url": "https://lescombeswinery.com/wp-content/uploads/2020/04/ABQ-restaurant-photo-scaled.jpg",
+        "insurance_accepted": null,
+        "languages": null,
+        "license_warning": null,
+        "limited_reviews": false,
+        "name": "D.H. Lescombes Winery & Bistro",
+        "phone": "(505) 317-3998",
+        "price_range": "$$",
+        "rank": 2,
+        "rating": 4.5,
+        "review_count": 2250,
+        "review_source": "Google",
+        "reviews": [
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "Google reviewers praise the house wines, the sangria and the relaxed patio in Old Town."
+          },
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "Reviewers praise the friendly staff and the wine flights, with the Rio Grande Red a house favorite."
+          }
+        ],
+        "services": [
+          "House made New Mexico wine",
+          "Wine flights",
+          "Southwest meatloaf",
+          "Pasta New Mexico",
+          "Homemade lasagna",
+          "Happy hour",
+          "Patio dining",
+          "Wine club"
+        ],
+        "specialty": "Winery and bistro",
+        "website": "https://lescombeswinery.com/locations/albuquerque",
+        "why_it_ranks": "A 4.5 rating on 2,250 Google reviews for a winery bistro in Old Town pouring its own New Mexico wine beside a bistro menu, opened in 2005 as St. Clair Winery & Bistro.",
+        "years_experience": 21
+      },
+      {
+        "address": "8900 San Mateo Blvd NE Ste I, Albuquerque, NM 87113",
+        "best_for": "Mexican street food with house brewed beer",
+        "doctor": null,
+        "hours": "Monday to Thursday 11:00 AM to 9:00 PM; Friday to Saturday 11:00 AM to 10:00 PM; Sunday 11:00 AM to 9:00 PM",
+        "image_url": "https://b4385483.assetcdn.net/2.0/4385483/wp-content/uploads/2020/03/LaReforma01.gif?lossy=2&strip=1&webp=1",
+        "insurance_accepted": null,
+        "languages": null,
+        "license_warning": null,
+        "limited_reviews": false,
+        "name": "La Reforma Brewery",
+        "phone": "(505) 717-1361",
+        "price_range": "$$",
+        "rank": 3,
+        "rating": 4.7,
+        "review_count": 1551,
+        "review_source": "Google",
+        "reviews": [
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "Google reviewers praise the art filled room, the Mexican street food and the house beers, with the lager and the hazy IPA named most."
+          },
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "Reviewers call the tacos a strong match for the beer, though some note the room gets crowded at peak hours."
+          }
+        ],
+        "services": [
+          "House brewed beer",
+          "Mexican street food",
+          "Tacos",
+          "La Ref Lager",
+          "Maximillian Dunkel",
+          "Turbia Hazy IPA",
+          "Mexican Chocolate Stout",
+          "Distilled spirits"
+        ],
+        "specialty": "Brewery and taqueria",
+        "website": "http://lareforma.net/",
+        "why_it_ranks": "A 4.7 rating on 1,551 Google reviews, the highest rating on this list, for a brewery and taqueria pouring house beer beside Mexican street food.",
+        "years_experience": null
+      },
+      {
+        "address": "3301 Juan Tabo Blvd NE, Albuquerque, NM 87111",
+        "best_for": "Irish pub food with a twice daily happy hour",
+        "doctor": null,
+        "hours": "Sunday to Thursday 11:00 AM to 9:00 PM; Friday to Saturday 11:00 AM to 10:00 PM",
+        "image_url": "https://cdn.usarestaurants.info/assets/uploads/6b2840c1b9ecc8f22a4af778e38048d1_-united-states-new-mexico-bernalillo-county-albuquerque-oniells-505-293-1122htm.jpg",
+        "insurance_accepted": null,
+        "languages": null,
+        "license_warning": null,
+        "limited_reviews": false,
+        "name": "O'Niell's Irish Pub",
+        "phone": "(505) 293-1122",
+        "price_range": "$$",
+        "rank": 4,
+        "rating": 4.4,
+        "review_count": 2100,
+        "review_source": "Google",
+        "reviews": [
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "Google reviewers praise the classic pub food, the friendly staff and the happy hour pours."
+          },
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "Reviewers praise the patio and the brunch, with the Sunday spread a local favorite."
+          }
+        ],
+        "services": [
+          "Irish pub food",
+          "Happy hour twice daily",
+          "Sunday brunch",
+          "Kids menu",
+          "Outdoor patio",
+          "Full bar"
+        ],
+        "specialty": "Irish pub",
+        "website": "http://oniells.com",
+        "why_it_ranks": "A 4.4 rating on 2,100 Google reviews for an Irish pub pouring since 1994, with a twice daily happy hour, Sunday brunch and a kids menu at the Juan Tabo location.",
+        "years_experience": 32
+      },
+      {
+        "address": "407 Central Ave NW, Albuquerque, NM 87102",
+        "best_for": "Live music, pinball and a big queer friendly room downtown",
+        "doctor": null,
+        "hours": "Monday closed, Tuesday to Thursday 4:00 PM to 12:00 AM, Friday to Saturday 2:00 PM to 12:00 AM, Sunday 2:00 PM to 12:00 AM",
+        "image_url": "https://viberate-upload.ams3.cdn.digitaloceanspaces.com/prod/entity/venue/sister-bar-7Cpk3",
+        "insurance_accepted": null,
+        "languages": null,
+        "license_warning": null,
+        "limited_reviews": false,
+        "name": "Sister",
+        "phone": "(505) 242-4900",
+        "price_range": "$$",
+        "rank": 5,
+        "rating": 4.3,
+        "review_count": 2171,
+        "review_source": "Google",
+        "reviews": [
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "Regulars call Sister their favorite bar in Albuquerque, praising the pinball machines, the friendly bar staff and the live music room."
+          },
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "Visitors love the big two story room and the concerts, though some note a wall now cuts the stage off from the bar and a recent manager change has affected the feel."
+          }
+        ],
+        "services": [
+          "Live music and concerts",
+          "Dance floor",
+          "Pinball machines",
+          "Craft beer on tap",
+          "Cocktails",
+          "Tapas style bites",
+          "Tacos and sandwiches",
+          "Outdoor seating"
+        ],
+        "specialty": "Gay bar and live music venue",
+        "website": null,
+        "why_it_ranks": "A 4.3 rating on 2,171 Google reviews, the third largest review base on this list, for a downtown gay bar and live music venue with pinball, craft beer and a big LGBTQ friendly room.",
+        "years_experience": null
+      },
+      {
+        "address": "4730 Pan American Fwy NE, Albuquerque, NM 87109",
+        "best_for": "New Mexican soul food with house beer",
+        "doctor": null,
+        "hours": "Monday to Thursday 11:00 AM to 8:30 PM; Friday to Saturday 11:00 AM to 9:00 PM; Sunday 12:00 PM to 8:30 PM",
+        "image_url": "https://i.natgeofe.com/n/22110b04-a1ab-478a-85c0-21922cc8dd5d/beer-albuquerque-new-mexico.jpg",
+        "insurance_accepted": null,
+        "languages": null,
+        "license_warning": null,
+        "limited_reviews": false,
+        "name": "Nexus Brewery & Restaurant",
+        "phone": "(505) 242-4100",
+        "price_range": null,
+        "rank": 6,
+        "rating": 4.4,
+        "review_count": 1650,
+        "review_source": "Google",
+        "reviews": [
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "Google reviewers praise the soul food plates, the chicken and waffles and the house beer."
+          },
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "Reviewers call the room friendly and the portions generous, though some note the early 8:30 PM close on weeknights."
+          }
+        ],
+        "services": [
+          "House brewed beer",
+          "Chicken and waffles",
+          "Green chile cheeseburger",
+          "Catfish tacos",
+          "Soul food plates",
+          "Wood smoked meats",
+          "Private events"
+        ],
+        "specialty": "Brewpub restaurant",
+        "website": "http://nexusbrewery.com/",
+        "why_it_ranks": "A 4.4 rating on 1,650 Google reviews for a brewpub pairing house beer with New Mexican soul food, from chicken and waffles to wood smoked meats.",
+        "years_experience": null
+      },
+      {
+        "address": "111 Marble Ave NW, Albuquerque, NM 87102",
+        "best_for": "Downtown flagship with award winning lagers and IPAs",
+        "doctor": null,
+        "hours": "Monday to Thursday 12:00 PM to 10:00 PM; Friday to Sunday 11:00 AM to 10:00 PM",
+        "image_url": "https://modulusdesign.com/wp-content/uploads/2025/08/65fb564a49373ac91eb4b8dd_Marble-Brewery-Downtown-Exterior.webp",
+        "insurance_accepted": null,
+        "languages": null,
+        "license_warning": null,
+        "limited_reviews": false,
+        "name": "Marble Brewery",
+        "phone": "(505) 243-2739",
+        "price_range": "$",
+        "rank": 7,
+        "rating": 4.4,
+        "review_count": 1191,
+        "review_source": "Google",
+        "reviews": [
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "Google reviewers praise the friendly staff, the wide beer selection and the lively beer garden, with the lagers and IPAs named most and the food trucks a regular highlight."
+          },
+          {
+            "source": "TripAdvisor",
+            "summary": true,
+            "text": "TripAdvisor reviewers call it a must stop for beer lovers, praising the rotating food trucks and the free live music on Friday and Saturday nights."
+          }
+        ],
+        "services": [
+          "Double White ale",
+          "Red Ale",
+          "IPA",
+          "Pilsner",
+          "Wildflower Wheat",
+          "Food trucks",
+          "Live music",
+          "Outdoor patio"
+        ],
+        "specialty": "Brewery and taproom",
+        "website": "https://marblebrewery.com/locations/downtown",
+        "why_it_ranks": "A 4.4 rating on 1,191 Google reviews for downtown Albuquerque's flagship brewery since 2008, pouring award winning lagers and IPAs in a century old warehouse with live music and food trucks.",
+        "years_experience": 18
+      },
+      {
+        "address": "701 Central Ave NW, Albuquerque, NM 87102",
+        "best_for": "Full restaurant and brewery on Route 66 downtown",
+        "doctor": null,
+        "hours": "Monday to Wednesday 11:30 AM to 9:00 PM; Thursday to Saturday 11:30 AM to 10:00 PM; Sunday 11:30 AM to 9:00 PM",
+        "image_url": "https://www.turnerphotography.com/Rebecca30thBday/EXNovo/Rebecca.30thBday_4716z.jpg",
+        "insurance_accepted": null,
+        "languages": null,
+        "license_warning": null,
+        "limited_reviews": false,
+        "name": "Ex Novo Brewing Company",
+        "phone": "(505) 633-9113",
+        "price_range": "$$",
+        "rank": 8,
+        "rating": 4.5,
+        "review_count": 954,
+        "review_source": "Google",
+        "reviews": [
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "Google reviewers praise the food and the beer in equal measure, with the brussels sprouts, the power bowl and the churrasco steak among the plates named most."
+          },
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "Reviewers praise the renovated two level room, the heated patio and the live music, with the hazy IPAs and the Mexican lager the pours named most."
+          }
+        ],
+        "services": [
+          "Eliot IPA",
+          "Sunset Syndrome Hazy IPA",
+          "Mexican Lager",
+          "The Bitter Nun cocktail bar",
+          "Full restaurant menu",
+          "Heated patio",
+          "Live music",
+          "Dog friendly"
+        ],
+        "specialty": "Brewery and restaurant",
+        "website": "https://exnovobrew.com",
+        "why_it_ranks": "A 4.5 rating on 954 Google reviews for a full service brewery restaurant on Route 66 downtown, pouring its own IPAs and lagers beside a chef driven menu and the Bitter Nun cocktail bar upstairs.",
+        "years_experience": null
+      },
+      {
+        "address": "3313 Girard Blvd NE, Albuquerque, NM 87107",
+        "best_for": "Award winning IPAs in a big Midtown taproom",
+        "doctor": null,
+        "hours": "Monday 12:00 PM to 10:00 PM; Tuesday to Thursday 12:00 PM to 11:00 PM; Friday to Saturday 12:00 PM to 12:00 AM; Sunday 12:00 PM to 10:00 PM",
+        "image_url": "https://assets.simpleviewinc.com/simpleview/image/upload/c_limit,h_1200,q_75,w_1200/v1/crm/albuquerque/La-Cumbre-Brewing-Company-1_73C5455B-B664-42FC-F0A4E4E31ACAA796-73c53fadb14ce23_73c55e97-f11c-9a87-4d74423b37de352a.jpg",
+        "insurance_accepted": null,
+        "languages": null,
+        "license_warning": null,
+        "limited_reviews": false,
+        "name": "La Cumbre Brewing Co.",
+        "phone": "(505) 872-0225",
+        "price_range": "$",
+        "rank": 9,
+        "rating": 4.6,
+        "review_count": 820,
+        "review_source": "Google",
+        "reviews": [
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "Google reviewers praise the hop forward beers and the friendly bartenders, with the Elevated IPA the pour regulars name first."
+          },
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "Reviewers praise the rotating seasonal taps and the relaxed warehouse room, though some note the taproom gets packed on weekends."
+          }
+        ],
+        "services": [
+          "Elevated IPA",
+          "A Slice of Hefen",
+          "Project Dank IPA",
+          "Red Ryeot IPA",
+          "Rotating seasonal taps",
+          "Food trucks",
+          "Dog friendly",
+          "Outdoor patio"
+        ],
+        "specialty": "Brewery and taproom",
+        "website": "https://lacumbrebrewing.com",
+        "why_it_ranks": "A 4.6 rating on 820 Google reviews, tied for the second highest rating on this list, for a Midtown brewery since 2010 pouring award winning IPAs led by the six time Great American Beer Festival gold medal Elevated IPA.",
+        "years_experience": 16
+      },
+      {
+        "address": "2027 Yale Blvd SE, Albuquerque, NM 87106",
+        "best_for": "Brewery food and house beer by the airport",
+        "doctor": null,
+        "hours": "Monday to Saturday 11:00 AM to 11:00 PM; Sunday 11:00 AM to 10:00 PM",
+        "image_url": "https://lh3.googleusercontent.com/p/AF1QipM9KGw1wjKmYGHcU9yomjfsHxlUrnDH3WVperea=s700",
+        "insurance_accepted": null,
+        "languages": null,
+        "license_warning": null,
+        "limited_reviews": false,
+        "name": "The 377 Brewery",
+        "phone": "(505) 916-0331",
+        "price_range": "$$",
+        "rank": 10,
+        "rating": 4.4,
+        "review_count": 939,
+        "review_source": "Google",
+        "reviews": [
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "Google reviewers praise the flavorful food and the warm staff, with the fish and chips, the chili cheese fries and the fried pickles among the dishes named most."
+          },
+          {
+            "source": "TripAdvisor",
+            "summary": true,
+            "text": "TripAdvisor reviewers call it a casual favorite by the airport, praising the house beer and the dog friendly patio, with the Soul Snatcher and Pinche Wheat the pours named most."
+          }
+        ],
+        "services": [
+          "La Puntita IPA",
+          "Pinche Wheat",
+          "Soul Snatcher lager",
+          "Fish and chips",
+          "Burgers",
+          "Chili cheese fries",
+          "Dog friendly patio",
+          "Cocktails"
+        ],
+        "specialty": "Brewery and restaurant",
+        "website": "https://the377brewery.net",
+        "why_it_ranks": "A 4.4 rating on 939 Google reviews for a casual brewery by the airport named for Kirtland's 377th Air Base Wing, pouring house beer beside burgers, fish and chips and chili cheese fries.",
+        "years_experience": null
+      }
+    ],
+    "keyword": "best bars albuquerque",
+    "ratings_pulled": "2026-12-01",
+    "slug": "best-bars-albuquerque"
+  },
+  {
+    "businesses": [
+      {
+        "address": "1134 Mountain Rd NW, Albuquerque, NM 87102",
+        "best_for": "New Mexican classics at 12th and Mountain",
+        "doctor": null,
+        "hours": "Monday to Sunday 7:00 AM to 8:00 PM",
+        "image_url": "https://guatemalafood.us/wp-content/uploads/2026/04/restaurante-the-original-cocina-azul-at-12th-mountain-rd-en-albuquerque-new-mexico-portada.webp",
+        "insurance_accepted": null,
+        "languages": null,
+        "license_warning": null,
+        "limited_reviews": false,
+        "name": "The Original Cocina Azul",
+        "phone": "(505) 831-2500",
+        "price_range": "$$",
+        "rank": 1,
+        "rating": 4.5,
+        "review_count": 4613,
+        "review_source": "Google",
+        "reviews": [
+          {
+            "source": "Google",
+            "summary": false,
+            "text": "Queso in the tortilla bowl with green chiles was excellent. My wife said they were the best chicken tacos she's ever had and the guacamole was fabulous."
+          },
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "Reviewers praise the chicken fried steak and eggs, the generous portions and the red and green chile, with the creamy green chile chicken gravy the detail regulars mention most."
+          }
+        ],
+        "services": [
+          "Chicken fried steak and eggs",
+          "Chicken fried steak dinner",
+          "Chicken fried steak sandwich",
+          "Carne adovada",
+          "Enchiladas",
+          "Green chile stew",
+          "Margaritas",
+          "Sopapillas"
+        ],
+        "specialty": "New Mexican restaurant",
+        "website": "https://cocinaazul.com/",
+        "why_it_ranks": "A 4.5 rating on 4,613 Google reviews, the largest review base on this list, at the original Mountain Road cafe on Old Town's northern edge, where the chicken fried steak is a half pound of Angus beef, hand battered and fried golden, smothered in creamy green chile chicken gravy.",
+        "years_experience": null
+      },
+      {
+        "address": "2111 Church St NW, Albuquerque, NM 87104",
+        "best_for": "New Mexican food in a 1700s adobe by the plaza",
+        "doctor": null,
+        "hours": "Monday Closed; Tuesday to Saturday 8:00 AM to 9:00 PM; Sunday 8:00 AM to 4:00 PM",
+        "image_url": "https://upload.wikimedia.org/wikipedia/commons/a/a6/Church_Street_Cafe_-_panoramio.jpg",
+        "insurance_accepted": null,
+        "languages": null,
+        "license_warning": null,
+        "limited_reviews": false,
+        "name": "Church Street Cafe",
+        "phone": "(505) 247-8522",
+        "price_range": null,
+        "rank": 2,
+        "rating": 4.3,
+        "review_count": 3477,
+        "review_source": "Google",
+        "reviews": [
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "Google reviewers praise the enchiladas, the posole and the historic adobe room."
+          },
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "Reviewers call the patio a lovely spot, though some note the cafe closes on Mondays and the Sunday hours run short."
+          }
+        ],
+        "services": [
+          "Enchiladas",
+          "Posole",
+          "Chile con queso",
+          "Fried ice cream",
+          "Natillas",
+          "Fajitas",
+          "Patio dining",
+          "Online store"
+        ],
+        "specialty": "New Mexican restaurant",
+        "website": "https://churchstreetcafe.com",
+        "why_it_ranks": "A 4.3 rating on 3,477 Google reviews, the second largest review base on this list, for New Mexican food in a 1700s adobe dining room tucked behind the church in Old Town.",
+        "years_experience": null
+      },
+      {
+        "address": "2437 Central Ave NW, Albuquerque, NM 87104",
+        "best_for": "Hearty breakfast plates on Route 66",
+        "doctor": null,
+        "hours": "Monday Closed; Tuesday to Saturday 9:00 AM to 8:00 PM; Sunday 9:00 AM to 2:00 PM",
+        "image_url": "https://img.localitybiz.com/ANXAkqG3aln3YAK58aKK2EP_2sGcfZvR3fxXExxVpKW7LEIH7Xkh4RxSfvKFUGKHywbMbL1d4M5Jw3owb4otNXBEQ5aktBGHpY0J5A=s1600-w480",
+        "insurance_accepted": null,
+        "languages": null,
+        "license_warning": null,
+        "limited_reviews": false,
+        "name": "Los Compadres Restaurant",
+        "phone": "(505) 452-8091",
+        "price_range": "$$",
+        "rank": 3,
+        "rating": 4.4,
+        "review_count": 2786,
+        "review_source": "Google",
+        "reviews": [
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "Google reviewers praise the big breakfast plates, the green chile and the friendly staff."
+          },
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "Reviewers call the portions generous and the prices fair, though some note the room has no alcohol license, so there are no margaritas with dinner."
+          }
+        ],
+        "services": [
+          "Breakfast plates",
+          "Fajitas",
+          "Enchiladas",
+          "Parrillada",
+          "Chile relleno",
+          "Flan",
+          "Takeout",
+          "Daily specials"
+        ],
+        "specialty": "New Mexican restaurant",
+        "website": "https://compadresabq.com",
+        "why_it_ranks": "A 4.4 rating on 2,786 Google reviews for a family owned New Mexican restaurant since 1997, serving hearty breakfast plates and fajitas on Central Avenue in West Old Town.",
+        "years_experience": 29
+      },
+      {
+        "address": "901 Rio Grande Blvd NW B-100, Albuquerque, NM 87104",
+        "best_for": "New Mexico wine with a bistro menu in Old Town",
+        "doctor": null,
+        "hours": "Monday to Thursday 11:00 AM to 9:00 PM; Friday to Saturday 11:00 AM to 10:00 PM; Sunday 11:00 AM to 8:00 PM",
+        "image_url": "https://lescombeswinery.com/wp-content/uploads/2020/04/ABQ-restaurant-photo-scaled.jpg",
+        "insurance_accepted": null,
+        "languages": null,
+        "license_warning": null,
+        "limited_reviews": false,
+        "name": "D.H. Lescombes Winery & Bistro",
+        "phone": "(505) 317-3998",
+        "price_range": "$$",
+        "rank": 4,
+        "rating": 4.5,
+        "review_count": 2250,
+        "review_source": "Google",
+        "reviews": [
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "Google reviewers praise the house wines, the sangria and the relaxed patio in Old Town."
+          },
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "Reviewers praise the friendly staff and the wine flights, with the Rio Grande Red a house favorite."
+          }
+        ],
+        "services": [
+          "House made New Mexico wine",
+          "Wine flights",
+          "Southwest meatloaf",
+          "Pasta New Mexico",
+          "Homemade lasagna",
+          "Happy hour",
+          "Patio dining",
+          "Wine club"
+        ],
+        "specialty": "Winery and bistro",
+        "website": "https://lescombeswinery.com/locations/albuquerque",
+        "why_it_ranks": "A 4.5 rating on 2,250 Google reviews for a winery bistro pouring its own New Mexico wine beside a bistro menu, in a 2005 Old Town room that started life as St. Clair Winery & Bistro.",
+        "years_experience": 21
+      },
+      {
+        "address": "425 San Felipe St NW, Albuquerque, NM 87104",
+        "best_for": "Hand cut steaks in a historic Old Town adobe",
+        "doctor": null,
+        "hours": "Monday Closed; Tuesday to Sunday 12:00 PM to 9:00 PM",
+        "image_url": "https://images.familydestinationsguide.com/wp-content/uploads/2022/09/High-Noon-Restaurant-Saloon.jpg",
+        "insurance_accepted": null,
+        "languages": null,
+        "license_warning": null,
+        "limited_reviews": false,
+        "name": "High Noon Restaurant & Saloon",
+        "phone": "(505) 765-1455",
+        "price_range": "$$",
+        "rank": 5,
+        "rating": 4.4,
+        "review_count": 2188,
+        "review_source": "Google",
+        "reviews": [
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "Reviewers praise the hand cut steaks and the historic adobe setting at the north end of Old Town."
+          },
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "Reviewers also name the blue corn enchiladas and the brie empanadas among the plates worth ordering."
+          }
+        ],
+        "services": [
+          "Hand cut steaks",
+          "Prime rib",
+          "Rib eye steaks",
+          "Blue corn enchiladas",
+          "Brie empanadas",
+          "New Mexican dishes",
+          "Full bar"
+        ],
+        "specialty": "Steakhouse",
+        "website": "https://highnoonrestaurant.com",
+        "why_it_ranks": "A 4.4 rating on 2,188 Google reviews for hand cut steaks and prime rib in a historic adobe at the north end of Old Town.",
+        "years_experience": null
+      },
+      {
+        "address": "112 Romero St NW, Albuquerque, NM 87104",
+        "best_for": "Old Town fine dining with charcoal grilled steaks",
+        "doctor": null,
+        "hours": "Tuesday to Thursday 5:00 PM to 9:00 PM; Friday to Saturday 5:00 PM to 10:00 PM; Monday and Sunday Closed",
+        "image_url": "https://itin-dev.wanderlogstatic.com/freeImage/s4VPbwIPGM6RFnMqB14tXTZcsRE2kKSn",
+        "insurance_accepted": null,
+        "languages": null,
+        "license_warning": null,
+        "limited_reviews": false,
+        "name": "Antiquity Restaurant",
+        "phone": "(505) 247-3545",
+        "price_range": "$$$$",
+        "rank": 6,
+        "rating": 4.6,
+        "review_count": 1212,
+        "review_source": "Google",
+        "reviews": [
+          {
+            "source": "TripAdvisor",
+            "summary": true,
+            "text": "TripAdvisor reviewers praise the historic setting and the manager Steve, calling the room a five star experience."
+          },
+          {
+            "source": "TripAdvisor",
+            "summary": true,
+            "text": "TripAdvisor reviewers call the Chateaubriand and the charcoal grilled steaks the plates to order."
+          }
+        ],
+        "services": [
+          "Charcoal grilled steaks",
+          "Henry IV steak",
+          "Chateaubriand for two",
+          "Fresh seafood",
+          "American classics",
+          "Historic Old Town setting"
+        ],
+        "specialty": "Fine dining restaurant",
+        "website": "https://antiquityrestaurant.com",
+        "why_it_ranks": "A 4.6 rating on 1,212 Google reviews, the second highest rating on this list, for charcoal grilled steaks and Chateaubriand for two in a historic Old Town room.",
+        "years_experience": null
+      },
+      {
+        "address": "2400 12th St NW, Albuquerque, NM 87104",
+        "best_for": "New American plates by Sawmill Market",
+        "doctor": null,
+        "hours": "Monday to Saturday 11:00 AM to 9:00 PM, Sunday 11:00 AM to 8:00 PM",
+        "image_url": "https://s3.us-east-1.amazonaws.com/uploads.thevendry.co/36210/1692125241050_unnamed-%281%29.jpg",
+        "insurance_accepted": null,
+        "languages": null,
+        "license_warning": null,
+        "limited_reviews": false,
+        "name": "Sixty-Six Acres",
+        "phone": "(505) 243-2230",
+        "price_range": "$$",
+        "rank": 7,
+        "rating": 4.5,
+        "review_count": 958,
+        "review_source": "Google",
+        "reviews": [
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "Gluten free diners praise the clearly labeled menu and the dedicated fryer, with the flatbread, green chile burger and fries among the most ordered dishes."
+          },
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "Reviewers call the food fresh and the patio a great hangout, though it is a general kitchen, so celiac diners should confirm prep with the server."
+          }
+        ],
+        "services": [
+          "Gluten free menu labels",
+          "Dedicated fryer",
+          "New Mexico shrimp and grits",
+          "Green chile cheeseburger",
+          "Flatbread",
+          "Craft cocktails",
+          "Patio",
+          "Happy hour"
+        ],
+        "specialty": "New American restaurant",
+        "website": "https://sixtysixacres.com",
+        "why_it_ranks": "A 4.5 rating on 958 Google reviews for a New American kitchen in the Sawmill district just north of the plaza, with gluten free labels across the menu and a dedicated fryer.",
+        "years_experience": null
+      },
+      {
+        "address": "1815 Central Ave NW, Albuquerque, NM 87104",
+        "best_for": "Red chile and homemade tortillas inside a working pharmacy",
+        "doctor": null,
+        "hours": "Restaurant: Saturday-Tuesday 9:00 AM-4:00 PM; Wednesday-Friday 9:00 AM-7:00 PM",
+        "image_url": "https://assets.simpleviewinc.com/simpleview/image/upload/c_fill,h_800,q_75,w_1200/v1/clients/albuquerque/E_DRT_DuransPharmacy_ext_2da76a66-c506-4c11-85eb-5e8b6c1fd56e.jpg",
+        "insurance_accepted": null,
+        "languages": null,
+        "license_warning": null,
+        "limited_reviews": false,
+        "name": "Duran Central Pharmacy",
+        "phone": "(505) 247-4141",
+        "price_range": null,
+        "rank": 8,
+        "rating": 4.4,
+        "review_count": 1094,
+        "review_source": "Google",
+        "reviews": [
+          {
+            "source": "Google",
+            "summary": false,
+            "text": "Duran Central Pharmacy has the best New Mexican food in town, and the coolest pharmacy/store in New Mexico."
+          },
+          {
+            "source": "Google",
+            "summary": false,
+            "text": "Best red chile and homemade tortilla! Service is always awesome"
+          }
+        ],
+        "services": [
+          "New Mexican diner inside a working pharmacy",
+          "Red and green chile",
+          "Homemade tortillas",
+          "Pork tamales",
+          "Breakfast, lunch and dinner",
+          "Pharmacy and specialty gift shop"
+        ],
+        "specialty": "New Mexican diner",
+        "website": "https://duransrx.com/",
+        "why_it_ranks": "A 4.4 rating on 1,094 Google reviews for a beloved Route 66 landmark since 1942, where a full New Mexican diner sits inside a vintage pharmacy and gift shop, and reviewers single out the red chile and homemade tortillas.",
+        "years_experience": 84
+      },
+      {
+        "address": "800 Rio Grande Blvd NW, Albuquerque, NM 87104",
+        "best_for": "Flamenco dinner show inside Hotel Albuquerque",
+        "doctor": null,
+        "hours": "Friday and Saturday doors open 6:15 PM, dinner 7:00 PM, show 8:00 PM; Sunday matinee doors open 3:15 PM, show 4:00 PM",
+        "image_url": "https://liveonroute66.com/wp-content/uploads/2026/09/tablao-flamenco-friday-show-old-town-route-66-88b8330b.jpg",
+        "insurance_accepted": null,
+        "languages": null,
+        "license_warning": null,
+        "limited_reviews": false,
+        "name": "Tablao Flamenco Albuquerque",
+        "phone": "(505) 624-8241",
+        "price_range": "$$$$",
+        "rank": 9,
+        "rating": 4.7,
+        "review_count": 245,
+        "review_source": "Google",
+        "reviews": [
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "Google reviewers praise the intimate room, the dancers and the live guitar, calling it a night unlike any other in town."
+          },
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "Reviewers call the dinner and show a special occasion pick, though some note the ticket price runs high and dinner is now an optional add on."
+          }
+        ],
+        "services": [
+          "Live flamenco",
+          "Prix fixe dinner",
+          "Spanish tapas",
+          "Wine and spirits",
+          "Sunday matinee",
+          "Private events"
+        ],
+        "specialty": "Flamenco dinner show",
+        "website": "http://www.tablaoflamenco.org/",
+        "why_it_ranks": "A 4.7 rating on 245 Google reviews, the highest rating on this list, for a live flamenco dinner show inside Hotel Albuquerque at Old Town, with a prix fixe Spanish menu on Friday and Saturday nights.",
+        "years_experience": null
+      },
+      {
+        "address": "2404 Pueblo Bonito Ct NW, Albuquerque, NM 87104",
+        "best_for": "Small plates and live jazz on Old Town's north fringe",
+        "doctor": null,
+        "hours": "Tuesday to Saturday 11:30 AM to 2:30 PM and 5:30 PM to 8:00 PM; Sunday and Monday Closed",
+        "image_url": "https://lh5.googleusercontent.com/p/AF1QipNdPhR_sO-qEatlBetClHSUzIlMePxF1iNhRumX=w1080-k-no",
+        "insurance_accepted": null,
+        "languages": null,
+        "license_warning": null,
+        "limited_reviews": false,
+        "name": "Ben Michaels",
+        "phone": "(505) 267-6827",
+        "price_range": null,
+        "rank": 10,
+        "rating": 4.4,
+        "review_count": 242,
+        "review_source": "Google",
+        "reviews": [
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "Google reviewers call it as local as it gets, praising the matanza enchiladas and the warm room run by Ben and Lisa."
+          },
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "Reviewers praise the live music nights, though some note the room is cash only and the menu runs short, with just a few entrees."
+          }
+        ],
+        "services": [
+          "Matanza Enchiladas Rancheras",
+          "Chile relleno",
+          "Salsa and organic chips",
+          "Flan",
+          "Live jazz Tuesdays",
+          "Fiesta Hour Fridays"
+        ],
+        "specialty": "New Mexican restaurant",
+        "website": null,
+        "why_it_ranks": "A 4.4 rating on 242 Google reviews for a small chef owned room on the fringes of Old Town, with matanza enchiladas, live jazz on Tuesdays and a cash only Fiesta Hour on Fridays.",
+        "years_experience": null
+      }
+    ],
+    "keyword": "best restaurants old town albuquerque",
+    "ratings_pulled": "2026-12-01",
+    "slug": "best-restaurants-old-town-albuquerque"
+  }
+]

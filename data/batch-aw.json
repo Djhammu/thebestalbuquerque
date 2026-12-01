@@ -1,0 +1,360 @@
+[
+  {
+    "businesses": [
+      {
+        "address": "601 Dr Martin Luther King Jr Ave NE, Albuquerque, NM 87102",
+        "best_for": "Full service heart care close to downtown",
+        "doctor": null,
+        "hours": null,
+        "image_url": "https://media.healthecareers.com/wp-content/uploads/2023/01/03223549/lovelace-banner.png.webp",
+        "insurance_accepted": null,
+        "languages": null,
+        "license_warning": null,
+        "limited_reviews": false,
+        "name": "Lovelace Medical Center",
+        "phone": "(505) 727-8000",
+        "price_range": null,
+        "rank": 1,
+        "rating": 3.7,
+        "review_count": 1620,
+        "review_source": "Google",
+        "reviews": [
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "Google raters gave Lovelace Medical Center 3.7 stars across 1,620 reviews, a figure that held steady over the last 30 days, while U.S. News named it a Best Regional Hospital and ranked it No. 2 in New Mexico."
+          }
+        ],
+        "services": [
+          "Emergency care",
+          "Heart and vascular care",
+          "Stroke care",
+          "General surgery",
+          "Intensive care",
+          "Imaging",
+          "Laboratory services",
+          "Outpatient care"
+        ],
+        "specialty": "Hospital",
+        "website": "https://www.lovelace.com",
+        "why_it_ranks": "A 3.7 rating on 1,620 Google reviews, the largest review base of any heart hospital here, for a full service hospital named a Best Regional Hospital by U.S. News and ranked No. 2 in New Mexico.",
+        "years_experience": null
+      },
+      {
+        "address": "2211 Lomas Blvd NE, Albuquerque, NM 87106",
+        "best_for": "Complex heart care and Level 1 trauma care",
+        "doctor": null,
+        "hours": null,
+        "image_url": "https://assets.simpleviewinc.com/simpleview/image/upload/c_fill,h_600,q_75,w_1200/v1/clients/albuquerque/abq_unm_hospital_427333e2-a95b-404c-83f9-d53282b1de21.jpg",
+        "insurance_accepted": null,
+        "languages": null,
+        "license_warning": null,
+        "limited_reviews": false,
+        "name": "UNM Hospital",
+        "phone": "(505) 272-2111",
+        "price_range": null,
+        "rank": 2,
+        "rating": 2.7,
+        "review_count": 951,
+        "review_source": "Google",
+        "reviews": [
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "Google raters gave UNM Hospital 2.7 stars across 951 reviews, with U.S. News giving it five High Performing ratings and noting heart failure deaths better than the national median."
+          }
+        ],
+        "services": [
+          "Emergency care",
+          "Level 1 trauma care",
+          "Heart care",
+          "Stroke care",
+          "Surgery",
+          "Intensive care",
+          "Imaging",
+          "Outpatient care"
+        ],
+        "specialty": "Hospital",
+        "website": "https://unmhealth.org",
+        "why_it_ranks": "A 2.7 rating on 951 Google reviews for New Mexico's only Level 1 trauma center, with five High Performing ratings from U.S. News and heart failure deaths better than the national median.",
+        "years_experience": null
+      },
+      {
+        "address": "1100 Central Ave SE, Albuquerque, NM 87106",
+        "best_for": "Heart attack care in downtown Albuquerque",
+        "doctor": null,
+        "hours": null,
+        "image_url": "https://www.dpsdesign.org/content/uploads/2022/05/PRES-East-Expansion_2.jpg",
+        "insurance_accepted": null,
+        "languages": null,
+        "license_warning": null,
+        "limited_reviews": false,
+        "name": "Presbyterian Hospital",
+        "phone": "(505) 841-1234",
+        "price_range": null,
+        "rank": 3,
+        "rating": 2.7,
+        "review_count": 852,
+        "review_source": "Google",
+        "reviews": [
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "Google raters gave Presbyterian Hospital 2.7 stars across 852 reviews, a figure that held steady over the last 30 days, while U.S. News ranked it No. 1 in Albuquerque and No. 2 in New Mexico."
+          }
+        ],
+        "services": [
+          "Emergency care",
+          "Heart care",
+          "Chest pain care",
+          "Stroke care",
+          "Surgery",
+          "Intensive care",
+          "Imaging",
+          "Outpatient care"
+        ],
+        "specialty": "Hospital",
+        "website": "https://www.phs.org/presbyterian-hospital",
+        "why_it_ranks": "A 2.7 rating on 852 Google reviews for a hospital ranked No. 1 in Albuquerque by U.S. News and the only hospital in New Mexico with the American College of Cardiology Chest Pain MI Registry Platinum award for 2025.",
+        "years_experience": null
+      },
+      {
+        "address": "504 Elm St NE, Albuquerque, NM 87102",
+        "best_for": "Dedicated heart hospital care around the clock",
+        "doctor": null,
+        "hours": null,
+        "image_url": "https://www.philips.com/content/dam/corporate/newscenter/global/case-studies/2026/heart-hospital-of-new-mexico-hero.jpg",
+        "insurance_accepted": null,
+        "languages": null,
+        "license_warning": null,
+        "limited_reviews": false,
+        "name": "Heart Hospital of New Mexico at Lovelace Medical Center",
+        "phone": "(505) 727-1100",
+        "price_range": null,
+        "rank": 4,
+        "rating": null,
+        "review_count": null,
+        "review_source": null,
+        "reviews": [],
+        "services": [
+          "Cardiac catheterization",
+          "Heart surgery",
+          "Chest pain care",
+          "Cardiac rehabilitation",
+          "Ventricular assist device care",
+          "Emergency heart care",
+          "Imaging",
+          "Outpatient cardiology"
+        ],
+        "specialty": "Heart Hospital",
+        "website": "https://hearthospitalnm.com",
+        "why_it_ranks": "No public Google rating was available. A 55 bed hospital devoted entirely to heart care, with catheterization labs open around the clock, an accredited chest pain center, Leapfrog Top Teaching Hospital honors from 2020 to 2024 and Joint Commission accreditation for ventricular assist device care in 2024.",
+        "years_experience": null
+      },
+      {
+        "address": "10501 Golf Course Rd NW, Albuquerque, NM 87114",
+        "best_for": "Hospital care on the west side with short emergency waits",
+        "doctor": null,
+        "hours": null,
+        "image_url": "https://legacytreecompany.com/wp-content/uploads/2023/03/lovelace-westside-hospital-in-cottonwood-heights-albuquerque.jpg",
+        "insurance_accepted": null,
+        "languages": null,
+        "license_warning": null,
+        "limited_reviews": false,
+        "name": "Lovelace Westside Hospital",
+        "phone": "(505) 727-2001",
+        "price_range": null,
+        "rank": 5,
+        "rating": null,
+        "review_count": null,
+        "review_source": null,
+        "reviews": [],
+        "services": [
+          "Emergency care",
+          "Heart care",
+          "Surgery",
+          "Imaging",
+          "Intensive care",
+          "Inpatient care",
+          "Outpatient care",
+          "Laboratory services"
+        ],
+        "specialty": "Hospital",
+        "website": "https://www.lovelace.com",
+        "why_it_ranks": "No public Google rating was available. It holds 4 of 5 stars overall from the Centers for Medicare and Medicaid Services, the highest CMS rating of the five hospitals on this list, with U.S. News High Performing marks in pneumonia and the shortest median emergency visit in the area at 2 hours 38 minutes.",
+        "years_experience": null
+      }
+    ],
+    "keyword": "best heart hospital in albuquerque",
+    "ratings_pulled": "2026-12-01",
+    "slug": "best-heart-hospital-in-albuquerque"
+  },
+  {
+    "businesses": [
+      {
+        "address": "8101 San Pedro Dr NE Ste G-H, Albuquerque, NM 87113",
+        "best_for": "Cupcakes for parties and custom cakes",
+        "doctor": null,
+        "hours": "Monday to Saturday 10:00 AM to 7:00 PM; Sunday 12:00 PM to 5:00 PM",
+        "image_url": "https://citydifferentfoodie.com/wp-content/uploads/2020/11/small-cakes-front.jpg?w=556",
+        "insurance_accepted": null,
+        "languages": null,
+        "license_warning": null,
+        "limited_reviews": false,
+        "name": "Smallcakes A Cupcakery",
+        "phone": "(505) 404-1800",
+        "price_range": "$",
+        "rank": 1,
+        "rating": 4.3,
+        "review_count": 736,
+        "review_source": "Google",
+        "reviews": [
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "Google reviewers order Smallcakes cupcakes for baby showers and birthdays, praise the cupcakes and cakes as delicious, and say orders can be paid over the phone and picked up the day before an event."
+          }
+        ],
+        "services": [
+          "Gourmet cupcakes",
+          "Custom cakes",
+          "Mini cupcakes",
+          "Cake pops",
+          "Sugar cookies",
+          "Brownies",
+          "Ice cream",
+          "Wedding cakes"
+        ],
+        "specialty": "Cupcake shop",
+        "website": "https://smallcakesnm.com",
+        "why_it_ranks": "A 4.3 rating on 736 Google reviews, the largest review base on this list, for a cupcake shop baking 18 signature flavors fresh every day since 2013.",
+        "years_experience": null
+      },
+      {
+        "address": "6920 4th St NW, Los Ranchos de Albuquerque, NM 87107",
+        "best_for": "Small batch bakes and breakfast",
+        "doctor": null,
+        "hours": "Tuesday to Friday 7:00 AM to 3:00 PM; Saturday 8:00 AM to 3:00 PM; Sunday 8:00 AM to 1:00 PM; Monday Closed",
+        "image_url": "https://cdn10.localdatacdn.com/nm/los-ranchos-de-albuquerque/3853202/original/vXXLvHcHwt.jpeg",
+        "insurance_accepted": null,
+        "languages": null,
+        "license_warning": null,
+        "limited_reviews": false,
+        "name": "Los Ranchos Bakery",
+        "phone": null,
+        "price_range": "$",
+        "rank": 2,
+        "rating": 4.6,
+        "review_count": 406,
+        "review_source": "Google",
+        "reviews": [
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "Google reviewers praise the key lime pie, cheesecake and chocolate croissant, and one customer ordered a dozen chocolate raspberry cupcakes for a birthday and called them delicious."
+          }
+        ],
+        "services": [
+          "Cupcakes",
+          "Key lime pie",
+          "Cheesecake",
+          "Chocolate croissants",
+          "Bagels",
+          "Breakfast sandwiches",
+          "Sourdough bread",
+          "Pies"
+        ],
+        "specialty": "Bakery and coffee shop",
+        "website": null,
+        "why_it_ranks": "A 4.6 rating on 406 Google reviews, tied for the highest rating on this list, for small batch baked goods, breakfast and cupcakes in Los Ranchos de Albuquerque.",
+        "years_experience": null
+      },
+      {
+        "address": "8520 Montgomery Blvd NE Ste B4, Albuquerque, NM 87111",
+        "best_for": "Italian pastries and same day whole cakes",
+        "doctor": null,
+        "hours": "Monday to Saturday 8:00 AM to 4:00 PM; Sunday 10:00 AM to 4:00 PM",
+        "image_url": "https://cdn.shopify.com/s/files/1/0857/6670/1352/files/PXL_20250304_193404608_1024x1024.jpg?v=1746584955",
+        "insurance_accepted": null,
+        "languages": null,
+        "license_warning": null,
+        "limited_reviews": false,
+        "name": "Linda's Dolci",
+        "phone": "(505) 355-5945",
+        "price_range": "$",
+        "rank": 3,
+        "rating": 4.6,
+        "review_count": 380,
+        "review_source": "Google",
+        "reviews": [
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "Google reviewers praise the croissants, cream puffs and a vegan lemon pistachio cake, and call the pastries some of the best they have tried."
+          }
+        ],
+        "services": [
+          "Cupcakes",
+          "Croissants",
+          "Tiramisu",
+          "Cream puffs",
+          "Pasticcini",
+          "Biscotti",
+          "Whole cakes",
+          "Italian coffee"
+        ],
+        "specialty": "Italian bakery and pasticceria",
+        "website": null,
+        "why_it_ranks": "A 4.6 rating on 380 Google reviews, tied for the highest rating on this list, for an authentic Italian pasticceria with cupcakes, daily whole cakes and vegan and dairy free pastries.",
+        "years_experience": null
+      },
+      {
+        "address": "2665 Louisiana Blvd NE, Albuquerque, NM 87110",
+        "best_for": "Albuquerque's first gourmet cupcake bakery",
+        "doctor": null,
+        "hours": "Monday to Saturday 10:00 AM to 5:00 PM; Sunday Closed",
+        "image_url": "https://assets.sagemenu.com/cake-fetish-albuquerque/gallery/gallery12-0.webp",
+        "insurance_accepted": null,
+        "languages": null,
+        "license_warning": null,
+        "limited_reviews": false,
+        "name": "Cake Fetish",
+        "phone": "(505) 883-0670",
+        "price_range": "$",
+        "rank": 4,
+        "rating": 4.1,
+        "review_count": 327,
+        "review_source": "Google",
+        "reviews": [
+          {
+            "source": "WeddingWire",
+            "summary": true,
+            "text": "WeddingWire reviewers call the cakes delicious and beautiful, with several couples praising the wedding cake work and easy communication, and guests noting gluten free options they were pleased about."
+          },
+          {
+            "source": "Gil's Thrilling (And Filling) Blog",
+            "summary": true,
+            "text": "A longtime Albuquerque food writer calls the cupcakes thoroughly enjoyable and fabulous, even for a diner who usually scrapes the buttercream off."
+          }
+        ],
+        "services": [
+          "Gourmet cupcakes",
+          "Custom birthday cakes",
+          "Wedding cakes",
+          "Gluten free cupcakes",
+          "Keto baked goods",
+          "Cake push pops",
+          "Dessert bar items",
+          "Online ordering"
+        ],
+        "specialty": "Cupcake bakery",
+        "website": "https://cakefetish.com",
+        "why_it_ranks": "A 4.1 rating on 327 Google reviews for Albuquerque's first gourmet cupcake bakery, baking from scratch in small batches since March 2006, with hand frosted signature buttercream and custom cakes.",
+        "years_experience": null
+      }
+    ],
+    "keyword": "best cupcakes in albuquerque",
+    "ratings_pulled": "2026-12-01",
+    "slug": "best-cupcakes-in-albuquerque"
+  }
+]

@@ -1,0 +1,94 @@
+[
+  {
+    "keyword": "best gluten free albuquerque",
+    "slug": "best-gluten-free-albuquerque",
+    "businesses": [
+      {
+        "name": "El Pinto Restaurant & Cantina",
+        "email": "elpinto@elpinto.com",
+        "source": "Own site elpinto.com contact page (fetched directly): the site's only published email, 'direct those inquiries to: elpinto@elpinto.com'. Caveat: the contact page frames it for packaged sauces and salsas inquiries, but it is the business's general domain inbox and the only email on the site. Rejected: reservations@elpinto.com (department-specific reservations inbox, per precedent)"
+      },
+      {
+        "name": "Seasons 52",
+        "email": null,
+        "source": "No general guest email published. Seasons 52 guest help runs through each restaurant and the seasons52.com contact form (corporateoffice.com); the ABQ location page publishes phone only. Rejected: Bridget.Sheddy@Seasons52.com (an individual Guest Relations Manager at the North Bethesda MD location, not ABQ); Privacy2@darden.com (Darden privacy office, explicitly not a restaurant feedback inbox); ContactOut email-format broker pages (pattern guesses, never used)"
+      },
+      {
+        "name": "Cafe Lush",
+        "email": null,
+        "source": "Own site cafelushabq.com (fetched directly, homepage + contact page): contact form only, no email address published anywhere on the site. No email in any directory listing (newmexico.org, TripAdvisor) or on the cafe's own Facebook/Instagram \u2014 phone (505) 508-0164 only, so null"
+      },
+      {
+        "name": "Sixty-Six Acres",
+        "email": "dine@sixtysixacres.com",
+        "source": "Own site sixtysixacres.com (fetched directly): the business's only published email, shown in the footer on every page alongside the address and phone. Caveat: the 'dine@' label is dining-facing, but it is the only contact email the restaurant publishes anywhere and no general info@ exists; no other email surfaced in any directory (restaurantji, TripAdvisor, findmeglutenfree) or search"
+      },
+      {
+        "name": "La Finca Bowls",
+        "email": null,
+        "source": "Own Square site lafincabowls.square.site publishes no email (contact page empty); no email in any directory listing (HappyCow, restaurantji, novacircle) or on the business's own Instagram/Facebook \u2014 phone (505) 308-8392 only, so null"
+      },
+      {
+        "name": "Clowndog Hot Dog Parlor",
+        "email": null,
+        "source": "No website with an email and no email in any directory listing (restaurantji, selbymenu, janesrestaurant, findmeglutenfree) or on the business's own Instagram/Facebook \u2014 phone (505) 255-0052 only, so null"
+      },
+      {
+        "name": "Ajiaco Colombian Bistro",
+        "email": null,
+        "source": "Own site ajiacobistro.com returns no content from this VM and publishes no email; no email in any directory listing (restaurantji, sluurpy, allmenus) or on the business's Instagram (@ajiacobistro) \u2014 phone (505) 266-2305 only, so null"
+      },
+      {
+        "name": "Herencia",
+        "email": "Henrique@herenciaabq.com",
+        "source": "Own site herenciaabq.com (fetched directly): the business's only published email, shown in the site footer as the office contact ('Office | 505.292.3776 | Henrique@herenciaabq.com'). Caveat: it is owner/chef Henrique Valdovinos's inbox, accepted per the Sadie's precedent as the business's only published email on its own site; no general info@ exists anywhere (OpenTable, TripAdvisor, restaurantji all phone only)"
+      },
+      {
+        "name": "The Bakehouse off the Wheaten Path",
+        "email": null,
+        "source": "Own site thebakehouseoffthewheatenpathabq.com (fetched directly) is an unconfigured Squarespace template: its only email string is info@mysite.com with a 123-456-7890 placeholder phone, a template default, not a real address \u2014 rejected. No real email in any directory or on the bakery's Instagram/Facebook \u2014 phone only, so null"
+      }
+    ]
+  },
+  {
+    "keyword": "best gay bars in albuquerque",
+    "slug": "best-gay-bars-in-albuquerque",
+    "businesses": [
+      {
+        "name": "Sister",
+        "email": null,
+        "source": "No email published anywhere. Ticket site sisterthebar.com (fetched directly, HTTP 200) publishes no email and its /contact path 404s; no email in any directory listing (restaurantji, aroundus, novacircle) or on the bar's own Instagram (@sisterbar) - phone (505) 242-4900 only, so null"
+      },
+      {
+        "name": "Bow & Arrow Brewing Co.",
+        "email": "info@bowandarrowbrewing.com",
+        "source": "Own site bowandarrowbrewing.com contact page (fetched directly): labelled 'GENERAL INQUIRIES - info@bowandarrowbrewing.com' and also the email in the page's JSON-LD business schema. Rejected: sales@bowandarrowbrewing.com (department-specific sales inbox) and events@bowandarrowbrewing.com (department-specific events inbox)"
+      },
+      {
+        "name": "Sidewinders Bar and Grill",
+        "email": "burdickm87@gmail.com",
+        "source": "Own site s4200abq.net (fetched directly): the only email on the site, a mailto link in the contact section next to the (505) 494-5673 phone. Caveat: it is the operator's personal Gmail (Burdick), accepted per the Sadie's precedent as the business's only published email on its own site; no general info@ exists anywhere. Rejected: email@example.com (template placeholder on the site)"
+      },
+      {
+        "name": "Rocksteady's Social Club",
+        "email": null,
+        "source": "No email published anywhere. No own website (Facebook page only); no email in any directory listing (restaurantji, crawlwith.us) or search - phone (505) 221-6960 only, so null"
+      },
+      {
+        "name": "Effex Nightclub",
+        "email": "effex@effexabq.com",
+        "source": "Own site effexabq.com homepage (fetched directly): mailto link effex@effexabq.com in the site's contact block. Rejected: RSVP@EFFEXABQ.COM (VIP tables/reservations inbox shown on the club's own Facebook event flyers - department-specific reservations inbox, per precedent)"
+      },
+      {
+        "name": "VERS",
+        "email": null,
+        "source": "No email published anywhere. Own site versabq.com does not load from this VM (HTTP 000 on both https and http); no email in any search result or on the bar's own Instagram (@vers.abq) - owners Lucas Romero and Luke Rogers, Instagram only, so null"
+      },
+      {
+        "name": "Albuquerque Social Club",
+        "email": "ascinfo@abqsocial.org",
+        "source": "Own site abqsocial.org homepage (fetched directly): the contact mailto link targets ascinfo@abqsocial.org. Caveat: the link's visible text reads ascadmin@abqsocial.org while the mailto href is ascinfo@abqsocial.org - the info inbox is the functional destination (what clicking the link actually emails); both strings appear on the page"
+      }
+    ]
+  }
+]

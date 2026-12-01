@@ -1,0 +1,745 @@
+[
+  {
+    "businesses": [
+      {
+        "address": "30 Rainbow Rd NE, Albuquerque, NM 87113",
+        "best_for": "Resort stay with a big outdoor pool and room to spread out",
+        "doctor": null,
+        "hours": "Front desk open 24 hours",
+        "image_url": "https://www.sandiacasino.com/wp-content/uploads/2018/10/about_sandia_location.jpg",
+        "insurance_accepted": null,
+        "languages": null,
+        "license_warning": null,
+        "limited_reviews": false,
+        "name": "Sandia Resort & Casino",
+        "phone": "(505) 796-7500",
+        "price_range": "$$",
+        "rank": 1,
+        "rating": 4.2,
+        "review_count": 17642,
+        "review_source": "Google",
+        "reviews": [
+          {
+            "source": "Google",
+            "summary": false,
+            "text": "Free parking Super clean Fast check in Nice rooms Great staff Good food Great."
+          },
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "Reviewers praise the clean rooms, the friendly staff and the outdoor pool area, with the casino, the spa and the golf course frequently highlighted."
+          }
+        ],
+        "services": [
+          "Outdoor pool",
+          "Green Reed Spa",
+          "18 hole golf course",
+          "Casino",
+          "Restaurants",
+          "Fitness center",
+          "Free WiFi",
+          "Room service"
+        ],
+        "specialty": "Casino resort",
+        "website": "https://www.sandiacasino.com/",
+        "why_it_ranks": "A 4.2 rating on 17,642 Google reviews, by far the largest review base on this list, for a casino resort with an outdoor pool, a spa, an 18 hole golf course and mountain views near Balloon Fiesta Park.",
+        "years_experience": null
+      },
+      {
+        "address": "1401 Woodward Rd SE, Albuquerque, NM 87106",
+        "best_for": "All suite airport stay with an indoor pool and free breakfast",
+        "doctor": null,
+        "hours": "Front desk open 24 hours",
+        "image_url": "https://ik.imgkit.net/3vlqs5axxjf/external/https://media.iceportal.com/124048/photos/80818477_XL.jpg?tr=w-922%2Ch-519%2Cfo-auto",
+        "insurance_accepted": null,
+        "languages": null,
+        "license_warning": null,
+        "limited_reviews": false,
+        "name": "Comfort Suites Albuquerque Airport",
+        "phone": "(505) 705-6500",
+        "price_range": "$$",
+        "rank": 2,
+        "rating": 4.9,
+        "review_count": 3265,
+        "review_source": "Google",
+        "reviews": [
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "Guests praise the spotless suites, the indoor pool and hot tub, and the free breakfast, with the living areas and sofabeds getting frequent mention."
+          },
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "Reviewers note the hotel sits half a mile from the Sunport, so it suits a night before a flight more than a sightseeing base, and the area around it has little to walk to."
+          }
+        ],
+        "services": [
+          "Indoor pool",
+          "Hot tub",
+          "Free breakfast",
+          "Free airport shuttle",
+          "Suites with kitchenettes",
+          "Living areas with sofabeds",
+          "Free WiFi",
+          "Free parking"
+        ],
+        "specialty": "All suite hotel",
+        "website": null,
+        "why_it_ranks": "A 4.9 rating on 3,265 Google reviews, the highest rating on this list, for an all suite airport hotel with an indoor pool, a hot tub, free breakfast and a free airport shuttle.",
+        "years_experience": null
+      },
+      {
+        "address": "11000 Broadway Blvd SE, Albuquerque, NM 87105",
+        "best_for": "Casino stay with indoor and outdoor pools",
+        "doctor": null,
+        "hours": "Front desk open 24 hours",
+        "image_url": "https://i.travelapi.com/lodging/3000000/2220000/2219800/2219777/64130054_z.jpg",
+        "insurance_accepted": null,
+        "languages": null,
+        "license_warning": null,
+        "limited_reviews": false,
+        "name": "Isleta Resort & Casino",
+        "phone": "(505) 724-3800",
+        "price_range": "$$",
+        "rank": 3,
+        "rating": 4.1,
+        "review_count": 13964,
+        "review_source": "Google",
+        "reviews": [
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "Guests praise the clean rooms, the indoor and outdoor pools and the friendly staff, with the spa and the golf course frequently highlighted."
+          },
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "Some guests note the resort sits about 10 miles south of downtown and that a resort fee applies, so plan the drive and the total price before booking."
+          }
+        ],
+        "services": [
+          "Indoor pool",
+          "Outdoor pool",
+          "Heated pool",
+          "Spa",
+          "27 hole golf course",
+          "Casino",
+          "Restaurants",
+          "Free WiFi"
+        ],
+        "specialty": "Casino resort",
+        "website": "https://www.isleta.com/",
+        "why_it_ranks": "A 4.1 rating on 13,964 Google reviews for a casino resort on Isleta Pueblo land at the south end of the South Valley, with an indoor pool, an outdoor pool, a spa and a 27 hole golf course.",
+        "years_experience": null
+      },
+      {
+        "address": "4803 Rio Grande Blvd NW, Los Ranchos de Albuquerque, NM 87107",
+        "best_for": "Farm stay with a heated saltwater pool and family suites",
+        "doctor": null,
+        "hours": null,
+        "image_url": "https://assets.simpleviewinc.com/simpleview/image/upload/c_fill,h_469,q_75,w_1200/v1/clients/albuquerque/DM_los_poblanos_south_field_rooms_sunrise_lavender_a1a2a2c5-b141-4384-bcfb-b0079405f5f1.jpg",
+        "insurance_accepted": null,
+        "languages": null,
+        "license_warning": null,
+        "limited_reviews": false,
+        "name": "Los Poblanos Historic Inn & Organic Farm",
+        "phone": "(505) 985-5000",
+        "price_range": "$$$$",
+        "rank": 4,
+        "rating": 4.7,
+        "review_count": 1766,
+        "review_source": "Google",
+        "reviews": [
+          {
+            "source": "Google",
+            "summary": false,
+            "text": "The smell, the scenery, The friendly atmosphere and the food..soooo goood."
+          },
+          {
+            "source": "Google",
+            "summary": false,
+            "text": "The facility is well cared for, well run, and the staff are very friendly."
+          }
+        ],
+        "services": [
+          "Outdoor heated saltwater pool",
+          "Farm to table restaurant",
+          "Hacienda Spa",
+          "Organic farm and lavender fields",
+          "Farm shop",
+          "Free WiFi",
+          "Yoga",
+          "Family suites with bunk room"
+        ],
+        "specialty": "Historic inn and organic farm",
+        "website": "https://www.lospoblanos.com/",
+        "why_it_ranks": "A 4.7 rating on 1,766 Google reviews, the highest rating on this list, for a 2 Michelin Key inn on a 25 acre organic lavender farm in Los Ranchos, with an outdoor heated saltwater pool open in the warmer months.",
+        "years_experience": null
+      },
+      {
+        "address": "800 Rio Grande Blvd NW, Albuquerque, NM 87104",
+        "best_for": "Old Town stay with a heated outdoor pool",
+        "doctor": null,
+        "hours": "Front desk open 24 hours",
+        "image_url": "https://i.travelapi.com/lodging/1000000/20000/12800/12776/fa880f86_z.jpg",
+        "insurance_accepted": null,
+        "languages": null,
+        "license_warning": null,
+        "limited_reviews": false,
+        "name": "Hotel Albuquerque at Old Town",
+        "phone": "(505) 843-6300",
+        "price_range": "$$",
+        "rank": 5,
+        "rating": 4.3,
+        "review_count": 3080,
+        "review_source": "Google",
+        "reviews": [
+          {
+            "source": "Google",
+            "summary": false,
+            "text": "The room service food was of good quality and was delivered quickly."
+          },
+          {
+            "source": "Google",
+            "summary": false,
+            "text": "Great location in old town. staff was super friendly. room was clean and housekeeping was very efficient."
+          }
+        ],
+        "services": [
+          "Outdoor heated pool",
+          "Hot tub",
+          "Restaurant",
+          "Bar and nightclub",
+          "Room service",
+          "Free parking",
+          "Pet friendly",
+          "Spa"
+        ],
+        "specialty": "Hotel",
+        "website": "https://www.hotelabq.com/",
+        "why_it_ranks": "A 4.3 rating on 3,080 Google reviews for a long established Old Town landmark a block from Old Town Plaza, with an outdoor heated pool, a hot tub, gardens and a Mexican restaurant.",
+        "years_experience": null
+      },
+      {
+        "address": "4310 The 25 Way NE, Albuquerque, NM 87109",
+        "best_for": "Free breakfast and evening snacks with an indoor pool",
+        "doctor": null,
+        "hours": null,
+        "image_url": "https://cms.druryhotels.com/media/462997/0116_exterior-01.jpg?anchor=center&mode=crop&width=659&height=422&rnd=132005916220000000",
+        "insurance_accepted": null,
+        "languages": null,
+        "license_warning": null,
+        "limited_reviews": false,
+        "name": "Drury Inn & Suites Albuquerque North",
+        "phone": "(505) 341-3600",
+        "price_range": "$$$",
+        "rank": 6,
+        "rating": 4.5,
+        "review_count": 2007,
+        "review_source": "Google",
+        "reviews": [
+          {
+            "source": "Google",
+            "summary": false,
+            "text": "Clean rooms, great service, and both breakfast and happy hour meal."
+          },
+          {
+            "source": "Google",
+            "summary": false,
+            "text": "We had an amazing stay. It was super family friendly. An amazing value with a great location. We are a family of 5. The free dinner and breakfast were a great perk. We had a blast in the pool and hot tub."
+          }
+        ],
+        "services": [
+          "Indoor pool",
+          "Whirlpool",
+          "Free hot breakfast",
+          "5:30 Kickback evening reception",
+          "Free WiFi",
+          "24 hour fitness center",
+          "Free parking",
+          "Meeting rooms"
+        ],
+        "specialty": "Hotel",
+        "website": "https://www.druryhotels.com/locations/albuquerque-nm/drury-inn-and-suites-albuquerque-north",
+        "why_it_ranks": "A 4.5 rating on 2,007 Google reviews for a North Valley hotel off Interstate 25 with an indoor pool and whirlpool, free hot breakfast every morning and a free evening Kickback with food and drinks.",
+        "years_experience": null
+      },
+      {
+        "address": "1000 Woodward Pl NE, Albuquerque, NM 87102",
+        "best_for": "Two room suites with free breakfast and an indoor pool",
+        "doctor": null,
+        "hours": "Front desk open 24 hours",
+        "image_url": "https://www.hilton.com/im/en/ABQEMES/16631566/abquem-extday.jpg?impolicy=crop&cw=4500&ch=2512&gravity=NorthWest&xposition=0&yposition=488&rw=768&rh=430",
+        "insurance_accepted": null,
+        "languages": null,
+        "license_warning": null,
+        "limited_reviews": false,
+        "name": "Embassy Suites by Hilton Albuquerque",
+        "phone": "(505) 245-7100",
+        "price_range": "$$",
+        "rank": 7,
+        "rating": 4.1,
+        "review_count": 4191,
+        "review_source": "Google",
+        "reviews": [
+          {
+            "source": "Google",
+            "summary": false,
+            "text": "This location was very nice. Rooms were clean, spacious, and nice. Even better, the staff was so friendly and accommodating!"
+          },
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "Reviewers frequently praise the hotel's friendly and helpful staff, comfortable beds and cleanliness, and value the free made to order breakfast and evening reception."
+          }
+        ],
+        "services": [
+          "Indoor pool",
+          "Free made to order breakfast",
+          "Complimentary evening reception",
+          "Fitness center",
+          "Spa",
+          "Restaurant",
+          "Bar",
+          "Free WiFi"
+        ],
+        "specialty": "All suite hotel",
+        "website": "https://www.hilton.com/en/hotels/abqemes-embassy-suites-albuquerque/",
+        "why_it_ranks": "A 4.1 rating on 4,191 Google reviews for a downtown all suite hotel with two room suites, free made to order breakfast, an evening reception and an indoor pool near the Convention Center.",
+        "years_experience": null
+      },
+      {
+        "address": "1015 Rio Grande Blvd NW, Albuquerque, NM 87104",
+        "best_for": "Old Town stay with a year round heated pool",
+        "doctor": null,
+        "hours": null,
+        "image_url": "https://riograndeinn.com/wp-content/uploads/sites/20/2024/09/Albuquerque-NM-Hotel-CS3_0023-1.jpg",
+        "insurance_accepted": null,
+        "languages": null,
+        "license_warning": null,
+        "limited_reviews": false,
+        "name": "Best Western Plus Rio Grande Inn",
+        "phone": "(505) 843-9500",
+        "price_range": "$$",
+        "rank": 8,
+        "rating": 4.3,
+        "review_count": 2545,
+        "review_source": "Google",
+        "reviews": [
+          {
+            "source": "Google",
+            "summary": false,
+            "text": "Really enjoyed our stay at the Rio Grande location. Staff was friendly and helpful. They provided a shuttle to Old Town and the 7$ voucher for breakfast was great. Actually this was my second time to this hotel and will definitely come back."
+          },
+          {
+            "source": "Google",
+            "summary": false,
+            "text": "Pool was nice and clean anytime we went down. Room was clean and over all they keep repairs up to date. The restaurant side for breakfast is fast, efficient, clean, and super kind. This is our go to place each year we are in Albuquerque!"
+          }
+        ],
+        "services": [
+          "Outdoor heated pool",
+          "Hot tub",
+          "Free airport shuttle",
+          "Restaurant",
+          "Bar and lounge",
+          "Fitness center",
+          "Free WiFi",
+          "Pet friendly"
+        ],
+        "specialty": "Hotel",
+        "website": "https://www.bestwestern.com/en-us/book/hotel/albuquerque/best-western-plus-rio-grande-inn/32090",
+        "why_it_ranks": "A 4.3 rating on 2,545 Google reviews for a hotel on the line between Old Town and the Sawmill district, with an outdoor heated pool under a dome in the colder months, a hot tub and a free shuttle.",
+        "years_experience": null
+      },
+      {
+        "address": "2500 Central Ave SW, Albuquerque, NM 87104",
+        "best_for": "Route 66 motel with a saltwater pool",
+        "doctor": null,
+        "hours": null,
+        "image_url": "https://dryheatblog.com/wp-content/uploads/2023/03/Merc66-2046-scaled.jpg",
+        "insurance_accepted": null,
+        "languages": null,
+        "license_warning": null,
+        "limited_reviews": false,
+        "name": "El Vado Motel",
+        "phone": "(505) 361-1667",
+        "price_range": "$$",
+        "rank": 9,
+        "rating": 4.6,
+        "review_count": 1262,
+        "review_source": "Google",
+        "reviews": [
+          {
+            "source": "Google",
+            "summary": false,
+            "text": "Super relaxing vibe, friendly staff, beautiful scenery, delicious food"
+          },
+          {
+            "source": "Google",
+            "summary": false,
+            "text": "Awesome place enjoy the food & variety the live music drinks rooms are nice"
+          }
+        ],
+        "services": [
+          "Outdoor heated saltwater pool",
+          "Taproom",
+          "Restaurant",
+          "Free WiFi",
+          "Free parking"
+        ],
+        "specialty": "Route 66 motel",
+        "website": "https://elvadoabq.com/",
+        "why_it_ranks": "A 4.6 rating on 1,262 Google reviews for a restored 1937 Route 66 motel with a seasonal outdoor heated saltwater pool, a taproom, live music and food worth a visit on its own.",
+        "years_experience": null
+      },
+      {
+        "address": "2000 Bellamah Ave NW, Albuquerque, NM 87104",
+        "best_for": "Boutique stay with a rooftop restaurant and outdoor pool",
+        "doctor": null,
+        "hours": "Front desk open 24 hours",
+        "image_url": "https://chaco.new-mexico-hotels.com/data/Pictures/OriginalPhoto/17228/1722829/1722829776/picture-albuquerque-hotel-chaco-10.JPEG",
+        "insurance_accepted": null,
+        "languages": null,
+        "license_warning": null,
+        "limited_reviews": false,
+        "name": "Hotel Chaco",
+        "phone": "(505) 246-9989",
+        "price_range": "$$$",
+        "rank": 10,
+        "rating": 4.5,
+        "review_count": 1428,
+        "review_source": "Google",
+        "reviews": [
+          {
+            "source": "Google",
+            "summary": false,
+            "text": "Wonderful staff, beautiful rooms, great amenities, and super comfy beds."
+          },
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "Reviewers consistently praise the hotel's location near Old Town and the Sawmill District, attentive service, and cleanliness, with the rooftop restaurant and pool area frequently highlighted."
+          }
+        ],
+        "services": [
+          "Outdoor pool",
+          "Hot tub",
+          "Spa",
+          "Rooftop restaurant",
+          "Bar and lounge",
+          "Fitness center",
+          "Free WiFi",
+          "Pet friendly"
+        ],
+        "specialty": "Boutique hotel",
+        "website": "https://www.hotelchaco.com/",
+        "why_it_ranks": "A 4.5 rating on 1,428 Google reviews for a Pueblo inspired boutique hotel near Old Town, with an outdoor pool, a spa, a rooftop restaurant and Native American art throughout.",
+        "years_experience": null
+      }
+    ],
+    "keyword": "best hotels in albuquerque for families",
+    "ratings_pulled": "2026-12-01",
+    "slug": "best-hotels-in-albuquerque-for-families"
+  },
+  {
+    "businesses": [
+      {
+        "address": "407 Central Ave NW, Albuquerque, NM 87102",
+        "best_for": "Dancing, live music and pinball in a big queer friendly room downtown",
+        "doctor": null,
+        "hours": "Monday closed, Tuesday to Thursday 4:00 PM to 12:00 AM, Friday to Saturday 2:00 PM to 12:00 AM, Sunday 2:00 PM to 12:00 AM",
+        "image_url": "https://viberate-upload.ams3.cdn.digitaloceanspaces.com/prod/entity/venue/sister-bar-7Cpk3",
+        "insurance_accepted": null,
+        "languages": null,
+        "license_warning": null,
+        "limited_reviews": false,
+        "name": "Sister",
+        "phone": "(505) 242-4900",
+        "price_range": "$$",
+        "rank": 1,
+        "rating": 4.3,
+        "review_count": 2171,
+        "review_source": "Google",
+        "reviews": [
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "Regulars call Sister their favorite bar in Albuquerque, praising the pinball machines, the friendly bar staff and the live music room."
+          },
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "Visitors love the big two story room and the concerts, though some note a wall now cuts the stage off from the bar and a recent manager change has affected the feel."
+          }
+        ],
+        "services": [
+          "Live music and concerts",
+          "Dance floor",
+          "Pinball machines",
+          "Craft beer on tap",
+          "Cocktails",
+          "Tapas style bites",
+          "Tacos and sandwiches",
+          "Outdoor seating"
+        ],
+        "specialty": "Gay bar and live music venue",
+        "website": null,
+        "why_it_ranks": "A 4.3 rating on 2,171 Google reviews, the largest review base on this list, for a downtown gay bar and live music venue with a dance floor, pinball and a big LGBTQ friendly room. It also ranks first on the best gay bars in Albuquerque list.",
+        "years_experience": null
+      },
+      {
+        "address": "9800 Montgomery Blvd NE, Albuquerque, NM 87111",
+        "best_for": "Country dancing on an enormous dance floor",
+        "doctor": null,
+        "hours": "Monday to Wednesday closed, Thursday to Saturday 6:00 PM to 2:00 AM, Sunday closed",
+        "image_url": "https://img1.wsimg.com/isteam/ip/216b3106-c679-4038-ac9d-3b33633591bf/FOTOVAN.com_9800%20Montgomery%20(064).jpg/:/rs=w:1280,h:751",
+        "insurance_accepted": null,
+        "languages": null,
+        "license_warning": null,
+        "limited_reviews": false,
+        "name": "The Dirty Bourbon",
+        "phone": "(505) 296-2726",
+        "price_range": "$$",
+        "rank": 2,
+        "rating": 3.9,
+        "review_count": 1577,
+        "review_source": "Google",
+        "reviews": [
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "Dancers and regulars praise the enormous dance floor and the live country bands that play Thursday through Saturday."
+          },
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "Reviewers note the room only opens three nights a week, so plan around those three nights."
+          }
+        ],
+        "services": [
+          "Enormous dance floor",
+          "Live country music",
+          "Beer",
+          "Cocktails",
+          "Food"
+        ],
+        "specialty": "Country dance hall",
+        "website": "https://thedirtybourbon.com",
+        "why_it_ranks": "A 3.9 rating on 1,577 Google reviews for a Northeast Heights country dance hall with live music Thursday through Saturday and an enormous dance floor.",
+        "years_experience": null
+      },
+      {
+        "address": "312 Central Ave SW, Albuquerque, NM 87102",
+        "best_for": "Salsa nights and DJ sets in a library themed room",
+        "doctor": null,
+        "hours": null,
+        "image_url": "https://www.gpsmycity.com/img/gd_sight/17474.jpg",
+        "insurance_accepted": null,
+        "languages": null,
+        "license_warning": null,
+        "limited_reviews": false,
+        "name": "The Library Bar & Grill",
+        "phone": "(505) 242-2992",
+        "price_range": null,
+        "rank": 3,
+        "rating": 3.9,
+        "review_count": 1241,
+        "review_source": "Google",
+        "reviews": [
+          {
+            "source": "Google",
+            "summary": false,
+            "text": "Super fun place! Whenever I'm in town, I always make it a point to go to The Library. It is totally a local landmark and a must-visit spot!"
+          },
+          {
+            "source": "Google",
+            "summary": false,
+            "text": "Everytime I come here people are having a great time. I love getting drinks here and the music is lit."
+          }
+        ],
+        "services": [
+          "Dance floor",
+          "DJ nights",
+          "Salsa nights",
+          "Pool tables",
+          "Full bar",
+          "Food"
+        ],
+        "specialty": "Bar and grill with a dance floor",
+        "website": null,
+        "why_it_ranks": "A 3.9 rating on 1,241 Google reviews for a downtown bar and grill with a dance floor, pool tables, salsa nights and DJ sets in a library themed room.",
+        "years_experience": null
+      },
+      {
+        "address": "1119 Candelaria Rd NW, Albuquerque, NM 87107",
+        "best_for": "Live music and dancing in an easygoing North Valley room",
+        "doctor": null,
+        "hours": "Monday to Thursday 4:00 PM to 1:30 AM, Friday 1:00 PM to 2:00 AM, Saturday 4:00 PM to 2:00 AM, Sunday 4:00 PM to 1:30 AM",
+        "image_url": "https://www.nightflow.com/wp-content/uploads/2022/12/Leo-Nightclub-Albuquerque.jpg",
+        "insurance_accepted": null,
+        "languages": null,
+        "license_warning": null,
+        "limited_reviews": false,
+        "name": "Leo's",
+        "phone": "(505) 341-9564",
+        "price_range": "$$",
+        "rank": 4,
+        "rating": 4.1,
+        "review_count": 613,
+        "review_source": "Google",
+        "reviews": [
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "Regulars praise the friendly owner, the cheap drinks and the live bands, calling Leo's an easygoing room where everyone feels welcome."
+          },
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "Recent visitors rate it well below its all time average, with several noting a slide in the experience over the past year."
+          }
+        ],
+        "services": [
+          "Dance floor",
+          "Live music",
+          "Pool table",
+          "Patio",
+          "Beer and cocktails",
+          "Mexican inspired food"
+        ],
+        "specialty": "Nightclub and live music venue",
+        "website": "https://leosniteclub.com",
+        "why_it_ranks": "A 4.1 rating on 613 Google reviews for a North Valley nightclub running since 2002, with live music, a dance floor and a pool table.",
+        "years_experience": null
+      },
+      {
+        "address": "420 Central Ave SW, Albuquerque, NM 87102",
+        "best_for": "Big dance floor nights and drag shows downtown",
+        "doctor": null,
+        "hours": "Thursday to Saturday 9:00 PM to 2:00 AM",
+        "image_url": "https://s3-media0.fl.yelpcdn.com/bphoto/SpK2B_-hCTutXuZ_eUE6og/o.jpg",
+        "insurance_accepted": null,
+        "languages": null,
+        "license_warning": null,
+        "limited_reviews": false,
+        "name": "Effex Nightclub",
+        "phone": "(505) 842-8870",
+        "price_range": null,
+        "rank": 5,
+        "rating": 3.5,
+        "review_count": 360,
+        "review_source": "Google",
+        "reviews": [
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "Regulars call Effex the city's main gay dance club, with a large dance floor, several bars and regular drag shows that draw a mixed LGBTQ crowd."
+          },
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "Reviewers say the energy peaks late on weekends, though the modest 3.5 star average shows the experience can be hit or miss."
+          }
+        ],
+        "services": [
+          "Dance floor",
+          "Multiple bars",
+          "Drag shows",
+          "Themed events",
+          "Rooftop"
+        ],
+        "specialty": "Gay nightclub",
+        "website": "https://effexabq.com",
+        "why_it_ranks": "A 3.5 rating on 360 Google reviews for Albuquerque's main gay nightclub since 2010, with a large dance floor, several bars and regular drag shows. It also ranks on the best gay bars in Albuquerque list.",
+        "years_experience": null
+      },
+      {
+        "address": "400 Central Ave SW, Albuquerque, NM 87102",
+        "best_for": "Late night drinks and dancing downtown",
+        "doctor": null,
+        "hours": "Monday and Tuesday closed, Wednesday 8:00 PM to 1:00 AM, Thursday to Saturday 9:00 PM to 1:30 AM, Sunday 1:00 PM to 11:00 PM",
+        "image_url": "https://itin-dev.wanderlogstatic.com/freeImage/JJpPl484bApy3FxFEsqChGiHMffND28F",
+        "insurance_accepted": null,
+        "languages": null,
+        "license_warning": null,
+        "limited_reviews": false,
+        "name": "Rhythm Room",
+        "phone": "(505) 480-2056",
+        "price_range": "$$",
+        "rank": 6,
+        "rating": 4.0,
+        "review_count": 120,
+        "review_source": "Google",
+        "reviews": [
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "Google lists cocktails, beer and a patio among the draws, and the moderate prices keep a night out affordable."
+          },
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "Reviewers note the room opens only at night, Wednesday through Sunday, and stays open past 1:00 AM on weekends."
+          }
+        ],
+        "services": [
+          "Cocktails",
+          "Beer",
+          "Patio",
+          "Takeout",
+          "Reservations"
+        ],
+        "specialty": "Bar and grill and late night dance room",
+        "website": null,
+        "why_it_ranks": "A 4.0 rating on 120 Google reviews for a downtown room that opens only at night and stays open past 1:00 AM on weekends, with cocktails, beer and a patio.",
+        "years_experience": null
+      },
+      {
+        "address": "12935 Central Ave NE, Albuquerque, NM 87123",
+        "best_for": "Regional Mexican music and dancing on a big standing floor",
+        "doctor": null,
+        "hours": null,
+        "image_url": "https://itin-dev.wanderlogstatic.com/freeImage/HMDAZN7lpanFXtnJY0vzf18K6pmDmEST",
+        "insurance_accepted": null,
+        "languages": null,
+        "license_warning": null,
+        "limited_reviews": false,
+        "name": "Cananas",
+        "phone": "(505) 269-8938",
+        "price_range": null,
+        "rank": 7,
+        "rating": 3.8,
+        "review_count": 93,
+        "review_source": "Google",
+        "reviews": [
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "Regulars praise the friendly waitresses, the good atmosphere and the fabulous music, with super dancing on Fridays."
+          },
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "Reviewers note the room is compact and standing room only, so big nights fill fast."
+          }
+        ],
+        "services": [
+          "Large standing dance floor",
+          "Live conjunto and banda acts",
+          "DJ Sergio",
+          "VIP tables",
+          "Free parking"
+        ],
+        "specialty": "Latin nightclub",
+        "website": null,
+        "why_it_ranks": "A 3.8 rating on 93 Google reviews for a compact Latin nightclub on Central Avenue NE with live conjunto and banda acts, DJ Sergio and a large standing floor with VIP tables.",
+        "years_experience": null
+      }
+    ],
+    "keyword": "best nightclub in albuquerque",
+    "ratings_pulled": "2026-12-01",
+    "slug": "best-nightclub-in-albuquerque"
+  }
+]
