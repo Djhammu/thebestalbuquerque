@@ -1,0 +1,673 @@
+[
+  {
+    "businesses": [
+      {
+        "address": "3400 University Blvd SE Bldg K, Albuquerque, NM 87106",
+        "best_for": "Biggest fleet and easiest airport pickup",
+        "doctor": null,
+        "hours": "Monday to Sunday 6:00 AM to 11:59 PM",
+        "image_url": "https://dyn.mktgcdn.com/p/K5s872YWX828lVohaGhpV2n7qZ5W22nL4cqA3MNbAZI/width=500,height=500",
+        "insurance_accepted": null,
+        "languages": null,
+        "license_warning": null,
+        "limited_reviews": false,
+        "name": "Enterprise Rent-A-Car",
+        "phone": "(844) 366-0505",
+        "price_range": "$$",
+        "rank": 1,
+        "rating": 4.3,
+        "review_count": 2212,
+        "review_source": "Google",
+        "reviews": [
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "Renters often mention the short shuttle ride from the terminal and a smooth pickup, with clean cars and a counter that moves quickly even when it is busy."
+          },
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "The most common complaint is price, with several reviewers saying Enterprise cost noticeably more than the budget brands for the same class of car."
+          }
+        ],
+        "services": [
+          "Free airport shuttle",
+          "SUVs",
+          "Trucks",
+          "Minivans",
+          "Luxury cars",
+          "One way rentals",
+          "Unlimited mileage",
+          "After hours return"
+        ],
+        "specialty": "Car rental agency",
+        "website": "https://www.enterprise.com",
+        "why_it_ranks": "A 4.3 rating on 2,212 Google reviews, the largest review base of any rental agency at the airport, with a counter in the Sunport rental center and shuttles every few minutes.",
+        "years_experience": null
+      },
+      {
+        "address": "3400 University Blvd SE Bldg K, Albuquerque, NM 87106",
+        "best_for": "Fastest pickup with the Emerald Aisle",
+        "doctor": null,
+        "hours": "Monday to Sunday 6:00 AM to 11:59 PM",
+        "image_url": "https://lh3.googleusercontent.com/places/ANXAkqFJK_fenjsUr4tUXvW1XFWRzIfF3TFcS8NKatI1XgXOufYEPpX0THfd1ff955scb8vMCxMJ0KNrKJy05A1xyhLyJfp_RNwpqaQ=s1600-w4000",
+        "insurance_accepted": null,
+        "languages": null,
+        "license_warning": null,
+        "limited_reviews": false,
+        "name": "National Car Rental",
+        "phone": "(844) 366-0506",
+        "price_range": "$$",
+        "rank": 2,
+        "rating": 4.5,
+        "review_count": 1370,
+        "review_source": "Google",
+        "reviews": [
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "Emerald Aisle members love walking straight to a car and driving off without waiting at the counter, and reviewers call the cars clean and new feeling."
+          },
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "The main drawback is price, with reviewers noting National often costs more than its sister brands for a similar car."
+          }
+        ],
+        "services": [
+          "Free airport shuttle",
+          "Emerald Aisle",
+          "SUVs",
+          "Minivans",
+          "Luxury cars",
+          "One way rentals",
+          "Unlimited mileage",
+          "After hours return"
+        ],
+        "specialty": "Car rental agency",
+        "website": "https://www.nationalcar.com",
+        "why_it_ranks": "A 4.5 rating on 1,370 Google reviews, the highest rating on this list, for a counter in the Sunport rental center with a walk straight to your car.",
+        "years_experience": null
+      },
+      {
+        "address": "3400 University Blvd SE Bldg K, Albuquerque, NM 87106",
+        "best_for": "Budget friendly self service pickup",
+        "doctor": null,
+        "hours": "Monday to Sunday 6:00 AM to 11:59 PM",
+        "image_url": "https://lh3.googleusercontent.com/p/AF1QipPK23CxJJ1lVikuB8WGFjWCfmWYvfF3Rrh2OoL2=s1600-w400",
+        "insurance_accepted": null,
+        "languages": null,
+        "license_warning": null,
+        "limited_reviews": false,
+        "name": "Alamo Rent A Car",
+        "phone": null,
+        "price_range": "$$",
+        "rank": 3,
+        "rating": 4.2,
+        "review_count": 841,
+        "review_source": "Google",
+        "reviews": [
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "Reviewers like the self service kiosks and the short walk to the lot, saying pickup is often faster than at the staffed counters next door."
+          },
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "Kiosk pickup suits confident renters, but first timers sometimes miss the human help a staffed counter gives when something goes wrong."
+          }
+        ],
+        "services": [
+          "Free airport shuttle",
+          "Self service kiosks",
+          "SUVs",
+          "Minivans",
+          "Convertibles",
+          "One way rentals",
+          "Unlimited mileage",
+          "After hours return"
+        ],
+        "specialty": "Car rental agency",
+        "website": "https://www.alamo.com",
+        "why_it_ranks": "A 4.2 rating on 841 Google reviews for a counter in the Sunport rental center with kiosk check in and a short walk to the lot.",
+        "years_experience": null
+      },
+      {
+        "address": "3400 University Blvd SE, Albuquerque, NM 87106",
+        "best_for": "Low rates if you can handle the line",
+        "doctor": null,
+        "hours": "Monday to Sunday 7:00 AM to 12:00 AM",
+        "image_url": "https://pommietravels.com/wp-content/uploads/2022/11/Car-Rental-Desk-Albuquerque.jpg",
+        "insurance_accepted": null,
+        "languages": null,
+        "license_warning": null,
+        "limited_reviews": false,
+        "name": "Budget Car Rental",
+        "phone": "(505) 764-3560",
+        "price_range": "$",
+        "rank": 4,
+        "rating": 3.1,
+        "review_count": 1343,
+        "review_source": "Google",
+        "reviews": [
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "Reviewers single out James at the front desk for sorting out problems, and say the cars come spotless, with one renter calling a Kia Niro practically brand new."
+          },
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "Others describe long waits when only one agent is working late at night, and warn to photograph every scratch after being billed for damage they say was already there."
+          }
+        ],
+        "services": [
+          "Free airport shuttle",
+          "SUVs",
+          "Convertibles",
+          "Trucks",
+          "One way rentals",
+          "Unlimited mileage",
+          "After hours return",
+          "Pay now discounts"
+        ],
+        "specialty": "Car rental agency",
+        "website": "https://www.budget.com/en/locations/us/nm/albuquerque/abq",
+        "why_it_ranks": "A 3.1 rating on 1,343 Google reviews, with low prices that keep it busy and long lines at peak arrival times.",
+        "years_experience": null
+      },
+      {
+        "address": "3400 University Blvd SE, Albuquerque, NM 87106",
+        "best_for": "Cheapest daily rates at the airport",
+        "doctor": null,
+        "hours": "Monday to Sunday 7:00 AM to 10:00 PM",
+        "image_url": "https://lh3.googleusercontent.com/p/AF1QipP6-MtmGvuru5ylZTLPdXwtqrS7CTlou8uK0nu7=s1600-w400",
+        "insurance_accepted": null,
+        "languages": null,
+        "license_warning": null,
+        "limited_reviews": false,
+        "name": "Dollar Rent A Car",
+        "phone": "(866) 434-2226",
+        "price_range": "$",
+        "rank": 5,
+        "rating": 2.9,
+        "review_count": 178,
+        "review_source": "Google",
+        "reviews": [
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "The draw is price, with Dollar often posting the cheapest daily rates of any agency at the airport, and renters say the shuttle and pickup are straightforward when the lot is quiet."
+          },
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "Its 2.9 rating is the lowest on this list, so expect a no frills experience and check the car carefully at pickup."
+          }
+        ],
+        "services": [
+          "Free airport shuttle",
+          "Economy cars",
+          "SUVs",
+          "Convertibles",
+          "One way rentals",
+          "Unlimited mileage",
+          "After hours return"
+        ],
+        "specialty": "Car rental agency",
+        "website": "https://www.dollar.com",
+        "why_it_ranks": "A 2.9 rating on 178 Google reviews, the lowest price point at the airport, with older cars and longer waits as the tradeoff.",
+        "years_experience": null
+      },
+      {
+        "address": "3400 University Blvd SE Ste T, Albuquerque, NM 87106",
+        "best_for": "Low prices for flexible travelers",
+        "doctor": null,
+        "hours": null,
+        "image_url": "https://img.carvelcarrental.com/d14/2507/2087496355532825.webp",
+        "insurance_accepted": null,
+        "languages": null,
+        "license_warning": null,
+        "limited_reviews": false,
+        "name": "Thrifty Car Rental",
+        "phone": "(877) 283-0898",
+        "price_range": "$",
+        "rank": 6,
+        "rating": 3.1,
+        "review_count": 75,
+        "review_source": "Google",
+        "reviews": [
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "Budget hunters like the low rates, and a few reviewers say pickup was quick and the car was new and clean."
+          },
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "Others report the opposite, with cars unavailable at pickup, long waits and a counter that can feel short staffed at busy times."
+          }
+        ],
+        "services": [
+          "Free airport shuttle",
+          "Economy cars",
+          "SUVs",
+          "Trucks",
+          "One way rentals",
+          "Unlimited mileage",
+          "After hours return"
+        ],
+        "specialty": "Car rental agency",
+        "website": "https://www.thrifty.com",
+        "why_it_ranks": "A 3.1 rating on 75 Google reviews, a small review base, for a budget counter in the Sunport rental center with some of the lowest rates here.",
+        "years_experience": null
+      }
+    ],
+    "keyword": "best car rental albuquerque airport",
+    "ratings_pulled": "2026-12-01",
+    "slug": "best-car-rental-albuquerque-airport"
+  },
+  {
+    "businesses": [
+      {
+        "address": "4920 Menaul Blvd NE, Albuquerque, NM 87110",
+        "best_for": "Biggest showroom with mattresses plus full furniture",
+        "doctor": null,
+        "hours": "Monday to Sunday 10:00 AM to 8:00 PM",
+        "image_url": "https://morfurniture.canto.com/direct/image/5gh73jtcmt28lb62t2rdqee41l/7BaGkvpM14IKUEFTtHx9zSGl5oE/original?content-type=image%2Fjpeg&name=Albuquerque+Showroom+%28IA%29.jpg",
+        "insurance_accepted": null,
+        "languages": null,
+        "license_warning": null,
+        "limited_reviews": false,
+        "name": "Mor Furniture for Less",
+        "phone": "(505) 883-4944",
+        "price_range": "$$",
+        "rank": 1,
+        "rating": 4.9,
+        "review_count": 9121,
+        "review_source": "Google",
+        "reviews": [
+          {
+            "source": "Google",
+            "summary": false,
+            "text": "Ray was awesome during our couch buying experience. He made it super easy, was very knowledgeable about his products and was not pushy at all. Definitely will be coming back and asking for him when we need to buy something else."
+          },
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "Reviewers praise salespeople who let them browse without hovering, and clear explanations of delivery and coverage policies."
+          }
+        ],
+        "services": [
+          "Mattresses",
+          "Sofas",
+          "Bedroom sets",
+          "Tempur Pedic",
+          "Sealy",
+          "Simmons",
+          "Delivery",
+          "Financing"
+        ],
+        "specialty": "Furniture and mattress store",
+        "website": "https://www.morfurniture.com",
+        "why_it_ranks": "A 4.9 rating on 9,121 Google reviews, by far the largest review base on this list, for a huge Menaul showroom where mattresses sit beside full room sets.",
+        "years_experience": null
+      },
+      {
+        "address": "3230 Menaul Blvd NE, Albuquerque, NM 87110",
+        "best_for": "Mattress only shopping with factory direct prices",
+        "doctor": null,
+        "hours": null,
+        "image_url": "https://cdn3.localdatacdn.com/nm/albuquerque/5038247/original/4aPHwMR3yy.jpg",
+        "insurance_accepted": null,
+        "languages": null,
+        "license_warning": null,
+        "limited_reviews": false,
+        "name": "Denver Mattress",
+        "phone": "(505) 881-4260",
+        "price_range": "$$",
+        "rank": 2,
+        "rating": 4.9,
+        "review_count": 3651,
+        "review_source": "Google",
+        "reviews": [
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "Shoppers praise the guided in store fitting, saying staff match the mattress and pillow to body type instead of pushing the priciest model."
+          },
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "The range is narrower than the big furniture showrooms, so shoppers wanting many brands side by side may find the choice limited."
+          }
+        ],
+        "services": [
+          "Factory direct mattresses",
+          "Sealy",
+          "Stearns and Foster",
+          "Aireloom",
+          "Pillows",
+          "Adjustable bases",
+          "In store fitting",
+          "Delivery"
+        ],
+        "specialty": "Mattress store",
+        "website": "https://denvermattress.furniturerow.com",
+        "why_it_ranks": "A 4.9 rating on 3,651 Google reviews, the highest rated mattress only store in the city, with factory direct prices and a guided in store fitting.",
+        "years_experience": null
+      },
+      {
+        "address": "7912 Pan American Fwy NE, Albuquerque, NM 87109",
+        "best_for": "Comparing ten mattress brands in one visit",
+        "doctor": null,
+        "hours": null,
+        "image_url": "https://cdn10.localdatacdn.com/nm/albuquerque/1070110/original/6jCtbEPm83.jpg",
+        "insurance_accepted": null,
+        "languages": null,
+        "license_warning": null,
+        "limited_reviews": false,
+        "name": "Ashley Store",
+        "phone": "(505) 798-9400",
+        "price_range": "$$",
+        "rank": 3,
+        "rating": 4.2,
+        "review_count": 5423,
+        "review_source": "Google",
+        "reviews": [
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "Shoppers like comparing ten brands in one visit, from Simmons and Sealy to Purple and Tempur Pedic, without driving across town."
+          },
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "At 4.2 stars it carries the lowest rating among the top four here, and the size of the showroom means a visit can take a while."
+          }
+        ],
+        "services": [
+          "Simmons",
+          "Tempur Pedic",
+          "Purple",
+          "Beautyrest",
+          "Sealy",
+          "Serta",
+          "Stearns and Foster",
+          "Ashley Sleep"
+        ],
+        "specialty": "Furniture and mattress store",
+        "website": "https://www.ashleyfurniture.com",
+        "why_it_ranks": "A 4.2 rating on 5,423 Google reviews, the second largest review base on this list, for a huge showroom carrying ten mattress brands under one roof.",
+        "years_experience": null
+      },
+      {
+        "address": "3621 Menaul Blvd NE Ste A, Albuquerque, NM 87110",
+        "best_for": "Quick delivery and a long sleep trial",
+        "doctor": null,
+        "hours": null,
+        "image_url": "https://cdn.localdatacdn.com/nm/albuquerque/3193031/original/hqq83DGMkM.jpg",
+        "insurance_accepted": null,
+        "languages": null,
+        "license_warning": null,
+        "limited_reviews": false,
+        "name": "Mattress Firm",
+        "phone": "(505) 883-5757",
+        "price_range": "$",
+        "rank": 4,
+        "rating": 4.8,
+        "review_count": 762,
+        "review_source": "Google",
+        "reviews": [
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "The long sleep trial and fast delivery are the reasons shoppers pick it, saying the trial takes the risk out of buying a bed in one visit."
+          },
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "The tradeoff for a national chain is a showroom that feels the same in every city, with less local character than the independent stores on this list."
+          }
+        ],
+        "services": [
+          "Sealy",
+          "Serta",
+          "Beautyrest",
+          "Tempur Pedic",
+          "Purple",
+          "Sleep trial",
+          "Fast delivery",
+          "Financing"
+        ],
+        "specialty": "Mattress store",
+        "website": "https://mattressfirmnewmexico.com",
+        "why_it_ranks": "A 4.8 rating on 762 Google reviews for the national chain's Menaul store, with a long sleep trial and fast delivery.",
+        "years_experience": null
+      },
+      {
+        "address": "5301 Menaul Blvd NE, Albuquerque, NM 87110",
+        "best_for": "Mattress plus appliances in one trip",
+        "doctor": null,
+        "hours": null,
+        "image_url": "https://img.localitybiz.com/ANXAkqFfYBANqhf3o1JhRz8XJ-4khLr5BcBUXvACslx3Khk2c3zwNOEhrp9F9sIrrG_luV_QIgmpXIRYWR4YDKqHqYhLzutJ48snsQ=s1600-w480",
+        "insurance_accepted": null,
+        "languages": null,
+        "license_warning": null,
+        "limited_reviews": false,
+        "name": "Baillio's Appliances, Electronics and Mattress Store",
+        "phone": "(505) 273-9795",
+        "price_range": "$$",
+        "rank": 5,
+        "rating": 4.5,
+        "review_count": 1173,
+        "review_source": "Google",
+        "reviews": [
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "Shoppers like buying a mattress and appliances in one trip, with delivery and installation handled by the same store."
+          },
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "Mattresses share floor space with appliances and electronics, so the mattress range is smaller than at a dedicated bed store."
+          }
+        ],
+        "services": [
+          "Mattresses",
+          "Appliances",
+          "Electronics",
+          "Furniture",
+          "Delivery",
+          "Installation",
+          "Financing",
+          "Price matching"
+        ],
+        "specialty": "Furniture and mattress store",
+        "website": "https://www.baillios.com",
+        "why_it_ranks": "A 4.5 rating on 1,173 Google reviews for a Menaul institution where you can buy a mattress, a fridge and a TV in one visit.",
+        "years_experience": null
+      },
+      {
+        "address": "5312 Pan American Fwy NE, Albuquerque, NM 87109",
+        "best_for": "Try before you buy with local owners",
+        "doctor": null,
+        "hours": null,
+        "image_url": "https://cdn8.localdatacdn.com/nm/albuquerque/1070100/original/Rrdn7ZnfxV.jpg",
+        "insurance_accepted": null,
+        "languages": null,
+        "license_warning": null,
+        "limited_reviews": false,
+        "name": "America's Mattress Outlet Superstore",
+        "phone": "(505) 884-0153",
+        "price_range": "$$",
+        "rank": 6,
+        "rating": 4.9,
+        "review_count": 623,
+        "review_source": "Google",
+        "reviews": [
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "Reviewers praise the expert help and the try before you buy approach, with quick delivery from a locally owned store."
+          },
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "The Pan American showroom is smaller than the Menaul furniture giants, so the range on the floor is narrower."
+          }
+        ],
+        "services": [
+          "Restonic",
+          "Sealy",
+          "Try before you buy",
+          "Quick delivery",
+          "Locally owned",
+          "Financing",
+          "Pillows",
+          "Adjustable bases"
+        ],
+        "specialty": "Mattress store",
+        "website": "https://albuquerque.americasmattress.com",
+        "why_it_ranks": "A 4.9 rating on 623 Google reviews, tied for the highest rating on this list, for a locally owned outlet with expert help and quick delivery.",
+        "years_experience": null
+      },
+      {
+        "address": "7601 Montgomery Blvd NE, Albuquerque, NM 87109",
+        "best_for": "Furniture shoppers who also want Tempur Pedic",
+        "doctor": null,
+        "hours": null,
+        "image_url": "https://cdn3.localdatacdn.com/nm/albuquerque/2882229/original/SpKHoWfSs6.jpg",
+        "insurance_accepted": null,
+        "languages": null,
+        "license_warning": null,
+        "limited_reviews": false,
+        "name": "TEMA Furniture",
+        "phone": "(505) 275-2121",
+        "price_range": "$$$",
+        "rank": 7,
+        "rating": 4.8,
+        "review_count": 591,
+        "review_source": "Google",
+        "reviews": [
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "Shoppers who want Tempur Pedic alongside full furniture collections like the one stop layout, with design help on the floor."
+          },
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "As a furniture store first, the mattress department is a smaller part of the showroom than at the dedicated bed stores."
+          }
+        ],
+        "services": [
+          "Tempur Pedic",
+          "Mattresses",
+          "Living room furniture",
+          "Bedroom sets",
+          "Delivery",
+          "Design help",
+          "Financing",
+          "Rugs"
+        ],
+        "specialty": "Furniture and mattress store",
+        "website": null,
+        "why_it_ranks": "A 4.8 rating on 591 Google reviews for a Montgomery Boulevard showroom where Tempur Pedic sits beside full furniture collections.",
+        "years_experience": null
+      },
+      {
+        "address": "2261 Q St NE Ste 2B, Albuquerque, NM 87110",
+        "best_for": "Tempur Pedic loyalists wanting free in home setup",
+        "doctor": null,
+        "hours": null,
+        "image_url": "https://assets-www.tempurpedic.com/media/images/Front_of_the_TempurPedic_Albuquerque_New_Mexi.width-1200.jpg",
+        "insurance_accepted": null,
+        "languages": null,
+        "license_warning": null,
+        "limited_reviews": false,
+        "name": "Tempur-Pedic Flagship Store",
+        "phone": "(505) 302-1966",
+        "price_range": "$$$$",
+        "rank": 8,
+        "rating": 4.8,
+        "review_count": 380,
+        "review_source": "Google",
+        "reviews": [
+          {
+            "source": "Google",
+            "summary": false,
+            "text": "The store is pleasantly arranged with lots of natural sunlight. The location in the uptown shopping area makes it an easily accessible destination. The store manager, Sal, explained the features of the different beds and explained that many of the mattresses were made in the factory on the West side of Albuquerque."
+          },
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "The single brand focus is the point and the limit: every model is here to try, but shoppers wanting to compare brands must go elsewhere."
+          }
+        ],
+        "services": [
+          "Tempur Pedic mattresses",
+          "Tempur Pedic pillows",
+          "Adjustable bases",
+          "Free in home setup",
+          "Bedding",
+          "Sleep trial",
+          "Financing"
+        ],
+        "specialty": "Mattress store",
+        "website": "https://www.tempurpedic.com",
+        "why_it_ranks": "A 4.8 rating on 380 Google reviews for the brand's own Uptown store, with every Tempur Pedic model on the floor and free in home setup.",
+        "years_experience": null
+      },
+      {
+        "address": "3600 New Mexico 528, Albuquerque, NM 87114",
+        "best_for": "Adjustable firmness beds with pressure mapping",
+        "doctor": null,
+        "hours": null,
+        "image_url": "https://cdn3.localdatacdn.com/nm/albuquerque/5038257/original/AiRLMa1FBJ.jpg",
+        "insurance_accepted": null,
+        "languages": null,
+        "license_warning": null,
+        "limited_reviews": false,
+        "name": "Sleep Number",
+        "phone": "(505) 898-2878",
+        "price_range": "$$$$",
+        "rank": 9,
+        "rating": 4.8,
+        "review_count": 171,
+        "review_source": "Google",
+        "reviews": [
+          {
+            "source": "Google",
+            "summary": false,
+            "text": "Had a Tempur Pecic for 23 years, finally decided to get an upgrade. Very professional store, Peter walked me through the different beds and helped me settle on a Comfort Mode Lux. Would go back and do business again, excited for new mattress!"
+          },
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "Other reviewers praise the pressure mapping session and the attentive staff, while some report slow delivery and difficult returns after the sale."
+          }
+        ],
+        "services": [
+          "Sleep Number beds",
+          "Adjustable firmness",
+          "Pressure mapping",
+          "Adjustable bases",
+          "Pillows",
+          "Bedding",
+          "Financing",
+          "White glove delivery"
+        ],
+        "specialty": "Mattress store",
+        "website": "https://www.sleepnumber.com/stores/nm/albuquerque/3600-state-highway-528",
+        "why_it_ranks": "A 4.8 rating on 171 Google reviews for the Alameda Boulevard store, where a free pressure mapping session matches you to your Sleep Number setting.",
+        "years_experience": null
+      }
+    ],
+    "keyword": "best mattress store in albuquerque",
+    "ratings_pulled": "2026-12-01",
+    "slug": "best-mattress-store-in-albuquerque"
+  }
+]

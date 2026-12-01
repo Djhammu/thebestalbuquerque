@@ -1312,8 +1312,8 @@
         "aliases": [
           "best slip and fall attorney albuquerque"
         ],
-        "status": "queued",
-        "batch": null
+        "status": "done",
+        "batch": "ar"
       },
       {
         "keyword": "best trial lawyer albuquerque",
@@ -3490,8 +3490,8 @@
           "best desserts albuquerque",
           "best desserts in albuquerque"
         ],
-        "status": "queued",
-        "batch": null
+        "status": "done",
+        "batch": "ar"
       },
       {
         "keyword": "best dessert places in albuquerque",
@@ -7485,8 +7485,8 @@
     ]
   },
   "summary": {
-    "done": 78,
-    "queued": 733,
+    "done": 80,
+    "queued": 731,
     "skipped": 3
   }
 }

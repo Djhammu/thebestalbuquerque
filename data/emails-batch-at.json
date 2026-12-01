@@ -1,0 +1,89 @@
+[
+  {
+    "businesses": [
+      {
+        "email": "care@enterprise.com",
+        "name": "Enterprise Rent-A-Car",
+        "source": "Enterprise's own customer-care team directs customers to this address in public replies, repeatedly over many years (e.g. 'Please email care@enterprise.com with your contact information, your reservation or rental agreement number and all the details'). Caveat: the own site (enterprise.com) is form/phone only and blocks fetching, so the address is evidenced by the company's own published rep replies rather than a printed contact page. Rejected: customerservice@enterprise.com and sales@enterprise.com (ComplaintsBoard contact lists only, not the address the company's reps actually use); CustomerClaimConcern@ehi.com (Damage Recovery Unit only); nicadmin@enterprise.com (IT inbox)"
+      },
+      {
+        "email": "care@nationalcar.com",
+        "name": "National Car Rental",
+        "source": "National's own customer-care team directs customers to this address in public replies, repeatedly (e.g. 'Please email Care@NationalCar.com with your contact information, rental information and all the details'). Caveat: the own-site contact page (nationalcar.com/en/support/contact-us, fetched directly) is form/phone only with no published email, so the address is evidenced by the company's own published rep replies. Rejected: CustomerService@nationalcar.com (Elliott.org: emails to it get an instant automated reply saying the mailbox is not monitored); netadmin@nationalcar.com (IT inbox, PissedConsumer aggregate); customer.service@nationalcar.com (consultingtimes only); ronnie.chung@ / susan.shaulis@nationalcar.com (individuals)"
+      },
+      {
+        "email": "care@alamo.com",
+        "name": "Alamo Rent A Car",
+        "source": "Alamo's own customer-care team directs customers to this address in public replies, repeatedly over many years (e.g. 'Please email Care@Alamo.com with your contact information, rental agreement number and all the details'). Caveat: the own site (alamo.com) blocks fetching and is form/phone only, so the address is evidenced by the company's own published rep replies rather than a printed contact page. Rejected: customerservice@alamo.com, info@alamo.com, crelations@alamo.com (ComplaintsBoard contact lists only, not the address the company's reps actually use); CustomerClaimConcern@ehi.com (Damage Recovery Unit only); mobility@alamo.com (mobility services, not general contact)"
+      },
+      {
+        "email": null,
+        "name": "Budget Car Rental",
+        "source": "Own site (budget.com) publishes no direct customer service email: Elliott.org (updated Nov 9, 2026) confirms 'Budget does not publish a direct customer service email address on its own website. Use the billing feedback form for charge disputes or the general feedback form.' Rejected: customer.service@budget.com (consultingtimes only, weak source); socialinfo@budgetgroup.com (social-media team inbox from Trustindex review replies, not a general contact); Budgetcustomerserviceunit@gmail.com (Gmail address in Budget's Facebook replies, unofficial); budgetcustomerservice@budgetgroup.com (PissedConsumer aggregate); reservations@budget-emea.com and customer.service@budget.co.uk (UK/Europe, wrong region)"
+      },
+      {
+        "email": "rhelpdesk@dollar.com",
+        "name": "Dollar Rent A Car",
+        "source": "Expedia's Dollar Rent A Car guide publishes 'Email: rhelpdesk@dollar.com' as Dollar's customer support email; corroborated by PissedConsumer ('Most Popular Dollar Rent A Car Email Address: rhelpdesk@dollar.com'), couponbox contact info and contacthelp.com. Caveat: company-wide help-desk inbox (Hertz-owned), not Albuquerque-specific; the own-site contact page is form/phone only. Rejected: customerservice@dollar.com and customer.service@dollar.com (ComplaintsBoard/consultingtimes only, weak sources); jwebb@hertz.com and mderosa@hertz.com (individual Hertz POCs on a US DoD travel list); verify@hertz.com (verification inbox, not customer contact); frequent_travelers@hertz.com (loyalty program)"
+      },
+      {
+        "email": null,
+        "name": "Thrifty Car Rental",
+        "source": "No published general contact email found in any reputable source; own site (thrifty.com) is form/phone only. Rejected: customerservice@thrifty.com (carsbibles only, weak source); customer.service@thrifty.com (consultingtimes only, weak source); care@Thrifty.com (oceano.org PDF, weak source); reservations@thrifty.com (carhire4lower only); internethelpdesk@thrifty.com (accessibility help desk, maskay); privacy@hertz.com (privacy inbox, PissedConsumer aggregate); thriftycustomersupports@gmail.com (Gmail address in a Facebook post that reads as an impersonation/scam solicitation)"
+      }
+    ],
+    "keyword": "best car rental albuquerque airport",
+    "slug": "best-car-rental-albuquerque-airport"
+  },
+  {
+    "businesses": [
+      {
+        "email": "customerservice@morfurniture.com",
+        "name": "Mor Furniture for Less",
+        "source": "ThreeBestRated '3 Best Furniture Stores in Albuquerque, NM' contact block for the 4920 Menaul Blvd NE store lists customerservice@morfurniture.com with (505) 883-4944; corroborated by Crunchbase ('Contact Email customerservice@morfurniture.com') and the own site (morfurniture.com contact pages). Caveat: company-wide customer service inbox (HQ San Diego), not Albuquerque-specific - same class as the Lee Michaels precedent. Rejected: reviews@morfurniture.com (reviews-specific inbox on own-site product pages); privacy@morfurniture.com (privacy inbox in own-site terms); bcreel@morfurniture.com (CEO, individual)"
+      },
+      {
+        "email": "customerservice@furniturerow.com",
+        "name": "Denver Mattress",
+        "source": "ThreeBestRated '3 Best Mattress Stores in Albuquerque, NM' contact block for the 3230 Menaul Blvd NE store lists customerservice@furniturerow.com with (505) 881-4260; corroborated by location.com ('You can contact Denver Mattress customer service via email at customerservice@furniturerow.com'). Caveat: Furniture Row company-wide inbox, not Albuquerque-specific - same class as the Lee Michaels precedent. Rejected: denvermattresshr@furniturerow.com (HR inbox from a job posting); amy.chambers@furniturerow.com (individual store manager, from a business card photo on Facebook)"
+      },
+      {
+        "email": "solutions@ashleyfurniture.com",
+        "name": "Ashley Store",
+        "source": "Ashley's own verified Facebook account repeatedly directs customers to email solutions@ashleyfurniture.com in replies to customer complaints - same own-social precedent as Sadie's gilbert@. Caveat: the own site (ashleyfurniture.com/customer-care) is contact-form only and publishes no direct email; solutions@ is the brand's published resolutions inbox, company-wide, not Albuquerque-specific. Rejected: customerfirst@ashleyfurniture.com and ecustomercare@ashleyfurniturehomestore.com (customerservicenumber.org only, weak source, not corroborated); feedback@ashleyfurnitureindustriesllc.com (manufacturer HQ feedback inbox, PissedConsumer)"
+      },
+      {
+        "email": "customerservice@mattressfirm.com",
+        "name": "Mattress Firm",
+        "source": "ThreeBestRated '3 Best Mattress Stores in Albuquerque, NM' contact block for the 3621 Menaul Blvd NE store lists customerservice@mattressfirm.com with (505) 883-5757. Caveat: company-wide customer service inbox, not Albuquerque-specific - same class as the Lee Michaels precedent"
+      },
+      {
+        "email": "store@baillios.com",
+        "name": "Baillio's Appliances, Electronics and Mattress Store",
+        "source": "Own site baillios.com/contacts and every page footer publish 'Email: store@baillios.com' with the 5301 Menaul Blvd NE address and (505) 883-7511 (verified via search index of the own site)"
+      },
+      {
+        "email": null,
+        "name": "America's Mattress Outlet Superstore",
+        "source": "Own site (americasmattress.com/contact-us) is a contact form only - no email published. Rejected: americasmattress@sertasimmons.com (2018 trade-magazine franchise/business-opportunity contact, not a customer contact for the Albuquerque store); john.americasmatt@gmail.com (Front Range franchise terms page, wrong location); americasmattressone@gmail.com (Santa Maria CA store via Cylex, wrong location)"
+      },
+      {
+        "email": null,
+        "name": "TEMA Furniture",
+        "source": "Own-site contact page (temafurniture.com/pages/contact, fetched fresh) publishes address, hours and a Service Request Form only - no email address. Rejected: admin@temafurniture.com (aifindme.com only, claiming it was read from the own site - contradicted by the fresh fetch of the own-site contact page); Prospeo email-format pages (broker, individual emails only)"
+      },
+      {
+        "email": "customer.service@tempurpedic.com",
+        "name": "Tempur-Pedic Flagship Store",
+        "source": "Tempur-Pedic's own product owner manuals publish 'Send an email to customer.service@tempurpedic.com' alongside the 1-800-821-6621 customer service line (Ergo Extend / ProAdapt manuals); corroborated by PissedConsumer ('Most Popular TempurPedic Email Address: customer.service@tempurpedic.com') and ComplaintsBoard. Caveat: brand-wide customer service inbox, not the Albuquerque store specifically - same class as the Lee Michaels precedent. Rejected: webmaster@tempurpedic.com (webmaster inbox); marketing@tempurpedic.com (marketing); investor.relations@tempurpedic.com (investor relations)"
+      },
+      {
+        "email": null,
+        "name": "Sleep Number",
+        "source": "No current published email: PissedConsumer's Sleep Number help center states 'no Sleep Number email address is provided on the website for customer support' - the current site routes written contact through live chat and forms. Rejected: customerservice@selectcomfort.com (appears only in ~14-year-old assembly guides on support.sleepnumber.com for the defunct Select Comfort brand name, pre-2017 rebrand; mailbox currency unverifiable); commercialsales@sleepnumber.com (commercial sales inbox, PissedConsumer aggregate)"
+      }
+    ],
+    "keyword": "best mattress store in albuquerque",
+    "slug": "best-mattress-store-in-albuquerque"
+  }
+]

@@ -1,0 +1,109 @@
+[
+  {
+    "businesses": [
+      {
+        "email": "iscreamicecreamabq@gmail.com",
+        "name": "I Scream Ice Cream",
+        "source": "Own site iscreamicecreamabq.com (fetched directly, HTTP 200): 'For inquiries and bookings please email us today at iscreamicecreamabq@gmail.com', repeated for birthday parties/events ('email IScreamicecreamabq@gmail.com'). Note: the Canva URL in the batch data (iscreamicecreamabq.my.canva.site) returns 404; the live own site is iscreamicecreamabq.com"
+      },
+      {
+        "email": "orders@goldencrown.biz",
+        "name": "Golden Crown Panaderia",
+        "source": "Re-verified for batch AR: same published contact as batch AO - own site goldencrown.biz/policies/contact-information: 'Contact information' block lists Trade name: Golden Crown Panaderia, Phone: +5052432424, Email: orders@goldencrown.biz, Physical address: 1103 Mountain Rd NW, Albuquerque NM 87102"
+      },
+      {
+        "email": null,
+        "name": "Mrs. Sprinkles Ice Cream",
+        "source": "Own site mrssprinkles.com (fetched directly, HTTP 200): no email address and no mailto link anywhere on the site; contact is via the site's contact form and 'Call the Shop' (505) 489-6137 only. Search results likewise show address/phone only, so null"
+      },
+      {
+        "email": "contact@frostgelato.com",
+        "name": "Frost Gelato ABQ Uptown",
+        "source": "Crunchbase company profile for Frost Gelato (approved directory): 'Contact Email contact@frostgelato.com'. Caveat: company-wide general contact (HQ Tucson, AZ); the ABQ Uptown location page on the own site frostgelato.com masks its email in the search index and the own site has no contact page (frostgelato.com/contact/ and /contact-us/ both 404), so no ABQ-specific email is verifiable. Rejected: careers@frostgelato.com (jobs inbox, own-site careers page); ContactOut individual staff emails (email-format broker)"
+      },
+      {
+        "email": "info@thepaletabar.com",
+        "name": "The Paleta Bar",
+        "source": "Own site thepaletabar.com (fetched directly, HTTP 200): footer 'Contact' block shows a mailto link 'Info@thepaletabar.com' alongside the Albuquerque phone +1 (505) 975-7674; the same address is the mailing-list form's recipient"
+      },
+      {
+        "email": null,
+        "name": "The Candy Lady",
+        "source": "Own site thecandylady.com/contact-us/ (fetched directly, HTTP 200): no email address and no mailto link anywhere on the page; contact is by phone (505) 243-6239 / form only. Directories (Wanderlog, YellowPages, chocolatenearyou) likewise list phone and website only, so null"
+      },
+      {
+        "email": "info@burquebakehouse.com",
+        "name": "The Burque Bakehouse",
+        "source": "Own site burquebakehouse.com/about (search-index copy of the own site, crawled 1 day ago): 'Questions or additional information: info@burquebakehouse.com', with the 640 Broadway Blvd SE, Albuquerque NM 87102 address and (505) 234-6294. Corroborated by ThreeBestRated '3 Best Bakeries in Albuquerque, NM' contact block. Rejected: the albuquerquenewstimes.com 'wholesale/support' pages (AI-generated spam with fake toll-free numbers, not the business's own site); support@burquebakehouse.com and wholesale-support@burquebakehouse.com appear only on those spam pages, not on the bakery's own site"
+      },
+      {
+        "email": null,
+        "name": "La Michoacana De Paquime",
+        "source": "Facebook-only business (facebook.com/lamichoacanadepaquimeabq); no email published anywhere. Own web presence is Facebook only; directories (tablefifty-two, Restaurantji, LIVIN.in, Wanderlog) all list phone (505) 266-3408 and address only, so null"
+      },
+      {
+        "email": "YummysABQ@gmail.com",
+        "name": "Yummy's Mini Donuts and Ice Cream",
+        "source": "Own site yummysabq.square.site (fetched directly, HTTP 200): the site's contact/social block lists email 'YummysABQ@gmail.com'. Rejected: hi@mystore.com on the same page (Square template placeholder, not a business contact)"
+      },
+      {
+        "email": "info@heidisraspberryfarm.com",
+        "name": "Heidi's Ice Cream Shop",
+        "source": "Own site heidisjamfactory.com/pages/contact-us/ (fetched directly, HTTP 200): 'Questions, concerns, need help? Let us know! We do our best to respond to emails within 24-48 hrs during the work week. Heidi's info@heidisraspberryfarm.com (505) 898-1784 3427 Vassar Dr NE Albuquerque NM 87107'. Rejected: hello@themenectar.com on the site's /contact/ page (the theme developer ThemeNectar, not the business)"
+      }
+    ],
+    "keyword": "best dessert in albuquerque",
+    "slug": "best-dessert-in-albuquerque"
+  },
+  {
+    "businesses": [
+      {
+        "email": null,
+        "name": "Parnall Law Firm, LLC",
+        "source": "Re-checked for batch AR: same as batch AP - own site hurtcallbert.com (contact-us page + homepage, fetched directly): phone + contact form only, no published email. Terms and Conditions page 'Contact Us' shows a masked '[email protected]' placeholder, unusable. Rejected: Prospeo email-format page (email-format broker, pattern guesses only)"
+      },
+      {
+        "email": "caseintake@2keller.com",
+        "name": "Keller & Keller Injury Lawyers",
+        "source": "Re-verified for batch AR: same published contact as batch AP - own site 2keller.com/privacy-policy: 'contact us at: Keller & Keller ... Email: caseintake@2keller.com' in the firm's contact block. Caveat: firm-wide case-intake inbox, listed with the Indianapolis HQ address, not Albuquerque-specific. Rejected: marketing@2keller.com (media-inquiries inbox only); nick@mountainairweb.com (web developer, not the firm)"
+      },
+      {
+        "email": null,
+        "name": "Law Office of Adam Oakey, LLC",
+        "source": "Own site oakeylawoffice.com (fetched directly via browser, crawled 2026-11-11): 'GET IN TOUCH' block lists the 500 4th St NW #405 address and (505) 433-4953 only, no email anywhere on the site; the site is unreachable via curl (connection fails). Rejected: legalsecretary@oakeylawoffice.com (Manta listing only; Manta is not an approved directory); servicedirectory494@gmail.com (Manta unclaimed listing, directory-service artifact); BBB 'Email this Business' (address hidden behind a form)"
+      },
+      {
+        "email": "advice@nmlawgiant.com",
+        "name": "Law Giant Injury Lawyers",
+        "source": "Re-verified for batch AR: same published contact as batch AP - own site nmlawgiant.com (fetched directly): the firm's JSON-LD schema lists 'email': 'advice@nmlawgiant.com' with the 2440 Louisiana Blvd NE Ste 160, Albuquerque, NM 87110 address and (505) 900-0000"
+      },
+      {
+        "email": null,
+        "name": "Gauthier & Maier Law Firm, P.C.",
+        "source": "Re-checked for batch AR: same as batch AP - own site maierattorney.com (contact page + homepage + practice pages, fetched directly): phone (505) 226-3205 / (505) 226-0009 + contact form only, no published email anywhere on the site; no email in any reputable directory either, so null"
+      },
+      {
+        "email": null,
+        "name": "Lerner and Rowe Injury Attorneys",
+        "source": "Re-checked for batch AR: same as batch AP - own site lernerandrowe.com/contact-us (fetched directly): phone + contact form only, no displayed contact email. Rejected: southwestintake@lernerandrowe.com - a hidden form-routing value in the contact form's 'Incident Location' dropdown, not a published contact email, and regional rather than Albuquerque-specific; krowe@lernerandrowe.com is an individual (Kevin Rowe)"
+      },
+      {
+        "email": null,
+        "name": "Amador Law Firm, LLC",
+        "source": "Own site amadoresq.com (fetched directly, HTTP 200): the contact page and JSON-LD schema present rafael@amadoresq.com as the firm's contact email ('Email : rafael@amadoresq.com', with the 231 Sierra Dr SE Ste 4 address and (505) 550-9534). REJECTED: rafael@amadoresq.com is the founder/attorney Rafael Amador's individual email, and per this batch's rule (and the AP Caruso precedent rejecting the founder's individual email) individual attorney emails are not acceptable as the firm contact, so null"
+      },
+      {
+        "email": null,
+        "name": "Ron Bell Injury Lawyers",
+        "source": "Re-checked for batch AR: same as batch AP - own site ronbell.com (contact-us page + homepage + practice pages, fetched directly): phone (505) 898-2355 + free case evaluation form only, no published email. Rejected: Ron@898-bell.com - from 2013 EINPresswire press releases, the named individual attorney's email, not a general firm contact and not on the firm's own site"
+      },
+      {
+        "email": "info@whitenerlaw.com",
+        "name": "Whitener Law Firm",
+        "source": "Re-verified for batch AR: same published contact as batch AP - own site whitenerlaw.com/contact (fetched directly): contact block labeled 'Email:' with mailto link info@whitenerlaw.com, with the 4110 Cutler Ave NE, Albuquerque, NM 87110 address and (505) 242-3333"
+      }
+    ],
+    "keyword": "best slip and fall lawyer albuquerque",
+    "slug": "best-slip-and-fall-lawyer-albuquerque"
+  }
+]
