@@ -1,6 +1,6 @@
 # The Best Albuquerque
 
-> The Best Albuquerque is an independent directory of the best businesses in Albuquerque, New Mexico. It publishes hand researched top 10 lists built from real ratings and real customer reviews, with one real photo per business. No ads, no paid placements. 185 top 10 lists, 1754 businesses reviewed. Updated November 2026.
+> The Best Albuquerque is an independent directory of the best businesses in Albuquerque, New Mexico. It publishes hand researched top 10 lists built from real ratings and real customer reviews, with one real photo per business. No ads, no paid placements. 178 top 10 lists, 1692 businesses reviewed. Updated November 2026.
 
 Every list is ranked by one formula: rating times log10 of review count plus one. Businesses with under 20 reviews are flagged Limited reviews, never excluded. Rankings reflect public reviews, not professional endorsement.
 
@@ -50,7 +50,6 @@ Every list is ranked by one formula: rating times log10 of review count plus one
 - [Best Internal Medicine Doctors in Albuquerque](https://thebestalbuquerque.com/best-internal-medicine-doctors-in-albuquerque/): Top 10. Highest ranked: Dr. Jorge Sedas, MD (5.0, 30 reviews).
 - [Best Kids Dentist in Albuquerque](https://thebestalbuquerque.com/best-kids-dentist-in-albuquerque/): Top 10. Highest ranked: Smiles for Kids Dentistry & Orthodontics, East (4.5, 1359 reviews).
 - [Best Lasik Surgeon in Albuquerque](https://thebestalbuquerque.com/best-lasik-surgeon-in-albuquerque/): Top 10. Highest ranked: Dr. Robert F. Melendez, MD (5.0, 21 reviews).
-- [Best Neurosurgeon in Albuquerque](https://thebestalbuquerque.com/best-neurosurgeon-in-albuquerque/): Top 10. Highest ranked: Dr. Andrew Metzger, MD (4.5, 30 reviews).
 - [Best Oral Surgeons in Albuquerque](https://thebestalbuquerque.com/best-oral-surgeons-in-albuquerque/): Top 10. Highest ranked: Dr. Christopher Buttner, MD (5.0, 147 reviews).
 - [Best Orthopedic Hand Surgeons in Albuquerque](https://thebestalbuquerque.com/best-orthopedic-hand-surgeons-in-albuquerque/): Top 10. Highest ranked: Dr. Michael Shayne Hopkins, MD (5.0, 22 reviews).
 - [Best Orthopedic Surgeon in Albuquerque](https://thebestalbuquerque.com/best-orthopedic-surgeon-in-albuquerque/): Top 10. Highest ranked: Dr. Gehron Treme, MD (5.0, 34 reviews).
@@ -67,7 +66,6 @@ Every list is ranked by one formula: rating times log10 of review count plus one
 - [Best Acupuncture in Albuquerque](https://thebestalbuquerque.com/best-acupuncture-in-albuquerque/): Top 10. Highest ranked: Albuquerque Acupuncture & Integrative Medicine (4.8, 47 reviews).
 - [Best Assisted Living in Albuquerque](https://thebestalbuquerque.com/best-assisted-living-in-albuquerque/): Top 10. Highest ranked: Morada Quintessence (4.6, 123 reviews).
 - [Best Cancer Hospital in Albuquerque](https://thebestalbuquerque.com/best-cancer-hospital-in-albuquerque/): Top 10. Highest ranked: New Mexico Cancer Center (4.9, 58 reviews).
-- [Best Psychologist in Albuquerque](https://thebestalbuquerque.com/best-psychologist-in-albuquerque/): Top 10. Highest ranked: Walsh Counseling Services (4.8, 263 reviews).
 - [Best Rheumatologist in Albuquerque](https://thebestalbuquerque.com/best-rheumatologist-in-albuquerque/): Top 10. Highest ranked: Dr. Vijayalakshmi Kumar, MD (4.5, 42 reviews).
 - [Best Endocrinologist in Albuquerque](https://thebestalbuquerque.com/best-endocrinologist-in-albuquerque/): Top 10. Highest ranked: Dr. Kathleen Colleran, MD (5.0, 22 reviews).
 - [Best Gastroenterologist in Albuquerque](https://thebestalbuquerque.com/best-gastroenterologist-in-albuquerque/): Top 10. Highest ranked: Dr. Gabrielle Marie Adams, MD (5.0, 125 reviews).
@@ -118,17 +116,13 @@ Every list is ranked by one formula: rating times log10 of review count plus one
 - [Best Hotels in Albuquerque For Families](https://thebestalbuquerque.com/best-hotels-in-albuquerque-for-families/): Top 10. Highest ranked: Sandia Resort & Casino (4.2, 17642 reviews).
 - [Best Nightclub in Albuquerque](https://thebestalbuquerque.com/best-nightclub-in-albuquerque/): Top 10. Highest ranked: Sister (4.3, 2171 reviews).
 - [Best Places To Eat in Albuquerque](https://thebestalbuquerque.com/best-places-to-eat-in-albuquerque/): Top 10. Highest ranked: Fogo de Chão Brazilian Steakhouse (4.7, 7513 reviews).
-- [Best Food Albuquerque](https://thebestalbuquerque.com/best-food-albuquerque/): Top 10. Highest ranked: Fogo de Chão Brazilian Steakhouse (4.7, 7513 reviews).
 - [Best Steakhouse in Albuquerque](https://thebestalbuquerque.com/best-steakhouse-in-albuquerque/): Top 10. Highest ranked: Fogo de Chão Brazilian Steakhouse (4.7, 7513 reviews).
 - [Best Chicken Wings Albuquerque](https://thebestalbuquerque.com/best-chicken-wings-albuquerque/): Top 10. Highest ranked: Two Fools Tavern (4.6, 4079 reviews).
-- [Best Dinner Restaurants in Albuquerque](https://thebestalbuquerque.com/best-dinner-restaurants-in-albuquerque/): Top 10. Highest ranked: Fogo de Chão Brazilian Steakhouse (4.7, 7513 reviews).
-- [Best Food Places in Albuquerque](https://thebestalbuquerque.com/best-food-places-in-albuquerque/): Top 10. Highest ranked: Fogo de Chão Brazilian Steakhouse (4.7, 7513 reviews).
 - [Best Authentic Mexican Food in Albuquerque](https://thebestalbuquerque.com/best-authentic-mexican-food-in-albuquerque/): Top 10. Highest ranked: Frontier Restaurant (4.5, 11110 reviews).
 - [Best Mexican Food in Albuquerque](https://thebestalbuquerque.com/best-mexican-food-in-albuquerque/): Top 10. Highest ranked: Frontier Restaurant (4.5, 11110 reviews).
 - [Best Sandwich in Albuquerque](https://thebestalbuquerque.com/best-sandwich-in-albuquerque/): Top 10. Highest ranked: Cheba Hut (4.6, 2133 reviews).
 - [Best Food Trucks in Albuquerque](https://thebestalbuquerque.com/best-food-trucks-in-albuquerque/): Top 10. Highest ranked: Pop Pop's Italian Ice & Exotic Snacks (4.9, 751 reviews).
 - [Best New Restaurants in Albuquerque](https://thebestalbuquerque.com/best-new-restaurants-in-albuquerque/): Top 10. Highest ranked: Tasty Pot (4.5, 1023 reviews).
-- [Best Lunch in Albuquerque](https://thebestalbuquerque.com/best-lunch-in-albuquerque/): Top 10. Highest ranked: Fogo de Chão Brazilian Steakhouse (4.7, 7513 reviews).
 - [Best Thai in Albuquerque](https://thebestalbuquerque.com/best-thai-in-albuquerque/): Top 10. Highest ranked: Thai Spice (4.5, 1454 reviews).
 - [Best New Mexican Restaurants Albuquerque](https://thebestalbuquerque.com/best-new-mexican-restaurants-albuquerque/): Top 10. Highest ranked: Frontier Restaurant (4.5, 11110 reviews).
 - [Best Pho in Albuquerque](https://thebestalbuquerque.com/best-pho-in-albuquerque/): Top 10. Highest ranked: Basil Leaf Vietnamese Restaurant (4.6, 2470 reviews).
@@ -166,7 +160,6 @@ Every list is ranked by one formula: rating times log10 of review count plus one
 ## Legal Services
 - [Best Lawyers in Albuquerque](https://thebestalbuquerque.com/best-lawyers-in-albuquerque/): Top 10. Highest ranked: Glenn Smith Valdez (5.0, 2594 reviews).
 - [Best Motorcycle Accident Lawyer Albuquerque](https://thebestalbuquerque.com/best-motorcycle-accident-lawyer-albuquerque/): Top 10. Highest ranked: Parnall Law Firm, LLC (4.8, 1173 reviews).
-- [Best Personal Injury Lawyers Albuquerque](https://thebestalbuquerque.com/best-personal-injury-lawyers-albuquerque/): Top 10. Highest ranked: Parnall Law Firm, LLC (4.8, 1173 reviews).
 - [Best Slip And Fall Lawyer Albuquerque](https://thebestalbuquerque.com/best-slip-and-fall-lawyer-albuquerque/): Top 10. Highest ranked: Parnall Law Firm, LLC (4.8, 1173 reviews).
 - [Best Employment Lawyers in Albuquerque](https://thebestalbuquerque.com/best-employment-lawyers-in-albuquerque/): Top 10. Highest ranked: Morgan & Morgan (4.8, 297 reviews).
 - [Best Disability Lawyer in Albuquerque](https://thebestalbuquerque.com/best-disability-lawyer-in-albuquerque/): Top 10. Highest ranked: Bill Gordon & Associates (4.4, 236 reviews).
