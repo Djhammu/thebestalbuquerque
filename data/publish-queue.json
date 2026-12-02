@@ -1733,7 +1733,7 @@
           "top 10 best roofers albuquerque",
           "top 10 best roofers in albuquerque"
         ],
-        "status": "done",
+        "status": "skipped",
         "batch": "cl"
       },
       {
@@ -9529,8 +9529,8 @@
     ]
   },
   "summary": {
-    "done": 186,
+    "done": 185,
     "queued": 915,
-    "skipped": 5
+    "skipped": 6
   }
 }
