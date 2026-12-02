@@ -1,6 +1,6 @@
 # The Best Albuquerque
 
-> The Best Albuquerque is an independent directory of the best businesses in Albuquerque, New Mexico. It publishes hand researched top 10 lists built from real ratings and real customer reviews, with one real photo per business. No ads, no paid placements. 186 top 10 lists, 1764 businesses reviewed. Updated November 2026.
+> The Best Albuquerque is an independent directory of the best businesses in Albuquerque, New Mexico. It publishes hand researched top 10 lists built from real ratings and real customer reviews, with one real photo per business. No ads, no paid placements. 185 top 10 lists, 1754 businesses reviewed. Updated November 2026.
 
 Every list is ranked by one formula: rating times log10 of review count plus one. Businesses with under 20 reviews are flagged Limited reviews, never excluded. Rankings reflect public reviews, not professional endorsement.
 
@@ -92,7 +92,6 @@ Every list is ranked by one formula: rating times log10 of review count plus one
 - [Best Internet Provider in Albuquerque](https://thebestalbuquerque.com/best-internet-provider-in-albuquerque/): Top 10. Highest ranked: Ezee Fiber (4.9, 1871 reviews).
 - [Best Pest Control Albuquerque](https://thebestalbuquerque.com/best-pest-control-albuquerque/): Top 10. Highest ranked: Insight Pest Control Albuquerque (4.9, 3275 reviews).
 - [Best Carpet Cleaners in Albuquerque](https://thebestalbuquerque.com/best-carpet-cleaners-in-albuquerque/): Top 10. Highest ranked: COIT Cleaning and Restoration (4.8, 625 reviews).
-- [Best Roofers in Albuquerque](https://thebestalbuquerque.com/best-roofers-in-albuquerque/): Top 10. Highest ranked: Ridgeview Roofing & Restoration (5.0, 287 reviews).
 - [Best Solar Companies in Albuquerque](https://thebestalbuquerque.com/best-solar-companies-in-albuquerque/): Top 10. Highest ranked: Affordable Solar (4.9, 377 reviews).
 - [Best Dry Cleaner in Albuquerque](https://thebestalbuquerque.com/best-dry-cleaner-in-albuquerque/): Top 10. Highest ranked: The Cleanery (4.9, 1438 reviews).
 - [Best Hvac Companies in Albuquerque](https://thebestalbuquerque.com/best-hvac-companies-in-albuquerque/): Top 10. Highest ranked: Wagner Mechanical (4.7, 7199 reviews).
