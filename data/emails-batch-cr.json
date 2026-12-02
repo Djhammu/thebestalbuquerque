@@ -1,0 +1,164 @@
+[
+  {
+    "businesses": [
+      {
+        "email": null,
+        "name": "Wagner Mechanical",
+        "source": "Own site wagnermechanical.com (homepage, /contact-us/, /about-us/) publishes phone and form only; no email in any directory (broker pages only, rejected)"
+      },
+      {
+        "email": "info@tlcplumbing.com",
+        "name": "TLC Plumbing, Heating, Cooling & Electrical",
+        "source": "Own site privacy policy lists Email: info@tlcplumbing.com, corroborated by the ThreeBestRated contact block for the Albuquerque location; comments@tlcplumbing.com also appears in the company's own press releases"
+      },
+      {
+        "email": "info@abqplumbing.com",
+        "name": "Albuquerque Plumbing, Heating & Cooling",
+        "source": "Own site contact page mailto link"
+      },
+      {
+        "email": null,
+        "name": "Signature Heating, Cooling & Plumbing",
+        "source": "Own site signaturecomfort.com (homepage and /contact/) publishes phone and form only; no email in any directory (broker pages only, rejected)"
+      },
+      {
+        "email": "support@bcarlson.com",
+        "name": "B. Carlson Heating, Cooling & Plumbing, Inc.",
+        "source": "Own site JSON-LD business email and ContactPoint customer service email"
+      },
+      {
+        "email": null,
+        "name": "Kidzz Mechanical",
+        "source": "Own site kidzzusa.com publishes phone and form only; privacy policy lists Email as 'Contact Form'; no email in any directory"
+      },
+      {
+        "email": null,
+        "name": "Pen Pals Cooling Heating Plumbing",
+        "source": "Own site callpenpals.com returns 403 from the VM; search-indexed copies of the site show phone and form only; no email published anywhere"
+      },
+      {
+        "email": "service@aac-nm.com",
+        "name": "Anderson Air Corps Heating & Cooling",
+        "source": "Own site contact page mailto link, labelled Email"
+      },
+      {
+        "email": "info@thompsonnm.com",
+        "name": "Thompson Heating & Air Conditioning",
+        "source": "Own site mailto link"
+      },
+      {
+        "email": "info@mgpmechanical.com",
+        "name": "MGP Mechanical",
+        "source": "Own site /contact-us/ page JSON-LD business email"
+      },
+      {
+        "email": "scott@aircarenm.com",
+        "name": "Air Care New Mexico",
+        "source": "Own site footer 'Email Us' mailto link; the business's only published email (owner's inbox)"
+      },
+      {
+        "email": "number1plumbing@gmail.com",
+        "name": "Number One Plumbing, A/C, Solar & Electric",
+        "source": "Own site JSON-LD business email; the business's only published email"
+      },
+      {
+        "email": null,
+        "name": "Moore Quality Air",
+        "source": "Own site moorequalityair.com publishes phone and form only; no email in any directory (the steve.moorequalityair@gmail.com address belongs to a different Carlsbad CA business and was rejected)"
+      },
+      {
+        "email": "mgustafsonhcp@outlook.com",
+        "name": "Gustafson's Heating, Cooling & Plumbing",
+        "source": "Own site JSON-LD business email; the business's only published email (owner's Outlook inbox)"
+      },
+      {
+        "email": "service@homerunplumb.com",
+        "name": "HomeRun Plumbing Heating and Cooling",
+        "source": "Own site mailto link"
+      }
+    ],
+    "keyword": "best hvac companies in albuquerque",
+    "slug": "best-hvac-companies-in-albuquerque"
+  },
+  {
+    "businesses": [
+      {
+        "email": "info@24hourfloodpros.com",
+        "name": "24 Hour Flood Pros of Albuquerque",
+        "source": "Own site mailto link"
+      },
+      {
+        "email": "info@americanrestorationnm.com",
+        "name": "American Restoration Water & Fire LLC of Albuquerque",
+        "source": "Own site contact page JSON-LD business email, also shown on service pages"
+      },
+      {
+        "email": null,
+        "name": "Next Level Restoration and Remodel LLC",
+        "source": "Own site nextlevelrr.com (homepage, /contact-us/) publishes phone and form only; no email in any directory"
+      },
+      {
+        "email": null,
+        "name": "Paul Davis Restoration of New Mexico",
+        "source": "Own site new-mexico.pauldavis.com returns 403 from the VM; no general email published anywhere (individual employee emails in a state contract document and the Jacksonville HQ contact were rejected)"
+      },
+      {
+        "email": null,
+        "name": "STOP Restoration of Albuquerque",
+        "source": "Own site stopabq.com unreachable from the VM (000); no general email published anywhere (tucker@stopabq.com is a named employee's email on a GSA contractor record, not the business's own-site contact, rejected)"
+      },
+      {
+        "email": null,
+        "name": "SERVPRO of NE Albuquerque",
+        "source": "Own site servpro.com location pages publish phone only; no email published anywhere"
+      },
+      {
+        "email": null,
+        "name": "Rockefeller's Cleaning & Restoration Company",
+        "source": "Own site rockefellerscleaning.com publishes phone only; press releases list 'Email: Send Email' (a form link, no address); no email in any directory"
+      },
+      {
+        "email": null,
+        "name": "AAA Restoration & Construction Services, Inc",
+        "source": "Own site aaarestorationnm.com (homepage and /contact/) publishes phone and form only; no email in any directory"
+      },
+      {
+        "email": null,
+        "name": "Archuleta Restoration and Remodel",
+        "source": "Own site archuletarestore.com publishes phone and form only; no email in any directory"
+      },
+      {
+        "email": "admin@unitedrestorationusa.com",
+        "name": "United Restoration And Improvement LLC",
+        "source": "Own site mailto link"
+      },
+      {
+        "email": "ReliableRestorationNM@gmail.com",
+        "name": "Reliable Restoration NM",
+        "source": "Own site 'Contact Us' blocks on multiple blog pages; the business's only published email"
+      },
+      {
+        "email": "justin.quintana@dwellsmithllc.com",
+        "name": "Dwellsmith LLC",
+        "source": "Own site contact page mailto link; the business's only published email (owner's inbox)"
+      },
+      {
+        "email": null,
+        "name": "ServiceMaster Fire & Water Restoration of Albuquerque",
+        "source": "Own site albuquerqueservicemaster.com (homepage and /contact/) publishes phone and form only; corporate servicemasterrestore.com also uses phone/form only; no email published anywhere"
+      },
+      {
+        "email": "hello@us.belfor.com",
+        "name": "BELFOR Property Restoration (Albuquerque)",
+        "source": "BELFOR USA general contact email on the company's Trustpilot business profile; the ABQ office itself publishes no email (own site uses forms only)"
+      },
+      {
+        "email": null,
+        "name": "Bear Restoration",
+        "source": "Own site bearrestoration.com publishes phone and form only; no email in any directory (broker pages only, rejected)"
+      }
+    ],
+    "keyword": "best water damage restoration in albuquerque",
+    "slug": "best-water-damage-restoration-in-albuquerque"
+  }
+]

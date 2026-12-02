@@ -83,6 +83,26 @@
         "name": "Roof Repair Today",
         "email": "mb@roofrepair-today.com",
         "source": "Own site roofrepairtoday.com (fetched directly): homepage contact button links mailto:mb@roofrepair-today.com. Address on the business own domain; presented as the site contact button."
+      },
+      {
+        "name": "Green Mountain Contractors, Inc.",
+        "email": "greenmountainoffice@gmail.com",
+        "source": "Business's own site (greenmountaincontractors.com, fetched live 2026-12-02, HTTP 200): contact block lists 'Headquarter Office: 117 Richmond Dr SE Suite A, Albuquerque, NM 87106' with 'Email: greenmountainoffice@gmail.com' (mailto link), plus 'Contact Albuquerque/Santa Fe (505) 205-9328' and 'Las Cruces Office: (575) 520-1190'. The company's ONLY published email anywhere, tied to the Albuquerque headquarter office. No caveat beyond it being a Gmail address."
+      },
+      {
+        "name": "Altitude Roofing",
+        "email": "Info@altituderoofingnm.com",
+        "source": "The company's own article 'Best Commercial Roofing Material for Your Albuquerque Property' (locantotech.com, published 2025-03-12, written in Altitude Roofing's own voice): 'Call us at +1 505-887-7663, or email us at Info@altituderoofingnm.com'. General inbox on the company's own domain. Caveat: the own site (altituderoofingnm.com) returns 000 from this VM so it could not be fetched directly, and the search-indexed copy of the own site (crawled 2026-11-13) lists phone/form only; the Owens Corning contractor profile for Altitude Roofing LLC also lists an Email contact for the company. No other published email found."
+      },
+      {
+        "name": "RMC Roofing & Construction",
+        "email": "support.dept@rmcroofingnm.com",
+        "source": "Business's own site (rmcroofingnm.com, fetched live 2026-12-02, HTTP 200): JSON-LD structured data for the RoofingContractor lists \"email\": \"support.dept@rmcroofingnm.com\" with the 2326 Don Andres Rd SW address and (505) 675-1875. It is the ONLY email address anywhere in the homepage HTML. Caveat: department-flavoured local part, but it is the business's only published email \u2014 the only-published-email exception applies."
+      },
+      {
+        "name": "1 Triple J Roofing",
+        "email": "miriam@1triplej.com",
+        "source": "The company's own press release 'High Desert Weather Prompts Increased Focus on Property Drainage Systems in New Mexico' (PressAdvantage, syndicated to Axcess News and others): contact block lists 'Email: miriam@1triplej.com' with (505) 657-5170 and 6149 Edith Blvd NE Unit E, Albuquerque, NM 87107. Caveat: named person's inbox (Miriam) on the company's own domain, published as the company contact in its own press release \u2014 the Will Ferguson own-press-release precedent; the own site (no1triplejroofing.com homepage and contact page, fetched live 2026-12-02) publishes no email at all, so this is the company's only published email. Note: the press release phone (505) 657-5170 differs from the batch phone (505) 234-6400 (Google Maps profile)."
       }
     ]
   }
