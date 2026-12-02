@@ -337,7 +337,7 @@
         "aliases": [
           "best neurosurgeons in albuquerque"
         ],
-        "status": "done",
+        "status": "skipped",
         "batch": null
       },
       {
@@ -868,7 +868,7 @@
         "keyword": "best psychologist in albuquerque",
         "slug": "best-psychologist-in-albuquerque",
         "aliases": [],
-        "status": "done",
+        "status": "skipped",
         "batch": "am"
       },
       {
@@ -1387,7 +1387,7 @@
           "top 10 best albuquerque personal injury lawyers",
           "top 10 best personal injury lawyers in albuquerque"
         ],
-        "status": "done",
+        "status": "skipped",
         "batch": "ap"
       },
       {
@@ -4222,7 +4222,7 @@
           "best dinner restaurants in albuquerque nm",
           "best restaurants in albuquerque for dinner"
         ],
-        "status": "done",
+        "status": "skipped",
         "batch": "bg"
       },
       {
@@ -4424,7 +4424,7 @@
           "best nm food albuquerque",
           "best nm food in albuquerque"
         ],
-        "status": "done",
+        "status": "skipped",
         "batch": "bc"
       },
       {
@@ -4449,7 +4449,7 @@
         "aliases": [
           "best food places albuquerque"
         ],
-        "status": "done",
+        "status": "skipped",
         "batch": "bg"
       },
       {
@@ -4955,7 +4955,7 @@
           "best lunches in albuquerque",
           "best restaurants in albuquerque for lunch"
         ],
-        "status": "done",
+        "status": "skipped",
         "batch": "bm"
       },
       {
@@ -9529,8 +9529,8 @@
     ]
   },
   "summary": {
-    "done": 185,
+    "done": 178,
     "queued": 915,
-    "skipped": 6
+    "skipped": 13
   }
 }
