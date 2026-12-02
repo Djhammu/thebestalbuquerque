@@ -1,1 +1,38 @@
-[{"businesses":[{"email":null,"name":"Ridgeview Roofing & Restoration","source":"Own site (ridgeviewroofs.com) publishes phone + web form only — full homepage text checked, no email anywhere; no email in any directory (ThreeBestRated, Owens Corning, ServiceAgent, Today's Homeowner all phone only)"},{"email":"Admin@teamcustomus.com","name":"Custom Roofing Consulting and Construction","source":"Own site Terms and Conditions page, direct fetch: 'By email: Admin@teamcustomus.com' (teamcustomus.com/terms-and-conditions/)"},{"email":"info@nationalroofing.com","name":"National Roofing","source":"Own site footer mailto, direct fetch (nationalroofing.com)"},{"email":"info@invroofing.com","name":"INVigorate Roofing","source":"Own site contact list with envelope icon, direct fetch (invroofing.com)"},{"email":null,"name":"Doyle Roof Masters Inc","source":"Own site (doyleroofmasters.com) unreachable from this VM (returns empty); all directories phone only (Owens Corning, FourBest, OpenBook Local) — no email published anywhere found"},{"email":"contact@premiumroofingnm.com","name":"Premium Roofing","source":"Own site header mailto, direct fetch (premiumroofingnm.com)"},{"email":"elevationroofingcompany@gmail.com","name":"Elevation Roofing & Solar","source":"Own site homepage mailto link 'Free Quote Request', direct fetch (elevationroofingnm.com) — the company's only published email, a Gmail displayed as its contact"},{"email":"office@paramountroofingnm.com","name":"Paramount Roofing","source":"Own-site JSON-LD business email, direct fetch (paramountroofingnm.com)"},{"email":"info@allseasonsroofingandcontracting.com","name":"All Seasons Roofing Albuquerque","source":"Own site contact block, search-indexed copy of allseasonsroofer.com (site returns empty reply from this VM; Satellite precedent — same email shown consistently on the homepage and the Angel Fire, Los Lunas, Belen and Carnuel pages)"},{"email":null,"name":"Rhino Roofing","source":"Own site (rhinoroofingabq.com) shows only the user@domain.com placeholder; no real email published anywhere found"}],"keyword":"best roofers in albuquerque","slug":"best-roofers-in-albuquerque"},{"businesses":[{"email":"peter@walshnm.com","name":"Walsh Counseling Services","source":"ThreeBestRated contact block for the practice, direct fetch verified (threebestrated.com/therapists-in-albuquerque-nm) — clinical director Peter Walsh's named inbox, the practice's only published general contact email; own site (walshcounseling.com) publishes no general email, only a jobs/internship inbox"},{"email":"kelcie@riseabovetherapy.org","name":"Rise Above Therapy","source":"Own-site JSON-LD business email, direct fetch (riseabovetherapy.org) — founder/therapist Kelcie Jimenez's named inbox, the practice's only published email (Amador precedent); admin@riseabovetherapy.org appears only as a hidden form-routing emailTo value and was rejected per the Il Vicino / Lerner & Rowe precedent"},{"email":null,"name":"Radix Therapy","source":"No website — radixtherapy.com is a GoDaddy parked domain for sale; no email published in any directory"},{"email":"mgmt@healthyfamiliesabq.com","name":"Healthy Families of Albuquerque LLC","source":"Own-site JSON-LD business email, direct fetch (healthyfamiliesabq.com); also listed on the ThreeBestRated contact block"},{"email":"admin@thrivecounselingabq.com","name":"Thrive Counseling Services","source":"Own site homepage displayed mailto link, direct fetch (thrivecounselingabq.com)"},{"email":"info@essentialmentalhealth.org","name":"Essential Mental Health","source":"Own site team page, displayed as the practice's general contact ('Please contact one of the therapists below... info@essentialmentalhealth.org'), direct fetch (essentialmentalhealth.org/meet-the-team-draft/); admin@essentialmentalhealth.org is also published on the same page for client-related questions via the Office Manager"}],"keyword":"best marriage counselors in albuquerque","slug":"best-marriage-counselors-in-albuquerque"}]
+[
+  {
+    "businesses": [
+      {
+        "email": "peter@walshnm.com",
+        "name": "Walsh Counseling Services",
+        "source": "ThreeBestRated contact block for the practice, direct fetch verified (threebestrated.com/therapists-in-albuquerque-nm) \u2014 clinical director Peter Walsh's named inbox, the practice's only published general contact email; own site (walshcounseling.com) publishes no general email, only a jobs/internship inbox"
+      },
+      {
+        "email": "kelcie@riseabovetherapy.org",
+        "name": "Rise Above Therapy",
+        "source": "Own-site JSON-LD business email, direct fetch (riseabovetherapy.org) \u2014 founder/therapist Kelcie Jimenez's named inbox, the practice's only published email (Amador precedent); admin@riseabovetherapy.org appears only as a hidden form-routing emailTo value and was rejected per the Il Vicino / Lerner & Rowe precedent"
+      },
+      {
+        "email": null,
+        "name": "Radix Therapy",
+        "source": "No website \u2014 radixtherapy.com is a GoDaddy parked domain for sale; no email published in any directory"
+      },
+      {
+        "email": "mgmt@healthyfamiliesabq.com",
+        "name": "Healthy Families of Albuquerque LLC",
+        "source": "Own-site JSON-LD business email, direct fetch (healthyfamiliesabq.com); also listed on the ThreeBestRated contact block"
+      },
+      {
+        "email": "admin@thrivecounselingabq.com",
+        "name": "Thrive Counseling Services",
+        "source": "Own site homepage displayed mailto link, direct fetch (thrivecounselingabq.com)"
+      },
+      {
+        "email": "info@essentialmentalhealth.org",
+        "name": "Essential Mental Health",
+        "source": "Own site team page, displayed as the practice's general contact ('Please contact one of the therapists below... info@essentialmentalhealth.org'), direct fetch (essentialmentalhealth.org/meet-the-team-draft/); admin@essentialmentalhealth.org is also published on the same page for client-related questions via the Office Manager"
+      }
+    ],
+    "keyword": "best marriage counselors in albuquerque",
+    "slug": "best-marriage-counselors-in-albuquerque"
+  }
+]
