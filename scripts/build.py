@@ -25,7 +25,7 @@ BUILD_DATE_STR = _BUILD_TODAY.strftime("%B %d, %Y").replace(" 0", " ")
 ROOT = Path(__file__).resolve().parent.parent
 DATA_DIR = ROOT / "data"
 OUT = ROOT / "public"
-BATCHES = ["batch-%s" % c for c in "abcdefghijklmnopqrstuvwxyz"] + ["batch-aa", "batch-ab", "batch-ac", "batch-ad", "batch-ae", "batch-af", "batch-ag", "batch-ah", "batch-ai", "batch-aj", "batch-ak", "batch-al", "batch-am", "batch-an", "batch-ao", "batch-ap", "batch-aq", "batch-ar", "batch-as", "batch-at", "batch-au", "batch-av", "batch-aw", "batch-ax", "batch-ay", "batch-az", "batch-ba", "batch-bb", "batch-bc", "batch-bd", "batch-be", "batch-bf", "batch-bg", "batch-bh", "batch-bi", "batch-bj", "batch-bk", "batch-bl", "batch-bm", "batch-bn", "batch-bo", "batch-bp", "batch-bq", "batch-br", "batch-bs", "batch-bt", "batch-bu", "batch-bv", "batch-bw", "batch-bx", "batch-by", "batch-bz", "batch-ca", "batch-cb", "batch-cc", "batch-cd", "batch-ce", "batch-cf", "batch-cg", "batch-ch", "batch-ci", "batch-cj", "batch-ck", "batch-cl", "batch-cm", "batch-cn", "batch-co", "batch-cp"]
+BATCHES = ["batch-%s" % c for c in "abcdefghijklmnopqrstuvwxyz"] + ["batch-aa", "batch-ab", "batch-ac", "batch-ad", "batch-ae", "batch-af", "batch-ag", "batch-ah", "batch-ai", "batch-aj", "batch-ak", "batch-al", "batch-am", "batch-an", "batch-ao", "batch-ap", "batch-aq", "batch-ar", "batch-as", "batch-at", "batch-au", "batch-av", "batch-aw", "batch-ax", "batch-ay", "batch-az", "batch-ba", "batch-bb", "batch-bc", "batch-bd", "batch-be", "batch-bf", "batch-bg", "batch-bh", "batch-bi", "batch-bj", "batch-bk", "batch-bl", "batch-bm", "batch-bn", "batch-bo", "batch-bp", "batch-bq", "batch-br", "batch-bs", "batch-bt", "batch-bu", "batch-bv", "batch-bw", "batch-bx", "batch-by", "batch-bz", "batch-ca", "batch-cb", "batch-cc", "batch-cd", "batch-ce", "batch-cf", "batch-cg", "batch-ch", "batch-ci", "batch-cj", "batch-ck", "batch-cl", "batch-cm", "batch-cn", "batch-co", "batch-cp", "batch-cq", "batch-cr"]
 SITE_NAME = "The Best Albuquerque"
 DOMAIN = "https://thebestalbuquerque.com"
 UPDATED = "November 2026"
@@ -136,7 +136,10 @@ CATEGORIES = [
                   "best internet provider in albuquerque",
                   "best pest control albuquerque",
                   "best carpet cleaners in albuquerque",
-                  "best solar companies in albuquerque"]},
+                  "best solar companies in albuquerque",
+                  "best dry cleaner in albuquerque",
+                  "best hvac companies in albuquerque",
+                  "best water damage restoration in albuquerque"]},
     {"slug": "restaurants-and-hotels", "name": "Restaurants and Hotels",
      "tag": "Eat well, sleep well",
      "desc": ("From green chile breakfasts to date night dinners, and a good "
@@ -238,7 +241,8 @@ CATEGORIES = [
      "keywords": ["best asian massage albuquerque",
                   "best spa in albuquerque",
                   "best barber in albuquerque",
-                  "best gyms in albuquerque"]},
+                  "best gyms in albuquerque",
+                  "best massage therapist albuquerque"]},
     {"slug": "education", "name": "Education",
      "tag": "Learn and grow in Albuquerque",
      "desc": ("Daycares, schools and learning centers in Albuquerque, ranked "
@@ -451,7 +455,11 @@ LATEST_KEYWORDS = ["best commercial truck dealerships albuquerque",
                    "best clinical psychologists in albuquerque",
                    "best apartments albuquerque",
                    "best sushi in albuquerque",
-                   "best solar companies in albuquerque"]
+                   "best solar companies in albuquerque",
+                   "best massage therapist albuquerque",
+                   "best dry cleaner in albuquerque",
+                   "best hvac companies in albuquerque",
+                   "best water damage restoration in albuquerque"]
 
 # ---------------------------------------------------------------- helpers
 def slugify(keyword: str) -> str:
