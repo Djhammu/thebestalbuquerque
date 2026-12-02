@@ -1686,8 +1686,8 @@
           "best rated hvac company albuquerque",
           "what are the best hvac companies in albuquerque"
         ],
-        "status": "queued",
-        "batch": null
+        "status": "done",
+        "batch": "cr"
       },
       {
         "keyword": "best hvac company albuquerque rio rancho",
@@ -1840,8 +1840,8 @@
           "best dry cleaners albuquerque",
           "best dry cleaners in albuquerque"
         ],
-        "status": "queued",
-        "batch": null
+        "status": "done",
+        "batch": "cq"
       },
       {
         "keyword": "best electrical repair companies albuquerque",
@@ -2597,8 +2597,8 @@
         "keyword": "best water damage restoration in albuquerque",
         "slug": "best-water-damage-restoration-in-albuquerque",
         "aliases": [],
-        "status": "queued",
-        "batch": null
+        "status": "done",
+        "batch": "cr"
       }
     ],
     "Cars and Dealerships": [
@@ -7133,8 +7133,8 @@
           "albuquerque best massage therapist near me albuquerque nm",
           "best massage therapist near me albuquerque nm"
         ],
-        "status": "queued",
-        "batch": null
+        "status": "done",
+        "batch": "cq"
       },
       {
         "keyword": "best med spa in albuquerque",
@@ -9529,8 +9529,8 @@
     ]
   },
   "summary": {
-    "done": 182,
-    "queued": 919,
+    "done": 186,
+    "queued": 915,
     "skipped": 5
   }
 }
