@@ -1,36 +1,5 @@
 [
   {
-    "keyword": "best psychologist in albuquerque",
-    "slug": "best-psychologist-in-albuquerque",
-    "businesses": [
-      {
-        "name": "Walsh Counseling Services",
-        "email": "peter@walshnm.com",
-        "source": "ThreeBestRated 3 Best Therapists in Albuquerque, NM (crawled 5 days ago): contact block lists peter@walshnm.com with the 2155 Louisiana Blvd NE Suite 4200 address and (505) 266-0441. Caveat: the clinical director Peter Walsh work email on the practice alternate domain walshnm.com (own site privacy page says the notice is available at walshnm.com); own site walshcounseling.com itself publishes no email, contact is via form only. Golden Pride precedent: a personal email published by ThreeBestRated as the business contact is accepted."
-      },
-      {
-        "name": "Thrive Counseling Services",
-        "email": "admin@thrivecounselingabq.com",
-        "source": "Own site thrivecounselingabq.com/careers (fetched directly): mailto:admin@thrivecounselingabq.com, also shown as a contact button on the site. Caveat: the address appears on the Careers page (resume submissions); it is the practice admin email on its own domain, no general contact email is published elsewhere on the site."
-      },
-      {
-        "name": "Healthy Families of Albuquerque LLC",
-        "email": "Mgmt@HealthyFamiliesABQ.com",
-        "source": "Own site healthyfamiliesabq.com (fetched directly): JSON-LD structured data lists \"email\": \"Mgmt@HealthyFamiliesABQ.com\" for Healthy Families of Albuquerque, LLC. Corroborated by ThreeBestRated 3 Best Therapists in Albuquerque, which lists mgmt@healthyfamiliesabq.com for the same practice."
-      },
-      {
-        "name": "Dr. Vicki Handfield, PsyD",
-        "email": "vhandfield@gmail.com",
-        "source": "Own site drvickihandfield.com (fetched directly): JSON-LD structured data lists \"email\": \"vhandfield@gmail.com\" and \"contactEmail\": \"vhandfield@gmail.com\" for the practice at 1100 Alameda Blvd Ste 1. Judgment call: solo practitioner, this is the contact her own professional site publishes; it is a Gmail, not a practice-domain address, and it is the individual clinician own contact rather than a practice-level address."
-      },
-      {
-        "name": "Thriveworks Counseling & Therapy Albuquerque",
-        "email": null,
-        "source": "Own site thriveworks.com Albuquerque location pages list the 6200 Seagull St NE Suite C address and (505) 596-4314 with a booking form only - no published email for this location; corporate contact is form/phone-only, so null."
-      }
-    ]
-  },
-  {
     "keyword": "best roofing albuquerque",
     "slug": "best-roofing-albuquerque",
     "businesses": [

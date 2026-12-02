@@ -1,1 +1,58 @@
-[{"businesses":[{"email":"contact@forthepeople.com","name":"Morgan & Morgan","source":"Firm's own website forthepeople.com (Blog Editorial Policy page) lists contact@forthepeople.com as the firm's contact email; also shown in ThreeBestRated contact blocks for multiple Morgan & Morgan offices. Firm-wide general inbox, not Albuquerque-specific (caveat)"},{"email":null,"name":"Law Offices of Erika E. Anderson","source":"Only published email is eea@eandersonlaw.com (the attorney's initials inbox) on the firm's own site contact block and its own Facebook page. Individual attorney email, rejected per the AP rule, so null"},{"email":"info@buchananlawnm.com","name":"Buchanan Law Firm, LLC","source":"Trustindex business FAQ for Buchanan Law Firm lists info@buchananlawnm.com alongside the firm's correct phone and website. Caveat: single directory source; the firm's own site buchananlawnm.com is unreachable from the VM (connection error) and its 'contact us by e-mail' link is masked in every fetch, so the address could not be confirmed on the firm's own site. The firm's own privacy notice publishes only deena@dbuchananlaw.com, an individual attorney inbox, rejected per the AP rule"},{"email":null,"name":"Ives & Flores, P.A.","source":"No firm-wide inbox published anywhere. The firm's own site nmcivilrights.com has an email link but the address is masked in every fetch; the only address that surfaced is laura@nmcivilrights.com, attorney Laura Schauer Ives's individual inbox in a co-counsel's court filing signature block, rejected per the AP rule, so null"},{"email":null,"name":"Steven Granberg, Attorney At Law","source":"No email published anywhere. Own site 66law.com is phone only; LawInfo, Avvo, Lawyers.com and FindLaw list phone only, so null"},{"email":"LearnMore@BusinessLawSW.com","name":"Business Law Southwest, LLC","source":"Firm's own website businesslawsw.com: footer on every page shows 'Learn More' with a mailto to LearnMore@BusinessLawSW.com, the firm's general inbox. Rejected: Donald@businesslawsw.com, an individual attorney inbox, per the AP rule"},{"email":null,"name":"Pia Gallegos Law Firm","source":"No firm-wide inbox published anywhere. The only address that surfaced is pia@gallegoslaw.com, the attorney's individual inbox, in her own signed 2017 NLRB filing; rejected per the AP rule (individual attorney email, stale filing), so null"},{"email":"info@roblesrael.com","name":"Robles Rael & Anaya, P.C.","source":"Firm's own website roblesrael.com contact block (envelope icon, address text) lists info@roblesrael.com as the firm's general inbox"},{"email":null,"name":"Moody & Stanford, P.C.","source":"No email published anywhere. Own site, LawInfo, Avvo and Best Lawyers list phone only. Rejected: jon@stanfordlawoffice.com, which belongs to a different firm (Stanford Law Office, LLC, criminal defense), so null"},{"email":null,"name":"Garcia Law Group LLC","source":"No firm-wide inbox published anywhere. Only individual attorney inboxes surfaced, in court filings (bgarcia@, jdelfin@, rgabaldon@, jquinlan@), all rejected per the AP rule; LawInfo and Lawyers.com list phone only, so null"}],"keyword":"best employment lawyers in albuquerque","slug":"best-employment-lawyers-in-albuquerque"},{"businesses":[{"email":"info@fogo.com","name":"Fogo de Chão Brazilian Steakhouse","source":"Chain's own website fogodechao.com FAQ page (fetched directly): 'For questions about Fogo de Chão, please email us at info@fogo.com'. Chain-wide general inbox, not Albuquerque-specific (caveat). Rejected: afeldmann@fogo.com, an individual employee's inbox"},{"email":"info@frontierabq.com","name":"Frontier Restaurant","source":"ThreeBestRated listing for Frontier Restaurant, Albuquerque: contact block reads 'Reservations, info@frontierabq.com, frontierrestaurant.com/menu.html, (505) 266-0550' (published contact email; reputable directory precedent). Own site frontierrestaurant.com publishes phone only"},{"email":"albuquerque@twinpeaksrestaurant.com","name":"Twin Peaks","source":"ThreeBestRated listing for Twin Peaks Albuquerque: contact block reads 'Online Order, albuquerque@twinpeaksrestaurant.com, twinpeaksrestaurant.com/locations, (505) 343-8500' (published contact email; reputable directory precedent)"},{"email":null,"name":"Texas Roadhouse","source":"ThreeBestRated lists the store email truncated as 'store_albuquerquenm@texasroadhou...', correctly not guessed. The chain's own site offers only a contact form for the Albuquerque store. Rejected: 41marketing@texasroadhouse.com (corporate marketing inbox in an employee's personal Facebook post, not the store) and redacted '[email protected]' placeholders on aggregator pages, so null"},{"email":null,"name":"El Modelo Mexican Foods","source":"Own website elmodelomexicanfood.com (menu page): phone (505) 242-1843 only, no email address published anywhere on the site, so null"},{"email":"creed@pappas.com","name":"Pappadeaux Seafood Kitchen","source":"ThreeBestRated listing for Pappadeaux Seafood Kitchen, Albuquerque: contact block reads 'Reservations, creed@pappas.com, pappadeaux.com/locations/albuquerque, (505) 345-0240' (published contact email; reputable directory precedent, same class as Golden Pride in batch AH). Own site pappadeaux.com publishes phone only"},{"email":"elpinto@elpinto.com","name":"El Pinto Restaurant & Cantina","source":"Restaurant's own website elpinto.com contact page (fetched directly): contact block lists elpinto@elpinto.com alongside phone (505) 898-1771"},{"email":null,"name":"66 Diner","source":"Own website 66diner.com publishes phone (505) 247-1421 only; all directory listings phone only. New Mexico Tourism's listing shows an 'Email Us' link but no address is published in text anywhere, so null"},{"email":"gilbert@sadiesofnewmexico.com","name":"Sadie's of New Mexico","source":"Restaurant's own Instagram and Facebook (Oct 2, 2026 post, the business's own social profiles): 'email gilbert@sadiesofnewmexico.com' - the business's only published email (Sadie's precedent). Also shown in ThreeBestRated's contact block for Sadie's"},{"email":null,"name":"Mac's La Sierra Coffee Shop","source":"Own website macslasierraabq.com publishes phone (505) 836-1212 only; all directory listings phone only, no email address published anywhere, so null"}],"keyword":"best food albuquerque","slug":"best-food-albuquerque"}]
+[
+  {
+    "businesses": [
+      {
+        "email": "contact@forthepeople.com",
+        "name": "Morgan & Morgan",
+        "source": "Firm's own website forthepeople.com (Blog Editorial Policy page) lists contact@forthepeople.com as the firm's contact email; also shown in ThreeBestRated contact blocks for multiple Morgan & Morgan offices. Firm-wide general inbox, not Albuquerque-specific (caveat)"
+      },
+      {
+        "email": null,
+        "name": "Law Offices of Erika E. Anderson",
+        "source": "Only published email is eea@eandersonlaw.com (the attorney's initials inbox) on the firm's own site contact block and its own Facebook page. Individual attorney email, rejected per the AP rule, so null"
+      },
+      {
+        "email": "info@buchananlawnm.com",
+        "name": "Buchanan Law Firm, LLC",
+        "source": "Trustindex business FAQ for Buchanan Law Firm lists info@buchananlawnm.com alongside the firm's correct phone and website. Caveat: single directory source; the firm's own site buchananlawnm.com is unreachable from the VM (connection error) and its 'contact us by e-mail' link is masked in every fetch, so the address could not be confirmed on the firm's own site. The firm's own privacy notice publishes only deena@dbuchananlaw.com, an individual attorney inbox, rejected per the AP rule"
+      },
+      {
+        "email": null,
+        "name": "Ives & Flores, P.A.",
+        "source": "No firm-wide inbox published anywhere. The firm's own site nmcivilrights.com has an email link but the address is masked in every fetch; the only address that surfaced is laura@nmcivilrights.com, attorney Laura Schauer Ives's individual inbox in a co-counsel's court filing signature block, rejected per the AP rule, so null"
+      },
+      {
+        "email": null,
+        "name": "Steven Granberg, Attorney At Law",
+        "source": "No email published anywhere. Own site 66law.com is phone only; LawInfo, Avvo, Lawyers.com and FindLaw list phone only, so null"
+      },
+      {
+        "email": "LearnMore@BusinessLawSW.com",
+        "name": "Business Law Southwest, LLC",
+        "source": "Firm's own website businesslawsw.com: footer on every page shows 'Learn More' with a mailto to LearnMore@BusinessLawSW.com, the firm's general inbox. Rejected: Donald@businesslawsw.com, an individual attorney inbox, per the AP rule"
+      },
+      {
+        "email": null,
+        "name": "Pia Gallegos Law Firm",
+        "source": "No firm-wide inbox published anywhere. The only address that surfaced is pia@gallegoslaw.com, the attorney's individual inbox, in her own signed 2017 NLRB filing; rejected per the AP rule (individual attorney email, stale filing), so null"
+      },
+      {
+        "email": "info@roblesrael.com",
+        "name": "Robles Rael & Anaya, P.C.",
+        "source": "Firm's own website roblesrael.com contact block (envelope icon, address text) lists info@roblesrael.com as the firm's general inbox"
+      },
+      {
+        "email": null,
+        "name": "Moody & Stanford, P.C.",
+        "source": "No email published anywhere. Own site, LawInfo, Avvo and Best Lawyers list phone only. Rejected: jon@stanfordlawoffice.com, which belongs to a different firm (Stanford Law Office, LLC, criminal defense), so null"
+      },
+      {
+        "email": null,
+        "name": "Garcia Law Group LLC",
+        "source": "No firm-wide inbox published anywhere. Only individual attorney inboxes surfaced, in court filings (bgarcia@, jdelfin@, rgabaldon@, jquinlan@), all rejected per the AP rule; LawInfo and Lawyers.com list phone only, so null"
+      }
+    ],
+    "keyword": "best employment lawyers in albuquerque",
+    "slug": "best-employment-lawyers-in-albuquerque"
+  }
+]
