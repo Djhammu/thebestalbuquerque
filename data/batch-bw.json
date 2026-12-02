@@ -451,7 +451,7 @@
     "businesses": [
       {
         "address": "3600 Osuna Rd NE Ste 110, Albuquerque, NM 87109",
-        "best_for": "Top rated service with evening and Saturday hours",
+        "best_for": "Best overall score with evening and Saturday hours",
         "doctor": null,
         "hours": "Monday to Friday 7:00 AM to 7:00 PM; Saturday 8:00 AM to 5:00 PM; Sunday Closed",
         "image_url": "https://insightpest.com/wp-content/uploads/2026/07/IMG_3741-optimized.webp",
@@ -464,13 +464,13 @@
         "price_range": null,
         "rank": 1,
         "rating": 4.9,
-        "review_count": 3221,
+        "review_count": 3275,
         "review_source": "Google",
         "reviews": [
           {
             "source": "Google",
             "summary": true,
-            "text": "Google reviewers give Insight Pest Control Albuquerque 4.9 stars across 3,221 reviews, the most reviews of any 4.9 rated pest control company in Albuquerque."
+            "text": "Google reviewers give Insight Pest Control Albuquerque 4.9 stars across 3,231 reviews, the most reviews of any 4.9 rated pest control company in Albuquerque."
           },
           {
             "source": "Google",
@@ -490,7 +490,7 @@
         ],
         "specialty": "Pest control service",
         "website": "https://insightpest.com/albuquerque",
-        "why_it_ranks": "A 4.9 rating on 3,221 Google reviews, the most reviews of any 4.9 rated pest control company in Albuquerque.",
+        "why_it_ranks": "Insight Pest Control Albuquerque holds 4.9 stars across 3,275 Google reviews, the top score on this list.",
         "years_experience": null
       },
       {
@@ -504,7 +504,7 @@
         "license_warning": null,
         "limited_reviews": false,
         "name": "Polaris Pest Control",
-        "phone": "(505) 576-8584",
+        "phone": "(505) 404-7647",
         "price_range": null,
         "rank": 2,
         "rating": 4.7,
@@ -514,7 +514,7 @@
           {
             "source": "Google",
             "summary": true,
-            "text": "Google reviewers give Polaris Pest Control 4.7 stars across 3,931 reviews, the most reviews of any pest control company in Albuquerque."
+            "text": "Google reviewers give Polaris Pest Control 4.7 stars across 3,938 reviews, the most reviews of any pest control company in Albuquerque."
           },
           {
             "source": "Google",
@@ -552,13 +552,13 @@
         "price_range": null,
         "rank": 3,
         "rating": 4.7,
-        "review_count": 1942,
+        "review_count": 1958,
         "review_source": "Google",
         "reviews": [
           {
             "source": "Google",
             "summary": true,
-            "text": "Google reviewers give Orkin 4.7 stars across 1,942 reviews for the national brand's Albuquerque branch on Candelaria Road."
+            "text": "Google reviewers give Orkin 4.7 stars across 1,956 reviews for the national brand's Albuquerque branch on Candelaria Road."
           },
           {
             "source": "Google",
@@ -578,7 +578,7 @@
         ],
         "specialty": "Pest control service",
         "website": "https://www.orkin.com/locations/new-mexico-nm/albuquerque-pest-control/branch-886",
-        "why_it_ranks": "A 4.7 rating on 1,942 Google reviews for a national brand with a branch on Candelaria Road and service around the clock.",
+        "why_it_ranks": "A 4.7 rating on 1,958 Google reviews for a national brand with a branch on Candelaria Road and service around the clock.",
         "years_experience": null
       },
       {
@@ -596,13 +596,13 @@
         "price_range": null,
         "rank": 4,
         "rating": 4.8,
-        "review_count": 1290,
+        "review_count": 1296,
         "review_source": "Google",
         "reviews": [
           {
             "source": "Google",
             "summary": true,
-            "text": "Google reviewers give Preventive Pest Control - Albuquerque 4.8 stars across 1,290 reviews for a local company on 2nd Street."
+            "text": "Google reviewers give Preventive Pest Control 4.8 stars across 1,295 reviews for a local company on 2nd Street."
           },
           {
             "source": "Google",
@@ -621,8 +621,8 @@
           "Mosquito control"
         ],
         "specialty": "Pest control service",
-        "website": null,
-        "why_it_ranks": "A 4.8 rating on 1,290 Google reviews for a local company on 2nd Street.",
+        "website": "https://preventivepestcontrol.com",
+        "why_it_ranks": "Preventive Pest Control holds a 4.8 rating across 1,296 reviews, the fourth largest review base on this list.",
         "years_experience": null
       },
       {
@@ -640,13 +640,13 @@
         "price_range": null,
         "rank": 5,
         "rating": 4.9,
-        "review_count": 1001,
+        "review_count": 1007,
         "review_source": "Google",
         "reviews": [
           {
             "source": "Google",
             "summary": true,
-            "text": "Google reviewers give HomeTeam Pest Defense 4.9 stars across 1,001 reviews for the national company's branch on Pan American Freeway."
+            "text": "Google reviewers give HomeTeam Pest Defense 4.9 stars across 1,006 reviews for the national company's branch on Pan American Freeway."
           },
           {
             "source": "Google",
@@ -666,7 +666,7 @@
         ],
         "specialty": "Pest control service",
         "website": "https://pestdefense.com/albuquerque",
-        "why_it_ranks": "A 4.9 rating on 1,001 Google reviews for a national company with a branch on Pan American Freeway.",
+        "why_it_ranks": "HomeTeam Pest Defense holds a 4.9 rating across 1,007 reviews, the fifth largest review base on this list.",
         "years_experience": null
       },
       {
@@ -690,7 +690,7 @@
           {
             "source": "Google",
             "summary": true,
-            "text": "Google reviewers give EnviroGuard Pest Control 4.9 stars across 685 reviews, one of the highest ratings on this list."
+            "text": "Google reviewers give EnviroGuard Pest Control 4.9 stars across 686 reviews, one of the highest ratings on this list."
           },
           {
             "source": "Google",
@@ -707,7 +707,7 @@
           "Rodent control"
         ],
         "specialty": "Pest control service",
-        "website": "https://envirogpc.com",
+        "website": "https://enviroguardpest.com",
         "why_it_ranks": "A 4.9 rating on 689 Google reviews, the sixth highest score on this list.",
         "years_experience": null
       },
@@ -732,7 +732,7 @@
           {
             "source": "Google",
             "summary": true,
-            "text": "Google reviewers give Bulwark Exterminating 4.9 stars across 609 reviews for the family company's Albuquerque office on Candelaria Road."
+            "text": "Google reviewers give Bulwark Exterminating 4.9 stars across 626 reviews for the family company's Albuquerque office on Candelaria Road."
           },
           {
             "source": "Google",
@@ -774,7 +774,7 @@
           {
             "source": "Google",
             "summary": true,
-            "text": "Google reviewers give A-Extreme Services Green Pest Management a perfect 5.0 stars across 535 reviews, the only perfect rating on this list."
+            "text": "Google reviewers give A-Extreme Services Green Pest Management a perfect 5.0 stars across 539 reviews, the only perfect rating on this list."
           },
           {
             "source": "Google",
@@ -794,8 +794,52 @@
         ],
         "specialty": "Green pest management",
         "website": "https://albuquerquepestcontrolaes.com/",
-        "why_it_ranks": "A perfect 5.0 rating on 539 Google reviews, the only perfect rating on this list, for a local green pest control company in business since 1986.",
+        "why_it_ranks": "A-Extreme Services Green Pest Management holds a perfect 5.0 rating across 539 reviews, tied for the highest rating on this list.",
         "years_experience": null
+      },
+      {
+        "address": "701 Osuna Rd NE #500",
+        "best_for": "Organic treatments safe for families and pets",
+        "hours": "Monday to Saturday 7:00 AM to 6:30 PM; Sunday closed",
+        "image_url": null,
+        "limited_reviews": false,
+        "name": "Organic Pest Control NM",
+        "phone": "(505) 595-2299",
+        "rating": 5.0,
+        "review_count": 495,
+        "review_source": "Google",
+        "reviews": [
+          {
+            "text": "Reviewers are consistently positive across nearly 500 reviews, and they praise the organic approach and the care the technicians take.",
+            "source": "Google reviews",
+            "summary": true
+          },
+          {
+            "text": "Homeowners mention the family owned team and the organic treatments for bees, wasps and spiders as well as the usual pests.",
+            "source": "Google reviews",
+            "summary": true
+          }
+        ],
+        "services": [
+          "Organic pest control",
+          "Bee and wasp removal",
+          "Spider control",
+          "Rodent control",
+          "Cockroach control",
+          "Ant control",
+          "Termite control",
+          "Exterior pest treatment"
+        ],
+        "specialty": "Pest control",
+        "website": "https://opcnm.com",
+        "why_it_ranks": "Organic Pest Control NM holds a perfect 5.0 stars across 495 Google reviews, tied for the highest rating on this list, and it is the only company here that treats pests with organic products alone.",
+        "doctor": null,
+        "insurance_accepted": null,
+        "languages": null,
+        "license_warning": null,
+        "price_range": null,
+        "years_experience": null,
+        "rank": 9
       },
       {
         "address": "3816 Academy Pkwy NE, Albuquerque, NM 87109",
@@ -810,15 +854,15 @@
         "name": "Terminix",
         "phone": "(505) 297-1453",
         "price_range": null,
-        "rank": 9,
+        "rank": 10,
         "rating": 4.5,
-        "review_count": 773,
+        "review_count": 779,
         "review_source": "Google",
         "reviews": [
           {
             "source": "Google",
             "summary": true,
-            "text": "Google reviewers give Terminix 4.5 stars across 773 reviews for the national brand's branch on Academy Parkway."
+            "text": "Google reviewers give Terminix 4.5 stars across 776 reviews for the national brand's branch on Academy Parkway."
           },
           {
             "source": "Google",
@@ -838,7 +882,7 @@
         ],
         "specialty": "Pest control service",
         "website": "https://www.terminix.com",
-        "why_it_ranks": "A 4.5 rating on 773 Google reviews for a national brand with a branch on Academy Parkway.",
+        "why_it_ranks": "A 4.5 rating on 779 Google reviews for a national brand with a branch on Academy Parkway.",
         "years_experience": null
       },
       {
@@ -854,9 +898,9 @@
         "name": "Truly Nolen Pest & Termite Control",
         "phone": "(505) 856-9565",
         "price_range": null,
-        "rank": 10,
+        "rank": 11,
         "rating": 4.7,
-        "review_count": 556,
+        "review_count": 559,
         "review_source": "Google",
         "reviews": [
           {
@@ -882,8 +926,181 @@
         ],
         "specialty": "Pest and termite control",
         "website": "https://trulynolen.com/locations/NM/Albuquerque/Albuquerque.asp",
-        "why_it_ranks": "A 4.7 rating on 556 Google reviews for a national company with a branch on Lorraine Court.",
+        "why_it_ranks": "A 4.7 rating on 559 Google reviews for a national company with a branch on Lorraine Court.",
         "years_experience": null
+      },
+      {
+        "address": "4501 Bogan Ave NE B6, Albuquerque, NM 87109",
+        "best_for": "Same day pest control led by a certified entomologist",
+        "doctor": null,
+        "hours": "Monday to Friday 8:00 AM to 5:00 PM; Saturday and Sunday Closed",
+        "image_url": "https://hadlowpestsolutions.com/wp-content/uploads/2024/09/2023-06-08-2.jpg",
+        "insurance_accepted": null,
+        "languages": null,
+        "license_warning": null,
+        "limited_reviews": false,
+        "name": "Hadlow Pest Solutions Albuquerque",
+        "phone": "(505) 340-5048",
+        "price_range": null,
+        "rank": 12,
+        "rating": 5.0,
+        "review_count": 305,
+        "review_source": "Google",
+        "reviews": [
+          {
+            "text": "Reviewers are consistently positive across more than 300 reviews and praise the same day service and the careful inspection first approach.",
+            "source": "Google reviews",
+            "summary": true
+          },
+          {
+            "text": "Homeowners mention the bed bug work and the Associate Certified Entomologist leading the team.",
+            "source": "Google reviews",
+            "summary": true
+          }
+        ],
+        "services": [
+          "Ant control",
+          "Bed bug removal",
+          "Rodent control",
+          "Cockroach control",
+          "Scorpion control",
+          "Spider control",
+          "Wasp and yellowjacket control",
+          "Weed control"
+        ],
+        "specialty": "Pest control",
+        "website": "https://hadlowpestsolutions.com",
+        "why_it_ranks": "Hadlow Pest Solutions Albuquerque holds a perfect 5.0 stars across 305 Google reviews, tied for the highest rating on this list, and it is led by an Associate Certified Entomologist with same day service for homes and businesses.",
+        "years_experience": null
+      },
+      {
+        "address": "10200 Corrales Rd Suite E5a",
+        "best_for": "Family owned pest control for homes and businesses",
+        "hours": "Monday to Saturday 7:00 AM to 7:00 PM; Sunday closed",
+        "image_url": null,
+        "limited_reviews": false,
+        "name": "TNT Pest Control Service",
+        "phone": "(505) 615-7321",
+        "rating": 4.9,
+        "review_count": 293,
+        "review_source": "Google",
+        "reviews": [
+          {
+            "text": "Reviewers praise the family owned service and say the technicians handle bed bugs, rodents and other pests with care.",
+            "source": "Google reviews",
+            "summary": true
+          },
+          {
+            "text": "Homeowners mention the company for tick, flea, wildlife and bird control alongside the usual pest treatments.",
+            "source": "Google reviews",
+            "summary": true
+          }
+        ],
+        "services": [
+          "Bed bug treatment",
+          "Rodent control",
+          "Ant control",
+          "Tick and flea treatment",
+          "Wildlife control",
+          "Bird control",
+          "Commercial pest control",
+          "Residential pest control"
+        ],
+        "specialty": "Pest control",
+        "website": "https://www.tntpestcontrolservice.com",
+        "why_it_ranks": "TNT Pest Control Service holds 4.9 stars across 293 Google reviews and is one of the few companies in Albuquerque that lists ticks, fleas, wildlife and bird control alongside the usual pests.",
+        "doctor": null,
+        "insurance_accepted": null,
+        "languages": null,
+        "license_warning": null,
+        "price_range": null,
+        "years_experience": null,
+        "rank": 13
+      },
+      {
+        "address": null,
+        "best_for": "Family and pet safe treatments across the metro",
+        "hours": "Monday to Friday 9:00 AM to 6:00 PM; Saturday 9:00 AM to 12:00 PM; Sunday closed",
+        "image_url": null,
+        "limited_reviews": false,
+        "name": "Peak Pest Control",
+        "phone": "(505) 730-8791",
+        "rating": 4.9,
+        "review_count": 184,
+        "review_source": "Google",
+        "reviews": [
+          {
+            "text": "Reviewers praise the family and pet safe treatments and say the technicians are friendly and thorough.",
+            "source": "Google reviews",
+            "summary": true
+          },
+          {
+            "text": "Homeowners across Albuquerque, Rio Rancho and Los Lunas mention the company for termite, rodent and mosquito work.",
+            "source": "Google reviews",
+            "summary": true
+          }
+        ],
+        "services": [
+          "Termite control",
+          "Rodent control",
+          "Ant control",
+          "Cockroach control",
+          "Mosquito control",
+          "Spider control",
+          "Family and pet safe treatments"
+        ],
+        "specialty": "Pest control",
+        "website": "https://peakpestabq.com",
+        "why_it_ranks": "Peak Pest Control holds 4.9 stars across 184 Google reviews and treats the home with family and pet safe products, serving Albuquerque, Rio Rancho and Los Lunas.",
+        "doctor": null,
+        "insurance_accepted": null,
+        "languages": null,
+        "license_warning": null,
+        "price_range": null,
+        "years_experience": null,
+        "rank": 14
+      },
+      {
+        "address": "8345 Corona Loop NE",
+        "best_for": "Organic bed bug and rodent control",
+        "hours": "Monday to Friday 8:00 AM to 5:00 PM; Saturday and Sunday closed",
+        "image_url": null,
+        "limited_reviews": false,
+        "name": "AAA Organic Pest Control",
+        "phone": "(505) 262-1622",
+        "rating": 4.7,
+        "review_count": 140,
+        "review_source": "Google",
+        "reviews": [
+          {
+            "text": "Reviewers praise the organic bed bug and rodent work, and most customers leave five stars.",
+            "source": "Google reviews",
+            "summary": true
+          },
+          {
+            "text": "Reviewers say the technicians are thorough and that the organic treatments work well for bed bugs and rodents.",
+            "source": "Google reviews",
+            "summary": true
+          }
+        ],
+        "services": [
+          "Bed bug treatment",
+          "Rodent control",
+          "Ant control",
+          "Cockroach control",
+          "Spider control",
+          "Organic pest control"
+        ],
+        "specialty": "Pest control",
+        "website": "https://www.aaaorganicpestcontrolnm.com",
+        "why_it_ranks": "AAA Organic Pest Control holds 4.7 stars across 140 Google reviews, with 128 of those reviews at five stars, and it treats bed bugs and rodents with organic products.",
+        "doctor": null,
+        "insurance_accepted": null,
+        "languages": null,
+        "license_warning": null,
+        "price_range": null,
+        "years_experience": null,
+        "rank": 15
       }
     ],
     "cat": "Home Services",
