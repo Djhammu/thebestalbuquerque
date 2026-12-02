@@ -1,0 +1,114 @@
+[
+  {
+    "keyword": "best malpractice attorney in albuquerque",
+    "slug": "best-malpractice-attorney-in-albuquerque",
+    "businesses": [
+      {
+        "name": "Parnall Law Firm, LLC",
+        "email": null,
+        "source": "Own site (hurtcallbert.com) publishes phone + web form only, no email; Prospeo broker listing rejected"
+      },
+      {
+        "name": "Keller & Keller Injury Lawyers",
+        "email": "caseintake@2keller.com",
+        "source": "Own-site privacy policy (2keller.com), firm-wide intake inbox, re-verified by direct fetch"
+      },
+      {
+        "name": "Law Office of Adam Oakey, LLC",
+        "email": null,
+        "source": "Own site captcha-blocked from VM; no email in any directory (LawInfo, Yelp, lawyers.com, Google listing)"
+      },
+      {
+        "name": "Law Giant Injury Lawyers",
+        "email": "advice@nmlawgiant.com",
+        "source": "Own site (nmlawgiant.com), re-verified by direct fetch"
+      },
+      {
+        "name": "Ron Bell Injury Lawyers",
+        "email": null,
+        "source": "Only Ron@898-bell.com in 2013 press releases - individual attorney email, rejected per Caruso/Ron Bell precedent; current site phone + form only"
+      },
+      {
+        "name": "Whitener Law Firm",
+        "email": "info@whitenerlaw.com",
+        "source": "Own site (whitenerlaw.com) homepage + contact page 'Email:' mailto button, re-verified by direct fetch"
+      },
+      {
+        "name": "Morgan & Morgan",
+        "email": "contact@forthepeople.com",
+        "source": "Firm-wide general inbox; own-site blog editorial policy page + ThreeBestRated office listings, re-verified"
+      },
+      {
+        "name": "The Dinelli Law Firm, LLC",
+        "email": null,
+        "source": "Only mark@dinellilaw.com on own site - individual attorney inbox (Mark Dinelli), rejected per Caruso mark@carusolaw.com precedent; no general firm inbox published"
+      },
+      {
+        "name": "Will Ferguson & Associates",
+        "email": "willfergusonandassociates@gmail.com",
+        "source": "Firm's own Aug 3, 2026 press release (pressadvantage) lists it with the current phone (505) 465-9038; older 2019-2020 firm releases list info@fergusonlaw.com; own site phone + form only"
+      },
+      {
+        "name": "Law Offices of Erika E. Anderson",
+        "email": "eea@eandersonlaw.com",
+        "source": "Own site header (eandersonlaw.com) — the firm's only published email; named inbox (Erika E. Anderson's initials), accepted per the Sadie's gilbert@ / Owl Cafe corey@ precedent. Parent-verified by direct fetch 2026-12-02."
+      }
+    ]
+  },
+  {
+    "keyword": "best restaurants in albuquerque nob hill",
+    "slug": "best-restaurants-in-albuquerque-nob-hill",
+    "businesses": [
+      {
+        "name": "66 Diner",
+        "email": null,
+        "source": "Own site (66diner.com) publishes no email; support@spillover.com is the website-platform support inbox, rejected in batch CD"
+      },
+      {
+        "name": "Two Fools Tavern",
+        "email": "2foolstavern@gmail.com",
+        "source": "Own site (2foolstavern.com) footer contact widget, business-named Gmail, tavern's only published email"
+      },
+      {
+        "name": "Dion's Pizza",
+        "email": "support@dions.com",
+        "source": "Own-site privacy policy (dions.com/policies/), chain-wide support inbox; named staff inboxes in TripAdvisor replies (shobbs@, ccoulter@, gcondon@ etc.) are individual employees, rejected"
+      },
+      {
+        "name": "Il Vicino Wood Oven Pizza",
+        "email": null,
+        "source": "No published general email; only a ZoomInfo broker entry for the co-founder's redacted personal email, rejected"
+      },
+      {
+        "name": "Triana",
+        "email": null,
+        "source": "Own site (triananhobhill.com) returns 000/empty from VM; no email in any directory; a live-browser check of the raw site HTML could rescue it"
+      },
+      {
+        "name": "Flying Star Cafe",
+        "email": "info@flyingstarcafe.com",
+        "source": "Own-site Terms of Use page + official Google Play app listing (support email), chain-wide general inbox, re-verified"
+      },
+      {
+        "name": "The Shop Breakfast and Lunch",
+        "email": "izzmijorivera@gmail.com",
+        "source": "Own site (theshopabq.com) 'Contact Us' mailto button, shop's only published email; owner's personal Gmail, catering-inquiry button - accepted with caveat per Shaves And Fades precedent"
+      },
+      {
+        "name": "M'tucci's Bar Roma",
+        "email": null,
+        "source": "Phone/website only; no published email found (own site, OpenTable)"
+      },
+      {
+        "name": "Hurricane's Cafe",
+        "email": null,
+        "source": "Phone only; no website/email anywhere (newmexico.org listing phone only)"
+      },
+      {
+        "name": "Il Localetto Rossi",
+        "email": null,
+        "source": "Phone only; no website (only a res-menu.com ordering page), no email anywhere"
+      }
+    ]
+  }
+]

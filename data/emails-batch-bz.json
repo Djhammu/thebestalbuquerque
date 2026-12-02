@@ -1,0 +1,114 @@
+[
+  {
+    "keyword": "best ramen in albuquerque",
+    "slug": "best-ramen-in-albuquerque",
+    "businesses": [
+      {
+        "name": "Naruto Ramen",
+        "email": "narutoabqnm@yahoo.com",
+        "source": "ThreeBestRated '3 Best Japanese Restaurants in Albuquerque, NM' listing (threebestrated.com/japanese-restaurants-in-albuquerque-nm, fetched 2026-12-02): narutoabqnm@yahoo.com printed in the NARUTO contact block with an EMAIL button. Caveat: directory-only \u2014 the own site (narutonoodle.com, fetched fresh) publishes no email address (only a form-validation placeholder user@domain.com in the page source)."
+      },
+      {
+        "name": "O Ramen and Curry House",
+        "email": null,
+        "source": "No published email anywhere: no standalone website (Facebook page only, facebook.com/oramenandcurry \u2014 address/phone only); ThreeBestRated '3 Best Japanese Restaurants' contact block lists sportsspeakup@abqjournal.com \u2014 REJECTED, that is the Albuquerque Journal's sports email, clearly misattributed on the directory page; worldlocationmap.com shows info@example.com (placeholder); Tasting Table, HappyCow \u2014 phone/address only. No candidate surfaced; no address guessed."
+      },
+      {
+        "name": "Fun Noodle Bar",
+        "email": null,
+        "source": "No published email anywhere: own site funnoodleabq.com fetched fresh (homepage + /contact 404) \u2014 no email; the only email string in the site HTML is hungrycrabseafood@gmail.com inside commented-out template code alongside a Winter Haven, FL address (1551 3rd St SW) and a Hungry Crab Facebook link \u2014 REJECTED, it belongs to Hungry Crab Seafood in Florida / a shared template leftover, not Fun Noodle Bar; findglocal, restaurants10, DoorDash \u2014 phone/website only. No candidate surfaced; no address guessed."
+      },
+      {
+        "name": "Tokyo Bangkok",
+        "email": "tokyobangkoknm@gmail.com",
+        "source": "Own website tokyobangkok.com (fetched fresh 2026-12-02): 'Contact us' section at the bottom of the homepage states 'Call us at (505)-433-3448 \u2014 Write us at tokyobangkoknm@gmail.com'. Caveat: Gmail address, but the business's own published general contact email on its own site (same class as a solo business's Gmail on its own site). Re-verified from the BM batch finding."
+      },
+      {
+        "name": "Tamashi",
+        "email": null,
+        "source": "No published email anywhere: own site tamashiabq.com returns an empty reply (000) from this VM \u2014 a live-browser check could rescue an email if one is published there; BM batch (2026-12-01) also found none; OpenTable, Instagram (@tamashi_nm) \u2014 phone/website only. No candidate surfaced; no address guessed."
+      },
+      {
+        "name": "Asian Noodle Bar",
+        "email": "info@asiannoodlebar.com",
+        "source": "Own website asiannoodlebar.com (re-verified fresh 2026-12-02 via the site's own WordPress REST API, wp-json/wp/v2/pages?slug=about-us, which returns info@asiannoodlebar.com; the rendered homepage/about pages mask it as '[email protected]' in the fetched HTML). Caveat: none \u2014 general business inbox on the business's own site. Re-verified from the BM batch finding."
+      },
+      {
+        "name": "Oni",
+        "email": "eat@oniabq.com",
+        "source": "Own website oniabq.com (fetched 2026-12-02): JSON-LD schema on the homepage lists \"email\": \"eat@oniabq.com\" alongside the ABQ address (600 Central Ave SW Ste 100) and phone (505) 503-6722. Caveat: none \u2014 general business inbox on the business's own site."
+      },
+      {
+        "name": "Noodle Works",
+        "email": null,
+        "source": "No published email anywhere: own site noodleworksnm.com fetched fresh (homepage, /contact and /contact-us \u2014 all HTTP 200, no email anywhere); DoorDash, Dealspotr \u2014 phone/website only. No candidate surfaced; no address guessed."
+      },
+      {
+        "name": "ABC Noodle House & Cajun Seafood Restaurant",
+        "email": null,
+        "source": "No published email anywhere: own site abcnoodleseafood.com fetched fresh (homepage + /contact 404) \u2014 no email; the only email string in the site HTML is hungrycrabseafood@gmail.com inside commented-out template code alongside a Winter Haven, FL address (1551 3rd St SW) and a Hungry Crab Facebook link \u2014 REJECTED, it belongs to Hungry Crab Seafood in Florida / a shared template leftover (the same template as Fun Noodle Bar's site), not ABC Noodle House. No candidate surfaced; no address guessed."
+      },
+      {
+        "name": "Sushi Fever",
+        "email": "sushifever24@gmail.com",
+        "source": "Own website sushifeverabq.com contact block (search-indexed copy, crawled 2026-12-01): 'Contact \u2014 (505) 477-8861 \u2014 sushifever24@gmail.com'. Caveats: direct fetch of sushifeverabq.com returns an empty reply (000) from this VM, so the address comes from the search-indexed own-site copy (same class as the BY Satellite info@satellitecoffee.com finding); the address matches the restaurant's official Instagram handle @sushifever24."
+      }
+    ]
+  },
+  {
+    "keyword": "best vietnamese in albuquerque",
+    "slug": "best-vietnamese-in-albuquerque",
+    "businesses": [
+      {
+        "name": "Coda Bakery",
+        "email": "info@codabakery.com",
+        "source": "Own website codabakery.com (fetched 2026-12-02): JSON-LD schema lists \"email\": \"info@codabakery.com\" with the ABQ address (201 San Pedro Dr SE Suite B1), and the homepage shows a visible mailto link 'Write us at info@codabakery.com'. Corroborated by ThreeBestRated's Vietnamese restaurants listing, which also prints info@codabakery.com. Caveat: none \u2014 general business inbox on the business's own site."
+      },
+      {
+        "name": "Basil Leaf Vietnamese Restaurant",
+        "email": "basilleafabq@gmail.com",
+        "source": "ThreeBestRated '3 Best Vietnamese Restaurants in Albuquerque, NM' listing (threebestrated.com/vietnamese-restaurants-in-albuquerque-nm, fetched fresh 2026-12-02): basilleafabq@gmail.com printed in the listing with an EMAIL button. Caveat: directory-only \u2014 the own site (basilleafnm.com, fetched fresh) shows no visible email address; the address matches the restaurant's own Instagram handle (@basilleafabq), which supports it being the business's real inbox. Rejected: basilleaff12@gmail.com \u2014 appears exactly once in ordering-platform JSON embedded in the own-site page source, not displayed as a contact anywhere on the site, identity unclear (not a published contact). Re-verified from the BO batch finding."
+      },
+      {
+        "name": "Viet Taste",
+        "email": null,
+        "source": "No published email anywhere: own site viettasteabq.com homepage (phone (505) 888-0101 only, no email); own-site contact page (pwbportal.us/contact-viet-taste) is a web form only, no email address; the newer domain viettastenm.com Terms page says 'Please email us' but gives no address (template wording, no mailto link); ThreeBestRated Viet Taste entry lists phone/menu only, no email; Restaurantji, TripAdvisor, DoorDash, AllMenus, menuweb.menu, Secret Albuquerque \u2014 phone/website only. No Cylex listing surfaced. No candidate surfaced; no address guessed."
+      },
+      {
+        "name": "Viet's Pho",
+        "email": null,
+        "source": "No published email anywhere: own site vietspho.com (full menu + phone (505) 717-2359 only, no email, no contact page); Wanderlog, Today in ABQ, RestaurantJump, Restaurantji, menuweb.menu, FoodBoss, FindMeGlutenFree, DailyWise \u2014 address/phone/website only. No Cylex listing surfaced. No candidate surfaced; no address guessed."
+      },
+      {
+        "name": "Pho Linh Vietnamese Grill",
+        "email": null,
+        "source": "No published email anywhere: no website in batch file; pholinhabq.com is cited as its website (District Portraits page) but no email appears on any page referencing it; TripAdvisor, DoorDash, SinglePlatform, AllMenus, Restaurantji, Sluurpy, Secret Albuquerque, MyBaseGuide, Los Foodies Magazine \u2014 phone (505) 266-3368 only. No Cylex listing surfaced. No candidate surfaced; no address guessed."
+      },
+      {
+        "name": "Mr. Pho",
+        "email": null,
+        "source": "No published email anywhere: own site mrphonm.com (address + phone (505) 872-2311 only, no email); menuweb.menu, DoorDash, Secret Albuquerque, Restaurantji, IHG passpoint menu page \u2014 phone/website only. Rejected: Mrpho2021@gmail.com (mrphoco.com) \u2014 Mr Pho in Aurora, CO, a different business; a redacted email on worldlocationmap.com belongs to Mr Pho in Oceanside, CA, a different business. No candidate surfaced; no address guessed."
+      },
+      {
+        "name": "Banh Me & U",
+        "email": null,
+        "source": "No published email anywhere: own site banhmeu.com (fetched directly \u2014 address 5011 Montgomery Blvd NE only, no email, no contact page surfaced); Instagram @banhmeandu (no email in bio/posts surfaced); Restaurantji, DoorDash, Giftly, NovaCircle, nmgastronome, Stacker/Yelp listing \u2014 address/phone only. Rejected: admin@ohbanhmi.cafe (Crunchbase \u2014 belongs to 'Oh! Banh Mi', a different business); maryaregoni@gmail.com (Constant Contact catering PDF \u2014 a Chicago caterer, wrong business). Gap: a Facebook page exists (linked from nmgastronome) but Facebook profile pages could not be fetched, so its About/email section was not directly verified. No candidate surfaced; no address guessed."
+      },
+      {
+        "name": "Huong Thao Vietnamese Cuisine",
+        "email": null,
+        "source": "No published email anywhere: own site huongthaoabq.com (fetched in full \u2014 address, phone (505) 292-8222 and hours only; no email anywhere, no contact page linked \u2014 only Menu / Order Online / Gift Cards); Restaurantji, TripAdvisor, Menuweb, Secret Albuquerque, Los Foodies Magazine, HappyCow \u2014 phone/address only. No Facebook page for the ABQ restaurant surfaced; no Cylex / ThreeBestRated / Chamber listing with an email surfaced. No candidate surfaced; no address guessed."
+      },
+      {
+        "name": "Pho #1",
+        "email": null,
+        "source": "No published email anywhere: no own site \u2014 web presence is the Google Docs published menu (listed as its website by Wanderlog; no email in it surfaced); Restaurantji, TripAdvisor, Wanderlog, nmgastronome, The Bite, TravelMag \u2014 phone (505) 268-0488 / address only. The Bite names the owner as Lilly (runs it with her husband) but no email for her or the restaurant is published anywhere found. Gap: a Facebook page exists (linked from nmgastronome) but Facebook profile pages could not be fetched, so its About/email section was not directly verified. No candidate surfaced; no address guessed."
+      },
+      {
+        "name": "Cafe Da Lat",
+        "email": "tnt4real@hotmail.com",
+        "source": "Business's own site contact page \u2014 cafedalatnm.com links to pwbportal.us/contact-cafe-da-lat: 'Click to Email, Trong Nguyen', mailto:tnt4real@hotmail.com (re-verified fresh 2026-12-02). Homepage and About Us page checked too; this is the ONLY email published anywhere on the site, so it qualifies under the named-inbox rule. Caveats: a named person's personal Hotmail inbox, not a business-domain address; the contact page is hosted on the webmaster's pwbportal.us domain (linked from cafedalatnm.com); nmgastronome calls the proprietor 'James Nguyen' while the contact page names Trong Nguyen, so the identity behind the inbox is not independently confirmed. Re-verified from the BO batch finding."
+      }
+    ]
+  }
+]

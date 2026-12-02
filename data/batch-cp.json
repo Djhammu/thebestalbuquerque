@@ -1,0 +1,850 @@
+[
+  {
+    "keyword": "best sushi in albuquerque",
+    "slug": "best-sushi-in-albuquerque",
+    "ratings_pulled": "Google",
+    "businesses": [
+      {
+        "address": "5210 San Mateo Blvd NE Ste B, Albuquerque, NM 87109",
+        "best_for": "All you can eat sushi rolls in a no fuss Japanese spot",
+        "doctor": null,
+        "hours": "Monday 11:30 AM to 8:30 PM, Tuesday Closed, Wednesday 11:30 AM to 8:30 PM, Thursday 11:30 AM to 8:30 PM, Friday 11:30 AM to 9:30 PM, Saturday 11:30 AM to 9:30 PM, Sunday 12:00 PM to 8:30 PM",
+        "image_url": "https://b4385483.smushcdn.com/4385483/wp-content/uploads/2007/04/SushiGen06-scaled.jpeg?lossy=2&strip=1&webp=1",
+        "insurance_accepted": null,
+        "languages": null,
+        "license_warning": null,
+        "limited_reviews": false,
+        "name": "Sushi Gen",
+        "phone": "(505) 830-0131",
+        "price_range": "$$",
+        "rank": 1,
+        "rating": 4.7,
+        "review_count": 2366,
+        "review_source": "Google",
+        "reviews": [
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "Reviewers call it a no frills spot with all you can eat sushi rolls, and Google lists takeout, brunch and seating for kids among its strengths."
+          },
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "It is closed on Tuesdays, the only day of the week with no service, so plan around that."
+          }
+        ],
+        "services": [
+          "All you can eat sushi",
+          "Sushi rolls",
+          "Nigiri",
+          "Sashimi",
+          "Takeout",
+          "Dine in"
+        ],
+        "specialty": "Sushi restaurant",
+        "website": "https://www.sushigennm.com",
+        "why_it_ranks": "A 4.7 rating on 2,366 Google reviews, the top score on this list, for all you can eat sushi rolls at a moderate price.",
+        "years_experience": null
+      },
+      {
+        "address": "6321 San Mateo Blvd NE, Albuquerque, NM 87109",
+        "best_for": "A teppan steakhouse with a sprawling sushi bar on San Mateo",
+        "doctor": null,
+        "hours": "Sunday 11:30 AM to 9:00 PM, Monday to Thursday 11:30 AM to 2:30 PM and 4:45 PM to 9:00 PM, Friday and Saturday 11:30 AM to 9:30 PM",
+        "image_url": "https://storage.googleapis.com/mydev-storage/uploads/company-photos/750049/6a3f0924f26bc4.47120572.webp",
+        "insurance_accepted": null,
+        "languages": null,
+        "license_warning": null,
+        "limited_reviews": false,
+        "name": "Hayashi Japanese Steakhouse",
+        "phone": "(505) 884-0694",
+        "price_range": "$$",
+        "rank": 2,
+        "rating": 4.4,
+        "review_count": 2619,
+        "review_source": "Google",
+        "reviews": [
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "Reviewers praise the hibachi show at the table and a sushi bar with more than 30 varieties of fish and shellfish."
+          },
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "Lunch and dinner run on split hours with an afternoon break, so check the clock before you go."
+          }
+        ],
+        "services": [
+          "Hibachi grill",
+          "Sushi bar",
+          "Sashimi",
+          "Sushi rolls",
+          "Teppanyaki",
+          "Bento boxes",
+          "Takeout",
+          "Dine in"
+        ],
+        "specialty": "Japanese steakhouse with sushi bar",
+        "website": "https://www.hayashi-nm.com",
+        "why_it_ranks": "A 4.4 rating on 2,619 Google reviews, the most reviews of any sushi spot on this list, for a teppan steakhouse with a sprawling sushi bar.",
+        "years_experience": null
+      },
+      {
+        "address": "4701 San Mateo Blvd NE, Albuquerque, NM 87109",
+        "best_for": "Award winning sushi and teppan with a private event space",
+        "doctor": null,
+        "hours": "Monday to Thursday 11:00 AM to 9:00 PM, Friday and Saturday 11:00 AM to 9:30 PM, Sunday 11:00 AM to 9:00 PM",
+        "image_url": "https://itin-dev.wanderlogstatic.com/freeImage/RSDCdYoRe2qe9yhZ3mhXmUVgZlcBcoAA",
+        "insurance_accepted": null,
+        "languages": null,
+        "license_warning": null,
+        "limited_reviews": false,
+        "name": "Azuma Sushi & Teppan",
+        "phone": "(505) 880-9800",
+        "price_range": null,
+        "rank": 3,
+        "rating": 4.3,
+        "review_count": 2390,
+        "review_source": "Google",
+        "reviews": [
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "Reviewers call it an award winning Japanese restaurant with a sushi bar, teppan grill and happy hour food and cocktails."
+          },
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "Azuma has a second location on Wyoming Boulevard with different hours, so confirm the address before you go."
+          }
+        ],
+        "services": [
+          "Sushi rolls",
+          "Nigiri",
+          "Sashimi",
+          "Teppan grill",
+          "Steaks",
+          "Happy hour",
+          "Private events",
+          "Takeout"
+        ],
+        "specialty": "Japanese restaurant",
+        "website": "https://www.azuma-sushi-teppan-abq.com",
+        "why_it_ranks": "A 4.3 rating on 2,390 Google reviews, the third highest score on this list, for an award winning sushi and teppan room.",
+        "years_experience": null
+      },
+      {
+        "address": "6241 Riverside Plaza Ln NW Ste C-1, Albuquerque, NM 87120",
+        "best_for": "Authentic Japanese sushi with Korean dishes and vegan options",
+        "doctor": null,
+        "hours": "Monday 5:00 PM to 9:00 PM, Tuesday to Thursday 11:30 AM to 3:00 PM and 5:00 PM to 9:00 PM, Friday and Saturday 11:30 AM to 3:00 PM and 5:00 PM to 9:30 PM, Sunday Closed",
+        "image_url": "https://www.nmgastronome.com/wp-content/uploads/2010/03/Sakura05.jpg",
+        "insurance_accepted": null,
+        "languages": null,
+        "license_warning": null,
+        "limited_reviews": false,
+        "name": "Sakura Sushi and Grill",
+        "phone": "(505) 890-2838",
+        "price_range": null,
+        "rank": 4,
+        "rating": 4.6,
+        "review_count": 1208,
+        "review_source": "Google",
+        "reviews": [
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "Reviewers praise the authentic Japanese cooking with a New Mexico twist alongside traditional Korean dishes."
+          },
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "One reviewer notes the doors lock about a half hour before the posted closing time, so arrive early for a late dinner."
+          }
+        ],
+        "services": [
+          "Sushi rolls",
+          "Nigiri",
+          "Sashimi",
+          "Bibimbap",
+          "Korean dishes",
+          "Vegan options",
+          "Gluten free options",
+          "Takeout"
+        ],
+        "specialty": "Japanese and Korean restaurant",
+        "website": "https://www.abqsakurasushingrill.com",
+        "why_it_ranks": "A 4.6 rating on 1,208 Google reviews for authentic Japanese sushi with Korean dishes on the same menu.",
+        "years_experience": null
+      },
+      {
+        "address": "521 Central Ave NW Ste A, Albuquerque, NM 87102",
+        "best_for": "Classic downtown sushi with vegan options and a wide menu",
+        "doctor": null,
+        "hours": "Monday Closed, Tuesday to Thursday 11:00 AM to 9:30 PM, Friday 11:00 AM to 10:00 PM, Saturday 12:00 PM to 10:00 PM, Sunday 12:00 PM to 9:00 PM",
+        "image_url": "https://www.petersonproperties.net/wp-content/uploads/2026/07/property-photo-1-scaled.jpeg",
+        "insurance_accepted": null,
+        "languages": null,
+        "license_warning": null,
+        "limited_reviews": false,
+        "name": "Sushi Hana",
+        "phone": "(505) 842-8700",
+        "price_range": "$$",
+        "rank": 5,
+        "rating": 4.5,
+        "review_count": 1140,
+        "review_source": "Google",
+        "reviews": [
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "Customers praise the fresh sushi rolls and nigiri and the friendly and attentive service, and many call it a good spot for date nights."
+          },
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "A few reviewers report uneven service and mixed results on some specialty rolls, so the experience can vary by visit."
+          }
+        ],
+        "services": [
+          "Sushi rolls",
+          "Nigiri",
+          "Sashimi",
+          "Noodle dishes",
+          "Rice dishes",
+          "Vegan options",
+          "Vegetarian options",
+          "Takeout"
+        ],
+        "specialty": "Sushi restaurant",
+        "website": "https://www.sushihananm.net",
+        "why_it_ranks": "A 4.5 rating on 1,140 Google reviews for classic downtown sushi with a wide menu and friendly service.",
+        "years_experience": null
+      },
+      {
+        "address": "2100 Louisiana Blvd NE #800, Albuquerque, NM 87110",
+        "best_for": "Japanese BBQ, teppan and sushi together at Winrock",
+        "doctor": null,
+        "hours": "Sunday to Thursday 11:00 AM to 9:00 PM, Friday and Saturday 11:00 AM to 9:30 PM",
+        "image_url": "https://assets.simpleviewinc.com/simpleview/image/upload/c_fill,h_768,q_75,w_810/v1/crm/albuquerque/Takumi-Japanese-Restaurant-100-553381df5056a36_553382ac-5056-a36a-09549b2152f1277d.jpg",
+        "insurance_accepted": null,
+        "languages": null,
+        "license_warning": null,
+        "limited_reviews": false,
+        "name": "Takumi Restaurant",
+        "phone": "(505) 508-3091",
+        "price_range": "$$",
+        "rank": 6,
+        "rating": 4.2,
+        "review_count": 1720,
+        "review_source": "Google",
+        "reviews": [
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "Reviewers praise the smokeless tabletop grills, the live teppan cooking and the hand crafted sushi from the sushi bar."
+          },
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "One delivery reviewer found the sushi just okay, with rolls falling apart, so the sushi can be less consistent than the grill."
+          }
+        ],
+        "services": [
+          "Sushi rolls",
+          "Sashimi",
+          "Korean BBQ",
+          "Teppanyaki",
+          "Shabu shabu",
+          "Hot pot",
+          "Happy hour",
+          "Takeout"
+        ],
+        "specialty": "Japanese restaurant",
+        "website": "https://www.takumibbq.com",
+        "why_it_ranks": "A 4.2 rating on 1,720 Google reviews for the first restaurant in New Mexico to offer Japanese BBQ, teppan and sushi at once.",
+        "years_experience": null
+      },
+      {
+        "address": "417 Tramway Blvd NE #3, Albuquerque, NM 87123",
+        "best_for": "A neighborhood sushi spot where the chef filets the fish himself",
+        "doctor": null,
+        "hours": "Monday to Thursday 11:30 AM to 9:30 PM, Friday and Saturday 11:30 AM to 10:00 PM, Sunday 12:00 PM to 9:00 PM",
+        "image_url": "https://lh5.googleusercontent.com/p/AF1QipNvdJnj8X0r2hgJJnIKVNnOOtVJ7aMY5RltfMNs=w800-h500-k-no",
+        "insurance_accepted": null,
+        "languages": null,
+        "license_warning": null,
+        "limited_reviews": false,
+        "name": "Sushi Xuan | Asian Grill",
+        "phone": "(505) 200-2477",
+        "price_range": null,
+        "rank": 7,
+        "rating": 4.5,
+        "review_count": 992,
+        "review_source": "Google",
+        "reviews": [
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "Reviewers praise the fresh fish, flown in three times a day, and a daily sushi happy hour with twenty percent off."
+          },
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "The storefront sits tucked away in a shopping center and is easy to miss from the road, so watch for the address."
+          }
+        ],
+        "services": [
+          "Sushi rolls",
+          "Nigiri",
+          "Sashimi",
+          "Japanese entrees",
+          "Korean dishes",
+          "Thai dishes",
+          "Chinese entrees",
+          "Takeout"
+        ],
+        "specialty": "Japanese restaurant",
+        "website": "https://www.sushixuanasiangrill.com",
+        "why_it_ranks": "A 4.5 rating on 992 Google reviews for a neighborhood sushi spot where fresh fish is flown in and fileted by the chef owner.",
+        "years_experience": null
+      },
+      {
+        "address": "1035 Juan Tabo Blvd NE, Albuquerque, NM 87112",
+        "best_for": "Sushi and hibachi open till midnight on Juan Tabo",
+        "doctor": null,
+        "hours": "Monday to Thursday 4:00 PM to 12:00 AM, Friday to Sunday 12:00 PM to 12:00 AM",
+        "image_url": "https://abq-it.com/img/naka-sushi-restaurant-in-jeanne-bellamah-east.jpg",
+        "insurance_accepted": null,
+        "languages": null,
+        "license_warning": null,
+        "limited_reviews": false,
+        "name": "Naka Sushi Teppanyaki",
+        "phone": "(505) 200-9152",
+        "price_range": null,
+        "rank": 8,
+        "rating": 4.4,
+        "review_count": 1124,
+        "review_source": "Google",
+        "reviews": [
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "Reviewers call it the rare Albuquerque sushi spot open late, with a hibachi grill show alongside the sushi bar."
+          },
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "The room leans on hibachi as much as sushi, so pure sushi fans share the space with the grill show."
+          }
+        ],
+        "services": [
+          "Sushi rolls",
+          "Nigiri",
+          "Sashimi",
+          "Hibachi grill",
+          "Teppanyaki",
+          "Late night dining",
+          "Takeout",
+          "Dine in"
+        ],
+        "specialty": "Japanese restaurant",
+        "website": "https://www.nakasushiabq.com",
+        "why_it_ranks": "A 4.4 rating on 1,124 Google reviews for sushi and hibachi that stays open till midnight, the latest closing time on this list.",
+        "years_experience": null
+      },
+      {
+        "address": "6902 Menaul Blvd NE D, Albuquerque, NM 87112",
+        "best_for": "A well reviewed sushi spot on Menaul Boulevard",
+        "doctor": null,
+        "hours": null,
+        "image_url": "https://assets.sagemenu.com/dragon-sushi-albuquerque/gallery/gallery02-2.webp",
+        "insurance_accepted": null,
+        "languages": null,
+        "license_warning": null,
+        "limited_reviews": false,
+        "name": "Dragon Sushi",
+        "phone": "(505) 677-8897",
+        "price_range": null,
+        "rank": 9,
+        "rating": 4.4,
+        "review_count": 1035,
+        "review_source": "Google",
+        "reviews": [
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "Reviewers rate it 4.4 across more than a thousand Google reviews, a strong record for a neighborhood sushi room."
+          },
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "The listing is light on detail, with no published menu or hours to check before you go, so call ahead."
+          }
+        ],
+        "services": [
+          "Sushi rolls",
+          "Nigiri",
+          "Sashimi",
+          "Japanese entrees",
+          "Takeout",
+          "Dine in"
+        ],
+        "specialty": "Sushi restaurant",
+        "website": "https://dragonsushi.shop",
+        "why_it_ranks": "A 4.4 rating on 1,035 Google reviews for a well reviewed sushi spot on Menaul Boulevard.",
+        "years_experience": null
+      },
+      {
+        "address": "4959 Pan American Fwy NE #B, Albuquerque, NM 87109",
+        "best_for": "A Thai restaurant with a real sushi section on the menu",
+        "doctor": null,
+        "hours": "Sunday 12:00 PM to 9:00 PM, Monday to Thursday 11:00 AM to 9:00 PM, Friday 11:00 AM to 9:30 PM, Saturday 12:00 PM to 9:30 PM",
+        "image_url": "https://cdn.checkle.com/venuePhotos/-Nln4KWtgQgAwlHLOlvy/92dd6a0c-806e-40f5-8c38-9baf2b60b32d_720x720",
+        "insurance_accepted": null,
+        "languages": null,
+        "license_warning": null,
+        "limited_reviews": false,
+        "name": "Tokyo Bangkok",
+        "phone": "(505) 433-3448",
+        "price_range": null,
+        "rank": 10,
+        "rating": 4.4,
+        "review_count": 998,
+        "review_source": "Google",
+        "reviews": [
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "Reviewers praise the Thai cooking and note the sushi section by name, with 185 reviews mentioning sushi on the menu."
+          },
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "It is a Thai restaurant first, so the sushi is one section of a wider Thai menu rather than the whole kitchen."
+          }
+        ],
+        "services": [
+          "Sushi rolls",
+          "Sashimi",
+          "Thai entrees",
+          "Takeout",
+          "Dine in"
+        ],
+        "specialty": "Thai restaurant with sushi",
+        "website": "https://www.tokyobangkok.com",
+        "why_it_ranks": "A 4.4 rating on 998 Google reviews for a Thai restaurant where sushi is a real menu section, mentioned in 185 reviews.",
+        "years_experience": null
+      }
+    ]
+  },
+  {
+    "keyword": "best solar companies in albuquerque",
+    "slug": "best-solar-companies-in-albuquerque",
+    "ratings_pulled": "Google",
+    "businesses": [
+      {
+        "address": "4401 McLeod Rd NE Ste A, Albuquerque, NM 87109",
+        "best_for": "A local solar installer in business since 1998",
+        "doctor": null,
+        "hours": null,
+        "image_url": "https://affordable-solar.com/wp-content/uploads/2019/01/Farm-Credit-ABQ-7-1.jpg",
+        "insurance_accepted": null,
+        "languages": null,
+        "license_warning": null,
+        "limited_reviews": false,
+        "name": "Affordable Solar",
+        "phone": "(505) 944-4220",
+        "price_range": null,
+        "rank": 1,
+        "rating": 4.9,
+        "review_count": 377,
+        "review_source": "Google",
+        "reviews": [
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "Reviewers rate it 4.9 across 377 Google reviews, tied for the highest rating of any solar installer on this list."
+          },
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "With 377 reviews it has a smaller review base than ION Solar, the most reviewed installer here, so its 4.9 rests on fewer voices."
+          }
+        ],
+        "services": [
+          "Residential solar installation",
+          "Utility scale solar",
+          "Complex roof layouts",
+          "Solar panel systems"
+        ],
+        "specialty": "Solar company",
+        "website": "https://www.affordable-solar.com",
+        "why_it_ranks": "A 4.9 rating on 377 Google reviews, the top score on this list, for a local installer in business since 1998.",
+        "years_experience": 28
+      },
+      {
+        "address": "3636 Menaul Blvd NE, Albuquerque, NM 87110",
+        "best_for": "Solar installation from a company that also does windows and stucco",
+        "doctor": null,
+        "hours": null,
+        "image_url": "https://solarworksenergy.com/wp-content/uploads/2025/12/Heading-5.jpg",
+        "insurance_accepted": null,
+        "languages": null,
+        "license_warning": null,
+        "limited_reviews": false,
+        "name": "Solar Works Energy",
+        "phone": "(505) 393-7505",
+        "price_range": null,
+        "rank": 2,
+        "rating": 4.7,
+        "review_count": 429,
+        "review_source": "Google",
+        "reviews": [
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "Reviewers praise the quality of the installations, backed by a 25 year warranty on all components."
+          },
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "Some Google reviews cover windows and stucco work rather than solar, so the solar record is thinner than the headline count suggests."
+          }
+        ],
+        "services": [
+          "Residential solar installation",
+          "Commercial solar installation",
+          "Solar panel systems",
+          "Windows",
+          "Stucco"
+        ],
+        "specialty": "Solar company",
+        "website": "https://www.solarworksenergy.com",
+        "why_it_ranks": "A 4.7 rating on 429 Google reviews for solar installations backed by a 25 year warranty on all components.",
+        "years_experience": null
+      },
+      {
+        "address": "8300 Corona Loop NE Ste A, Albuquerque, NM 87113",
+        "best_for": "A national solar installer with the most reviews on this list",
+        "doctor": null,
+        "hours": null,
+        "image_url": "https://cdn.prod.website-files.com/68f94e4d89d3592a3bf62116/68f94e4d89d3592a3bf62278_998A0810.jpg",
+        "insurance_accepted": null,
+        "languages": null,
+        "license_warning": null,
+        "limited_reviews": false,
+        "name": "ION Solar - New Mexico",
+        "phone": "(888) 781-7074",
+        "price_range": null,
+        "rank": 3,
+        "rating": 4.3,
+        "review_count": 589,
+        "review_source": "Google",
+        "reviews": [
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "Reviewers praise the custom designed systems and premium equipment, handled by an in house team from start to finish."
+          },
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "The reviews are sharply split, with 463 five star reviews against 88 one star reviews, so experiences vary a great deal."
+          }
+        ],
+        "services": [
+          "Residential solar installation",
+          "Commercial solar installation",
+          "Solar panel systems",
+          "Battery storage",
+          "System design"
+        ],
+        "specialty": "Solar company",
+        "website": "https://www.ionsolar.com",
+        "why_it_ranks": "A 4.3 rating on 589 Google reviews, the most reviews of any solar company on this list, for custom designed solar systems with no upfront cost.",
+        "years_experience": null
+      },
+      {
+        "address": "320 Gold Ave SW Ste 1111, Albuquerque, NM 87102",
+        "best_for": "A downtown home services company with a solar offering",
+        "doctor": null,
+        "hours": null,
+        "image_url": null,
+        "insurance_accepted": null,
+        "languages": null,
+        "license_warning": null,
+        "limited_reviews": false,
+        "name": "The Integrated Experts",
+        "phone": "(505) 541-8346",
+        "price_range": null,
+        "rank": 4,
+        "rating": 4.9,
+        "review_count": 238,
+        "review_source": "Google",
+        "reviews": [
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "It holds a 4.9 rating across 238 Google reviews, one of the highest marks on this list."
+          },
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "Most of those reviews cover window work rather than solar, with only a small number speaking to solar jobs directly."
+          }
+        ],
+        "services": [
+          "Residential solar installation",
+          "Solar panel systems",
+          "Windows",
+          "Home services"
+        ],
+        "specialty": "Solar and home services company",
+        "website": "https://www.tienm.com",
+        "why_it_ranks": "A 4.9 rating on 238 Google reviews, tied for the highest rating on this list, for a downtown company that installs solar among wider home services.",
+        "years_experience": null
+      },
+      {
+        "address": "9440 San Mateo Blvd NE Ste L, Albuquerque, NM 87113",
+        "best_for": "A 5.0 rated solar installer in the NE Heights",
+        "doctor": null,
+        "hours": null,
+        "image_url": "https://sunstatesolar.com/wp-content/uploads/2025/02/1-scaled.jpg",
+        "insurance_accepted": null,
+        "languages": null,
+        "license_warning": null,
+        "limited_reviews": false,
+        "name": "SunState Solar Inc",
+        "phone": "(505) 225-8502",
+        "price_range": null,
+        "rank": 5,
+        "rating": 5.0,
+        "review_count": 205,
+        "review_source": "Google",
+        "reviews": [
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "It holds a perfect 5.0 across 205 Google reviews, with 203 of those reviews at five stars."
+          },
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "With 205 reviews it sits behind the top three installers on review volume, so the perfect score rests on fewer voices than theirs."
+          }
+        ],
+        "services": [
+          "Residential solar installation",
+          "Commercial solar installation",
+          "Solar panel systems"
+        ],
+        "specialty": "Solar company",
+        "website": "https://www.sunstatesolar.com",
+        "why_it_ranks": "A perfect 5.0 rating on 205 Google reviews, the only perfect score on this list.",
+        "years_experience": null
+      },
+      {
+        "address": "3651 Princeton Dr NE, Albuquerque, NM 87107",
+        "best_for": "An employee owned B Corp installer in business since 1997",
+        "doctor": null,
+        "hours": "Monday to Friday 9:00 AM to 4:30 PM, Saturday and Sunday Closed",
+        "image_url": "https://whoapro.io/images/providers/positive-energy-solar-albuquerque-663624/portfolio/positive-energy-solar-albuquerque-663624_2.webp?width=3840",
+        "insurance_accepted": null,
+        "languages": null,
+        "license_warning": null,
+        "limited_reviews": false,
+        "name": "Positive Energy Solar",
+        "phone": "(505) 344-0071",
+        "price_range": null,
+        "rank": 6,
+        "rating": 4.9,
+        "review_count": 174,
+        "review_source": "Google",
+        "reviews": [
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "Reviewers praise the employee owned local installer, a certified B Corp with more than 5,000 installations and a 30 year warranty."
+          },
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "Some reviewers note follow up service can be slow at times, so ask about response times before you sign."
+          }
+        ],
+        "services": [
+          "Residential solar installation",
+          "Commercial solar installation",
+          "Solar panel systems",
+          "Battery storage",
+          "System maintenance"
+        ],
+        "specialty": "Solar company",
+        "website": "https://www.positiveenergysolar.com",
+        "why_it_ranks": "A 4.9 rating on 174 Google reviews, tied for the highest rating on this list, for an employee owned B Corp installer since 1997.",
+        "years_experience": 29
+      },
+      {
+        "address": null,
+        "best_for": "A service area solar installer covering Albuquerque",
+        "doctor": null,
+        "hours": null,
+        "image_url": "https://static.wixstatic.com/media/ff7049_8d1ec2a4428c403dacb807120f6a535a~mv2.jpg",
+        "insurance_accepted": null,
+        "languages": null,
+        "license_warning": null,
+        "limited_reviews": false,
+        "name": "East Mountain Solar LLC",
+        "phone": "(505) 456-2378",
+        "price_range": null,
+        "rank": 7,
+        "rating": 4.8,
+        "review_count": 87,
+        "review_source": "Google",
+        "reviews": [
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "Reviewers rate it 4.8 across 87 Google reviews, a strong mark for a smaller local installer."
+          },
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "It is a service area business with no street address published, so there is no showroom to visit."
+          }
+        ],
+        "services": [
+          "Residential solar installation",
+          "Commercial solar installation",
+          "Solar panel systems"
+        ],
+        "specialty": "Solar company",
+        "website": "https://www.eastmountainsolar.com",
+        "why_it_ranks": "A 4.8 rating on 87 Google reviews for a service area solar installer covering Albuquerque.",
+        "years_experience": null
+      },
+      {
+        "address": null,
+        "best_for": "A 5.0 rated solar and generator installer, women and Latino owned",
+        "doctor": null,
+        "hours": null,
+        "image_url": "https://nmsolarpro.com/wp-content/uploads/2025/04/IMG_4606-scaled.jpg",
+        "insurance_accepted": null,
+        "languages": null,
+        "license_warning": null,
+        "limited_reviews": false,
+        "name": "New Mexico Solar & Generator Professionals",
+        "phone": "(505) 738-2587",
+        "price_range": null,
+        "rank": 8,
+        "rating": 5.0,
+        "review_count": 61,
+        "review_source": "Google",
+        "reviews": [
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "Every one of its 61 Google reviews is five star, a clean record for a small local installer."
+          },
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "With 61 reviews it has one of the smallest review bases on this list, and no street address is published."
+          }
+        ],
+        "services": [
+          "Residential solar installation",
+          "Solar panel systems",
+          "Generators",
+          "Battery storage"
+        ],
+        "specialty": "Solar company",
+        "website": "https://www.nmsolarpro.com",
+        "why_it_ranks": "A 5.0 rating on 61 Google reviews, all of them five star, for a women owned and Latino owned solar and generator installer.",
+        "years_experience": null
+      },
+      {
+        "address": "220 Menaul Blvd NE, Albuquerque, NM 87107",
+        "best_for": "A family owned solar installer serving Albuquerque since 2008",
+        "doctor": null,
+        "hours": "Monday to Friday 8:00 AM to 5:00 PM, Saturday and Sunday Closed",
+        "image_url": "https://localbizzclub.com/uploads/business_directory/1/3842/o_1ikqut0hn1jn9v31pe26s7gjfg.jpg",
+        "insurance_accepted": null,
+        "languages": null,
+        "license_warning": null,
+        "limited_reviews": false,
+        "name": "EverGuard Solar",
+        "phone": "(505) 242-6511",
+        "price_range": null,
+        "rank": 9,
+        "rating": 4.7,
+        "review_count": 58,
+        "review_source": "Google",
+        "reviews": [
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "Reviewers rate it 4.7 across 58 Google reviews for a family owned installer in business since 2008."
+          },
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "With 58 reviews it has the smallest review base on this list, so the 4.7 rests on the fewest voices here."
+          }
+        ],
+        "services": [
+          "Residential solar installation",
+          "Commercial solar installation",
+          "Solar panel systems",
+          "Solar design"
+        ],
+        "specialty": "Solar company",
+        "website": "https://www.everguardsolar.com",
+        "why_it_ranks": "A 4.7 rating on 58 Google reviews for a locally and family owned solar installer serving Albuquerque since 2008.",
+        "years_experience": null
+      },
+      {
+        "address": "8600 Pan American Fwy NE, Albuquerque, NM 87113",
+        "best_for": "A solar installer backed by almost 40 years of local service",
+        "doctor": null,
+        "hours": "Monday to Friday 9:00 AM to 5:00 PM, Saturday 10:00 AM to 3:00 PM, Sunday Closed",
+        "image_url": "https://generac.poulinsolarpro.com/sites/generacdealers.com/files/cart_images/CA24120012605027_photo1_CUS.jpeg",
+        "insurance_accepted": null,
+        "languages": null,
+        "license_warning": null,
+        "limited_reviews": false,
+        "name": "Poulin Solar Pro",
+        "phone": "(505) 596-4495",
+        "price_range": null,
+        "rank": 10,
+        "rating": 4.3,
+        "review_count": 62,
+        "review_source": "Google",
+        "reviews": [
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "Reviewers note the company has served Albuquerque for almost 40 years, with a 25 year product, labor and performance warranty."
+          },
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "With 62 reviews it has one of the smallest review bases on this list, so the 4.3 rests on few voices."
+          }
+        ],
+        "services": [
+          "Residential solar installation",
+          "Commercial solar installation",
+          "Solar panel systems",
+          "Generators"
+        ],
+        "specialty": "Solar company",
+        "website": "https://www.poulinsolarpro.com",
+        "why_it_ranks": "A 4.3 rating on 62 Google reviews for a solar installer backed by almost 40 years of local service and a 25 year warranty.",
+        "years_experience": null
+      }
+    ]
+  }
+]

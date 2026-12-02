@@ -1,0 +1,929 @@
+[
+  {
+    "businesses": [
+      {
+        "address": "4440 The 25 Way NE, Albuquerque, NM 87109",
+        "best_for": "A polished chain dinner open late every day",
+        "doctor": null,
+        "hours": "Monday to Sunday 11:00 AM to 11:00 PM",
+        "image_url": "https://img3.digsty.com/AUtKhGFva6_bXcXI8_mvznD_JlhHBpIIshqQdjhgpxg/rs:fill:1500:1500:1/g:fp:0.5:0.5/czM6Ly9hcm91bmR1cy82Mi8xNzI2MDk4MTktNWMwZDY3ZDcuanBn.jpg",
+        "insurance_accepted": null,
+        "languages": null,
+        "license_warning": null,
+        "limited_reviews": false,
+        "name": "P.F. Chang's",
+        "phone": "(505) 344-8282",
+        "price_range": "$$",
+        "rank": 1,
+        "rating": 4.4,
+        "review_count": 3296,
+        "review_source": "Google",
+        "reviews": [
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "Google reviewers give P.F. Chang's 4.4 stars across 3,296 reviews, praising the Mongolian Beef and the attentive service."
+          },
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "Some reviewers report disappointing visits, including one who found a cockroach during a meal."
+          }
+        ],
+        "services": [
+          "Mongolian Beef",
+          "Lettuce wraps",
+          "Dim sum",
+          "Lo mein",
+          "Fried rice",
+          "Cocktails",
+          "Takeout",
+          "Patio seating"
+        ],
+        "specialty": "Chinese restaurant",
+        "website": "https://www.pfchangs.com/locations/us/nm/albuquerque/4440-the-25th-way-ne/9930-albuquerque.html",
+        "why_it_ranks": "A 4.4 rating on 3,296 Google reviews for a polished Chinese and Pan Asian chain open daily until 11 at night.",
+        "years_experience": null
+      },
+      {
+        "address": "10100 Coors Blvd NW, Albuquerque, NM 87114",
+        "best_for": "The biggest Chinese buffet spread in the city",
+        "doctor": null,
+        "hours": "Sunday to Thursday 11:00 AM to 9:00 PM; Friday to Saturday 11:00 AM to 9:30 PM",
+        "image_url": "https://digitalharvest.io/wp-content/uploads/2023/01/hong-kong-buffett-in-cottonwood-crossing-albuquerque.jpg.webp",
+        "insurance_accepted": null,
+        "languages": null,
+        "license_warning": null,
+        "limited_reviews": false,
+        "name": "Hong Kong Buffet",
+        "phone": "(505) 898-6868",
+        "price_range": "$",
+        "rank": 2,
+        "rating": 3.9,
+        "review_count": 4503,
+        "review_source": "Google",
+        "reviews": [
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "Reviewers praise the huge choice and the fresh food at fair prices, calling it one of the most affordable buffets in town."
+          },
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "Some reviewers say food can sit out a while at slow times and the buffet labels could be clearer."
+          }
+        ],
+        "services": [
+          "Over 200 dishes",
+          "Mongolian grill",
+          "Hand rolled sushi",
+          "Chinese classics",
+          "Seafood",
+          "Salad bar",
+          "Takeout"
+        ],
+        "specialty": "Chinese buffet",
+        "website": "https://www.hongkongbuffetabq.com/",
+        "why_it_ranks": "A 3.9 rating on 4,503 Google reviews, the largest review base on this list, for a spread of more than 200 dishes with a Mongolian grill and hand rolled sushi.",
+        "years_experience": null
+      },
+      {
+        "address": "3325 San Mateo Blvd NE, Albuquerque, NM 87110",
+        "best_for": "A family run San Mateo favorite since 1990",
+        "doctor": null,
+        "hours": "Monday to Thursday 11:00 AM to 9:00 PM; Friday to Saturday 11:00 AM to 9:30 PM; Sunday Closed",
+        "image_url": "https://cdn10.localdatacdn.com/nm/albuquerque/3533186/original/50XWvzHJJu.jpeg",
+        "insurance_accepted": null,
+        "languages": null,
+        "license_warning": null,
+        "limited_reviews": false,
+        "name": "Great China",
+        "phone": "(505) 881-5119",
+        "price_range": "$$",
+        "rank": 3,
+        "rating": 4.3,
+        "review_count": 1689,
+        "review_source": "Google",
+        "reviews": [
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "Google reviewers give Great China 4.3 stars across 1,689 reviews, praising the egg foo young, fried rice, lo mein and crab rangoon."
+          },
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "Reviewers say the portions are big enough to share and the prices stay fair, with takeout and catering both on offer."
+          }
+        ],
+        "services": [
+          "Egg foo young",
+          "Fried rice",
+          "Lo mein",
+          "Crab rangoon",
+          "Egg drop soup",
+          "Boba milk tea",
+          "Vegetarian options",
+          "Takeout"
+        ],
+        "specialty": "Chinese restaurant",
+        "website": "https://greatchinaalbuquerque.com",
+        "why_it_ranks": "A 4.3 rating on 1,689 Google reviews for a family run San Mateo kitchen serving Chinese food since 1990.",
+        "years_experience": null
+      },
+      {
+        "address": "7001 San Antonio Dr NE Ste S, Albuquerque, NM 87109",
+        "best_for": "The top rated Chinese cooking in town",
+        "doctor": null,
+        "hours": null,
+        "image_url": "https://static.spotapps.co/website_images/ab_websites/464469_website_v1/social_share.jpg",
+        "insurance_accepted": null,
+        "languages": null,
+        "license_warning": null,
+        "limited_reviews": false,
+        "name": "Rising Star Chinese Eatery",
+        "phone": "(505) 821-6595",
+        "price_range": "$",
+        "rank": 4,
+        "rating": 4.5,
+        "review_count": 993,
+        "review_source": "Google",
+        "reviews": [
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "Google reviewers give Rising Star 4.5 stars across 993 reviews, praising the fresh ingredients, excellent service and tasty meals."
+          },
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "The sweet and sour chicken is a particular favorite among reviewers, and the restaurant also draws praise for its gluten free dishes."
+          }
+        ],
+        "services": [
+          "Sweet and sour chicken",
+          "Sesame chicken",
+          "Fried rice",
+          "Soup",
+          "Gluten free dishes",
+          "Takeout",
+          "Catering"
+        ],
+        "specialty": "Chinese restaurant",
+        "website": "https://risingstarchineseeatery.com",
+        "why_it_ranks": "A 4.5 rating on 993 Google reviews, the highest rating on this list, for a locally owned Cantonese spot praised for fresh ingredients and gluten free dishes.",
+        "years_experience": null
+      },
+      {
+        "address": "3523 Central Ave NE, Albuquerque, NM 87106",
+        "best_for": "Asian fusion with strong vegan options in Nob Hill",
+        "doctor": null,
+        "hours": "Monday to Saturday 11:00 AM to 9:00 PM; Sunday 12:00 PM to 9:00 PM",
+        "image_url": "https://assets.sagemenu.com/fan-tang-albuquerque/gallery/gallery06-2.webp",
+        "insurance_accepted": null,
+        "languages": null,
+        "license_warning": null,
+        "limited_reviews": false,
+        "name": "Fan Tang",
+        "phone": "(505) 266-3566",
+        "price_range": "$$",
+        "rank": 5,
+        "rating": 4.2,
+        "review_count": 1537,
+        "review_source": "Google",
+        "reviews": [
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "Google reviewers give Fan Tang 4.2 stars across 1,537 reviews, praising the vegan entrees and the roomy Nob Hill dining room."
+          },
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "Reviewers like the local and organic ingredients and the pickup, delivery and catering options."
+          }
+        ],
+        "services": [
+          "Asian fusion",
+          "Vegan entrees",
+          "Tofu dishes",
+          "Local and organic ingredients",
+          "Pickup",
+          "Delivery",
+          "Catering",
+          "Dine in"
+        ],
+        "specialty": "Chinese restaurant",
+        "website": "https://www.fan-tang.com",
+        "why_it_ranks": "A 4.2 rating on 1,537 Google reviews for an Asian fusion spot in Nob Hill with strong vegan options.",
+        "years_experience": null
+      },
+      {
+        "address": "235 Juan Tabo Blvd NE, Albuquerque, NM 87123",
+        "best_for": "A family run classic on Juan Tabo since 1980",
+        "doctor": null,
+        "hours": "Monday to Thursday 11:00 AM to 9:00 PM; Friday to Saturday 11:00 AM to 9:30 PM; Sunday Closed",
+        "image_url": "https://cdn.usarestaurants.info/assets/uploads/22a4be914f3ae97d3eefeb8ceefa3209_-united-states-new-mexico-bernalillo-county-albuquerque-chens-505-298-9214htm.jpg",
+        "insurance_accepted": null,
+        "languages": null,
+        "license_warning": null,
+        "limited_reviews": false,
+        "name": "Chen's – Chinese Restaurant",
+        "phone": "(505) 298-9214",
+        "price_range": null,
+        "rank": 6,
+        "rating": 4.2,
+        "review_count": 1274,
+        "review_source": "Google",
+        "reviews": [
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "Google reviewers give Chen's 4.2 stars across 1,274 reviews, praising the wonton soup, sesame chicken and garlic shrimp."
+          },
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "Reviewers say the lunch and combination plates give good value, with big portions that leave no one hungry."
+          }
+        ],
+        "services": [
+          "Wonton soup",
+          "Sesame chicken",
+          "Garlic shrimp",
+          "Beef fried rice",
+          "Lunch plates",
+          "Combination plates",
+          "Takeout",
+          "Delivery"
+        ],
+        "specialty": "Chinese restaurant",
+        "website": "https://chensrest.square.site",
+        "why_it_ranks": "A 4.2 rating on 1,274 Google reviews for a family run Juan Tabo classic serving Chinese food since 1980.",
+        "years_experience": null
+      },
+      {
+        "address": "1551 Eubank Blvd NE, Albuquerque, NM 87112",
+        "best_for": "The city's only dim sum carts, on weekend mornings",
+        "doctor": null,
+        "hours": "Monday, Thursday to Sunday 11:00 AM to 8:30 PM; Tuesday and Wednesday Closed",
+        "image_url": "https://cdn.usarestaurants.info/assets/uploads/21a5f850c28eb8d89ab5a1344f7518c6_-united-states-new-mexico-bernalillo-county-albuquerque-ming-dynasty-505-296-0298htm.jpg",
+        "insurance_accepted": null,
+        "languages": null,
+        "license_warning": null,
+        "limited_reviews": false,
+        "name": "Ming Dynasty",
+        "phone": "(505) 296-0298",
+        "price_range": "$",
+        "rank": 7,
+        "rating": 4.3,
+        "review_count": 886,
+        "review_source": "Google",
+        "reviews": [
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "Google reviewers give Ming Dynasty 4.3 stars across 886 reviews, praising the dim sum carts and the steamed dumplings."
+          },
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "Reviewers call the weekend dim sum the best in New Mexico, with beef rice noodles and egg custard tarts also winning praise."
+          }
+        ],
+        "services": [
+          "Dim sum",
+          "Steamed dumplings",
+          "Beef rice noodles",
+          "Egg custard tart",
+          "Mongolian Beef",
+          "Orange chicken",
+          "Sesame chicken",
+          "Live lobster"
+        ],
+        "specialty": "Chinese restaurant",
+        "website": "https://sites.google.com/view/mingdynastyabq",
+        "why_it_ranks": "A 4.3 rating on 886 Google reviews for the only restaurant in New Mexico serving authentic homemade dim sum.",
+        "years_experience": null
+      },
+      {
+        "address": "3601 Carlisle Blvd NE, Albuquerque, NM 87110",
+        "best_for": "Traditional Cantonese cooking with a seafood focus",
+        "doctor": null,
+        "hours": "Tuesday to Saturday 11:00 AM to 9:00 PM; Sunday 3:00 PM to 9:00 PM; Monday Closed",
+        "image_url": "https://lh5.googleusercontent.com/p/AF1QipMAtn8chY9ioOQtAmLuTbTM-DqfnJy8yBNZ7jkX=s1024",
+        "insurance_accepted": null,
+        "languages": null,
+        "license_warning": null,
+        "limited_reviews": false,
+        "name": "East Ocean Restaurant",
+        "phone": "(505) 889-9315",
+        "price_range": "$$",
+        "rank": 8,
+        "rating": 4.4,
+        "review_count": 750,
+        "review_source": "Google",
+        "reviews": [
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "Google reviewers give East Ocean 4.4 stars across 750 reviews, praising the salt and pepper prawns and the roasted duck."
+          },
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "Reviewers say the portions are generous and the prices fair, with Hong Kong style pan fried noodles a favorite order."
+          }
+        ],
+        "services": [
+          "Salt and pepper prawns",
+          "Seafood tofu soup",
+          "Roasted duck",
+          "Hong Kong pan fried noodles",
+          "Chow fun",
+          "Ma po tofu",
+          "Dim sum",
+          "Takeout"
+        ],
+        "specialty": "Chinese restaurant",
+        "website": null,
+        "why_it_ranks": "A 4.4 rating on 750 Google reviews for traditional Cantonese cooking with a seafood focus on Carlisle Boulevard.",
+        "years_experience": null
+      },
+      {
+        "address": "8624 Menaul Blvd NE, Albuquerque, NM 87112",
+        "best_for": "Old school American Chinese on east Menaul",
+        "doctor": null,
+        "hours": "Tuesday to Sunday 11:00 AM to 8:00 PM; Monday Closed",
+        "image_url": "https://d2dzi65yjecjnt.cloudfront.net/248112.webp",
+        "insurance_accepted": null,
+        "languages": null,
+        "license_warning": null,
+        "limited_reviews": false,
+        "name": "Ho Lo Ma",
+        "phone": "(505) 296-1271",
+        "price_range": "$",
+        "rank": 9,
+        "rating": 4.4,
+        "review_count": 707,
+        "review_source": "Google",
+        "reviews": [
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "Google reviewers give Ho Lo Ma 4.4 stars across 707 reviews, praising the hot and sour soup and the egg drop soup."
+          },
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "Reviewers call the crispy duck and the sizzling beef standouts, with fair prices and family style dinners for groups."
+          }
+        ],
+        "services": [
+          "Hot and sour soup",
+          "Egg drop soup",
+          "Crispy duck",
+          "Sizzling beef",
+          "Mongolian beef",
+          "Combination platters",
+          "Family style dinners",
+          "Takeout"
+        ],
+        "specialty": "Chinese restaurant",
+        "website": null,
+        "why_it_ranks": "A 4.4 rating on 707 Google reviews for an old school American Chinese restaurant on east Menaul.",
+        "years_experience": null
+      },
+      {
+        "address": "1605 Juan Tabo Blvd NE, Albuquerque, NM 87112",
+        "best_for": "Sichuan heat and a cheap weekday lunch buffet",
+        "doctor": null,
+        "hours": "Monday to Thursday 11:00 AM to 8:30 PM; Friday 11:00 AM to 9:30 PM; Saturday 12:00 PM to 9:30 PM; Sunday Closed",
+        "image_url": "https://www.travelmag.com/wp-content/uploads/2026/08/We-Found-An-All-You-Can-Eat-Szechwan-Buffet-Thats-Surprisingly-Worth-The-Trip-To-New-Mexico.jpg",
+        "insurance_accepted": null,
+        "languages": null,
+        "license_warning": null,
+        "limited_reviews": false,
+        "name": "Szechwan – Chinese Restaurant",
+        "phone": "(505) 299-9133",
+        "price_range": "$",
+        "rank": 10,
+        "rating": 4.3,
+        "review_count": 756,
+        "review_source": "Google",
+        "reviews": [
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "Google reviewers give Szechwan 4.3 stars across 756 reviews, praising the sesame chicken and the orange chicken."
+          },
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "Reviewers say the weekday lunch special and lunch buffet are among the cheapest Chinese meals in town."
+          }
+        ],
+        "services": [
+          "Sesame chicken",
+          "Sweet and sour chicken",
+          "Chicken lo mein",
+          "General Tso's chicken",
+          "Orange chicken",
+          "Pot stickers",
+          "Lunch buffet",
+          "Takeout"
+        ],
+        "specialty": "Chinese restaurant",
+        "website": "https://szechwannm.com",
+        "why_it_ranks": "A 4.3 rating on 756 Google reviews for family run Sichuan cooking with a cheap weekday lunch buffet.",
+        "years_experience": null
+      }
+    ],
+    "cat": "Restaurants and Hotels",
+    "keyword": "best chinese food in albuquerque",
+    "ratings_pulled": "Google",
+    "slug": "best-chinese-food-in-albuquerque"
+  },
+  {
+    "businesses": [
+      {
+        "address": "6500 Jefferson St NE Ste 250, Albuquerque, NM 87109",
+        "best_for": "Fertility care and reproductive endocrinology",
+        "doctor": "Dr. Charles Lee Caperton II, MD",
+        "hours": "Monday to Friday 8:00 AM to 5:00 PM",
+        "image_url": "https://cdn.prod.website-files.com/66fed059c14297b83cb2d67d/66fed059c14297b83cb2d7b2_charles%402x.png",
+        "insurance_accepted": [
+          "Aetna",
+          "Blue Cross Blue Shield",
+          "Blue Cross Blue Shield of New Mexico",
+          "Cigna",
+          "Medicaid",
+          "Molina Healthcare",
+          "Presbyterian Health Plan",
+          "Tricare",
+          "UnitedHealthcare"
+        ],
+        "languages": [
+          "English",
+          "Spanish"
+        ],
+        "license_warning": null,
+        "limited_reviews": false,
+        "name": "Dr. Charles Lee Caperton II, MD",
+        "phone": "(505) 702-8020",
+        "price_range": null,
+        "rank": 1,
+        "rating": 4.5,
+        "review_count": 88,
+        "review_source": "WebMD",
+        "reviews": [
+          {
+            "source": "WebMD",
+            "summary": true,
+            "text": "WebMD reviewers rate Dr. Caperton 4.5 across 88 ratings for fertility care and reproductive endocrinology at Caperton Fertility Institute."
+          },
+          {
+            "source": "WebMD",
+            "summary": true,
+            "text": "Patients say Dr. Caperton answers questions well, with 56 raters praising that part of the visit against 10 who say he could improve."
+          }
+        ],
+        "services": [
+          "Fertility evaluation",
+          "Reproductive endocrinology",
+          "In vitro fertilization",
+          "Intrauterine insemination",
+          "Hormone testing"
+        ],
+        "specialty": "Obstetrics and Gynecology",
+        "website": null,
+        "why_it_ranks": "A 4.5 rating on 88 WebMD ratings, the largest rating base on this list, for a fertility focused OBGYN with 29 years of experience.",
+        "years_experience": 29
+      },
+      {
+        "address": "4705 Montgomery Blvd NE Ste 301, Albuquerque, NM 87109",
+        "best_for": "Experienced OBGYN care at Lovelace Women's Hospital",
+        "doctor": "Dr. Joel Teicher, MD",
+        "hours": "Monday to Friday 8:00 AM to 5:00 PM",
+        "image_url": "https://dims.healthgrades.com/dims3/MMH/52bebb5/2147483647/strip/true/crop/768x1126+0+0/resize/768x1126!/quality/75/?url=https%3A%2F%2Fucmscdn.healthgrades.com%2F55%2F8b%2F6cc214794fdb827e83fbc614162f%2F3b78y-drcom-api-08-01-2026.jpeg",
+        "insurance_accepted": null,
+        "languages": null,
+        "license_warning": null,
+        "limited_reviews": false,
+        "name": "Dr. Joel Teicher, MD",
+        "phone": "(505) 727-4500",
+        "price_range": null,
+        "rank": 2,
+        "rating": 5.0,
+        "review_count": 27,
+        "review_source": "WebMD",
+        "reviews": [
+          {
+            "source": "WebMD",
+            "summary": false,
+            "text": "Dr. Teicher is an excellent provider. I would recommend him to all friends and family. He is knowledgeable, professional, gentle, and kind. I appreciate him including me in my care discussions and decisions. He always takes the time to listen, answer questions, and explain information. I am very satisfied with the care he provides."
+          },
+          {
+            "source": "WebMD",
+            "summary": false,
+            "text": "Best care I've ever received"
+          }
+        ],
+        "services": [
+          "Prenatal care",
+          "Obstetric care",
+          "Gynecologic care",
+          "Pap tests",
+          "Pelvic exams"
+        ],
+        "specialty": "Obstetrics and Gynecology",
+        "website": null,
+        "why_it_ranks": "A perfect 5.0 rating on 27 WebMD ratings with 38 years of experience at Lovelace Women's Hospital.",
+        "years_experience": 38
+      },
+      {
+        "address": "1201 Camino de Salud NE, Albuquerque, NM 87102",
+        "best_for": "Gynecologic cancer care at UNM",
+        "doctor": "Dr. Carolyn Y. Muller, MD",
+        "hours": null,
+        "image_url": "https://iprsoftwaremedia.com/417/files/202410/muller_carolyn-5921-2158-x-2158.jpg",
+        "insurance_accepted": null,
+        "languages": [
+          "English",
+          "Spanish"
+        ],
+        "license_warning": null,
+        "limited_reviews": false,
+        "name": "Dr. Carolyn Y. Muller, MD",
+        "phone": "(505) 272-4946",
+        "price_range": null,
+        "rank": 3,
+        "rating": 5.0,
+        "review_count": 24,
+        "review_source": "WebMD",
+        "reviews": [
+          {
+            "source": "WebMD",
+            "summary": true,
+            "text": "WebMD reviewers rate Dr. Muller 5.0 across 24 ratings for gynecologic oncology care at the UNM Comprehensive Cancer Center."
+          },
+          {
+            "source": "WebMD",
+            "summary": true,
+            "text": "Her practice centers on ovarian, cervical and uterine cancer care, with surgery as part of her treatment."
+          }
+        ],
+        "services": [
+          "Gynecologic oncology",
+          "Ovarian cancer care",
+          "Cervical cancer care",
+          "Uterine cancer care",
+          "Cancer surgery"
+        ],
+        "specialty": "Obstetrics and Gynecology",
+        "website": null,
+        "why_it_ranks": "A perfect 5.0 rating on 24 WebMD ratings for a gynecologic oncologist with 38 years of experience at the UNM Comprehensive Cancer Center.",
+        "years_experience": 38
+      },
+      {
+        "address": "4640 Jefferson Ln NE, Albuquerque, NM 87109",
+        "best_for": "High risk pregnancy and preeclampsia care",
+        "doctor": "Dr. Carl J. Connors, DO",
+        "hours": null,
+        "image_url": "https://wsnm.org/wp-content/uploads/2015/03/Connors.jpg",
+        "insurance_accepted": [
+          "Medicare",
+          "Medicaid"
+        ],
+        "languages": [
+          "English",
+          "Spanish"
+        ],
+        "license_warning": null,
+        "limited_reviews": false,
+        "name": "Dr. Carl J. Connors, DO",
+        "phone": "(505) 843-6168",
+        "price_range": null,
+        "rank": 4,
+        "rating": 4.5,
+        "review_count": 33,
+        "review_source": "WebMD",
+        "reviews": [
+          {
+            "source": "WebMD",
+            "summary": true,
+            "text": "WebMD reviewers rate Dr. Connors 4.5 across 33 ratings for high risk pregnancy and preeclampsia care at Women's Specialists of New Mexico."
+          },
+          {
+            "source": "WebMD",
+            "summary": true,
+            "text": "Patients praise how he answers questions, with 21 raters saying he did well and only 1 saying he could improve."
+          }
+        ],
+        "services": [
+          "High risk pregnancy care",
+          "Preeclampsia care",
+          "Nonstress tests",
+          "Pap tests",
+          "HPV testing"
+        ],
+        "specialty": "Obstetrics and Gynecology",
+        "website": null,
+        "why_it_ranks": "A 4.5 rating on 33 WebMD ratings, the second largest rating base on this list, for a doctor with 43 years of experience focused on high risk pregnancy.",
+        "years_experience": 43
+      },
+      {
+        "address": "2901 Transport St SE, Albuquerque, NM 87106",
+        "best_for": "Four decades of OBGYN experience",
+        "doctor": "Dr. Rita Ann Leard, MD",
+        "hours": "Monday to Friday 8:00 AM to 5:00 PM",
+        "image_url": "https://www.aiwhc.com/wp-content/uploads/2025/06/Rita2.jpg",
+        "insurance_accepted": [
+          "Medicare",
+          "Medicaid",
+          "Humana",
+          "Molina Healthcare",
+          "UnitedHealthcare"
+        ],
+        "languages": [
+          "French",
+          "Spanish"
+        ],
+        "license_warning": "WebMD lists Dr. Leard's New Mexico medical license as expired in 2026. Confirm her current license before booking.",
+        "limited_reviews": true,
+        "name": "Dr. Rita Ann Leard, MD",
+        "phone": "(505) 262-7110",
+        "price_range": null,
+        "rank": 5,
+        "rating": 5.0,
+        "review_count": 18,
+        "review_source": "WebMD",
+        "reviews": [
+          {
+            "source": "WebMD",
+            "summary": true,
+            "text": "WebMD reviewers rate Dr. Leard 5.0 across 18 ratings, with 40 years of experience behind her care at Adult Medicine Sunport."
+          },
+          {
+            "source": "WebMD",
+            "summary": true,
+            "text": "Patients praise her four decades of practice, though only 18 ratings sit behind her perfect score."
+          }
+        ],
+        "services": [
+          "Prenatal care",
+          "Obstetric care",
+          "Gynecologic care",
+          "Pap tests",
+          "Pelvic exams"
+        ],
+        "specialty": "Obstetrics and Gynecology",
+        "website": null,
+        "why_it_ranks": "A perfect 5.0 rating on 18 WebMD ratings with 40 years of experience at Adult Medicine Sunport.",
+        "years_experience": 40
+      },
+      {
+        "address": "1001 Coal Ave SE, Albuquerque, NM 87106",
+        "best_for": "Endometriosis and fibroid surgery",
+        "doctor": "Dr. James Patrick Wurzel, MD",
+        "hours": "Monday to Friday 8:15 AM to 5:00 PM",
+        "image_url": "https://mdxvitals-res.cloudinary.com/private_images/q_auto/professionals/1913958/photo.jpg",
+        "insurance_accepted": [
+          "Medicare",
+          "Medicaid"
+        ],
+        "languages": [
+          "English",
+          "Spanish"
+        ],
+        "license_warning": null,
+        "limited_reviews": true,
+        "name": "Dr. James Patrick Wurzel, MD",
+        "phone": "(505) 843-6168",
+        "price_range": null,
+        "rank": 6,
+        "rating": 5.0,
+        "review_count": 18,
+        "review_source": "WebMD",
+        "reviews": [
+          {
+            "source": "WebMD",
+            "summary": false,
+            "text": "Great Doctor, very knowledgeable, patient and kind. He will spend as much time as you need explaining and educating. We need more doctors like Dr Wurzel."
+          },
+          {
+            "source": "WebMD",
+            "summary": true,
+            "text": "One patient says Dr. Wurzel has done three of her surgeries and that she trusted him with her life, calling his experience unmatched."
+          }
+        ],
+        "services": [
+          "Endometriosis care",
+          "Uterine fibroid care",
+          "Laparoscopic hysterectomy",
+          "Vaginal prolapse surgery",
+          "Pelvic ultrasound"
+        ],
+        "specialty": "Obstetrics and Gynecology",
+        "website": null,
+        "why_it_ranks": "A perfect 5.0 rating on 18 WebMD ratings with 27 years of experience, and patient feedback that is perfect across every category WebMD tracks.",
+        "years_experience": 27
+      },
+      {
+        "address": "2211 Lomas Blvd NE, Albuquerque, NM 87106",
+        "best_for": "Abnormal bleeding and ovarian cyst care",
+        "doctor": "Dr. Nancy Adel Sokkary, MD",
+        "hours": null,
+        "image_url": "https://www.naspag.org/assets/images/nancy_sokkary%20%281%29.png",
+        "insurance_accepted": [
+          "Aetna",
+          "Cigna",
+          "Kaiser Permanente",
+          "Medicaid",
+          "Tricare",
+          "UnitedHealthcare"
+        ],
+        "languages": null,
+        "license_warning": null,
+        "limited_reviews": true,
+        "name": "Dr. Nancy Adel Sokkary, MD",
+        "phone": "(505) 925-7224",
+        "price_range": null,
+        "rank": 7,
+        "rating": 5.0,
+        "review_count": 14,
+        "review_source": "WebMD",
+        "reviews": [
+          {
+            "source": "WebMD",
+            "summary": true,
+            "text": "WebMD reviewers rate Dr. Sokkary 5.0 across 14 ratings for abnormal bleeding and ovarian cyst care at UNM Hospital."
+          },
+          {
+            "source": "WebMD",
+            "summary": true,
+            "text": "Patients say she answers questions well and follows up as needed, with nearly every rater praising both."
+          }
+        ],
+        "services": [
+          "Abnormal uterine bleeding care",
+          "Ovarian cyst care",
+          "Heavy periods",
+          "Pelvic ultrasound",
+          "Hormone testing"
+        ],
+        "specialty": "Obstetrics and Gynecology",
+        "website": null,
+        "why_it_ranks": "A perfect 5.0 rating on 14 WebMD ratings for a UNM Hospital doctor focused on abnormal bleeding and ovarian cysts.",
+        "years_experience": 20
+      },
+      {
+        "address": "5150 Journal Center Blvd NE, Albuquerque, NM 87109",
+        "best_for": "General OBGYN care at DaVita Medical Group",
+        "doctor": "Dr. Paul Vernon Shelburne, MD",
+        "hours": "Monday to Friday 8:00 AM to 5:00 PM",
+        "image_url": null,
+        "insurance_accepted": [
+          "Medicare",
+          "Medicaid",
+          "Blue Cross Blue Shield of Illinois",
+          "Blue Cross Blue Shield of New Mexico"
+        ],
+        "languages": [
+          "French",
+          "Spanish"
+        ],
+        "license_warning": null,
+        "limited_reviews": true,
+        "name": "Dr. Paul Vernon Shelburne, MD",
+        "phone": "(505) 262-7223",
+        "price_range": null,
+        "rank": 8,
+        "rating": 4.5,
+        "review_count": 18,
+        "review_source": "WebMD",
+        "reviews": [
+          {
+            "source": "WebMD",
+            "summary": true,
+            "text": "WebMD reviewers rate Dr. Shelburne 4.5 across 18 ratings at DaVita Medical Group."
+          },
+          {
+            "source": "WebMD",
+            "summary": true,
+            "text": "Every rater praises his staff and scheduling, and most say he answers questions and follows up well."
+          }
+        ],
+        "services": [
+          "Prenatal care",
+          "Obstetric care",
+          "Gynecologic care",
+          "Pap tests",
+          "Pelvic exams"
+        ],
+        "specialty": "Obstetrics and Gynecology",
+        "website": null,
+        "why_it_ranks": "A 4.5 rating on 18 WebMD ratings with every rater praising the staff and the scheduling, at DaVita Medical Group.",
+        "years_experience": null
+      },
+      {
+        "address": "883 Lead Ave SE Ste A, Albuquerque, NM 87102",
+        "best_for": "Half a century of OBGYN experience",
+        "doctor": "Dr. Karen Ann Williams, MD",
+        "hours": "Monday to Thursday 7:30 AM to 4:30 PM; Friday Closed",
+        "image_url": null,
+        "insurance_accepted": [
+          "AARP",
+          "Blue Cross Blue Shield of Texas",
+          "Humana",
+          "UnitedHealthcare"
+        ],
+        "languages": [
+          "English",
+          "Spanish"
+        ],
+        "license_warning": null,
+        "limited_reviews": true,
+        "name": "Dr. Karen Ann Williams, MD",
+        "phone": "(505) 843-7131",
+        "price_range": null,
+        "rank": 9,
+        "rating": 4.5,
+        "review_count": 17,
+        "review_source": "WebMD",
+        "reviews": [
+          {
+            "source": "WebMD",
+            "summary": true,
+            "text": "WebMD reviewers rate Dr. Williams 4.5 across 17 ratings, with 50 years of experience behind her care at Southwest Womens Health."
+          },
+          {
+            "source": "WebMD",
+            "summary": true,
+            "text": "Every rater praises her staff and scheduling, and most say she answers questions well."
+          }
+        ],
+        "services": [
+          "Obstetric care",
+          "Gynecologic care",
+          "Newborn screening",
+          "Prenatal care",
+          "Pap tests"
+        ],
+        "specialty": "Obstetrics and Gynecology",
+        "website": null,
+        "why_it_ranks": "A 4.5 rating on 17 WebMD ratings with 50 years of experience, the longest career on this list, at Southwest Womens Health.",
+        "years_experience": 50
+      },
+      {
+        "address": "6621 Gulton Ct NE, Albuquerque, NM 87109",
+        "best_for": "Pelvic floor and reconstructive care",
+        "doctor": "Dr. Julian Forrest Rowe, MD",
+        "hours": "Monday to Thursday 8:00 AM to 4:30 PM; Friday Closed",
+        "image_url": null,
+        "insurance_accepted": null,
+        "languages": [
+          "Chinese",
+          "Spanish"
+        ],
+        "license_warning": null,
+        "limited_reviews": false,
+        "name": "Dr. Julian Forrest Rowe, MD",
+        "phone": null,
+        "price_range": null,
+        "rank": 10,
+        "rating": 4.0,
+        "review_count": 24,
+        "review_source": "WebMD",
+        "reviews": [
+          {
+            "source": "WebMD",
+            "summary": true,
+            "text": "WebMD reviewers rate Dr. Rowe 4.0 across 24 ratings for pelvic floor and reconstructive care at Women's Pelvic Specialty Care of New Mexico."
+          },
+          {
+            "source": "WebMD",
+            "summary": true,
+            "text": "Every rater praises his staff and scheduling, though feedback is mixed on how clearly he explains conditions."
+          }
+        ],
+        "services": [
+          "Pelvic floor care",
+          "Female pelvic medicine",
+          "Reconstructive surgery",
+          "Urogynecology",
+          "Prolapse care"
+        ],
+        "specialty": "Obstetrics and Gynecology",
+        "website": null,
+        "why_it_ranks": "A 4.0 rating on 24 WebMD ratings with 39 years of experience in pelvic specialty care at Women's Pelvic Specialty Care of New Mexico.",
+        "years_experience": 39
+      }
+    ],
+    "cat": "Doctors and Health",
+    "keyword": "best obgyn in albuquerque",
+    "ratings_pulled": "WebMD",
+    "slug": "best-obgyn-in-albuquerque"
+  }
+]

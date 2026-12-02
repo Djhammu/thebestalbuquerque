@@ -1,0 +1,563 @@
+[
+  {
+    "businesses": [
+      {
+        "address": "30 Rainbow Rd NE, Albuquerque, NM 87113",
+        "best_for": "A mountain view casino resort with golf, spa and dining",
+        "doctor": null,
+        "hours": "Check in 3:00 PM, check out 11:00 AM",
+        "image_url": "https://www.sandiacasino.com/wp-content/uploads/2018/10/about_sandia_location.jpg",
+        "insurance_accepted": null,
+        "languages": null,
+        "license_warning": null,
+        "limited_reviews": false,
+        "name": "Sandia Resort & Casino",
+        "phone": "(505) 796-7500",
+        "price_range": "$$$",
+        "rank": 1,
+        "rating": 4.2,
+        "review_count": 17680,
+        "review_source": "Google",
+        "reviews": [
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "Reviewers praise the mountain views, the Bien Shur rooftop restaurant and the golf course, and call the resort a full stay rather than a quick casino stop."
+          },
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "Recent guests note slow service at the front desk and bell stand at busy times."
+          }
+        ],
+        "services": [
+          "Casino",
+          "Hotel rooms",
+          "Bien Shur restaurant",
+          "Council Room restaurant",
+          "Green Reed Spa",
+          "Sandia Golf Club",
+          "Outdoor pool",
+          "Live entertainment"
+        ],
+        "specialty": "Casino resort",
+        "website": "https://sandiacasino.com",
+        "why_it_ranks": "A 4.2 rating on 17,680 Google reviews, the most reviewed resort in Albuquerque by a wide margin, for a casino resort with a hotel, golf course, spa and rooftop dining.",
+        "years_experience": null
+      },
+      {
+        "address": "11000 Broadway Blvd SE #7469, Albuquerque, NM 87105",
+        "best_for": "A full resort stay with casino, spa and golf south of downtown",
+        "doctor": null,
+        "hours": "Check in 3:00 PM, check out 11:00 AM",
+        "image_url": "https://i.travelapi.com/lodging/3000000/2220000/2219800/2219777/64130054_z.jpg",
+        "insurance_accepted": null,
+        "languages": null,
+        "license_warning": null,
+        "limited_reviews": false,
+        "name": "Isleta Resort & Casino",
+        "phone": "(505) 724-3800",
+        "price_range": "$$",
+        "rank": 2,
+        "rating": 4.1,
+        "review_count": 13996,
+        "review_source": "Google",
+        "reviews": [
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "Reviewers praise the spa, the golf course and the three restaurants, and call the resort a relaxing stay south of the city."
+          },
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "Guests note the resort sits about ten miles south of downtown, so most Albuquerque sights need a drive."
+          }
+        ],
+        "services": [
+          "Casino",
+          "Hotel rooms",
+          "Spa",
+          "Golf course",
+          "Outdoor pool",
+          "Restaurants",
+          "Airport shuttle",
+          "Business center"
+        ],
+        "specialty": "Casino resort",
+        "website": "https://isleta.com",
+        "why_it_ranks": "A 4.1 rating on 13,996 Google reviews, the second most reviewed resort in Albuquerque, for a casino resort with 201 rooms, a spa, golf and three restaurants on Isleta Pueblo land.",
+        "years_experience": null
+      },
+      {
+        "address": "14500 Central Ave SW, Albuquerque, NM 87121",
+        "best_for": "A casino hotel stop on Interstate 40 west of the city",
+        "doctor": null,
+        "hours": null,
+        "image_url": "https://www.worldcasinodirectory.com/assets/images/pop_images/height/600/casinos/31862_route_66_casino_hotel.jpg",
+        "insurance_accepted": null,
+        "languages": null,
+        "license_warning": null,
+        "limited_reviews": false,
+        "name": "Route 66 Casino Hotel",
+        "phone": "(505) 352-7866",
+        "price_range": "$$",
+        "rank": 3,
+        "rating": 4.1,
+        "review_count": 12237,
+        "review_source": "Google",
+        "reviews": [
+          {
+            "source": "TripAdvisor",
+            "summary": true,
+            "text": "TripAdvisor reviewers call it the nicest casino hotel off Interstate 40 in New Mexico, with clean and spacious rooms."
+          },
+          {
+            "source": "TripAdvisor",
+            "summary": true,
+            "text": "Recent guests report thin walls between rooms, late night hallway noise and a murky hot tub."
+          }
+        ],
+        "services": [
+          "Casino",
+          "Hotel rooms",
+          "Laguna Burger",
+          "Thunder Road Steakhouse",
+          "Buffet 66",
+          "Stadium 66 sports bar",
+          "RV resort",
+          "Live entertainment"
+        ],
+        "specialty": "Casino hotel",
+        "website": "https://rt66casino.com",
+        "why_it_ranks": "A 4.1 rating on 12,237 Google reviews for a 154 room casino hotel on Interstate 40 at exit 140, with more than 1,300 slot machines, 26 table games, a 500 seat bingo hall, five restaurants and a 2,500 seat theater, plus an RV resort next door.",
+        "years_experience": null
+      }
+    ],
+    "keyword": "best resorts albuquerque",
+    "ratings_pulled": "Google",
+    "slug": "best-resorts-albuquerque"
+  },
+  {
+    "businesses": [
+      {
+        "address": "201 San Pedro Dr SE Ste B1, Albuquerque, NM 87108",
+        "best_for": "Vietnamese pastries and banh mi at a bakery counter",
+        "doctor": null,
+        "hours": "Monday to Saturday 9:00 AM to 5:30 PM, Sunday 10:30 AM to 5:00 PM",
+        "image_url": "https://d2kihw5e8drjh5.cloudfront.net/eyJidWNrZXQiOiJ1dGEtaW1hZ2VzIiwia2V5IjoicGxhY2VfaW1nL2JiYWQ3NjQ1NjkwNTQ5MTE5ZDFlM2NkYTVlMWJmNzYwIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjo2NDAsImhlaWdodCI6NjQwLCJmaXQiOiJpbnNpZGUifSwicm90YXRlIjpudWxsLCJ0b0Zvcm1hdCI6ICJ3ZWJwIn19",
+        "insurance_accepted": null,
+        "languages": null,
+        "license_warning": null,
+        "limited_reviews": false,
+        "name": "Coda Bakery",
+        "phone": "(505) 232-0085",
+        "price_range": "$",
+        "rank": 1,
+        "rating": 4.8,
+        "review_count": 1837,
+        "review_source": "Google",
+        "reviews": [
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "ThreeBestRated praises the lemongrass beef sandwich and the grilled chicken noodle bowl, and calls the bakery a top Vietnamese pick in the city."
+          },
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "Reviewers praise the grilled pork banh mi most, and the scallion tofu earns its own following as a standout side."
+          }
+        ],
+        "services": [
+          "Banh Mi",
+          "Noodle Bowls",
+          "Spring Rolls",
+          "Pate Chaud",
+          "Vietnamese Pastries",
+          "Scallion Tofu",
+          "Vietnamese Coffee",
+          "Smoothies"
+        ],
+        "specialty": "Vietnamese bakery and banh mi shop in Central Mercado",
+        "website": "https://codabakery.com/",
+        "why_it_ranks": "A 4.8 rating on 1,837 Google reviews, the second largest review base on this list, for a Vietnamese bakery whose banh mi draws the lunch crowd daily.",
+        "years_experience": null
+      },
+      {
+        "address": "1103 Mountain Rd NW, Albuquerque, NM 87102",
+        "best_for": "Biscochitos, empanadas and green chile bread since 1972",
+        "doctor": null,
+        "hours": "Wednesday to Saturday 7:00 AM to 8:00 PM; Sunday 10:00 AM to 8:00 PM; Monday and Tuesday Closed",
+        "image_url": "https://tripledlife.com/wp-content/uploads/2024/11/golden-crown-panaderia.jpg",
+        "insurance_accepted": null,
+        "languages": null,
+        "license_warning": null,
+        "limited_reviews": false,
+        "name": "Golden Crown Panaderia",
+        "phone": "(505) 243-2424",
+        "price_range": "$",
+        "rank": 2,
+        "rating": 4.6,
+        "review_count": 2083,
+        "review_source": "Google",
+        "reviews": [
+          {
+            "source": "Google",
+            "summary": false,
+            "text": "Stopped by Golden Crown Panaderia while visiting Albuquerque and it absolutely lived up to the hype. We tried the lemon empanadas, chocolate biscochitos, and chocolate wedding cookies, and everything was fresh and delicious."
+          },
+          {
+            "source": "Google",
+            "summary": false,
+            "text": "This place is a MUST stop when visiting Albuquerque. The owner Pratt & his son Christopher are brilliant with their baking, taste and creative skills."
+          }
+        ],
+        "services": [
+          "Biscochito donuts",
+          "Biscochitos",
+          "Lemon empanadas",
+          "Fruit empanadas",
+          "Green chile bread",
+          "Green chile crust pizza",
+          "Coffee milkshakes",
+          "Pan dulce"
+        ],
+        "specialty": "Bakery",
+        "website": "http://goldencrown.biz/wp/",
+        "why_it_ranks": "A 4.6 rating on 2,083 Google reviews, the most reviewed bakery on this list, for an Old Town panaderia baking since 1972 with a Food and Wine top 100 nod.",
+        "years_experience": null
+      },
+      {
+        "address": "640 Broadway Blvd SE, Albuquerque, NM 87102",
+        "best_for": "Small batch breads and pastries from a walk up window",
+        "doctor": null,
+        "hours": "Thursday to Sunday 8:00 AM to 2:00 PM; Monday to Wednesday Closed",
+        "image_url": "https://b4385483.assetcdn.net/2.0/4385483/wp-content/uploads/2024/02/BurqueBakehouse01-scaled.jpeg?lossy=2&strip=1&webp=1",
+        "insurance_accepted": null,
+        "languages": null,
+        "license_warning": null,
+        "limited_reviews": false,
+        "name": "The Burque Bakehouse",
+        "phone": "(505) 234-6294",
+        "price_range": "$",
+        "rank": 3,
+        "rating": 4.8,
+        "review_count": 653,
+        "review_source": "Google",
+        "reviews": [
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "Reviewers praise the fresh bread and pastries, and the bakery's following from its days selling at the downtown and Rail Yards markets."
+          }
+        ],
+        "services": [
+          "Sourdough bread",
+          "Pastries",
+          "Croissants",
+          "Seasonal bakes",
+          "Takeout window"
+        ],
+        "specialty": "Bakery",
+        "website": "https://burquebakehouse.com",
+        "why_it_ranks": "A 4.8 rating on 653 Google reviews, tied for the highest rating on this list, for a small bakery that earned a James Beard Award semifinalist nod for Outstanding Bakery.",
+        "years_experience": null
+      },
+      {
+        "address": "11200 Montgomery Blvd NE, Albuquerque, NM 87111",
+        "best_for": "Fresh milled breads, green chile cheese bread and sandwiches",
+        "doctor": null,
+        "hours": "Monday to Saturday 7:30 AM to 6:00 PM; Sunday 8:30 AM to 4:00 PM",
+        "image_url": "https://assets.sagemenu.com/great-harvest-bread-albuquerque/gallery/gallery00-0.webp",
+        "insurance_accepted": null,
+        "languages": null,
+        "license_warning": null,
+        "limited_reviews": null,
+        "name": "Great Harvest Bread",
+        "phone": "(505) 293-8277",
+        "price_range": "$$",
+        "rank": 4,
+        "rating": 4.6,
+        "review_count": 737,
+        "review_source": "Google",
+        "reviews": [
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "Reviewers praise the Montana Crunch, NY Caraway Rye and Green Chile Cheese bread, and call the small sandwich menu excellent."
+          },
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "Guests note the kitchen stops serving sandwiches after 5 in the afternoon, so a late lunch is not an option."
+          }
+        ],
+        "services": [
+          "Honey Whole Wheat",
+          "Montana Crunch",
+          "Green Chile Cheese Bread",
+          "Cinnamon Rolls",
+          "Scones",
+          "Sandwiches",
+          "Gluten Free Bakes",
+          "Coffee Cake"
+        ],
+        "specialty": "Bakery",
+        "website": "https://greatharvestalbuquerque.com",
+        "why_it_ranks": "A 4.6 rating on 737 Google reviews for a bakery that mills its own Montana wheat daily and hands out thick slices to taste at the breadboard.",
+        "years_experience": null
+      },
+      {
+        "address": "3400 Central Ave SE, Albuquerque, NM 87106",
+        "best_for": "Japanese and French pastries, sourdough and buttermilk biscuits",
+        "doctor": null,
+        "hours": "Tuesday to Sunday 8:00 AM to 2:00 PM; Monday Closed",
+        "image_url": "https://b4385483.assetcdn.net/2.0/4385483/wp-content/uploads/2022/12/Ihatov01-scaled.jpeg?lossy=2&strip=1&webp=1",
+        "insurance_accepted": null,
+        "languages": null,
+        "license_warning": null,
+        "limited_reviews": null,
+        "name": "Ihatov Bread and Coffee",
+        "phone": "(505) 539-5445",
+        "price_range": "$$",
+        "rank": 5,
+        "rating": 4.7,
+        "review_count": 498,
+        "review_source": "Google",
+        "reviews": [
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "Reviewers call the buttermilk biscuit enormous and unforgettable, and praise the croissants, cinnamon rolls and sourdough."
+          },
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "Guests note the small space fills fast and the popular bakes sell out well before the 2 in the afternoon close."
+          }
+        ],
+        "services": [
+          "Sourdough Bread",
+          "Buttermilk Biscuits",
+          "Croissants",
+          "Cinnamon Rolls",
+          "Chocolate Babka",
+          "Quiche",
+          "Sandwiches",
+          "Coffee"
+        ],
+        "specialty": "Japanese and French bakery and cafe",
+        "website": "https://ihatov.us",
+        "why_it_ranks": "A 4.7 rating on 498 Google reviews for a Japanese and French bakery whose buttermilk biscuit made the New York Times list of 25 dishes to remember, with a James Beard semifinalist nod for Outstanding Bakery.",
+        "years_experience": null
+      },
+      {
+        "address": "2740 Wyoming Blvd NE Ste 8, Albuquerque, NM 87111",
+        "best_for": "Family baked breads, pastries and a cafe dinner service",
+        "doctor": null,
+        "hours": "Tuesday to Saturday 7:00 AM to 6:00 PM; Sunday and Monday Closed",
+        "image_url": "https://lh3.googleusercontent.com/p/AF1QipMXDbzohQHMihyEIOCyTDFbsPWuG70a6i5SbnIE=s700",
+        "insurance_accepted": null,
+        "languages": null,
+        "license_warning": null,
+        "limited_reviews": false,
+        "name": "Sergio's Bakery & Cafe",
+        "phone": "(505) 554-2602",
+        "price_range": "$",
+        "rank": 6,
+        "rating": 4.4,
+        "review_count": 693,
+        "review_source": "Google",
+        "reviews": [
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "Reviewers praise the fresh baked breads and pastries, and note the bakery's long history in Santa Fe and Albuquerque."
+          }
+        ],
+        "services": [
+          "Breads",
+          "Pastries",
+          "Cakes",
+          "Cafe breakfast",
+          "Cafe lunch",
+          "Cafe dinner"
+        ],
+        "specialty": "Bakery and cafe",
+        "website": "https://sergiosbakeryandcafe.com",
+        "why_it_ranks": "A 4.4 rating on 693 Google reviews for a family bakery that began in Santa Fe in 1980 and has served Albuquerque from Wyoming Boulevard since 2012.",
+        "years_experience": null
+      },
+      {
+        "address": "2125 Broadway Blvd SE, Albuquerque, NM 87102",
+        "best_for": "Pan dulce, bolillos and weekend menudo at the original location",
+        "doctor": null,
+        "hours": "Monday to Sunday 6:30 AM to 3:00 PM",
+        "image_url": "https://cdn.placejoys.com/13994-oy-photo-1.jpg",
+        "insurance_accepted": null,
+        "languages": null,
+        "license_warning": null,
+        "limited_reviews": null,
+        "name": "El Dorado Bakery",
+        "phone": "(505) 247-2979",
+        "price_range": "$",
+        "rank": 7,
+        "rating": 4.3,
+        "review_count": 759,
+        "review_source": "Google",
+        "reviews": [
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "Reviewers praise the pan dulce, bolillos and weekend menudo, and call the Broadway shop a neighborhood institution."
+          },
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "Guests note the pastry case is often wiped out by early afternoon, so an early visit gets the best selection."
+          }
+        ],
+        "services": [
+          "Pan Dulce",
+          "Conchas",
+          "Bolillos",
+          "Churros",
+          "Flour Tortillas",
+          "Tamales",
+          "Menudo",
+          "Burritos"
+        ],
+        "specialty": "Mexican panaderia",
+        "website": null,
+        "why_it_ranks": "A 4.3 rating on 759 Google reviews for the original El Dorado panaderia on Broadway, baking pan dulce, bolillos and flour tortillas daily since the family opened the shop.",
+        "years_experience": null
+      },
+      {
+        "address": "8101 San Pedro Dr NE Ste G-H, Albuquerque, NM 87113",
+        "best_for": "Fresh cupcakes in 18 flavors and custom cakes",
+        "doctor": null,
+        "hours": "Monday to Saturday 10:00 AM to 7:00 PM; Sunday 12:00 PM to 5:00 PM",
+        "image_url": "https://citydifferentfoodie.com/wp-content/uploads/2020/11/small-cakes-front.jpg?w=556",
+        "insurance_accepted": null,
+        "languages": null,
+        "license_warning": null,
+        "limited_reviews": false,
+        "name": "Smallcakes A Cupcakery",
+        "phone": "(505) 404-1800",
+        "price_range": "$",
+        "rank": 8,
+        "rating": 4.3,
+        "review_count": 739,
+        "review_source": "Google",
+        "reviews": [
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "Google reviewers order Smallcakes cupcakes for baby showers and birthdays, praise the cupcakes and cakes as delicious, and say orders can be paid over the phone and picked up the day before an event."
+          }
+        ],
+        "services": [
+          "Gourmet cupcakes",
+          "Custom cakes",
+          "Mini cupcakes",
+          "Cake pops",
+          "Sugar cookies",
+          "Brownies",
+          "Ice cream",
+          "Wedding cakes"
+        ],
+        "specialty": "Cupcake shop",
+        "website": "https://smallcakesnm.com",
+        "why_it_ranks": "A 4.3 rating on 739 Google reviews for a cupcake shop baking 18 signature flavors fresh every day, with custom cakes for birthdays and weddings.",
+        "years_experience": null
+      },
+      {
+        "address": "1909 Bellamah Ave NW Floor 1, Albuquerque, NM 87104",
+        "best_for": "French pastries and desserts inside Sawmill Market",
+        "doctor": null,
+        "hours": "Monday to Sunday 8:00 AM to 8:00 PM",
+        "image_url": "https://fariestraveltales.com/wp-content/uploads/2025/08/Creme-de-la-Creme-Albuquerque-1.jpg",
+        "insurance_accepted": null,
+        "languages": null,
+        "license_warning": null,
+        "limited_reviews": null,
+        "name": "Crème de la Crème",
+        "phone": "(505) 459-7963",
+        "price_range": "$$",
+        "rank": 9,
+        "rating": 4.8,
+        "review_count": 347,
+        "review_source": "Google",
+        "reviews": [
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "Reviewers call the creations the most delicious and beautiful desserts they have tried, and praise the crème brûlée and pistachio version."
+          },
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "Guests note the counter sits inside a busy food hall, so seating is shared and weekends get crowded."
+          }
+        ],
+        "services": [
+          "Crème Brûlée",
+          "Croissants",
+          "Cronuts",
+          "Cakes",
+          "Macarons",
+          "Pastries",
+          "Desserts",
+          "Coffee"
+        ],
+        "specialty": "French pastry boutique",
+        "website": null,
+        "why_it_ranks": "A 4.8 rating on 347 Google reviews, tied for the highest rating on this list, for a French pastry counter inside Sawmill Market run by pastry chef Armani Brigante.",
+        "years_experience": null
+      },
+      {
+        "address": "501 Roma Ave NW, Albuquerque, NM 87102",
+        "best_for": "Homemade bread, cannoli and deli sandwiches downtown",
+        "doctor": null,
+        "hours": "Monday to Friday 7:00 AM to 2:00 PM; Saturday and Sunday Closed",
+        "image_url": "https://www.romabakeryanddeli.com/location/Roma%20Bakery%20and%20Deli_files/roma12.jpg",
+        "insurance_accepted": null,
+        "languages": null,
+        "license_warning": null,
+        "limited_reviews": false,
+        "name": "Roma Bakery & Deli",
+        "phone": "(505) 843-9418",
+        "price_range": "$",
+        "rank": 10,
+        "rating": 4.8,
+        "review_count": 346,
+        "review_source": "Google",
+        "reviews": [
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "Reviewers praise the homemade bread and pastries, the cannoli and the lemon bars, and the deli's hot and cold sandwiches."
+          }
+        ],
+        "services": [
+          "Homemade bread",
+          "Pastries",
+          "Cannoli",
+          "Lemon bars",
+          "Apple strudel",
+          "Deli sandwiches",
+          "Soups",
+          "Salads"
+        ],
+        "specialty": "Bakery and deli",
+        "website": "https://romabakeryanddeli.com",
+        "why_it_ranks": "A 4.8 rating on 346 Google reviews, tied for the highest rating on this list, for a family owned downtown bakery and deli known for homemade bread and cannoli.",
+        "years_experience": null
+      }
+    ],
+    "keyword": "best bakery albuquerque",
+    "ratings_pulled": "Google",
+    "slug": "best-bakery-albuquerque"
+  }
+]

@@ -1,0 +1,114 @@
+[
+  {
+    "keyword": "best hamburger in albuquerque",
+    "slug": "best-hamburger-in-albuquerque",
+    "businesses": [
+      {
+        "name": "Dog House Drive In",
+        "email": null,
+        "source": "Null: own site + contact page fetched live, no email in HTML; no published email found anywhere (phone + website only)"
+      },
+      {
+        "name": "Whataburger",
+        "email": null,
+        "source": "Null: chain publishes no customer-service email (form only); customerservice@whataburger.com REJECTED \u2014 aggregator-only claim, contradicted (BQ precedent)"
+      },
+      {
+        "name": "Grassburger",
+        "email": "eatgrassburger@gmail.com",
+        "source": "Own site footer (grassburger.com, fetched 2026-12-02): CONTACT mailto link eatgrassburger@gmail.com; info@grassburger.com REJECTED \u2014 tied to the Durango CO location (2 Main Ave, Durango, CO 81301)"
+      },
+      {
+        "name": "Laguna Burger",
+        "email": null,
+        "source": "Null: only published email is sayre.skip@gmail.com, a press/media inbox in the company's own press release \u2014 REJECTED as a media inbox (BL precedent)"
+      },
+      {
+        "name": "Burger King",
+        "email": null,
+        "source": "Null: chain publishes no customer-service email (form only); contactus@bk.com REJECTED \u2014 aggregator-only claim, contradicted (BQ precedent)"
+      },
+      {
+        "name": "Twisters Burgers and Burritos",
+        "email": null,
+        "source": "Null: own site + contact page fetched live, no email in HTML; newmexico.org listings show phone only"
+      },
+      {
+        "name": "Freddy's Frozen Custard & Steakburgers",
+        "email": "feedback@freddysusa.com",
+        "source": "Chain-wide guest feedback inbox, published by the brand's own reps in TripAdvisor management responses (tells guests to email feedback@freddysusa.com) and listed as the company Contact Email on Crunchbase; own site contact page is a form only"
+      },
+      {
+        "name": "Bob's Burgers",
+        "email": null,
+        "source": "Null: own site + contact page fetched live, no email in HTML; only placeholders (info@example.com) on worldlocationmap"
+      },
+      {
+        "name": "Urban Hotdog Company",
+        "email": null,
+        "source": "Null: own site returns 403 from this VM; only placeholder (info@example.com) elsewhere; a live-browser check could rescue an email if one is published on the site"
+      },
+      {
+        "name": "Rex's Hamburgers",
+        "email": null,
+        "source": "Null: no website (Facebook page only); rexsburgers@gmail.com appears ONLY on allbiz, uncorroborated anywhere else \u2014 not used; a live-browser check of the Facebook page could rescue it"
+      }
+    ]
+  },
+  {
+    "keyword": "best sunday brunch albuquerque",
+    "slug": "best-sunday-brunch-albuquerque",
+    "businesses": [
+      {
+        "name": "Frontier Restaurant",
+        "email": "info@frontierabq.com",
+        "source": "ThreeBestRated '3 Best Mexican Restaurants in Albuquerque, NM' listing (re-verified fresh 2026-12-02); own site returns 403 from this VM"
+      },
+      {
+        "name": "66 Diner",
+        "email": null,
+        "source": "Null: own site + contact page fetched live, no email in HTML; no published email found anywhere"
+      },
+      {
+        "name": "Vic's Daily Cafe",
+        "email": null,
+        "source": "Null: own site + contact page fetched live, no email in HTML; no published email found anywhere"
+      },
+      {
+        "name": "Owl Cafe",
+        "email": "corey@owlcafenm.com",
+        "source": "Own site (owlcafenm.com, fetched 2026-12-02): 'Write us at corey@owlcafenm.com' mailto; the cafe's only published email"
+      },
+      {
+        "name": "Sunnyside Up Breakfast and Lunch Cafe",
+        "email": null,
+        "source": "Null: own site returns 000 from this VM (BT/BW precedent); a live-browser check could rescue an email if one is published there"
+      },
+      {
+        "name": "Monroe's Restaurant",
+        "email": null,
+        "source": "Null: own site homepage fetched live, no email in HTML; hello@monroeschile.com AGAIN uncorroborated (BN/BT precedent)"
+      },
+      {
+        "name": "Central Grill and Coffee House",
+        "email": null,
+        "source": "Null: own site fetched live, no email in HTML; 505centralfoodhall@gmail.com belongs to a DIFFERENT business (505 Central Food Hall), not Central Grill"
+      },
+      {
+        "name": "Church Street Cafe",
+        "email": null,
+        "source": "Null: own site is a contact form only (no email published); only placeholder (info@example.com) on worldlocationmap"
+      },
+      {
+        "name": "The Grove Cafe & Market",
+        "email": "info@thegrovecafemarket.com",
+        "source": "ThreeBestRated '3 Best Cafe in Albuquerque, NM' listing (re-verified fresh 2026-12-02), corroborated by TravelHost listing"
+      },
+      {
+        "name": "Weck's",
+        "email": "marketingwecks@gmail.com",
+        "source": "Own site Terms & Conditions / Privacy Policy page (wecksinc.com/privacy, search-indexed copy, direct fetch 404s from this VM): 'Email: marketingwecks@gmail.com'; the chain's only published email"
+      }
+    ]
+  }
+]

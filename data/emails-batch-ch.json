@@ -1,0 +1,114 @@
+[
+  {
+    "keyword": "best breweries in albuquerque",
+    "slug": "best-breweries-in-albuquerque",
+    "businesses": [
+      {
+        "name": "La Reforma",
+        "email": "info@lareforma.net",
+        "source": "Own site (lareforma.net) footer mailto, direct fetch"
+      },
+      {
+        "name": "Nexus Brewery & Restaurant",
+        "email": "ken@nexusbrewery.com",
+        "source": "Own site (nexusbrewery.com) press-release contact + photo-submission address; owner Ken Carson Jr.'s inbox, the brewery's only published general contact — re-verified fresh, BX precedent"
+      },
+      {
+        "name": "Quarter Celtic Taproom",
+        "email": "quartercelticbrewery@gmail.com",
+        "source": "Own site (quartercelticbrewpub.com) 'Write us at' address, search-indexed copy; quarterceltic.com returns 000 from the VM"
+      },
+      {
+        "name": "Bombs Away Beer Company",
+        "email": "bombsawaybeer@gmail.com",
+        "source": "Only published email found anywhere: the brewery's hiring inbox published in a 2017 NM Dark Side Brew Crew post ('email your resume to bombsawaybeer@gmail.com'); own site publishes phone only. Kept per the only-published-email precedent (Weck's marketingwecks@, Melloy sales@)"
+      },
+      {
+        "name": "Marble Brewery",
+        "email": "info@marblebrewery.com",
+        "source": "Crunchbase company profile contact email"
+      },
+      {
+        "name": "Brew Lab 101 Beer & Cider Co.",
+        "email": null,
+        "source": "No published email: own site is contact-form only; scott@brewlab101.com appears only in a trade-newsletter classified as a named individual's inbox, not a business contact — rejected"
+      },
+      {
+        "name": "Ex Novo Brewing Company",
+        "email": "events_abq@exnovobrew.com",
+        "source": "Only published email for the ABQ taproom: own-site FAQ + OpenTable listing ('Email us at events_abq@exnovobrew.com'); events inbox, kept per the only-published-email precedent. joel@exnovobrew.com (Crunchbase) is the founder's individual inbox — rejected"
+      },
+      {
+        "name": "La Cumbre Brewing Company",
+        "email": "beer@lacumbrebrewing.com",
+        "source": "Own-site JSON-LD business email, direct fetch"
+      },
+      {
+        "name": "The 377 Brewery",
+        "email": null,
+        "source": "No email published anywhere; own site returns 403 from the VM — a live-browser check could rescue one"
+      },
+      {
+        "name": "Bow & Arrow Brewing Co.",
+        "email": "info@bowandarrowbrewing.com",
+        "source": "Own-site JSON-LD business email + displayed on the site's contact block, direct fetch"
+      }
+    ]
+  },
+  {
+    "keyword": "best immigration lawyer in albuquerque",
+    "slug": "best-immigration-lawyer-in-albuquerque",
+    "businesses": [
+      {
+        "name": "Amparo Alevante Law Firm",
+        "email": "amparoalevantelawfirm@gmail.com",
+        "source": "ThreeBestRated contact block for the firm"
+      },
+      {
+        "name": "Avante Alevante Immigration Law Firm",
+        "email": null,
+        "source": "No email published anywhere; the firm has no website (Facebook only)"
+      },
+      {
+        "name": "Vrapi Weeks",
+        "email": "office@vrapiweeks.com",
+        "source": "Own site (vrapiweeks.com) FAQ: 'we encourage you to email them to office@vrapiweeks.com'. olsi@vrapiweeks.com (managing partner's individual inbox) and amber@vrapiweeks.com (Twitter author meta tag only, not a published contact) both rejected"
+      },
+      {
+        "name": "Rebecca Kitson Law",
+        "email": "info@rkitsonlaw.com",
+        "source": "Own site (rkitsonlaw.com) contact block with phone + address, shown on multiple pages. rk@rkitsonlaw.com (founder's individual inbox, ThreeBestRated) rejected"
+      },
+      {
+        "name": "Padilla Law Firm",
+        "email": null,
+        "source": "Own site is contact-form only; padillalaw@aol.com appears only in a 2019 State Bar of New Mexico bulletin — too stale to publish as the firm's current contact"
+      },
+      {
+        "name": "Calderon Law Firm, LLC",
+        "email": null,
+        "source": "No email published anywhere; no verified own website"
+      },
+      {
+        "name": "Hendricks Law",
+        "email": "contact@hendrickspilaw.com",
+        "source": "Own-site JSON-LD business email + displayed as 'Email Address' in the site's contact info, direct fetch"
+      },
+      {
+        "name": "Law Office of Alison Cimino",
+        "email": null,
+        "source": "No email published anywhere"
+      },
+      {
+        "name": "Law Office of Heidi Deifel, P.C.",
+        "email": "heidi@abqimmigrationlaw.com",
+        "source": "Own-site footer contact (phone + email + address), direct fetch; solo practice, the firm's only published email — named inbox accepted per the Amador rafael@ / Anderson eea@ sole-practitioner precedent"
+      },
+      {
+        "name": "Mary Ann Romero & Associates",
+        "email": "mar@marausa.net",
+        "source": "Own site (marausa.net) contact block: 'EMAIL: mar@marausa.net', search-indexed copy (direct fetch returns 000 from the VM); solo practice, the firm's only published email — named inbox (Mary Ann Romero's initials) accepted per the Amador rafael@ / Anderson eea@ sole-practitioner precedent"
+      }
+    ]
+  }
+]

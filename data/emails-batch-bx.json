@@ -1,0 +1,109 @@
+[
+  {
+    "keyword": "best bbq in albuquerque",
+    "slug": "best-bbq-in-albuquerque",
+    "businesses": [
+      {
+        "name": "Rudy's Country Store and Bar-B-Q",
+        "email": "reviews@rudys.com",
+        "source": "Chain-wide guest feedback inbox, published by the brand's own reps in their TripAdvisor management responses for the Carlisle location (\"Please email us at reviews@rudys.com\", repeated in several replies, including 1 Jun 2023). Caveat: chain-wide, not ABQ-specific; the ABQ store publishes no local email. ThreeBestRated also lists a garbled-looking \"rudyscar@rudys.com\" \u2014 not used; reviews@ is the address the brand's own managers actually publish."
+      },
+      {
+        "name": "Nexus Blue Smokehouse",
+        "email": "ken@nexusbrewery.com",
+        "source": "Owner Ken Carson Jr's named inbox, published in the company's own press release announcing the smokehouse (nexusbrewery.com, \"Contact Name: Ken Carson Jr, Email: Ken@nexusbrewery.com\") and in the owner's own TripAdvisor management replies (\"Please email back at ken@nexusbrewery.com\"). Caveat: named owner inbox, but the smokehouse's ONLY published general contact \u2014 same class as Sadie's gilbert@ / Owl Cafe corey@. Rejected: events@nexusbrewery.com (events department inbox on the smokehouse's own events page) and the redacted \"[email protected]\" on worldlocationmap.com."
+      },
+      {
+        "name": "The County Line Barbeque of Albuquerque",
+        "email": "abqevents@countyline.com",
+        "source": "Events inbox published by the restaurant on its own official Instagram (@countylinealbq, Jul 2026 holiday-party post: \"CONTACT CAMILLE O'DOWD... abqevents@countyline.com\", 9600 Tramway Blvd NE). Caveat: events inbox, but the restaurant's ONLY published email anywhere \u2014 already accepted on the same evidence in batch BV. Rejected: laineym@countyline.com (named events coordinator's inbox, older posts) and info@example.com (worldlocationmap template placeholder)."
+      },
+      {
+        "name": "Whole Hog Cafe",
+        "email": null,
+        "source": "No published email anywhere: own site (wholehogcafenm.com, fetched live 2026-12-01, HTTP 200, plus its /contact page, HTTP 200) contains zero email addresses in its HTML; the chain site (wholehogcafe.com) contact page 404s; TripAdvisor, DoorDash, Yelp, nmgastronome and eventguru list phone/website only. Rejected: info@example.com on worldlocationmap.com (template placeholder). No candidate surfaced; no address guessed."
+      },
+      {
+        "name": "Duke City BBQ",
+        "email": null,
+        "source": "No published email anywhere: own site (dukecitybbq.com, fetched live 2026-12-01, HTTP 200) contains zero email addresses; its contact page is a JotForm contact form only (\"this form is your best friend\"); Toast ordering pages, Restaurantji, TripAdvisor and nmgastronome list phone/website only. No candidate surfaced; no address guessed."
+      },
+      {
+        "name": "Dickey's Barbecue Pit",
+        "email": "guestexperience@dickeys.com",
+        "source": "Chain-wide guest experience inbox, published repeatedly by the brand's own official account in its public Facebook replies to customers (\"email guestexperience@dickeys.com for further resolution\", Jul-Aug 2026). Caveat: chain-wide, not ABQ-specific; the ABQ store publishes no local email. Rejected: publicrelations@dickeys.com (press/media inbox on dickeys.com) and the redacted \"[email protected]\" placeholders on worldlocationmap.com."
+      },
+      {
+        "name": "J's Var-B-Q",
+        "email": null,
+        "source": "No published email anywhere: no own website (batch file website null); Toast ordering page, Restaurantji, nmgastronome, DoorDash and the business's own Instagram (@js_var_b_q) list phone/address only. No candidate surfaced; no address guessed."
+      },
+      {
+        "name": "Oak & Fire",
+        "email": null,
+        "source": "No published email anywhere: no own website (batch file website null); the business's own Facebook and Instagram (@oakandfire.nm) list phone (505) 990-0050 and address only; Restaurantji lists phone/website only. No candidate surfaced; no address guessed."
+      },
+      {
+        "name": "S-A BBQ by Loco Local",
+        "email": null,
+        "source": "No published email anywhere: no own website (batch file website null); the business's own Facebook and Instagram (@sabbqabq), nmgastronome, Restaurantji and TripAdvisor list phone/address only. No candidate surfaced; no address guessed."
+      }
+    ]
+  },
+  {
+    "keyword": "best car dealerships albuquerque",
+    "slug": "best-car-dealerships-albuquerque",
+    "businesses": [
+      {
+        "name": "Larry H. Miller American Toyota Albuquerque",
+        "email": null,
+        "source": "No published email anywhere: own site (americantoyota.com, fetched live, HTTP 403 from this VM, but search-indexed pages show form-only contact) uses web forms only; Toyota.com dealer page, DealerRater and the dealership's own social accounts list phones/website only. Rejected: privacy@asburyauto.com (parent-company privacy inbox in the site's privacy policy \u2014 privacy-inbox class, not a customer contact). No candidate surfaced; no address guessed."
+      },
+      {
+        "name": "Rich Ford",
+        "email": "webmaster@rich-ford.com",
+        "source": "Published repeatedly by the dealership's own staff in their public DealerRater management responses (\"If you would, contact webmaster@rich-ford.com and we'll see if we can make amends\"; \"Please contact me at Webmaster@Rich-Ford.com\" \u2014 multiple replies). Caveat: the address the dealership's own reps publish as its contact; no general inbox is printed on the own site (form/phone only). Rejected: dandersen@rich-ford.com (Customer Relations Director Della Anderson's named inbox \u2014 noted as an alternative, not used); akemp@rich-ford.com (named individual in the own-site privacy policy, SMS-help context); Prospeo email-format page (broker, guessed patterns)."
+      },
+      {
+        "name": "DriveTime Used Cars",
+        "email": "customerservice@drivetime.com",
+        "source": "Chain-wide customer service inbox, listed as DriveTime's contact email on Crunchbase and corroborated by multiple independent directories (customerservicenumber.org, corporateofficeheadquarters.com). Caveat: chain-wide, not ABQ-specific; the ABQ store publishes no local email and the own site is form-only. Rejected: RM-Complaints@drivetime.com (complaints-department inbox from an aggregator)."
+      },
+      {
+        "name": "Melloy Nissan",
+        "email": "sales@melloynissan.com",
+        "source": "ThreeBestRated '3 Best Car Dealerships in Albuquerque, NM' listing for the ABQ store (7707 Lomas Blvd NE) lists sales@melloynissan.com as the dealership's email. Caveat: sales-department inbox, accepted under the only-published-email exception \u2014 it is the store's ONLY published business-domain email anywhere; the own site (melloynissan.com, fetched live, HTTP 200) contains no email address and its contact pages 404. Rejected: individual sales consultants' personal inboxes on their own business cards (Gnking505@gmail.com, DLromero76@yahoo.com, dreamchasing505@gmail.com, jarrodjmelloynissan@gmail.com)."
+      },
+      {
+        "name": "Reliable Nissan",
+        "email": "customerrelations@reliablenissan.com",
+        "source": "Published repeatedly by the dealership's own General Manager Dominic Salazar in his DealerRater management responses (\"please feel free to reach out to Dominic Salazar, General Manager, at customerrelations@reliablenissan.com\" \u2014 many replies across pages 88-231) and on CARFAX review responses. Caveat: the GM's published customer-relations inbox; the own site (reliablenissan.com, HTTP 403 from this VM) is form/phone only. Rejected: Svirgil@vtaig.com and Mgarcia01@vtaig.com (named service directors' inboxes)."
+      },
+      {
+        "name": "Power Ford",
+        "email": "msneed@myforddealer.com",
+        "source": "General Manager Matt Sneed's named inbox, published in the dealership's own press releases as its contact (\"For more information about Power Ford, contact the company here: Power Ford, Matt Sneed, msneed@myforddealer.com, 1101 Montano N.E., Albuquerque, NM 87107\" \u2014 Press Advantage, Oct 2026, and FinancialContent). Caveat: named GM inbox, but the dealership's ONLY published general contact \u2014 same class as Sadie's gilbert@. Rejected: communications@myforddealer.com (press/media contact in the dealership's own award press release)."
+      },
+      {
+        "name": "Reliable Chevrolet",
+        "email": "customerrelations@reliable-chevrolet.com",
+        "source": "Published repeatedly by the dealership's own General Manager Ken Orosco in his DealerRater, CARFAX and Birdeye management responses (\"Please contact Ken Orosco, our General Manager, at customerrelations@reliable-chevrolet.com\"). Caveat: the GM's published customer-relations inbox; the own site (reliable-chevrolet.com, HTTP 403 from this VM) is form/phone only. Alternative on file: contact@reliable-chevrolet.com (ThreeBestRated directory listing) \u2014 not used. Rejected: pcharles@vtaig.com, NSanderville@vtaig.com, creeves@vtaig.com, Abaca@vtaig.com (named customer-relations/service staff inboxes)."
+      },
+      {
+        "name": "University Volkswagen Mazda",
+        "email": "bob@abqvwmazda.com",
+        "source": "General Manager / Partner Bob Cockerham's named inbox, printed as the dealership's contact on its own Terms of Service page (universityvwmazda.com, effective Nov 3, 2026: \"Contact: 5150 Ellison Street NE, Albuquerque, NM 87109, (505) 761-1900, bob@abqvwmazda.com\"). Caveat: named GM inbox, but the dealership's ONLY published email anywhere \u2014 same class as Sadie's gilbert@ / Owl Cafe corey@. Rejected: bobcockerham@gmail.com (the GM's personal Gmail, on the Prospeo broker page) and the Prospeo page itself (broker, guessed patterns)."
+      },
+      {
+        "name": "BMW of Albuquerque",
+        "email": null,
+        "source": "No published email anywhere: own site (bmwofalbuquerque.com, HTTP 403 from this VM, but search-indexed pages show phone/form only, including the Group 1 rebrand and press-release pages); BMW USA dealer page, Edmunds and the dealership's social accounts list phones/website only. No candidate surfaced; no address guessed."
+      },
+      {
+        "name": "Lexus of Albuquerque",
+        "email": "rporter@Group1Auto.com",
+        "source": "General Manager Mont Porter's named inbox, published in his own CARFAX and DealerRater management responses for the dealership (\"Mont Porter General Manager Lexus of Albuquerque, rporter@Group1auto.com\", CARFAX p2 and DealerRater p133). Caveat: named GM inbox on the parent-company (Group 1 Automotive) domain, but the dealership's ONLY published general contact \u2014 same class as Sadie's gilbert@ and the Tula's/Los Poblanos management-response precedent; the own site (lexusofalbuquerque.com, HTTP 403 from this VM) is form/phone only. Rejected: ksaiz@, pponce@, brandenjohnson@Group1Auto.com (named service staff inboxes) and jgates@gmail.com (a sales manager's personal Gmail)."
+      }
+    ]
+  }
+]

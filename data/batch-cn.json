@@ -1,0 +1,837 @@
+[
+  {
+    "businesses": [
+      {
+        "address": "831 Juan Tabo Blvd NE Ste A, Albuquerque, NM 87123",
+        "best_for": "Low cost checking, savings and loans from a local credit union",
+        "doctor": null,
+        "hours": null,
+        "image_url": "https://video.xx.fbcdn.net/o1/v/t2/f2/m343/AQMN1TgfolnzoiGFKj8HbddxkRKHFJHtV_oPUzqgAQ0g0fEaGwEm6xvBqq3XSutoZdOY_o6YXhDZ078Dch1X0MChqrD1?_nc_ht=video.xx.fbcdn.net&_nc_sid=d0ad10&ccb=9-4&oh=00_AQV4ib5_NCbrLR_99okabNtSKX9ifgmvKfJHplwgQZ9taQ&oe=6B115F71",
+        "insurance_accepted": null,
+        "languages": null,
+        "license_warning": null,
+        "limited_reviews": false,
+        "name": "First Financial Credit Union",
+        "phone": "(505) 766-5600",
+        "price_range": null,
+        "rank": 1,
+        "rating": 4.6,
+        "review_count": 187,
+        "review_source": "Google",
+        "reviews": [
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "This branch holds a 4.6 rating across 187 Google reviews, the highest rating of any credit union on this list with more than a hundred reviews."
+          },
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "Members note First Financial has fewer branches than the biggest local credit unions, so the nearest office can be a drive away."
+          }
+        ],
+        "services": [
+          "Checking accounts",
+          "Savings accounts",
+          "Auto loans",
+          "Home loans",
+          "Online banking"
+        ],
+        "specialty": "Credit union",
+        "website": "https://www.ffnm.org",
+        "why_it_ranks": "A 4.6 rating on 187 Google reviews, the top score on this list, for a local credit union with low cost accounts and loans.",
+        "years_experience": null
+      },
+      {
+        "address": "8000 Palomas Ave NE, Albuquerque, NM 87109",
+        "best_for": "A northeast heights credit union with steady local service",
+        "doctor": null,
+        "hours": null,
+        "image_url": "https://www.sandia.org/files/sandia2021/1/image/20201-Landing-Page-Images/LP---About-Us/Palomas_LP062025.jpg",
+        "insurance_accepted": null,
+        "languages": null,
+        "license_warning": null,
+        "limited_reviews": false,
+        "name": "Sandia Area Federal Credit Union",
+        "phone": "(505) 292-6343",
+        "price_range": null,
+        "rank": 2,
+        "rating": 4.3,
+        "review_count": 214,
+        "review_source": "Google",
+        "reviews": [
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "The main office on Palomas Avenue holds a 4.3 rating across 214 Google reviews, the second highest score on this list."
+          },
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "Members note the 4.3 rating sits a step below the 4.6 leader on this list."
+          }
+        ],
+        "services": [
+          "Checking accounts",
+          "Savings accounts",
+          "Auto loans",
+          "Home loans",
+          "Online banking"
+        ],
+        "specialty": "Credit union",
+        "website": "https://www.sandia.org",
+        "why_it_ranks": "A 4.3 rating on 214 Google reviews at the main office on Palomas Avenue for a local credit union with low fees and branches across the city.",
+        "years_experience": null
+      },
+      {
+        "address": "1955 Juan Tabo Blvd NE, Albuquerque, NM 87112",
+        "best_for": "A member owned credit union with low fees and branches across the city",
+        "doctor": null,
+        "hours": null,
+        "image_url": "https://cdn8.localdatacdn.com/nm/albuquerque/6586733/original/gWt8g97noJ.jpg",
+        "insurance_accepted": null,
+        "languages": null,
+        "license_warning": null,
+        "limited_reviews": false,
+        "name": "US Eagle Federal Credit Union",
+        "phone": "(505) 342-8888",
+        "price_range": null,
+        "rank": 3,
+        "rating": 4.5,
+        "review_count": 158,
+        "review_source": "Google",
+        "reviews": [
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "This branch holds a 4.5 rating across 158 Google reviews, the second highest rating on this list among credit unions with more than a hundred reviews."
+          },
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "Members note the branch network is smaller than a national bank, so some drive farther for in person service."
+          }
+        ],
+        "services": [
+          "Checking accounts",
+          "Savings accounts",
+          "Auto loans",
+          "Home loans",
+          "Online banking"
+        ],
+        "specialty": "Credit union",
+        "website": "https://www.useaglefcu.org",
+        "why_it_ranks": "A 4.5 rating on 158 Google reviews, the second highest rating on this list among credit unions with more than a hundred reviews, for a member owned credit union with low fees and local service.",
+        "years_experience": null
+      },
+      {
+        "address": "1211 4th St NW, Albuquerque, NM 87102",
+        "best_for": "A homegrown Albuquerque credit union with a downtown headquarters",
+        "doctor": null,
+        "hours": null,
+        "image_url": "https://lh3.googleusercontent.com/places/ANXAkqEf9RbHucKFnQNTD4ooj4TGzvn1OvVQQB65zPy3uKRWMW03p0_6BeMYust1wRSHWPwUwXFJn4p2OJfktLuuxkkd8tZa69uG7w=s1600-w480",
+        "insurance_accepted": null,
+        "languages": null,
+        "license_warning": null,
+        "limited_reviews": false,
+        "name": "Rio Grande Credit Union",
+        "phone": "(505) 262-1401",
+        "price_range": null,
+        "rank": 4,
+        "rating": 4.0,
+        "review_count": 135,
+        "review_source": "Google",
+        "reviews": [
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "The headquarters on 4th Street holds a 4.0 rating across 135 Google reviews."
+          },
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "The 4.0 rating sits a clear step below the 4.6 leader on this list, though the Rio Bravo branch holds the same rating on 162 reviews."
+          }
+        ],
+        "services": [
+          "Checking accounts",
+          "Savings accounts",
+          "Auto loans",
+          "Home loans",
+          "Online banking"
+        ],
+        "specialty": "Credit union",
+        "website": "https://riograndecu.org",
+        "why_it_ranks": "A 4.0 rating on 135 Google reviews at the downtown headquarters for a homegrown Albuquerque credit union.",
+        "years_experience": null
+      },
+      {
+        "address": "3707 Juan Tabo Blvd NE, Albuquerque, NM 87111",
+        "best_for": "A long time local credit union, once Sandia Laboratory Federal Credit Union",
+        "doctor": null,
+        "hours": null,
+        "image_url": "https://gosunward.org/files/slfcu17/1/image/CUCsquare.JPG",
+        "insurance_accepted": null,
+        "languages": null,
+        "license_warning": null,
+        "limited_reviews": false,
+        "name": "Sunward Federal Credit Union",
+        "phone": "(505) 293-0500",
+        "price_range": null,
+        "rank": 5,
+        "rating": 3.5,
+        "review_count": 253,
+        "review_source": "Google",
+        "reviews": [
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "The flagship branch on Juan Tabo Boulevard holds a 3.5 rating across 253 Google reviews, the most reviews of any credit union on this list."
+          },
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "Members note the 3.5 rating sits well below the 4.6 leader, though the Golf Course Road branch rates higher at 4.3 on 124 reviews."
+          }
+        ],
+        "services": [
+          "Checking accounts",
+          "Savings accounts",
+          "Auto loans",
+          "Home loans",
+          "Online banking"
+        ],
+        "specialty": "Credit union",
+        "website": "https://www.gosunward.org",
+        "why_it_ranks": "A 3.5 rating on 253 Google reviews at the flagship branch on Juan Tabo Boulevard, the most reviews of any credit union on this list, for a credit union once known as Sandia Laboratory Federal Credit Union.",
+        "years_experience": null
+      },
+      {
+        "address": "3521 Montgomery Blvd NE, Albuquerque, NM 87109",
+        "best_for": "No fee checking and local loans from the state employees credit union",
+        "doctor": null,
+        "hours": null,
+        "image_url": "https://content.cdntwrk.com/mediaproxy?url=http%3A%2F%2Fmedia.releasewire.com%2Fphotos%2Fshow%2F%3Fid%3D126211&size=1&version=1665679078&sig=244e63de1d072e9292ac93a4e1513b2a&default=hubs%2Ftilebg-blogs.jpg",
+        "insurance_accepted": null,
+        "languages": null,
+        "license_warning": null,
+        "limited_reviews": false,
+        "name": "State Employees Credit Union",
+        "phone": "(505) 983-7328",
+        "price_range": null,
+        "rank": 6,
+        "rating": 3.1,
+        "review_count": 176,
+        "review_source": "Google",
+        "reviews": [
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "The Montgomery Boulevard branch holds a 3.1 rating across 176 Google reviews."
+          },
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "Members note the 3.1 rating trails the leaders on this list by a wide margin."
+          }
+        ],
+        "services": [
+          "Checking accounts",
+          "Savings accounts",
+          "Money market accounts",
+          "Auto loans",
+          "Home loans",
+          "Online banking"
+        ],
+        "specialty": "Credit union",
+        "website": "https://www.secunm.org",
+        "why_it_ranks": "A 3.1 rating on 176 Google reviews for a state employees credit union with no fee checking, dividend earning savings and branches in Albuquerque, Rio Rancho and Santa Fe.",
+        "years_experience": null
+      },
+      {
+        "address": "6440 Gibson Blvd SE, Albuquerque, NM 87108",
+        "best_for": "A military community credit union with branches across Albuquerque",
+        "doctor": null,
+        "hours": null,
+        "image_url": "https://lh3.googleusercontent.com/places/ANXAkqHznGE7D9FXtiFTp17v9dJ9LsvOPkKn7UXj691aFGZoU0nn5XV0EQdxoRE8EjW6jDgsiBPFZ9em7dB6qO_ZpXaBxCXZRwVzng=s1600-w480",
+        "insurance_accepted": null,
+        "languages": null,
+        "license_warning": null,
+        "limited_reviews": false,
+        "name": "Kirtland Federal Credit Union",
+        "phone": "(505) 254-4369",
+        "price_range": null,
+        "rank": 7,
+        "rating": 3.3,
+        "review_count": 93,
+        "review_source": "Google",
+        "reviews": [
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "The Gibson Boulevard operations center holds a 3.3 rating across 93 Google reviews."
+          },
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "Members note eligibility is tied to the Kirtland Air Force Base community, so not everyone can join."
+          }
+        ],
+        "services": [
+          "Checking accounts",
+          "Savings accounts",
+          "Auto loans",
+          "Home loans",
+          "Investing",
+          "Online banking"
+        ],
+        "specialty": "Credit union",
+        "website": "https://kirtlandcu.org",
+        "why_it_ranks": "A 3.3 rating on 93 Google reviews for a not for profit credit union serving the Kirtland Air Force Base community.",
+        "years_experience": null
+      },
+      {
+        "address": "4100 Pan American Fwy NE, Albuquerque, NM 87107",
+        "best_for": "The biggest credit union name in Albuquerque",
+        "doctor": null,
+        "hours": null,
+        "image_url": "https://cdn5.localdatacdn.com/nm/albuquerque/7356017/original/XsM4XzwLGI.jpg",
+        "insurance_accepted": null,
+        "languages": null,
+        "license_warning": null,
+        "limited_reviews": false,
+        "name": "Nusenda Credit Union",
+        "phone": "(505) 889-7755",
+        "price_range": null,
+        "rank": 8,
+        "rating": 3.0,
+        "review_count": 47,
+        "review_source": "Google",
+        "reviews": [
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "The headquarters branch shows a 3.0 rating on 47 Google reviews, the lowest rating on this list."
+          },
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "The Cottonwood branch on Coors Boulevard rates higher at 3.9 on 34 reviews."
+          }
+        ],
+        "services": [
+          "Checking accounts",
+          "Savings accounts",
+          "Auto loans",
+          "Home loans",
+          "Online banking"
+        ],
+        "specialty": "Credit union",
+        "website": "https://nusenda.org",
+        "why_it_ranks": "A 3.0 rating on 47 Google reviews at the headquarters branch, the lowest rating on this list, for the biggest credit union name in Albuquerque, once New Mexico Educators Federal Credit Union.",
+        "years_experience": null
+      },
+      {
+        "address": "7101 Jefferson St NE, Albuquerque, NM 87109",
+        "best_for": "A small railway roots credit union with a single Albuquerque branch",
+        "doctor": null,
+        "hours": null,
+        "image_url": null,
+        "insurance_accepted": null,
+        "languages": null,
+        "license_warning": null,
+        "limited_reviews": false,
+        "name": "Santa Fe Federal Credit Union",
+        "phone": "(505) 345-6450",
+        "price_range": null,
+        "rank": 9,
+        "rating": 3.1,
+        "review_count": 36,
+        "review_source": "Google",
+        "reviews": [
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "The Jefferson Street branch holds a 3.1 rating across 36 Google reviews."
+          },
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "Members note the 3.1 rating trails the leaders on this list, and the review base is the second smallest here."
+          }
+        ],
+        "services": [
+          "Checking accounts",
+          "Savings accounts",
+          "Certificates of deposit",
+          "Vehicle loans",
+          "Personal loans",
+          "Online banking"
+        ],
+        "specialty": "Credit union",
+        "website": "https://www.santafefcu.com",
+        "why_it_ranks": "A 3.1 rating on 36 Google reviews for a credit union founded in 1936 for railway employees, with a single Albuquerque branch on Jefferson Street.",
+        "years_experience": null
+      },
+      {
+        "address": "3761 NM-528, Albuquerque, NM 87114",
+        "best_for": "A brand new west side branch from a 70 year old New Mexico credit union",
+        "doctor": null,
+        "hours": "Mon, Wed, Thu 8:30 AM to 5:00 PM, Tue 10:00 AM to 5:00 PM, Fri 8:00 AM to 5:00 PM",
+        "image_url": null,
+        "insurance_accepted": null,
+        "languages": null,
+        "license_warning": null,
+        "limited_reviews": true,
+        "name": "ZIA Credit Union",
+        "phone": "(505) 585-3376",
+        "price_range": null,
+        "rank": 10,
+        "rating": 5.0,
+        "review_count": 1,
+        "review_source": "Google",
+        "reviews": [
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "The Albuquerque branch holds a 5.0 rating on a single Google review, the highest rating on this list on the thinnest base."
+          },
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "One review is not enough to judge a credit union, so the 5.0 is a first impression rather than a verdict."
+          }
+        ],
+        "services": [
+          "Checking accounts",
+          "Savings accounts",
+          "Auto loans",
+          "Home loans",
+          "Online banking"
+        ],
+        "specialty": "Credit union",
+        "website": "https://www.ziacu.org",
+        "why_it_ranks": "A 5.0 rating on a single Google review at the brand new Albuquerque branch, so the rating rests on one voice, for a credit union founded in 1955.",
+        "years_experience": null
+      }
+    ],
+    "keyword": "best credit union in albuquerque",
+    "ratings_pulled": "Google",
+    "slug": "best-credit-union-in-albuquerque"
+  },
+  {
+    "businesses": [
+      {
+        "address": "6510 Paradise Blvd NW Ste B, Albuquerque, NM 87114",
+        "best_for": "A tea house with 17 toppings and fresh boba on the west side",
+        "doctor": null,
+        "hours": "Mon to Thu 11:00 AM to 7:00 PM, Fri to Sat 11:00 AM to 8:00 PM, Sun 12:00 PM to 6:00 PM",
+        "image_url": "https://static3.grubbio.com/66261g-albums-1.jpg",
+        "insurance_accepted": null,
+        "languages": null,
+        "license_warning": null,
+        "limited_reviews": false,
+        "name": "Ma's Tea House",
+        "phone": null,
+        "price_range": "$",
+        "rank": 1,
+        "rating": 4.9,
+        "review_count": 770,
+        "review_source": "Google",
+        "reviews": [
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "Reviewers point to the 17 toppings on the menu and the fresh boba as the reasons this shop tops the list."
+          },
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "Pandan Puffs are the only food on the menu, so this is a drinks first stop, not a lunch spot."
+          }
+        ],
+        "services": [
+          "Milk tea",
+          "Fruit tea",
+          "Boba toppings",
+          "Pandan Puffs"
+        ],
+        "specialty": "Tea house",
+        "website": null,
+        "why_it_ranks": "A 4.9 rating on 770 Google reviews, the highest score on this list, for a tea house with 17 toppings and a Journal Reader's Choice win for best coffeehouse.",
+        "years_experience": null
+      },
+      {
+        "address": "6600 Menaul Blvd NE F001A, Albuquerque, NM 87110",
+        "best_for": "The 2026 ABQ Moms Choice winner for best boba tea shop, at Coronado Mall",
+        "doctor": null,
+        "hours": "Mon to Sat 10:00 AM to 8:00 PM, Sun 11:00 AM to 6:00 PM",
+        "image_url": "https://foto2.sluurpy.com/locali/us/3746307/70086560.thumb.jpg",
+        "insurance_accepted": null,
+        "languages": null,
+        "license_warning": null,
+        "limited_reviews": false,
+        "name": "Boba Tea Company",
+        "phone": "(505) 830-2622",
+        "price_range": "$",
+        "rank": 2,
+        "rating": 4.5,
+        "review_count": 810,
+        "review_source": "Google",
+        "reviews": [
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "Customers' favorites include Mango Raspberry, Funky Monkey, Passion Fruit and Peach, and the shop won the 2026 ABQ Moms Choice Award for best boba tea shop."
+          },
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "The Nob Hill, Holly and Cottonwood shops all rate lower than this Menaul location, so the experience varies by shop."
+          }
+        ],
+        "services": [
+          "Milk tea",
+          "Fruit tea",
+          "Boba",
+          "Nunu drinks",
+          "Gobi drinks"
+        ],
+        "specialty": "Bubble tea",
+        "website": "https://bobateacompany.com",
+        "why_it_ranks": "A 4.5 rating on 810 Google reviews, the most reviews on this list, for the 2026 ABQ Moms Choice Awards winner for best boba tea shop.",
+        "years_experience": null
+      },
+      {
+        "address": "8001 Wyoming Blvd NE Ste B-7, Albuquerque, NM 87113",
+        "best_for": "House milk tea, taro milk tea and Korean shaved ice bingsu",
+        "doctor": null,
+        "hours": "Daily 11:00 AM to 9:00 PM",
+        "image_url": "https://img.localitybiz.com/ANXAkqFiOe_5I6KrVuT8GgRAP6mnC3drfx_0vbIT76SR_Rd1qHuC6hdSeRN68k2C5p1jD7bWNkduUY3V5MQLaNPrxgs-SGLvtz9BUg=s1600-w480",
+        "insurance_accepted": null,
+        "languages": null,
+        "license_warning": null,
+        "limited_reviews": false,
+        "name": "Starry Moon",
+        "phone": "(505) 507-7029",
+        "price_range": "$",
+        "rank": 3,
+        "rating": 4.8,
+        "review_count": 488,
+        "review_source": "Google",
+        "reviews": [
+          {
+            "source": "The Academy Advocate",
+            "summary": true,
+            "text": "A local reviewer called the taro milk tea her favorite drink here, smooth and creamy with a coconut note, and praised the taro bingsu as her favorite item in the shop."
+          },
+          {
+            "source": "The Academy Advocate",
+            "summary": true,
+            "text": "The same reviewer found the boba stale in one drink and fresh in the next, so quality can vary by batch."
+          }
+        ],
+        "services": [
+          "Milk tea",
+          "Thai tea",
+          "Taro milk tea",
+          "Bingsu",
+          "Boba"
+        ],
+        "specialty": "Tea house",
+        "website": "https://starrymoonabq.com",
+        "why_it_ranks": "A 4.8 rating on 488 Google reviews for a tea house known for its taro milk tea, its Thai tea and its Korean shaved ice bingsu.",
+        "years_experience": null
+      },
+      {
+        "address": "2225 Wyoming Blvd NE Ste J, Albuquerque, NM 87112",
+        "best_for": "A 5.0 rated boba shop with milk teas, slushes and giant ice cream sundaes",
+        "doctor": null,
+        "hours": "Daily 11:00 AM to 7:00 PM",
+        "image_url": "https://api.chowbus.com/compendium/api/v1/image_proxy/blobs/Skg4REFRRUhiV1Z6YzJGblpRSC9nQUFCQWdFQ1NVUUJEQUFCQkZSNWNHVUJEQUFBQUJML2dBRUhOVEV4T0RJek1nRUVRbXh2WWdBPS0tbUcxS1NRem9tRjlqbTFyUlhzQ2ZHOS9yUFM4cmV3MDdwQmppNXRRL05yVT0",
+        "insurance_accepted": null,
+        "languages": null,
+        "license_warning": null,
+        "limited_reviews": false,
+        "name": "Yes Boba",
+        "phone": "(505) 800-9212",
+        "price_range": "$",
+        "rank": 4,
+        "rating": 5.0,
+        "review_count": 310,
+        "review_source": "Google",
+        "reviews": [
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "With a 5.0 rating on 310 Google reviews, this shop holds the highest rating on this list."
+          },
+          {
+            "source": "Novacircle",
+            "summary": true,
+            "text": "A local reviewer advises dialing the sweetness back to fifty percent, because standard sweetness runs heavy across the drink board."
+          }
+        ],
+        "services": [
+          "Milk tea",
+          "Fruit tea",
+          "Slushes",
+          "Milkshakes",
+          "Coffee lattes",
+          "Boba sundaes"
+        ],
+        "specialty": "Bubble tea",
+        "website": null,
+        "why_it_ranks": "A 5.0 rating on 310 Google reviews, the highest rating on this list, for a boba shop with milk teas, fruit teas, slushes and ice cream sundaes.",
+        "years_experience": null
+      },
+      {
+        "address": "840 Juan Tabo Blvd NE B, Albuquerque, NM 87123",
+        "best_for": "A neighborhood bubble tea cafe on the east side with late hours",
+        "doctor": null,
+        "hours": "Tue to Sun 11:00 AM to 9:00 PM, Mon closed",
+        "image_url": "https://bobanearme.s3.us-west-1.amazonaws.com/images/ChIJ3Q4Ts2egGIcRBKqMHIFKYe4_2.jpg",
+        "insurance_accepted": null,
+        "languages": null,
+        "license_warning": null,
+        "limited_reviews": false,
+        "name": "Rustic Bubble Tea Cafe",
+        "phone": "(505) 313-5342",
+        "price_range": "$",
+        "rank": 5,
+        "rating": 4.6,
+        "review_count": 417,
+        "review_source": "Google",
+        "reviews": [
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "A 4.6 rating on 417 reviews puts this neighborhood cafe in the top half of this list."
+          },
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "Some listings show the address as 800 Juan Tabo instead of 840, so use the phone number if the map looks off."
+          }
+        ],
+        "services": [
+          "Milk tea",
+          "Fruit tea",
+          "Boba"
+        ],
+        "specialty": "Bubble tea cafe",
+        "website": null,
+        "why_it_ranks": "A 4.6 rating on 417 Google reviews for a neighborhood bubble tea cafe on Juan Tabo Boulevard that stays open to 9 PM.",
+        "years_experience": null
+      },
+      {
+        "address": "5504 Menaul Blvd NE, Albuquerque, NM 87110",
+        "best_for": "Tea brewed fresh every three hours, with cheese tea, egg waffles and daily specials",
+        "doctor": null,
+        "hours": "Daily 11:00 AM to 9:00 PM",
+        "image_url": "https://chineseteas101.com/wp-content/uploads/2024/01/hi-boba-5504-menaul-blvd-ne-ste-h-albuquerque-nm-87110.jpg",
+        "insurance_accepted": null,
+        "languages": null,
+        "license_warning": null,
+        "limited_reviews": false,
+        "name": "Hi Boba",
+        "phone": "(505) 884-1744",
+        "price_range": "$",
+        "rank": 6,
+        "rating": 4.4,
+        "review_count": 533,
+        "review_source": "Google",
+        "reviews": [
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "Reviewers point to the tea brewed fresh every three hours and the wide menu of milk teas, cheese teas and smoothies."
+          },
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "The shop opens at 11 AM, so there is no early morning boba run here."
+          }
+        ],
+        "services": [
+          "Milk tea",
+          "Fruit tea",
+          "Cheese tea",
+          "Smoothies",
+          "Boba",
+          "Egg waffle"
+        ],
+        "specialty": "Bubble tea",
+        "website": "https://www.hibobaus.com",
+        "why_it_ranks": "A 4.4 rating on 533 Google reviews for a boba shop that brews its tea fresh every three hours from mountain tea leaves.",
+        "years_experience": null
+      },
+      {
+        "address": "6239 Montgomery Blvd NE, Albuquerque, NM 87109",
+        "best_for": "A coffee shop with a real boba menu and early morning hours",
+        "doctor": null,
+        "hours": "Daily 8:00 AM to 7:00 PM",
+        "image_url": "https://cdn.placejoys.com/18187-oy-photo-6.jpg",
+        "insurance_accepted": null,
+        "languages": null,
+        "license_warning": null,
+        "limited_reviews": false,
+        "name": "LALA Coffee & Tea",
+        "phone": "(505) 539-5109",
+        "price_range": "$",
+        "rank": 7,
+        "rating": 4.8,
+        "review_count": 311,
+        "review_source": "Google",
+        "reviews": [
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "Reviewers like the early 8 AM opening and the fresh boba, a rare morning option among Albuquerque tea houses."
+          },
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "Reviewers note this is a coffee shop first, so the boba menu is smaller than at a dedicated tea house."
+          }
+        ],
+        "services": [
+          "Coffee",
+          "Milk tea",
+          "Fruit tea",
+          "Boba"
+        ],
+        "specialty": "Coffee and bubble tea",
+        "website": null,
+        "why_it_ranks": "A 4.8 rating on 311 Google reviews, tied for the third highest rating on this list, for a coffee shop that serves fresh boba alongside its coffee menu.",
+        "years_experience": null
+      },
+      {
+        "address": "1100 Coors Blvd SW Ste A3, Albuquerque, NM 87121",
+        "best_for": "Albuquerque's first boba cafe and arcade, with milk teas, slushies and games",
+        "doctor": null,
+        "hours": "Mon to Sat 12:00 PM to 9:00 PM, Sun 12:00 PM to 6:00 PM",
+        "image_url": "https://d28f3w0x9i80nq.cloudfront.net/restaurantImages/c8160a96-6958-45ba-9683-05c180bdf702/BobaSplash_Hero.jpg",
+        "insurance_accepted": null,
+        "languages": null,
+        "license_warning": null,
+        "limited_reviews": false,
+        "name": "Boba Splash",
+        "phone": "(505) 595-3920",
+        "price_range": "$",
+        "rank": 8,
+        "rating": 4.7,
+        "review_count": 347,
+        "review_source": "Google",
+        "reviews": [
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "Reviewers praise the vibrant flavors, the milk teas and slushes, and the arcade games and long couches."
+          },
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "The shop opens at noon, so there is no morning boba run here, and Sundays close early at 6 PM."
+          }
+        ],
+        "services": [
+          "Milk tea",
+          "Slushies",
+          "Smoothies",
+          "Frappes",
+          "Refreshers",
+          "Popping pearls",
+          "Arcade games"
+        ],
+        "specialty": "Bubble tea cafe and arcade",
+        "website": null,
+        "why_it_ranks": "A 4.7 rating on 347 Google reviews for Albuquerque's first boba cafe and arcade, blending New Mexican culture with Asian flavors.",
+        "years_experience": null
+      },
+      {
+        "address": "5600 Coors Blvd NW Ste B-4, Albuquerque, NM 87120",
+        "best_for": "A national boba chain with a strong Coors Boulevard shop",
+        "doctor": null,
+        "hours": "Daily 12:00 PM to 8:00 PM",
+        "image_url": "https://bobanearme.s3.us-west-1.amazonaws.com/images/ChIJxw3Ek451IocR1ZvCJP9YfrE_1.jpg",
+        "insurance_accepted": null,
+        "languages": null,
+        "license_warning": null,
+        "limited_reviews": false,
+        "name": "Kung Fu Tea",
+        "phone": "(505) 503-8450",
+        "price_range": "$",
+        "rank": 9,
+        "rating": 4.3,
+        "review_count": 582,
+        "review_source": "Google",
+        "reviews": [
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "A 4.3 rating on 582 reviews makes this one of the most reviewed boba shops on this list."
+          },
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "The shop opens at noon, so there is no morning boba run here, and the Wyoming Boulevard location rates lower."
+          }
+        ],
+        "services": [
+          "Milk tea",
+          "Fruit tea",
+          "Boba",
+          "Slushes"
+        ],
+        "specialty": "Bubble tea",
+        "website": "https://kungfutea.com",
+        "why_it_ranks": "A 4.3 rating on 582 Google reviews for the Coors Boulevard shop of a national boba chain.",
+        "years_experience": null
+      },
+      {
+        "address": "3517 Wyoming Blvd NE #A, Albuquerque, NM 87111",
+        "best_for": "A dessert shop where boba meets cakes and lavender milk tea",
+        "doctor": null,
+        "hours": "Daily 11:00 AM to 9:00 PM",
+        "image_url": "https://assets.sagemenu.com/sweet-cup-espresso-and-boba-bar-albuquerque/gallery/gallery04-2.webp",
+        "insurance_accepted": null,
+        "languages": null,
+        "license_warning": null,
+        "limited_reviews": false,
+        "name": "The Sweet Cup",
+        "phone": "(505) 361-2610",
+        "price_range": "$",
+        "rank": 10,
+        "rating": 4.3,
+        "review_count": 472,
+        "review_source": "Google",
+        "reviews": [
+          {
+            "source": "The Academy Advocate",
+            "summary": true,
+            "text": "A local reviewer found the lavender milk tea much better than the classic, with heavy notes of lavender and a lighter sip."
+          },
+          {
+            "source": "The Academy Advocate",
+            "summary": true,
+            "text": "The same reviewer found the classic milk tea too sweet and the boba chewy and starchy."
+          }
+        ],
+        "services": [
+          "Milk tea",
+          "Lavender milk tea",
+          "Boba",
+          "Desserts"
+        ],
+        "specialty": "Dessert and bubble tea shop",
+        "website": "https://sweetcupabq.com",
+        "why_it_ranks": "A 4.3 rating on 472 Google reviews for a dessert and boba shop on Wyoming Boulevard.",
+        "years_experience": null
+      }
+    ],
+    "keyword": "best boba in albuquerque",
+    "ratings_pulled": "Google",
+    "slug": "best-boba-in-albuquerque"
+  }
+]

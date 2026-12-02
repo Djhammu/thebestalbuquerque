@@ -1,0 +1,104 @@
+[
+  {
+    "keyword": "best truck accident lawyers albuquerque",
+    "slug": "best-truck-accident-lawyers-albuquerque",
+    "businesses": [
+      {
+        "name": "Parnall Law Firm, LLC",
+        "email": null,
+        "source": "Own site hurtcallbert.com/contact-us (re-verified fresh 2026-12-02, HTTP 200): phone + contact form only, no published email. Rejected: Prospeo email-format page (email-format broker, pattern guesses only)"
+      },
+      {
+        "name": "Keller & Keller Injury Lawyers",
+        "email": "caseintake@2keller.com",
+        "source": "Own site 2keller.com/privacy-policy (re-verified fresh 2026-12-02): 'contact us at: Keller & Keller ... Email: caseintake@2keller.com' in the firm's contact block. Caveat: firm-wide case-intake inbox, listed with the Indianapolis HQ address, not Albuquerque-specific"
+      },
+      {
+        "name": "Law Giant Injury Lawyers",
+        "email": "advice@nmlawgiant.com",
+        "source": "Own site nmlawgiant.com (re-verified fresh 2026-12-02): the firm's JSON-LD schema lists 'email': 'advice@nmlawgiant.com' with the 2440 Louisiana Blvd NE Ste 160, Albuquerque, NM 87110 address and (505) 900-0000"
+      },
+      {
+        "name": "Gauthier & Maier Law Firm, P.C.",
+        "email": null,
+        "source": "Own site maierattorney.com/contact (re-verified fresh 2026-12-02): phone (505) 226-3205 / (505) 226-0009 + contact form only, no published email anywhere on the site; no email in any reputable directory either, so null"
+      },
+      {
+        "name": "Ron Bell Injury Lawyers",
+        "email": null,
+        "source": "Own site ronbell.com (re-verified fresh 2026-12-02, HTTP 200; the /contact-us page returns 404): phone (505) 898-2355 + free case evaluation form only, no published email. Rejected: Ron@898-bell.com - from 2013 EINPresswire press releases, the named individual attorney's email, not a general firm contact and not on the firm's own site"
+      },
+      {
+        "name": "Lerner and Rowe Injury Attorneys",
+        "email": null,
+        "source": "Own site lernerandrowe.com/contact-us (re-verified fresh 2026-12-02): phone + contact form only, no displayed contact email. Rejected: southwestintake@lernerandrowe.com - a hidden form-routing value in the contact form's 'Incident Location' dropdown, not a published contact email, and regional, not Albuquerque-specific; lrintake@, azintakeatty@, lvintake@, tnintakegroup@ and chidigitalleads@lernerandrowe.com - the same class of hidden regional intake-routing values in the form HTML; krowe@lernerandrowe.com is an individual (Kevin Rowe)"
+      },
+      {
+        "name": "Amador Law Firm",
+        "email": "rafael@amadoresq.com",
+        "source": "Own site amadoresq.com (fetched directly 2026-12-02): the firm's JSON-LD schema lists 'email': 'rafael@amadoresq.com' with the 231 Sierra Dr SE Ste 4, Albuquerque address and (505) 550-9534, and the contact block is labeled 'Email' with the same address. Caveat: sole-practitioner firm; the attorney Rafael Amador's inbox is the firm's ONLY published email, same class as the Armstrong michaelarm@ / Martone gjm@ precedent"
+      },
+      {
+        "name": "Whitener Law Firm",
+        "email": "info@whitenerlaw.com",
+        "source": "Own site whitenerlaw.com/contact (re-verified fresh 2026-12-02): contact block labeled 'Email:' with mailto link info@whitenerlaw.com, with the 4110 Cutler Ave NE, Albuquerque, NM 87110 address and (505) 242-3333"
+      },
+      {
+        "name": "Caruso Law Offices",
+        "email": null,
+        "source": "Own site carusolaw.com/contact (re-verified fresh 2026-12-02, HTTP 200): contact form only; the only email string on the page is the placeholder johndoe@email.com. Rejected: mark@carusolaw.com - published on the firm's own Terms & Conditions and Privacy Policy pages as the firm contact, but it is the founder Mark Caruso's individual attorney email, and per this batch's rule individual attorney emails are not acceptable as the firm contact; Prospeo email-format page (broker, pattern guesses only)"
+      },
+      {
+        "name": "Morgan & Morgan",
+        "email": "contact@forthepeople.com",
+        "source": "Own site forthepeople.com/privacy-policy (re-verified fresh 2026-12-02): 'CONTACT US ... E-mail: contact@forthepeople.com' in the firm's contact block. Caveat: firm-wide general email (listed with the Orlando, FL HQ), not a case-intake inbox and not Albuquerque-specific"
+      }
+    ]
+  },
+  {
+    "keyword": "best coffee roasters in albuquerque",
+    "slug": "best-coffee-roasters-in-albuquerque",
+    "businesses": [
+      {
+        "name": "Cutbow Coffee Roasters",
+        "email": "hooked@cutbowcoffee.com",
+        "source": "Own site cutbowcoffee.com (re-verified fresh 2026-12-02): 'E-Mail hooked@cutbowcoffee.com' on the contact section"
+      },
+      {
+        "name": "Little Bear Coffee",
+        "email": "info@littlebearcoffee.com",
+        "source": "Own site littlebearcoffee.com (re-verified fresh 2026-12-02): footer 'Contact Us Info@LittleBearCoffee.com' alongside social links"
+      },
+      {
+        "name": "Michael Thomas Coffee Roasters",
+        "email": "mtc@michaelthomascoffee.com",
+        "source": "Own site michaelthomascoffee.com/contact (re-verified fresh 2026-12-02): the contact page publishes mtc@michaelthomascoffee.com as a mailto link"
+      },
+      {
+        "name": "Trifecta Coffee Company",
+        "email": "info@trifectacoffeeco.com",
+        "source": "Own site trifectacoffeeco.com (re-verified fresh 2026-12-02): footer/contact block lists 'Visit 413 Montaño Rd NE, Suite F, Albuquerque, NM 87107, 505-800-7081, info@trifectacoffeeco.com' with hours"
+      },
+      {
+        "name": "Satellite Coffee",
+        "email": "info@satellitecoffee.com",
+        "source": "Own site satellitecoffee.com/contact (search-indexed copy, crawled 8 days ago; direct fetch returns an empty reply from this VM): 'Please contact us at info@satellitecoffee.com or use the contact forms below to send us a note right now.' Caveat: company-wide general inbox on the company's own domain. Rejected: franchise@satellitecoffee.com (franchising department inbox, from a franchise-news release)"
+      },
+      {
+        "name": "Whispering Bean Coffee Roasters",
+        "email": "whisperingbeancoffee@gmail.com",
+        "source": "newmexico.org official state tourism listing for Whispering Bean Coffee (fetched directly 2026-12-02): the listing's 'Email Us' link publishes whisperingbeancoffee@gmail.com with the 10701 Corrales Rd Ste 3, Albuquerque address and (505) 697-9919. Caveat: directory-only; the own site (whisperingbeancoffee.com) returns an empty reply from this VM and could not be fetched directly"
+      },
+      {
+        "name": "Villa Myriam Coffee",
+        "email": null,
+        "source": "No published email anywhere: own site vmcoffee.com returns an empty reply from this VM and could not be fetched directly - a live-browser check could rescue an email if one is published there; Fodor's, nmgastronome, garciacoffee, DoorDash, allmenus and the business's official Instagram (@vmcoffee) list phone/website only. No candidate surfaced; no address guessed"
+      },
+      {
+        "name": "Slow Burn Coffee Roasters",
+        "email": null,
+        "source": "No published email anywhere: own site slowburncoffee.com returns an empty reply from this VM and could not be fetched directly - a live-browser check could rescue an email if one is published there; Restaurantji, coffeestuds, shopcoffee, coffeereview and the business's official Instagram (@slowburncoffee) list phone/website only. No candidate surfaced; no address guessed"
+      }
+    ]
+  }
+]

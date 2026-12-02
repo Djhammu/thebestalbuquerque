@@ -1,0 +1,109 @@
+[
+  {
+    "keyword": "best breakfast in albuquerque old town",
+    "slug": "best-breakfast-in-albuquerque-old-town",
+    "businesses": [
+      {
+        "name": "The Original Cocina Azul",
+        "email": "originalcocinaazul@gmail.com",
+        "source": "Own site (cocinaazul.com) JSON-LD contact email, verified by direct fetch 2026-12-02."
+      },
+      {
+        "name": "Church Street Cafe",
+        "email": null,
+        "source": null
+      },
+      {
+        "name": "Los Compadres Restaurant",
+        "email": "compadresabq@gmail.com",
+        "source": "Own site (compadresabq.com) contact section, \"Write us at\" mailto, verified by direct fetch 2026-12-02."
+      },
+      {
+        "name": "Garcia's Kitchen - The Original",
+        "email": "adam@garciaskitchen.com",
+        "source": "ThreeBestRated contact block for Garcia's Kitchen Catering, 1736 Central Ave SW — named catering inbox, the business's only published email; accepted per the batch BU precedent."
+      },
+      {
+        "name": "Indian Pueblo Kitchen",
+        "email": "wschwingendorf@indianpueblo.com",
+        "source": "newmexico.org official state tourism listing contact email for Indian Pueblo Kitchen — named inbox (IPCC staff), the Kitchen's only published email anywhere; verified by direct fetch 2026-12-02."
+      },
+      {
+        "name": "Little Anita's New Mexican Food",
+        "email": "littleanitas02@gmail.com",
+        "source": "Own site (littleanitasrestaurants.com) \"eMail\" mailto link, verified by direct fetch 2026-12-02."
+      },
+      {
+        "name": "Duran Central Pharmacy",
+        "email": "info@durancentralpharmacy.com",
+        "source": "Own site (duransrx.com) header/footer \"email us\" mailto, verified by direct fetch 2026-12-02."
+      },
+      {
+        "name": "Ramona's Mexican Cafe #2",
+        "email": null,
+        "source": null
+      },
+      {
+        "name": "Garduño's",
+        "email": "nmreservations@hhandr.com",
+        "source": "Hotel Albuquerque's published reservations inbox on hotelabq.com (Garduño's page); per the HH&R precedent this is the published contact for Hotel Albuquerque properties, and Garduño's has no separate email. Reservations inbox caveat."
+      }
+    ]
+  },
+  {
+    "keyword": "best gyms in albuquerque",
+    "slug": "best-gyms-in-albuquerque",
+    "businesses": [
+      {
+        "name": "Chuze Fitness (Eagle Ranch)",
+        "email": "info@chuzefitness.com",
+        "source": "Chuze Fitness own site official-information page lists info@chuzefitness.com as the contact; also used by the brand's own reps in review replies. Chain-wide general inbox caveat."
+      },
+      {
+        "name": "Brickz Fitness",
+        "email": "support@brickzfitness.com",
+        "source": "Own site (brickzfitness.com) JSON-LD contact email, verified by direct fetch 2026-12-02. Support inbox, the gym's only published email."
+      },
+      {
+        "name": "Defined Fitness Mesa Club",
+        "email": null,
+        "source": null
+      },
+      {
+        "name": "Planet Fitness (Montgomery Blvd)",
+        "email": null,
+        "source": null
+      },
+      {
+        "name": "Liberty Gym",
+        "email": null,
+        "source": null
+      },
+      {
+        "name": "Legion Iron Gym Albuquerque",
+        "email": "legionirongym@gmail.com",
+        "source": "Own site (legionirongymalbuquerque.com) footer, published as the gym's contact email, verified by search-indexed copy of the own site 2026-12-02 (own site returns 403 from the VM)."
+      },
+      {
+        "name": "Iron Soul Gym",
+        "email": "support@ironsoulgym.com",
+        "source": "Own site (ironsoulgym.com) footer address block, displayed with the address and phone, verified by direct fetch 2026-12-02. Support inbox, the gym's only published email."
+      },
+      {
+        "name": "Orangetheory Fitness (Riverside Plaza)",
+        "email": "studiomanager0566@orangetheoryfitness.com",
+        "source": "Studio's own page on orangetheory.com (cmsContactEmail for the Riverside Plaza studio, studio 0566), verified by direct fetch 2026-12-02. Location-specific studio-manager inbox, the studio's only published email."
+      },
+      {
+        "name": "The Open Gym",
+        "email": "membership@theopengym.com",
+        "source": "Own site (theopengym.com) header mailto button next to the phone, verified by direct fetch 2026-12-02. Membership inbox, the gym's only published email."
+      },
+      {
+        "name": "Genesis Health Clubs Highpoint",
+        "email": null,
+        "source": null
+      }
+    ]
+  }
+]

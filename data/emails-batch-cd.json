@@ -1,0 +1,114 @@
+[
+  {
+    "keyword": "best ophthalmologist in albuquerque",
+    "slug": "best-ophthalmologist-in-albuquerque",
+    "businesses": [
+      {
+        "name": "Dr. Robert F. Melendez, MD",
+        "email": "julietteeye@gmail.com",
+        "source": "Juliette Eye Institute privacy policy, https://www.julietteeye.com/privacy-policy/ \u2014 practice's only published email (re-verified today; same address recorded in emails-batch-k.json and emails-batch-w.json)"
+      },
+      {
+        "name": "Dr. Arthur Jay Weinstein, MD",
+        "email": "info@eyenm.com",
+        "source": "Eye Associates of New Mexico published contact email, doxo.com biller page https://www.doxo.com/u/biller/eye-associates-of-new-mexico-ltd-224DC84 (re-verified live today; same address recorded in emails-batch-d.json, -k.json, -w.json); practice's own site lists phone contacts only"
+      },
+      {
+        "name": "Dr. Rebekah Camelia Allen, MD",
+        "email": "info@eyenm.com",
+        "source": "Eye Associates of New Mexico published contact email, doxo.com biller page https://www.doxo.com/u/biller/eye-associates-of-new-mexico-ltd-224DC84 (re-verified live today; same address recorded in emails-batch-d.json, -k.json, -w.json); practice's own site lists phone contacts only"
+      },
+      {
+        "name": "Dr. Ana Genoveva Huaman, MD",
+        "email": null,
+        "source": null
+      },
+      {
+        "name": "Dr. Mark Phillip Lesher, MD",
+        "email": "info@eyenm.com",
+        "source": "Eye Associates of New Mexico published contact email, doxo.com biller page https://www.doxo.com/u/biller/eye-associates-of-new-mexico-ltd-224DC84 (re-verified live today; same address recorded in emails-batch-d.json, -k.json, -w.json); practice's own site lists phone contacts only"
+      },
+      {
+        "name": "Dr. Kristin Eileen Reidy, DO",
+        "email": "info@eyenm.com",
+        "source": "Eye Associates of New Mexico published contact email, doxo.com biller page https://www.doxo.com/u/biller/eye-associates-of-new-mexico-ltd-224DC84 (re-verified live today; same address recorded in emails-batch-d.json, -k.json, -w.json); practice's own site lists phone contacts only"
+      },
+      {
+        "name": "Dr. John Joseph Teahan, MD",
+        "email": "swec@southwesteyecare.com",
+        "source": "Southwest Eyecare's own published email in its patient letter on its own site, https://www.southwesteyecare.com/wp-content/uploads/2020/03/SWEC_COVID_letter_3.2020_v2.pdf ('please email swec@southwesteyecare.com'); practice's only published email"
+      },
+      {
+        "name": "Dr. Craig Richard Vroman, MD",
+        "email": "info@eyenm.com",
+        "source": "Eye Associates of New Mexico published contact email, doxo.com biller page https://www.doxo.com/u/biller/eye-associates-of-new-mexico-ltd-224DC84 (re-verified live today; same address recorded in emails-batch-d.json, -k.json, -w.json); practice's own site lists phone contacts only"
+      },
+      {
+        "name": "Dr. Paul A. Sanchez, MD",
+        "email": "swec@southwesteyecare.com",
+        "source": "Southwest Eyecare's own published email in its patient letter on its own site, https://www.southwesteyecare.com/wp-content/uploads/2020/03/SWEC_COVID_letter_3.2020_v2.pdf ('please email swec@southwesteyecare.com'); practice's only published email"
+      },
+      {
+        "name": "Dr. Kenneth Steven Himmel, MD",
+        "email": "info@eyenm.com",
+        "source": "Eye Associates of New Mexico published contact email, doxo.com biller page https://www.doxo.com/u/biller/eye-associates-of-new-mexico-ltd-224DC84 (re-verified live today; same address recorded in emails-batch-d.json, -k.json, -w.json); practice's own site lists phone contacts only"
+      }
+    ]
+  },
+  {
+    "keyword": "best diners albuquerque",
+    "slug": "best-diners-albuquerque",
+    "businesses": [
+      {
+        "name": "66 Diner",
+        "email": null,
+        "source": null
+      },
+      {
+        "name": "Mac's La Sierra Coffee Shop",
+        "email": null,
+        "source": null
+      },
+      {
+        "name": "Barelas Coffee House",
+        "email": null,
+        "source": null
+      },
+      {
+        "name": "Waffle House",
+        "email": "feedback@wafflehouse.com",
+        "source": "Chain-wide guest feedback inbox, published by Waffle House, Inc. as the support email on its official 'Waffle House Ordering' app listing (Google Play, developer: Waffle House, Inc.); the chain publishes no general customer-service email \u2014 guest feedback otherwise goes through its contact form / 1-877-992-3353"
+      },
+      {
+        "name": "Denny's",
+        "email": null,
+        "source": null
+      },
+      {
+        "name": "Grandma's K & I Diner",
+        "email": null,
+        "source": null
+      },
+      {
+        "name": "Loyola's Family Restaurant",
+        "email": null,
+        "source": null
+      },
+      {
+        "name": "Village Inn",
+        "email": "guestrelations@villageinn.com",
+        "source": "Chain-wide guest relations inbox, published by the company's own reps (David Bay, Owner/Marketing at Village Inn) in TripAdvisor management responses for multiple US locations"
+      },
+      {
+        "name": "Hurricane's Cafe",
+        "email": null,
+        "source": null
+      },
+      {
+        "name": "Western View Diner & Steakhouse",
+        "email": null,
+        "source": null
+      }
+    ]
+  }
+]

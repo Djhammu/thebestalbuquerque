@@ -1,0 +1,844 @@
+[
+  {
+    "businesses": [
+      {
+        "address": "1134 Mountain Rd NW, Albuquerque, NM 87102",
+        "best_for": "Breakfast served all day near Old Town",
+        "doctor": null,
+        "hours": "Monday to Sunday 7:00 AM to 8:00 PM",
+        "image_url": "https://guatemalafood.us/wp-content/uploads/2026/04/restaurante-the-original-cocina-azul-at-12th-mountain-rd-en-albuquerque-new-mexico-portada.webp",
+        "insurance_accepted": null,
+        "languages": null,
+        "license_warning": null,
+        "limited_reviews": false,
+        "name": "The Original Cocina Azul",
+        "phone": "(505) 831-2500",
+        "price_range": "$",
+        "rank": 1,
+        "rating": 4.5,
+        "review_count": 4629,
+        "review_source": "Google",
+        "reviews": [
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "Google reviewers praise the breakfast burrito with eggs, hash browns and sausage in green or red chile, and note breakfast is served all day."
+          },
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "Google reviewers call the dining room light and bright, with Southwest accented burgers alongside the New Mexican breakfast plates."
+          }
+        ],
+        "services": [
+          "Burrito Azul",
+          "Blue corn tortillas",
+          "Carne adovada",
+          "Huevos rancheros",
+          "Green chile stew",
+          "Sopapillas",
+          "Red chile",
+          "Green chile"
+        ],
+        "specialty": "New Mexican restaurant",
+        "website": "https://cocinaazul.com/",
+        "why_it_ranks": "A 4.5 rating on 4,629 Google reviews, the best score on this list, for a New Mexican cafe serving breakfast all day.",
+        "years_experience": null
+      },
+      {
+        "address": "2111 Church St NW, Albuquerque, NM 87104",
+        "best_for": "Breakfast in the oldest building in Albuquerque",
+        "doctor": null,
+        "hours": "Monday Closed; Tuesday to Saturday 8:00 AM to 9:00 PM; Sunday 8:00 AM to 4:00 PM",
+        "image_url": "https://upload.wikimedia.org/wikipedia/commons/a/a6/Church_Street_Cafe_-_panoramio.jpg",
+        "insurance_accepted": null,
+        "languages": null,
+        "license_warning": null,
+        "limited_reviews": false,
+        "name": "Church Street Cafe",
+        "phone": "(505) 247-8522",
+        "price_range": null,
+        "rank": 2,
+        "rating": 4.3,
+        "review_count": 3478,
+        "review_source": "Google",
+        "reviews": [
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "Google reviewers praise the chile con queso and chips, the tamales and the chile rellenos in the oldest building in Albuquerque."
+          },
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "Regulars recommend arriving early on weekends, when tables fill up quickly."
+          }
+        ],
+        "services": [
+          "Enchiladas",
+          "Posole",
+          "Chile con queso",
+          "Blueberry pancakes",
+          "Fried ice cream",
+          "Natillas",
+          "Fajitas",
+          "Patio dining"
+        ],
+        "specialty": "New Mexican restaurant",
+        "website": "https://churchstreetcafe.com",
+        "why_it_ranks": "A 4.3 rating on 3,478 Google reviews for a New Mexican cafe in the oldest building in Albuquerque.",
+        "years_experience": null
+      },
+      {
+        "address": "2437 Central Ave NW, Albuquerque, NM 87104",
+        "best_for": "Hearty breakfast plates off Central Avenue",
+        "doctor": null,
+        "hours": "Monday Closed; Tuesday to Saturday 9:00 AM to 8:00 PM; Sunday 9:00 AM to 2:00 PM",
+        "image_url": "https://img.localitybiz.com/ANXAkqG3aln3YAK58aKK2EP_2sGcfZvR3fxXExxVpKW7LEIH7Xkh4RxSfvKFUGKHywbMbL1d4M5Jw3owb4otNXBEQ5aktBGHpY0J5A=s1600-w480",
+        "insurance_accepted": null,
+        "languages": null,
+        "license_warning": null,
+        "limited_reviews": false,
+        "name": "Los Compadres Restaurant",
+        "phone": "(505) 452-8091",
+        "price_range": "$$",
+        "rank": 3,
+        "rating": 4.4,
+        "review_count": 2792,
+        "review_source": "Google",
+        "reviews": [
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "Google reviewers praise the breakfast plates, the fajitas and the parrillada."
+          },
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "Google reviewers note the kitchen closes at 2 in the afternoon on Sundays, so a late Sunday breakfast needs an early start."
+          }
+        ],
+        "services": [
+          "Breakfast plates",
+          "Fajitas",
+          "Enchiladas",
+          "Parrillada",
+          "Chile relleno",
+          "Flan",
+          "Takeout",
+          "Daily specials"
+        ],
+        "specialty": "New Mexican restaurant",
+        "website": "https://compadresabq.com",
+        "why_it_ranks": "A 4.4 rating on 2,792 Google reviews for hearty breakfast plates off Central Avenue.",
+        "years_experience": null
+      },
+      {
+        "address": "1736 Central Ave SW, Albuquerque, NM 87104",
+        "best_for": "A local favorite for breakfast burritos",
+        "doctor": null,
+        "hours": "Monday to Sunday 8:00 AM to 3:00 PM",
+        "image_url": "https://digitalharvest.io/wp-content/uploads/2025/05/2-1024x682.jpg",
+        "insurance_accepted": null,
+        "languages": null,
+        "license_warning": null,
+        "limited_reviews": false,
+        "name": "Garcia's Kitchen - The Original",
+        "phone": "(505) 842-0273",
+        "price_range": "$",
+        "rank": 4,
+        "rating": 4.3,
+        "review_count": 2892,
+        "review_source": "Google",
+        "reviews": [
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "Google reviewers praise the breakfast burritos, the carne adovada and the green chile stew."
+          },
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "The kitchen closes at 3 in the afternoon, so it suits a morning visit rather than a late lunch."
+          }
+        ],
+        "services": [
+          "Breakfast burritos",
+          "Carne adovada",
+          "Green chile stew",
+          "Menudo",
+          "Tamales",
+          "Red chile",
+          "Green chile"
+        ],
+        "specialty": "New Mexican restaurant",
+        "website": "https://garciaskitchen.com/",
+        "why_it_ranks": "A 4.3 rating on 2,892 Google reviews for a local favorite where breakfast burritos lead the menu.",
+        "years_experience": null
+      },
+      {
+        "address": "2401 12th St NW, Albuquerque, NM 87104",
+        "best_for": "Pueblo breakfast inside the cultural center",
+        "doctor": null,
+        "hours": "Monday to Sunday 9:00 AM to 5:00 PM",
+        "image_url": "https://i.travelapi.com/lodging/3000000/2080000/2078500/2078404/380f979a_z.jpg",
+        "insurance_accepted": null,
+        "languages": null,
+        "license_warning": null,
+        "limited_reviews": false,
+        "name": "Indian Pueblo Kitchen",
+        "phone": "(505) 724-3510",
+        "price_range": "$$",
+        "rank": 5,
+        "rating": 4.5,
+        "review_count": 2026,
+        "review_source": "Google",
+        "reviews": [
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "Google reviewers praise the blue corn enchiladas, the Indian tacos and the red chile beef stew."
+          },
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "The kitchen closes at 5 in the afternoon, so it suits breakfast and lunch rather than dinner."
+          }
+        ],
+        "services": [
+          "Native American cuisine",
+          "Indian tacos",
+          "Blue corn enchiladas",
+          "Red chile beef stew",
+          "Elk chili",
+          "Prime rib fry bread dip",
+          "Fried Kool-Aid pickles",
+          "Pueblo bread pudding"
+        ],
+        "specialty": "Native American restaurant",
+        "website": "https://indianpueblokitchen.org/",
+        "why_it_ranks": "A 4.5 rating on 2,026 Google reviews for Pueblo breakfast inside the Indian Pueblo Cultural Center.",
+        "years_experience": null
+      },
+      {
+        "address": "2105 Mountain Rd NW #1468, Albuquerque, NM 87104",
+        "best_for": "A classic Old Town breakfast burrito",
+        "doctor": null,
+        "hours": "Monday to Sunday 8:00 AM to 8:00 PM",
+        "image_url": "https://i.pinimg.com/originals/eb/51/85/eb5185de390b88e9e54dbc7184618f8f.png",
+        "insurance_accepted": null,
+        "languages": null,
+        "license_warning": null,
+        "limited_reviews": false,
+        "name": "Little Anita's New Mexican Food",
+        "phone": "(505) 242-3102",
+        "price_range": "$",
+        "rank": 6,
+        "rating": 4.0,
+        "review_count": 3343,
+        "review_source": "Google",
+        "reviews": [
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "Google reviewers praise the breakfast burrito and the huevos rancheros, and note the chips and salsa that arrive before the meal."
+          },
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "One reviewer says the salsa arrived in a small plastic cup and fell short of the rest of the meal."
+          }
+        ],
+        "services": [
+          "Breakfast burrito",
+          "Huevos rancheros",
+          "Chile rellenos",
+          "Green chile stew",
+          "Enchiladas",
+          "Vegetarian stuffed sopapilla",
+          "Chips and salsa",
+          "Full bar"
+        ],
+        "specialty": "New Mexican restaurant",
+        "website": "https://littleanitasrestaurants.com",
+        "why_it_ranks": "A 4.0 rating on 3,343 Google reviews for a classic Old Town spot serving breakfast until 1 in the afternoon.",
+        "years_experience": null
+      },
+      {
+        "address": "1815 Central Ave NW, Albuquerque, NM 87104",
+        "best_for": "Breakfast in a working Old Town pharmacy",
+        "doctor": null,
+        "hours": "Restaurant: Saturday to Tuesday 9:00 AM to 4:00 PM; Wednesday to Friday 9:00 AM to 7:00 PM",
+        "image_url": "https://assets.simpleviewinc.com/simpleview/image/upload/c_fill,h_800,q_75,w_1200/v1/clients/albuquerque/E_DRT_DuransPharmacy_ext_2da76a66-c506-4c11-85eb-5e8b6c1fd56e.jpg",
+        "insurance_accepted": null,
+        "languages": null,
+        "license_warning": null,
+        "limited_reviews": false,
+        "name": "Duran Central Pharmacy",
+        "phone": "(505) 247-4141",
+        "price_range": null,
+        "rank": 7,
+        "rating": 4.5,
+        "review_count": 792,
+        "review_source": "Google",
+        "reviews": [
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "Google reviewers praise the huevos rancheros and the homemade tortillas in the diner inside the working pharmacy."
+          },
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "The diner closes at 4 in the afternoon most days, so it suits breakfast and lunch rather than dinner."
+          }
+        ],
+        "services": [
+          "Huevos rancheros",
+          "Breakfast plates",
+          "Red and green chile",
+          "Homemade tortillas",
+          "Pork tamales",
+          "Pharmacy and gift shop"
+        ],
+        "specialty": "New Mexican diner",
+        "website": "https://duransrx.com/",
+        "why_it_ranks": "A 4.5 rating on 792 Google reviews for a New Mexican diner tucked inside a working pharmacy.",
+        "years_experience": null
+      },
+      {
+        "address": "321 Rio Grande Blvd NW, Albuquerque, NM 87104",
+        "best_for": "Breakfast burritos and huevos rancheros near the plaza",
+        "doctor": null,
+        "hours": "Monday to Sunday 8:00 AM to 3:00 PM",
+        "image_url": "https://thebitenm.com/wp-content/uploads/2026/02/romonas02.jpg",
+        "insurance_accepted": null,
+        "languages": null,
+        "license_warning": null,
+        "limited_reviews": false,
+        "name": "Ramona's Mexican Cafe #2",
+        "phone": "(505) 508-2433",
+        "price_range": "$",
+        "rank": 8,
+        "rating": 4.7,
+        "review_count": 261,
+        "review_source": "Google",
+        "reviews": [
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "Google reviewers praise the breakfast burritos and the huevos rancheros at this Old Town spot."
+          },
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "The cafe is family run, named for the owners' mother Ramona, and opened in June 2025 in the former home of Monica's El Portal."
+          }
+        ],
+        "services": [
+          "Breakfast burrito",
+          "Huevos rancheros",
+          "Enchiladas montadas",
+          "Chilaquiles",
+          "Breakfast tacos",
+          "Birria tacos",
+          "Menudo",
+          "Posole"
+        ],
+        "specialty": "New Mexican restaurant",
+        "website": null,
+        "why_it_ranks": "A 4.7 rating on 261 Google reviews for a family run breakfast spot in the former home of Monica's El Portal.",
+        "years_experience": null
+      },
+      {
+        "address": "800 Rio Grande Blvd NW, Albuquerque, NM 87104",
+        "best_for": "A hotel breakfast with a garden patio",
+        "doctor": null,
+        "hours": "Breakfast daily 7:00 AM to 11:00 AM; lunch daily 11:00 AM to 2:00 PM; dinner Monday to Thursday and Sunday 4:00 PM to 10:00 PM",
+        "image_url": "https://resizer.otstatic.com/v4/photos/96842799-2?width=640&height=640",
+        "insurance_accepted": null,
+        "languages": null,
+        "license_warning": null,
+        "limited_reviews": false,
+        "name": "Garduño's",
+        "phone": "(505) 222-8766",
+        "price_range": "$$",
+        "rank": 9,
+        "rating": 3.7,
+        "review_count": 866,
+        "review_source": "Google",
+        "reviews": [
+          {
+            "source": "OpenTable",
+            "summary": true,
+            "text": "OpenTable reviewers praise the brunch, the guacamole and the chimichanga."
+          },
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "Breakfast ends at 11 in the morning, so late risers miss it."
+          }
+        ],
+        "services": [
+          "Breakfast burrito",
+          "Huevos rancheros",
+          "Breakfast de los ranchos",
+          "Rio Grande omelet",
+          "Buttermilk pancakes",
+          "French toast",
+          "Steel cut oatmeal",
+          "Fresh fruit plate"
+        ],
+        "specialty": "New Mexican restaurant",
+        "website": "https://www.hotelabq.com/eat_drink/gardunos/",
+        "why_it_ranks": "A 3.7 rating on 866 Google reviews for a hotel restaurant serving breakfast daily from 7 to 11 in the morning.",
+        "years_experience": null
+      }
+    ],
+    "cat": "Restaurants and Hotels",
+    "keyword": "best breakfast in albuquerque old town",
+    "ratings_pulled": "Google",
+    "slug": "best-breakfast-in-albuquerque-old-town"
+  },
+  {
+    "businesses": [
+      {
+        "address": "9350 Eagle Ranch Rd NW, Albuquerque, NM 87114",
+        "best_for": "A full service club on the northwest side",
+        "doctor": null,
+        "hours": "Monday to Thursday 4:30 AM to 12:00 AM; Friday 4:30 AM to 10:00 PM; Saturday and Sunday 6:00 AM to 8:00 PM",
+        "image_url": "https://www.modulusarchitects.com/wp-content/uploads/2023/04/Chuze-Fitness-Eagle-Ranch-1.jpg",
+        "insurance_accepted": null,
+        "languages": null,
+        "license_warning": null,
+        "limited_reviews": false,
+        "name": "Chuze Fitness (Eagle Ranch)",
+        "phone": "(505) 545-6120",
+        "price_range": "$",
+        "rank": 1,
+        "rating": 4.5,
+        "review_count": 1074,
+        "review_source": "Google",
+        "reviews": [
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "Google reviewers give the Eagle Ranch club 4.5 stars across 1,074 reviews, the most of any gym on this list."
+          },
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "The club runs Team Training, yoga, Zumba and Les Mills classes, with a Kids Club for members with children."
+          }
+        ],
+        "services": [
+          "Team Training",
+          "Yoga",
+          "Zumba",
+          "Les Mills Body Combat",
+          "Les Mills Body Pump",
+          "Kids Club",
+          "Group fitness classes",
+          "Cardio machines"
+        ],
+        "specialty": "Gym and fitness center",
+        "website": "https://chuzefitness.com/gym-locations/nm/coors-paseo/",
+        "why_it_ranks": "A 4.5 rating on 1,074 Google reviews, the best score on this list, for a full service club on the northwest side.",
+        "years_experience": null
+      },
+      {
+        "address": "7900 San Pedro Dr NE B2, Albuquerque, NM 87109",
+        "best_for": "Small group strength training in the Heights",
+        "doctor": null,
+        "hours": "Monday to Friday 5:00 AM to 10:00 AM and 3:45 PM to 8:00 PM; Saturday 7:00 AM to 11:00 AM; Sunday 10:00 AM to 11:00 AM",
+        "image_url": "https://assets.sagemenu.com/united-fit-albuquerque/similar/similar06-1.webp",
+        "insurance_accepted": null,
+        "languages": null,
+        "license_warning": null,
+        "limited_reviews": false,
+        "name": "Brickz Fitness",
+        "phone": "(505) 270-8082",
+        "price_range": null,
+        "rank": 2,
+        "rating": 4.8,
+        "review_count": 497,
+        "review_source": "Google",
+        "reviews": [
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "Google reviewers give Brickz Fitness 4.8 stars across 497 reviews, the second best score on this list."
+          },
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "The gym runs coached small group strength classes in morning and afternoon blocks, with a program called Brickz Bodiez."
+          }
+        ],
+        "services": [
+          "Strength training",
+          "Small group training",
+          "Hybrid fitness classes",
+          "Personal training",
+          "Brickz Bodiez program"
+        ],
+        "specialty": "Hybrid fitness gym",
+        "website": "https://www.brickzfitness.com/",
+        "why_it_ranks": "A 4.8 rating on 497 Google reviews for a hybrid fitness gym with coached small group strength classes.",
+        "years_experience": null
+      },
+      {
+        "address": "8020 Central Ave SW, Albuquerque, NM 87121",
+        "best_for": "A full service club on the southwest side",
+        "doctor": null,
+        "hours": "Monday to Friday 4:30 AM to 10:00 PM; Saturday and Sunday 5:30 AM to 7:00 PM",
+        "image_url": "https://defined.com/wp-content/uploads/2026/09/mesa-exterior-2.jpg",
+        "insurance_accepted": null,
+        "languages": null,
+        "license_warning": null,
+        "limited_reviews": false,
+        "name": "Defined Fitness Mesa Club",
+        "phone": "(505) 836-6000",
+        "price_range": null,
+        "rank": 3,
+        "rating": 4.3,
+        "review_count": 674,
+        "review_source": "Google",
+        "reviews": [
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "Google reviewers praise the pool, the sauna and the outdoor turf area, and note the early 4:30 AM weekday opening."
+          },
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "Several reviewers raise billing and cancellation questions, so read the agreement and the cancellation steps before joining."
+          }
+        ],
+        "services": [
+          "Indoor swimming pool",
+          "Sauna",
+          "HydroMassage",
+          "Outdoor turf training",
+          "Team Training",
+          "Kids Club",
+          "Cycling studio",
+          "Personal training"
+        ],
+        "specialty": "Health club",
+        "website": "https://defined.com/club/mesa/",
+        "why_it_ranks": "A 4.3 rating on 674 Google reviews for a full service club with a pool, a sauna and an outdoor turf area.",
+        "years_experience": null
+      },
+      {
+        "address": "7200 Montgomery Blvd NE, Albuquerque, NM 87109",
+        "best_for": "Low cost training open nearly around the clock",
+        "doctor": null,
+        "hours": "Monday to Thursday open 24 hours; Friday 12:00 AM to 9:00 PM; Saturday and Sunday 7:00 AM to 7:00 PM",
+        "image_url": "https://cdn3.localdatacdn.com/nm/albuquerque/1070559/original/ZVzyzLqhox.jpg",
+        "insurance_accepted": null,
+        "languages": null,
+        "license_warning": null,
+        "limited_reviews": false,
+        "name": "Planet Fitness (Montgomery Blvd)",
+        "phone": "(505) 872-0232",
+        "price_range": null,
+        "rank": 4,
+        "rating": 4.1,
+        "review_count": 859,
+        "review_source": "Google",
+        "reviews": [
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "Google reviewers give the Montgomery club 4.1 stars across 859 reviews, the best score of any Planet Fitness in Albuquerque."
+          },
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "The club is open 24 hours Monday through Thursday in a Judgement Free Zone with low monthly prices."
+          }
+        ],
+        "services": [
+          "Cardio machines",
+          "Strength equipment",
+          "Free weights",
+          "30 minute express circuit",
+          "Free fitness training",
+          "Black Card Spa",
+          "Tanning",
+          "Massage chairs"
+        ],
+        "specialty": "Gym and fitness center",
+        "website": "https://www.planetfitness.com/gyms/albuquerque-louisiana-plaza-nm",
+        "why_it_ranks": "A 4.1 rating on 859 Google reviews for a low cost gym open 24 hours Monday through Thursday.",
+        "years_experience": null
+      },
+      {
+        "address": "2401 Jefferson St NE, Albuquerque, NM 87110",
+        "best_for": "No frills lifting with a 5 dollar day pass",
+        "doctor": null,
+        "hours": "Monday to Friday 4:30 AM to 10:00 PM; Saturday 6:00 AM to 6:00 PM; Sunday 8:00 AM to 6:00 PM",
+        "image_url": "https://cdn.localdatacdn.com/nm/albuquerque/2777967/original/7EHixhcDxK.jpg",
+        "insurance_accepted": null,
+        "languages": null,
+        "license_warning": null,
+        "limited_reviews": false,
+        "name": "Liberty Gym",
+        "phone": "(505) 884-8012",
+        "price_range": null,
+        "rank": 5,
+        "rating": 4.8,
+        "review_count": 300,
+        "review_source": "Google",
+        "reviews": [
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "Google reviewers call the equipment high quality and the gym clean, and mention a 5 dollar day pass."
+          },
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "One reviewer notes some equipment is a bit old, though still functional."
+          }
+        ],
+        "services": [
+          "Free weights",
+          "Exercise machines",
+          "Cardio equipment",
+          "Personal training",
+          "Nutrition programs",
+          "Day passes"
+        ],
+        "specialty": "Weight training gym",
+        "website": "https://www.libertygym.com",
+        "why_it_ranks": "A 4.8 rating on 300 Google reviews for a plain lifting room with high quality equipment and a 5 dollar day pass.",
+        "years_experience": null
+      },
+      {
+        "address": "901 Hazeldine Ave SE, Albuquerque, NM 87106",
+        "best_for": "24 hour strength training and MMA",
+        "doctor": null,
+        "hours": "Open 24 hours a day, 7 days a week; staffed Monday to Friday 9:00 AM to 9:00 PM; Saturday and Sunday 9:00 AM to 6:00 PM",
+        "image_url": "https://kekgcnlargqzhwsothox.supabase.co/storage/v1/object/public/business-photos/covers/2fe80370-72b9-4184-97ef-c061ad3fce31.jpg",
+        "insurance_accepted": null,
+        "languages": null,
+        "license_warning": null,
+        "limited_reviews": false,
+        "name": "Legion Iron Gym Albuquerque",
+        "phone": "(505) 218-7816",
+        "price_range": null,
+        "rank": 6,
+        "rating": 4.8,
+        "review_count": 286,
+        "review_source": "Google",
+        "reviews": [
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "Google reviewers praise the amount of equipment and say it is rarely crowded, with an MMA area and a boxing ring."
+          },
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "Staff are on site only part of the day, with app or QR access outside staffed hours."
+          }
+        ],
+        "services": [
+          "Powerlifting",
+          "Bodybuilding",
+          "Olympic weightlifting",
+          "Strongman training",
+          "MMA",
+          "Kickboxing",
+          "HIIT classes",
+          "Jiu jitsu"
+        ],
+        "specialty": "Strength and powerlifting gym",
+        "website": "https://www.legionirongymalbuquerque.com/",
+        "why_it_ranks": "A 4.8 rating on 286 Google reviews for a strength gym open 24 hours a day with powerlifting and MMA.",
+        "years_experience": null
+      },
+      {
+        "address": "2400 Menaul Blvd NE, Albuquerque, NM 87107",
+        "best_for": "Powerlifting and small group coaching",
+        "doctor": null,
+        "hours": "Open 24 hours a day, 7 days a week for members; staffed Monday to Saturday 9:00 AM to 8:00 PM; Sunday 10:00 AM to 4:00 PM",
+        "image_url": "https://abq-it.com/img/iron-soul-gym-on-menaul-blvd-albuquerque.jpg",
+        "insurance_accepted": null,
+        "languages": null,
+        "license_warning": null,
+        "limited_reviews": false,
+        "name": "Iron Soul Gym",
+        "phone": "(505) 247-1524",
+        "price_range": null,
+        "rank": 7,
+        "rating": 4.8,
+        "review_count": 246,
+        "review_source": "Google",
+        "reviews": [
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "Google reviewers call it a powerlifting gym with plenty of squat racks and deadlift platforms, and praise the Barbell Club coaching."
+          },
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "It is strength focused, so there is no pool like the larger clubs on this list."
+          }
+        ],
+        "services": [
+          "Powerlifting",
+          "Strongman training",
+          "Olympic lifting",
+          "Bodybuilding",
+          "Personal training",
+          "Barbell Club coaching",
+          "Day passes"
+        ],
+        "specialty": "Powerlifting gym",
+        "website": "https://ironsoulgym.com/",
+        "why_it_ranks": "A 4.8 rating on 246 Google reviews for a powerlifting gym with 24 hour member access and small group coaching.",
+        "years_experience": null
+      },
+      {
+        "address": "6361 Riverside Plaza Ln, Albuquerque, NM 87120",
+        "best_for": "Heart rate based group training on the west side",
+        "doctor": null,
+        "hours": "Monday to Thursday 4:40 AM to 7:00 PM; Friday 4:40 AM to 12:00 PM; Saturday and Sunday 6:45 AM to 12:00 PM",
+        "image_url": "https://a.mktgcdn.com/p/XGNWtq1SdsLYPUKXYnXYPm680fo0Ip8WJOQV-_eRpUw/4000x3000.jpg",
+        "insurance_accepted": null,
+        "languages": null,
+        "license_warning": null,
+        "limited_reviews": false,
+        "name": "Orangetheory Fitness (Riverside Plaza)",
+        "phone": "(505) 633-8009",
+        "price_range": null,
+        "rank": 8,
+        "rating": 4.8,
+        "review_count": 215,
+        "review_source": "Google",
+        "reviews": [
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "Google reviewers give the Riverside Plaza studio 4.8 stars across 215 reviews, the best score of any Orangetheory in Albuquerque."
+          },
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "The studio runs coach led, heart rate based workouts that mix treadmill intervals, rowing and strength training with real time tracking."
+          }
+        ],
+        "services": [
+          "Heart rate zone training",
+          "Coach led group workouts",
+          "Treadmill intervals",
+          "Rowing",
+          "Strength training",
+          "Real time performance tracking",
+          "Benchmark workouts",
+          "OTbeat heart rate monitors"
+        ],
+        "specialty": "Group fitness studio",
+        "website": "https://www.orangetheory.com/en-us/locations/albuquerque-new-mexico-0566",
+        "why_it_ranks": "A 4.8 rating on 215 Google reviews for a coach led, heart rate based group workout studio.",
+        "years_experience": null
+      },
+      {
+        "address": "4200 Wyoming Blvd NE, Albuquerque, NM 87111",
+        "best_for": "Round the clock lifting at a flat monthly price",
+        "doctor": null,
+        "hours": "Open 24 hours a day, 7 days a week for members; staffed Monday to Friday 9:00 AM to 6:00 PM",
+        "image_url": "https://cdn2.localdatacdn.com/nm/albuquerque/2777987/original/MsL6Zbok3k.jpg",
+        "insurance_accepted": null,
+        "languages": null,
+        "license_warning": null,
+        "limited_reviews": false,
+        "name": "The Open Gym",
+        "phone": "(505) 299-2475",
+        "price_range": "$",
+        "rank": 9,
+        "rating": 4.7,
+        "review_count": 239,
+        "review_source": "Google",
+        "reviews": [
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "Google reviewers give The Open Gym 4.7 stars across 239 reviews, praising the 24 hour access and the welcoming room."
+          },
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "Members pay 29.99 dollars a month with no enrollment or annual fees, and get free classes and personal trainers."
+          }
+        ],
+        "services": [
+          "Free weights",
+          "Strength machines",
+          "Cardio equipment",
+          "Free fitness classes",
+          "Personal training",
+          "Weight loss programs",
+          "24 hour key fob access"
+        ],
+        "specialty": "24 hour fitness gym",
+        "website": null,
+        "why_it_ranks": "A 4.7 rating on 239 Google reviews for a locally owned gym open 24 hours a day at 29.99 dollars a month.",
+        "years_experience": null
+      },
+      {
+        "address": "4300 Landau St NE, Albuquerque, NM 87111",
+        "best_for": "A full service club with pools and tennis",
+        "doctor": null,
+        "hours": "Monday to Thursday 5:00 AM to 9:00 PM; Friday 5:00 AM to 8:00 PM; Saturday and Sunday 7:00 AM to 8:00 PM",
+        "image_url": "https://genesishealthclubs.com/wp-content/uploads/genesis-health-clubs-highpoint-Aerial-08.jpg",
+        "insurance_accepted": null,
+        "languages": null,
+        "license_warning": null,
+        "limited_reviews": false,
+        "name": "Genesis Health Clubs Highpoint",
+        "phone": "(505) 293-5820",
+        "price_range": null,
+        "rank": 10,
+        "rating": 4.3,
+        "review_count": 275,
+        "review_source": "Google",
+        "reviews": [
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "Google reviewers give the Highpoint club 4.3 stars across 275 reviews, the strongest score of any Genesis location in Albuquerque."
+          },
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "The club is a full service health club, so membership costs more than the lifting rooms on this list."
+          }
+        ],
+        "services": [
+          "Strength training",
+          "Indoor and outdoor pools",
+          "Tennis",
+          "Pickleball",
+          "Group fitness classes",
+          "Kids Club",
+          "Personal training",
+          "Racquet sports"
+        ],
+        "specialty": "Health club",
+        "website": "https://www.genesishealthclubs.com/location/highpoint/",
+        "why_it_ranks": "A 4.3 rating on 275 Google reviews for a full service club with indoor and outdoor pools, tennis and pickleball.",
+        "years_experience": null
+      }
+    ],
+    "cat": "Beauty and Wellness",
+    "keyword": "best gyms in albuquerque",
+    "ratings_pulled": "Google",
+    "slug": "best-gyms-in-albuquerque"
+  }
+]

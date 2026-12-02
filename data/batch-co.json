@@ -1,0 +1,665 @@
+[
+  {
+    "businesses": [
+      {
+        "address": "2155 Louisiana Blvd NE, Suite 4200, Albuquerque, NM 87110",
+        "best_for": "Widest choice of therapists in one place",
+        "doctor": null,
+        "hours": "Monday to Thursday 9:00 AM to 6:00 PM; Friday 9:00 AM to 5:00 PM; Saturday and Sunday Closed",
+        "image_url": "https://lh3.googleusercontent.com/places/ANXAkqHi6XsvbpjV017JtXzV6nAVI9D_bJE7j7ov5TmbP8FpprnvPiNZxe2Hx-fPOBVtTZEuIzTbJjR-jh4ZCVJ2GilcPxprFtEgVg=s1600-w480",
+        "insurance_accepted": null,
+        "languages": null,
+        "license_warning": null,
+        "limited_reviews": false,
+        "name": "Walsh Counseling Services",
+        "phone": "(505) 266-0441",
+        "price_range": null,
+        "rank": 1,
+        "rating": 4.7,
+        "review_count": 266,
+        "review_source": "Google",
+        "reviews": [
+          {
+            "source": "Google",
+            "summary": false,
+            "text": "Walsh Counseling Services paired me with the best therapist I could ever imagine."
+          },
+          {
+            "source": "Google",
+            "summary": false,
+            "text": "I had a great experience during my time at Walsh. They are well organized and my clinician seemed to constantly be learning more about her practice, which is the best sign of a great agency."
+          }
+        ],
+        "services": [
+          "Adult counseling for anxiety",
+          "Adult counseling for depression",
+          "Trauma therapy",
+          "EMDR therapy",
+          "Child psychology",
+          "Couples and relationship counseling",
+          "Group counseling",
+          "Telehealth counseling"
+        ],
+        "specialty": "Mental health clinic and counseling",
+        "website": "https://walshcounseling.com/",
+        "why_it_ranks": "It holds the highest Google review count of any psychology or counseling practice in the city while keeping a 4.7 average across 266 reviews.",
+        "years_experience": null
+      },
+      {
+        "address": "1645 University Blvd NE, Albuquerque, NM 87102",
+        "best_for": "Family and trauma therapy",
+        "doctor": null,
+        "hours": "Monday to Friday 8:00 AM to 5:00 PM",
+        "image_url": "https://static.wixstatic.com/media/fbf835_ab238c3c522542b7aafde92e299e23e2~mv2.jpg/v1/fit/w_1200,h_800,q_90/fbf835_ab238c3c522542b7aafde92e299e23e2~mv2.jpg",
+        "insurance_accepted": null,
+        "languages": null,
+        "license_warning": null,
+        "limited_reviews": false,
+        "name": "Healthy Families of Albuquerque LLC",
+        "phone": "(505) 842-9911",
+        "price_range": null,
+        "rank": 2,
+        "rating": 4.2,
+        "review_count": 119,
+        "review_source": "Google",
+        "reviews": [
+          {
+            "source": "Google",
+            "summary": false,
+            "text": "The therapists here are amazing and understanding. When you follow your plan it can make a big difference in your life. And I'm so thankful to have a therapist with this company that is so supportive."
+          },
+          {
+            "source": "Google",
+            "summary": false,
+            "text": "Healthy families has helped me tremendously as I have been working through major depression, anxiety and PTSD due to several major illnesses and a lot of life trauma dating all the way back to my early childhood. They have been extremely accommodating with both in person and telehealth availability upon request and their therapists are very professional yet personable and show that they truly care about my wellbeing."
+          }
+        ],
+        "services": [
+          "Individual counseling",
+          "Couples counseling",
+          "Youth counseling",
+          "Teen counseling",
+          "Family counseling",
+          "Trauma therapy",
+          "EMDR therapy",
+          "Parent education"
+        ],
+        "specialty": "Counseling and parent education agency",
+        "website": "https://healthyfamiliesabq.com/",
+        "why_it_ranks": "It is the longest established practice on this list, working with local families since 2002, and carries the second highest Google review count at 119 reviews.",
+        "years_experience": null
+      },
+      {
+        "address": "6000 Uptown Blvd NE, #305, Albuquerque, NM 87110",
+        "best_for": "Teens and families",
+        "doctor": null,
+        "hours": "Monday to Friday 9:00 AM to 7:00 PM; Saturday 10:00 AM to 4:00 PM; Sunday Closed",
+        "image_url": "https://assets.sagemenu.com/thrive-counseling-services-albuquerque/gallery/gallery05-0.webp",
+        "insurance_accepted": null,
+        "languages": null,
+        "license_warning": null,
+        "limited_reviews": false,
+        "name": "Thrive Counseling Services",
+        "phone": "(505) 219-1125",
+        "price_range": null,
+        "rank": 3,
+        "rating": 4.7,
+        "review_count": 71,
+        "review_source": "Google",
+        "reviews": [
+          {
+            "source": "Google",
+            "summary": false,
+            "text": "I've worked with Parya on and off for a few years. She is a very responsive therapist and I appreciate her person centered approach."
+          },
+          {
+            "source": "Google",
+            "summary": false,
+            "text": "Thrive Counseling has been a great part to my healing journey. Initially, I had to be on a waitlist to get scheduled with a therapist. However, once I was on the schedule, everything has gone smoothly."
+          }
+        ],
+        "services": [
+          "Individual therapy",
+          "Teen counseling",
+          "Family counseling",
+          "CBT",
+          "ACT and mindfulness therapy",
+          "Trauma informed care",
+          "EMDR therapy",
+          "Play therapy and sand tray therapy"
+        ],
+        "specialty": "Counseling practice, individual, teen and family therapy",
+        "website": "https://thrivecounselingabq.com/",
+        "why_it_ranks": "It pairs a 4.7 average across 71 Google reviews with a team that covers teens, families and trauma care, and replies to every Google review.",
+        "years_experience": null
+      },
+      {
+        "address": "1100 Alameda Blvd NW, Suite 1, Albuquerque, NM 87114",
+        "best_for": "One to one therapy with a licensed psychologist",
+        "doctor": null,
+        "hours": "Tuesday to Friday 10:00 AM to 4:00 PM; Saturday, Sunday and Monday Closed",
+        "image_url": "https://images.squarespace-cdn.com/content/v1/56cb4cd3f8baf37e36918ea7/1543185491571-J0SHGMRJHGHU7MHHFPR9/dusty+rd+office?format=1500w",
+        "insurance_accepted": null,
+        "languages": null,
+        "license_warning": null,
+        "limited_reviews": false,
+        "name": "Dr. Vicki Handfield, PsyD",
+        "phone": "(609) 841-9159",
+        "price_range": null,
+        "rank": 4,
+        "rating": 5.0,
+        "review_count": 28,
+        "review_source": "Google",
+        "reviews": [
+          {
+            "source": "Google",
+            "summary": false,
+            "text": "I have had therapy most of my adult life. However, with Dr Vicki I have made more progress than I have had in awhile. She is great at honing in on aspects of my communication, which has opened the doors for further exploration."
+          },
+          {
+            "source": "Google",
+            "summary": false,
+            "text": "Dr. Handfield has been great. She has made the therapy and counseling process very comfortable in the midst of a difficult season."
+          }
+        ],
+        "services": [
+          "Individual therapy",
+          "Couples therapy",
+          "Therapy for medical professionals",
+          "Anxiety therapy",
+          "Depression therapy",
+          "Relationship counseling",
+          "Stress management",
+          "Telehealth therapy"
+        ],
+        "specialty": "Licensed psychologist, individual and couples therapy",
+        "website": "https://drvickihandfield.com/",
+        "why_it_ranks": "She is the only individual psychologist in Albuquerque with a verifiable Google rating and it is a perfect 5.0 across 28 reviews.",
+        "years_experience": 30
+      },
+      {
+        "address": "5801 Osuna Rd NE, Building A, Suite A-102, Albuquerque, NM 87109",
+        "best_for": "Trauma care with a clinical psychologist",
+        "doctor": null,
+        "hours": "Monday to Friday 8:00 AM to 5:00 PM; Saturday and Sunday Closed",
+        "image_url": "https://assets.sagemenu.com/new-growth-counseling-albuquerque/gallery/gallery00-0.webp",
+        "insurance_accepted": "Medicaid, Blue Cross Blue Shield, Presbyterian, Molina, TriWest",
+        "languages": null,
+        "license_warning": null,
+        "limited_reviews": false,
+        "name": "New Growth Counseling",
+        "phone": "(505) 639-4769",
+        "price_range": null,
+        "rank": 5,
+        "rating": 4.9,
+        "review_count": 28,
+        "review_source": "Google",
+        "reviews": [
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "Google reviewers give New Growth Counseling 4.9 stars across 28 reviews."
+          }
+        ],
+        "services": [
+          "Individual therapy",
+          "Therapy for anxiety",
+          "Therapy for depression",
+          "Trauma and PTSD therapy",
+          "CBT",
+          "DBT",
+          "Mindfulness therapy",
+          "Online therapy"
+        ],
+        "specialty": "Counseling and trauma therapy practice",
+        "website": "https://newgrowthnm.org/",
+        "why_it_ranks": "It pairs a 4.9 average across 28 Google reviews, the second highest rating on this list, with a clinical psychologist on staff, Dr. Brian O’Leary, and individual therapy for anxiety, depression and trauma.",
+        "years_experience": null
+      },
+      {
+        "address": "6200 Seagull St NE, Suite C, Albuquerque, NM 87109",
+        "best_for": "Fast booking with a large network",
+        "doctor": null,
+        "hours": "Monday to Sunday 6:00 AM to 9:30 PM",
+        "image_url": "https://s3.eu-central-1.amazonaws.com/uberall-userpics-prod/3563746/ZJBDqFc7NB.jpeg",
+        "insurance_accepted": null,
+        "languages": null,
+        "license_warning": null,
+        "limited_reviews": false,
+        "name": "Thriveworks Counseling & Therapy Albuquerque",
+        "phone": "(505) 596-4314",
+        "price_range": null,
+        "rank": 6,
+        "rating": 4.2,
+        "review_count": 33,
+        "review_source": "Google",
+        "reviews": [
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "Google reviewers give this Albuquerque location 4.2 stars across 32 reviews."
+          }
+        ],
+        "services": [
+          "Individual counseling",
+          "Couples counseling",
+          "Family counseling",
+          "Child and teen therapy",
+          "Psychiatry",
+          "Medication management",
+          "Telehealth therapy",
+          "Anxiety and depression therapy"
+        ],
+        "specialty": "National counseling and psychiatry chain",
+        "website": "https://thriveworks.com/",
+        "why_it_ranks": "It is the only national chain on the list and its Google Maps rating holds at 4.2 across 33 reviews.",
+        "years_experience": null
+      }
+    ],
+    "keyword": "best clinical psychologists in albuquerque",
+    "ratings_pulled": "Google",
+    "slug": "best-clinical-psychologists-in-albuquerque"
+  },
+  {
+    "businesses": [
+      {
+        "address": "3958 Montgomery Blvd NE, Albuquerque, NM 87109",
+        "best_for": "Renovated one and two bedroom homes",
+        "doctor": null,
+        "hours": null,
+        "image_url": "https://s7d9.scene7.com/is/image/greystarprod/20464BDG1?fmt=jpg&wid=1200&qlt=80",
+        "insurance_accepted": null,
+        "languages": null,
+        "license_warning": null,
+        "limited_reviews": false,
+        "name": "Tesota Morningside",
+        "phone": "(505) 503-7892",
+        "price_range": "$972-$1,350",
+        "rank": 1,
+        "rating": 4.5,
+        "review_count": 204,
+        "review_source": "Google",
+        "reviews": [
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "Google reviewers give Tesota Morningside 4.5 stars across 204 reviews."
+          }
+        ],
+        "services": [
+          "Swimming pool",
+          "Laundry facilities in each building",
+          "BBQ and picnic areas",
+          "Soccer field",
+          "Gated community",
+          "Controlled access",
+          "Business center",
+          "Clubhouse"
+        ],
+        "specialty": "Apartments",
+        "website": "https://tesotamorningside.com",
+        "why_it_ranks": "It tops this list with a 4.5 average across 204 Google reviews, the strongest score of any apartment community in Albuquerque.",
+        "years_experience": null
+      },
+      {
+        "address": "7600 Montgomery Blvd NE, Albuquerque, NM 87109",
+        "best_for": "Gated community with two pools and quick maintenance",
+        "doctor": null,
+        "hours": "Monday 9:00 AM to 6:00 PM; Tuesday 9:00 AM to 6:00 PM; Wednesday 10:00 AM to 6:00 PM; Thursday 9:00 AM to 6:00 PM; Friday 9:00 AM to 6:00 PM; Saturday 10:00 AM to 5:00 PM; Sunday Closed",
+        "image_url": "https://d278sointswlfn.cloudfront.net/ee13917e56376c4a2a052a6f3d8acad8/940x517xwidth/95/https/d37lj287rvypnj.cloudfront.net/csa/r=3//242241530/full",
+        "insurance_accepted": null,
+        "languages": null,
+        "license_warning": null,
+        "limited_reviews": false,
+        "name": "Indigo Park",
+        "phone": "(833) 762-9612",
+        "price_range": "$1,169 and up",
+        "rank": 2,
+        "rating": 3.8,
+        "review_count": 468,
+        "review_source": "Google",
+        "reviews": [
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "Google reviewers give Indigo Park 3.8 stars across 468 reviews."
+          },
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "With 468 Google reviews, it is the most reviewed apartment community on this list."
+          }
+        ],
+        "services": [
+          "Two resort style pools",
+          "Fitness center",
+          "Dog park",
+          "Business center",
+          "Controlled access",
+          "Pet friendly",
+          "In unit washer and dryer",
+          "Private patios or balconies"
+        ],
+        "specialty": "Apartments",
+        "website": "https://indigoabq.com",
+        "why_it_ranks": "A 3.8 average across 468 Google reviews, the most reviews of any apartment community on this list, for a gated northeast heights community with two pools and a dog park.",
+        "years_experience": null
+      },
+      {
+        "address": "6001 Moon St NE, Albuquerque, NM 87111",
+        "best_for": "Two pools and a walkway to shopping",
+        "doctor": null,
+        "hours": null,
+        "image_url": "https://lapaloma-apartments.com/assets/images/cache/opengraph_la_paloma_2244-2c83919c2b34bd2ca57f94518dcd47b9.jpg",
+        "insurance_accepted": null,
+        "languages": null,
+        "license_warning": null,
+        "limited_reviews": false,
+        "name": "La Paloma Apartments",
+        "phone": "(505) 404-6545",
+        "price_range": "$1,190-$2,207",
+        "rank": 3,
+        "rating": 4.1,
+        "review_count": 180,
+        "review_source": "Google",
+        "reviews": [
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "Google reviewers give La Paloma Apartments 4.1 stars across 180 reviews."
+          }
+        ],
+        "services": [
+          "Two swimming pools and hot tubs",
+          "Two fitness centers",
+          "Volleyball court",
+          "Dog park",
+          "Full size washers and dryers",
+          "Walk in closets",
+          "Pet friendly",
+          "Private walkway to shopping"
+        ],
+        "specialty": "Apartments",
+        "website": "https://www.lapaloma-apartments.com",
+        "why_it_ranks": "A 4.1 average across 180 Google reviews for a northeast heights community with two pools, two fitness centers and a dog park.",
+        "years_experience": null
+      },
+      {
+        "address": "7220 Central Ave SE, Albuquerque, NM 87108",
+        "best_for": "Renovated studios near Interstate 40 and UNM",
+        "doctor": null,
+        "hours": null,
+        "image_url": "https://cdngeneral.rentcafe.com/dmslivecafe/2/102601/CT2.jpeg?width=1100&quality=80&height=900&mode=crop",
+        "insurance_accepted": null,
+        "languages": null,
+        "license_warning": null,
+        "limited_reviews": false,
+        "name": "Cinnamon Tree",
+        "phone": "(505) 557-1755",
+        "price_range": "$642 and up",
+        "rank": 4,
+        "rating": 3.5,
+        "review_count": 409,
+        "review_source": "Google",
+        "reviews": [
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "Google reviewers give Cinnamon Tree 3.5 stars across 409 reviews."
+          }
+        ],
+        "services": [
+          "Swimming pool",
+          "Fitness center",
+          "Clubhouse",
+          "Playground",
+          "Basketball court",
+          "Dog park",
+          "On site laundry",
+          "Carports"
+        ],
+        "specialty": "Apartments",
+        "website": "https://www.livecinnamontreeapts.com",
+        "why_it_ranks": "A 3.5 average across 409 Google reviews, the second most reviews on this list, for a gated southeast community with a pool, fitness center and dog park.",
+        "years_experience": null
+      },
+      {
+        "address": "6601 Tennyson St NE, Albuquerque, NM 87111",
+        "best_for": "Luxury gated living with Sandia views",
+        "doctor": null,
+        "hours": null,
+        "image_url": "https://assets.marketapts.com/assets/converted/265AGT/images/apartments/photos/342g7hlaoczh8kurwj6mxiow66dxypyr.jpeg.800x600.webp",
+        "insurance_accepted": null,
+        "languages": null,
+        "license_warning": null,
+        "limited_reviews": false,
+        "name": "Allegro at Tanoan Apartments",
+        "phone": "(505) 332-9000",
+        "price_range": "$1,373-$2,383",
+        "rank": 5,
+        "rating": 3.8,
+        "review_count": 217,
+        "review_source": "Google",
+        "reviews": [
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "Google reviewers give Allegro at Tanoan Apartments 3.8 stars across 217 reviews."
+          }
+        ],
+        "services": [
+          "Year round swimming pool",
+          "Spa and sauna",
+          "24 hour fitness center",
+          "Dog park",
+          "Gated community",
+          "In unit washer and dryer",
+          "Quartz countertops",
+          "Furnished units available"
+        ],
+        "specialty": "Apartments",
+        "website": "https://www.allegroattanoan.com",
+        "why_it_ranks": "A 3.8 average across 217 Google reviews for a private gated luxury community off Academy with a year round pool, spa, sauna and 24 hour fitness center.",
+        "years_experience": null
+      },
+      {
+        "address": "10800 Golf Course Rd NW, Albuquerque, NM 87114",
+        "best_for": "Brand new luxury homes on the west side",
+        "doctor": null,
+        "hours": "Monday to Friday 9:00 AM to 5:00 PM; Saturday 10:00 AM to 4:00 PM",
+        "image_url": "https://images.nestoria.com/v1/eyJrZXkiOiJ3aW50ZXJncmVlbl9hcGFydG1lbnRzXzJfYmVkcm9vbV9hcGFydG1lbnRfZm9yX3JlbnRfYXRfMTA4MDBfZ29sZl9jb3Vyc2VfcmRfbndfYWxidXF1ZXJxdWVfbm1fODcxMTRfcGFyYWRpc2VfdGVycmFjZV8yOTIwMDA2Nzc3MTI1MDg1ODY0LmpwZyIsImJyYW5kIjoibmVzdG9yaWEiLCJjb3VudHJ5IjoiVVMiLCJ3aWR0aCI6NjQwLCJoZWlnaHQiOjQ4MH0=",
+        "insurance_accepted": null,
+        "languages": null,
+        "license_warning": null,
+        "limited_reviews": false,
+        "name": "Wintergreen Apartments",
+        "phone": "(505) 444-9000",
+        "price_range": "$1,600-$2,350",
+        "rank": 6,
+        "rating": 4.8,
+        "review_count": 68,
+        "review_source": "Google",
+        "reviews": [
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "Google reviewers give Wintergreen Apartments 4.8 stars across 68 reviews."
+          }
+        ],
+        "services": [
+          "Resort style pool and hot tub",
+          "Fitness center and yoga room",
+          "Movie theater",
+          "Dog park",
+          "Clubhouse and party room",
+          "EV chargers",
+          "In unit laundry",
+          "Furnished units available"
+        ],
+        "specialty": "Apartments",
+        "website": "https://www.wintergreenapartments.net",
+        "why_it_ranks": "It holds the highest rating on this list at 4.8 across 68 Google reviews, for a newly built west side community with a resort style pool, theater and yoga room.",
+        "years_experience": null
+      },
+      {
+        "address": "1801 Gibson Blvd SE, Albuquerque, NM 87106",
+        "best_for": "Resort style living near Interstate 25",
+        "doctor": null,
+        "hours": null,
+        "image_url": "https://cdngeneral.rentcafe.com/dmslivecafe/2/84075/Braodstone-10.jpg?width=1024&quality=90",
+        "insurance_accepted": null,
+        "languages": null,
+        "license_warning": null,
+        "limited_reviews": false,
+        "name": "Broadstone Towne Center",
+        "phone": "(833) 681-5087",
+        "price_range": "$1,599-$2,245",
+        "rank": 7,
+        "rating": 3.9,
+        "review_count": 149,
+        "review_source": "Google",
+        "reviews": [
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "Google reviewers give Broadstone Towne Center 3.9 stars across 149 reviews."
+          }
+        ],
+        "services": [
+          "Two resort style pools",
+          "Spa and sundeck",
+          "Fitness center",
+          "Clubhouse with movie theater",
+          "Business center",
+          "Full size washer and dryer",
+          "Nine foot ceilings",
+          "Gated grounds"
+        ],
+        "specialty": "Apartments",
+        "website": "https://www.broadstonetownecenterapts.com",
+        "why_it_ranks": "A 3.9 average across 149 Google reviews for a gated southeast community with two resort style pools, a spa, a clubhouse theater and nine foot ceilings.",
+        "years_experience": null
+      },
+      {
+        "address": "4321 Montgomery Blvd NE, Albuquerque, NM 87109",
+        "best_for": "Renovated homes near Interstates 25 and 40",
+        "doctor": null,
+        "hours": null,
+        "image_url": "https://assets.edificecms.com/uploads/project767/17877429486824.webp",
+        "insurance_accepted": null,
+        "languages": null,
+        "license_warning": null,
+        "limited_reviews": false,
+        "name": "Via",
+        "phone": "(505) 628-0906",
+        "price_range": "$871 and up",
+        "rank": 8,
+        "rating": 3.5,
+        "review_count": 188,
+        "review_source": "Google",
+        "reviews": [
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "Google reviewers give Via 3.5 stars across 188 reviews."
+          }
+        ],
+        "services": [
+          "Two swimming pools",
+          "24 hour fitness center",
+          "Pet friendly",
+          "Outdoor recreation access",
+          "Beautiful landscaping",
+          "Public transportation access",
+          "On site laundry",
+          "Renovated homes"
+        ],
+        "specialty": "Apartments",
+        "website": "https://www.viaabq.com",
+        "why_it_ranks": "A 3.5 average across 188 Google reviews for a renovated northeast heights community with two pools, a 24 hour fitness center and easy access to both interstates.",
+        "years_experience": null
+      },
+      {
+        "address": "8401 Spain Rd NE, Albuquerque, NM 87111",
+        "best_for": "Large gated community with in unit laundry",
+        "doctor": null,
+        "hours": "Monday 9:00 AM to 6:00 PM; Tuesday 9:00 AM to 6:00 PM; Wednesday 9:00 AM to 6:00 PM; Thursday 9:00 AM to 6:00 PM; Friday 9:00 AM to 6:00 PM; Saturday 10:00 AM to 5:00 PM; Sunday 12:00 PM to 5:00 PM",
+        "image_url": "https://a.mktgcdn.com/p/JUkoGOB0h1MNuOZQMaUn2VC6hqSPxt5OWU88tEkHjIQ/883x591.jpg",
+        "insurance_accepted": null,
+        "languages": null,
+        "license_warning": null,
+        "limited_reviews": false,
+        "name": "Acacia Gardens",
+        "phone": "(833) 240-4333",
+        "price_range": "$965-$1,525",
+        "rank": 9,
+        "rating": 2.9,
+        "review_count": 381,
+        "review_source": "Google",
+        "reviews": [
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "Google reviewers give Acacia Gardens 2.9 stars across 381 reviews."
+          }
+        ],
+        "services": [
+          "Two swimming pools",
+          "Fitness center",
+          "Dog park",
+          "Pet friendly",
+          "In unit washers and dryers",
+          "Clubhouse",
+          "Putting green",
+          "Fire pit"
+        ],
+        "specialty": "Apartments",
+        "website": "https://www.acaciagardensapts.com/",
+        "why_it_ranks": "A 2.9 average across 381 Google reviews, the third most reviews on this list, for a gated community of 496 homes with two pools, a fitness center and washers and dryers in every home.",
+        "years_experience": null
+      },
+      {
+        "address": "5404 Montgomery Blvd NE, Albuquerque, NM 87109",
+        "best_for": "High rise living with indoor and outdoor pools",
+        "doctor": null,
+        "hours": "Monday to Friday 8:30 AM to 5:00 PM",
+        "image_url": "https://images.apts247.info/182469/1440x850.jpeg",
+        "insurance_accepted": null,
+        "languages": null,
+        "license_warning": null,
+        "limited_reviews": false,
+        "name": "The Towers Apartments",
+        "phone": "(575) 517-3863",
+        "price_range": "$1,195-$1,755",
+        "rank": 10,
+        "rating": 3.5,
+        "review_count": 130,
+        "review_source": "Google",
+        "reviews": [
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "Google reviewers give The Towers Apartments 3.5 stars across 130 reviews."
+          }
+        ],
+        "services": [
+          "Outdoor swimming pool",
+          "Indoor heated pool",
+          "Fitness center",
+          "Dry saunas",
+          "Social center with billiard tables",
+          "Gate controlled access",
+          "24 hour courtesy patrol",
+          "Free WiFi in common areas"
+        ],
+        "specialty": "Apartments",
+        "website": "https://www.liveattowers.com",
+        "why_it_ranks": "A 3.5 average across 130 Google reviews for a high rise northeast heights community with an indoor heated pool, dry saunas, a fitness center and gate controlled access.",
+        "years_experience": null
+      }
+    ],
+    "keyword": "best apartments albuquerque",
+    "ratings_pulled": "Google",
+    "slug": "best-apartments-albuquerque"
+  }
+]

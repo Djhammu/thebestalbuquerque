@@ -1,0 +1,94 @@
+[
+  {
+    "keyword": "best clinical psychologists in albuquerque",
+    "slug": "best-clinical-psychologists-in-albuquerque",
+    "businesses": [
+      {
+        "name": "Walsh Counseling Services",
+        "email": "peter@walshnm.com",
+        "source": "Re-verified fresh: ThreeBestRated contact block for the ABQ location (crawled 6 days ago); clinical director Peter Walsh's named inbox, the practice's only published general contact (CL precedent). Own site publishes phone + web form only."
+      },
+      {
+        "name": "Healthy Families of Albuquerque LLC",
+        "email": "mgmt@healthyfamiliesabq.com",
+        "source": "Re-verified fresh: present in the own site's HTML (healthyfamiliesabq.com, fetched 2026-12-02); CL precedent — own-site JSON-LD + ThreeBestRated."
+      },
+      {
+        "name": "Thrive Counseling Services",
+        "email": "admin@thrivecounselingabq.com",
+        "source": "Own site (thrivecounselingabq.com, search-indexed copy, crawled 3 days ago) Careers page: 'Send your resume and a brief note about yourself to admin@thrivecounselingabq.com'. Caveat: fresh evidence shows it on the Careers page; it is the practice's general admin inbox and its ONLY published email anywhere (CL precedent — own site homepage displayed mailto)."
+      },
+      {
+        "name": "Dr. Vicki Handfield, PsyD",
+        "email": "vhandfield@gmail.com",
+        "source": "Own site (drvickihandfield.com, fetched 2026-12-02): displayed as 'Email: vhandfield@gmail.com' in the contact block, in the site JSON-LD as the business email, and as a mailto in the footer. Caveat: solo practitioner's personal Gmail, the practice's only published email (Shaves And Fades / The Shop precedent)."
+      },
+      {
+        "name": "New Growth Counseling",
+        "email": "info@newgrowthnm.org",
+        "source": "Own site (newgrowthnm.org, fetched via HTTP 2026-12-02; HTTPS returns 000 from this VM): FAQ 'Call (505) 639-4769 or email info@newgrowthnm.org' for first appointments, plus a mailto icon link."
+      },
+      {
+        "name": "Thriveworks Counseling & Therapy Albuquerque",
+        "email": "support@thriveworks.com",
+        "source": "Own site (thriveworks.com, fetched 2026-12-02) JSON-LD: 'Thriveworks Client Support' contact point, customer support, email support@thriveworks.com. Caveat: chain-wide support inbox."
+      }
+    ]
+  },
+  {
+    "keyword": "best apartments albuquerque",
+    "slug": "best-apartments-albuquerque",
+    "businesses": [
+      {
+        "name": "Tesota Morningside",
+        "email": null,
+        "source": "Null: own site (tesotamorningside.com) returns 403 from this VM; no email in any directory (phone + web form only). AF batch also null."
+      },
+      {
+        "name": "Indigo Park",
+        "email": null,
+        "source": "Null: own site (indigoabq.com) returns 403 from this VM; no published general email anywhere. ZoomInfo lists a redacted individual email (e***@indigoabq.com) for a named coordinator — email broker, rejected."
+      },
+      {
+        "name": "La Paloma Apartments",
+        "email": null,
+        "source": "Null: own site publishes only lapaloma-w@m.knck.io (Knock leasing-platform routing address) — a website-platform inbox, rejected per the Spillover/placejoys precedent. Phone + web form + chat only."
+      },
+      {
+        "name": "Cinnamon Tree",
+        "email": null,
+        "source": "Null: own site (cinnamontree.biz) publishes only cinnamontree-w@m.knck.io under 'NEED SUPPORT' — a Knock leasing-platform routing address, a website-platform inbox, rejected per the Spillover/placejoys precedent. Phone + web form only."
+      },
+      {
+        "name": "Allegro at Tanoan Apartments",
+        "email": null,
+        "source": "Null: own site (allegroattanoan.com) returns 403 from this VM; its 'Email Us' button is a web form. No published email in any directory."
+      },
+      {
+        "name": "Wintergreen Apartments",
+        "email": null,
+        "source": "Null: own site (wintergreenapartments.net) returns 403 from this VM; no email in any directory (phone + web form only)."
+      },
+      {
+        "name": "Broadstone Towne Center",
+        "email": null,
+        "source": "Null: own site (broadstonetownecenterapts.com) returns 000 from this VM; no email in any directory (phone + web form only)."
+      },
+      {
+        "name": "Via",
+        "email": null,
+        "source": "Null: own site (viaabq.com, fetched 2026-12-02) shows only a 'NEED SUPPORT / Contact Us' link, no email address. Phone + web form only."
+      },
+      {
+        "name": "Acacia Gardens",
+        "email": null,
+        "source": "Null: own site (acaciagardensapts.com) returns 403 from this VM; no email in any directory (phone + web form only). AF batch also null."
+      },
+      {
+        "name": "The Towers Apartments",
+        "email": "thetowers@ca-mgmt.com",
+        "source": "Property-specific inbox on the management company's domain (Chamberlin & Associates, ca-mgmt.com), published in the property's Zumper listing data alongside its website (liveattowers.com) and phone, repeated across many Zumper pages. Caveat: directory-only (Zumper); the property's own site publishes no email (phone + form + the platform's accessibility@apartments247.com, rejected as a platform accessibility inbox). Corroboration: the City of Phoenix housing page lists other Chamberlin properties' @ca-mgmt.com inboxes as their published contact emails (e.g. cypressmanor@ca-mgmt.com)."
+      }
+    ]
+  }
+]
