@@ -1,0 +1,825 @@
+[
+  {
+    "businesses": [
+      {
+        "address": "4131 Coors Blvd NW, Albuquerque, NM 87120",
+        "best_for": "Structured early learning with the biggest review count",
+        "doctor": null,
+        "hours": "Monday to Friday 6:30 AM to 6:30 PM",
+        "image_url": "https://cdn.thelearningexperience.com/img/location_pages/center_photos/92099147-de3e-45a8-869a-7c6472c9bb7f.jpg",
+        "insurance_accepted": null,
+        "languages": null,
+        "license_warning": null,
+        "limited_reviews": false,
+        "name": "The Learning Experience",
+        "phone": "(505) 418-4050",
+        "price_range": null,
+        "rank": 1,
+        "rating": 4.5,
+        "review_count": 155,
+        "review_source": "Google",
+        "reviews": [
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "Google reviewers give The Learning Experience Ladera 4.5 stars across 155 reviews, the largest review count on this list, for a national early learning chain on Coors Boulevard."
+          },
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "The center runs infant care through prekindergarten with before and after school programs included at no extra cost, and its BubbleU app lets learning continue at home."
+          }
+        ],
+        "services": [
+          "Infant care",
+          "Toddler care",
+          "Preschool",
+          "Prekindergarten",
+          "Before and after school care"
+        ],
+        "specialty": "Daycare and preschool",
+        "website": "https://thelearningexperience.com/centers/ladera/",
+        "why_it_ranks": "A 4.5 rating on 155 Google reviews, the largest review count on this list, for a national early learning chain on Coors Boulevard.",
+        "years_experience": null
+      },
+      {
+        "address": "401 Alvarado Dr SE, Albuquerque, NM 87108",
+        "best_for": "Infant to school age care with a 5 star state rating",
+        "doctor": null,
+        "hours": null,
+        "image_url": "https://img.localitybiz.com/ANXAkqH9qJch7hay9nJn_KLO9d94cEWqJkUywq_IP2ESUYmhlIF0zET_9iueinMABpLT78mszA7qBtw7SjE0DGFerQIFdfMlxfE5Zg=s1600-w480",
+        "insurance_accepted": null,
+        "languages": null,
+        "license_warning": null,
+        "limited_reviews": false,
+        "name": "Children's Promise Centers",
+        "phone": "(505) 554-1206",
+        "price_range": null,
+        "rank": 2,
+        "rating": 5.0,
+        "review_count": 75,
+        "review_source": "Google",
+        "reviews": [
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "Google reviewers give the center 5.0 stars across 75 reviews, tied for the highest rating on this list, for a daycare and preschool that has served Albuquerque families since 2009."
+          },
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "The center holds a 5 star rating from New Mexico's quality rating system and takes children from six weeks through twelve years across three Albuquerque locations."
+          }
+        ],
+        "services": [
+          "Infant care",
+          "Toddler care",
+          "Preschool",
+          "Prekindergarten",
+          "Before and after school care"
+        ],
+        "specialty": "Daycare and preschool",
+        "website": "https://childrenspromisecenters.org",
+        "why_it_ranks": "A 5.0 rating on 75 Google reviews, tied for the highest rating on this list, for a daycare and preschool serving children from six weeks through twelve years since 2009.",
+        "years_experience": null
+      },
+      {
+        "address": "801 98th St SW, Albuquerque, NM 87121",
+        "best_for": "Bilingual care with meals cooked on site",
+        "doctor": null,
+        "hours": null,
+        "image_url": "https://ucarecdn.com/d8b968a5-972d-40b6-9436-cab06efd720c//-/format/auto/-/quality/lightest/-/scale_crop/960x540/center/-/format/auto/-/scale_crop/480x270/center/",
+        "insurance_accepted": null,
+        "languages": null,
+        "license_warning": null,
+        "limited_reviews": false,
+        "name": "ABC Preschool & Childcare",
+        "phone": "(505) 839-4300",
+        "price_range": null,
+        "rank": 3,
+        "rating": 4.2,
+        "review_count": 96,
+        "review_source": "Google",
+        "reviews": [
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "Google reviewers give ABC Preschool and Childcare 4.2 stars across 96 reviews, for a southwest side center that has served families for 30 years."
+          },
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "The center serves children from six weeks through twelve years with a play based FOCUS curriculum, bilingual staff and meals cooked on site."
+          }
+        ],
+        "services": [
+          "Infant care",
+          "Toddler care",
+          "Preschool",
+          "Prekindergarten",
+          "Before and after school care"
+        ],
+        "specialty": "Daycare and preschool",
+        "website": "https://www.abc-preschools.com",
+        "why_it_ranks": "A 4.2 rating on 96 Google reviews, for a southwest side center serving children from six weeks through twelve years for 30 years.",
+        "years_experience": null
+      },
+      {
+        "address": "5701 McLeod Rd NE, Albuquerque, NM 87109",
+        "best_for": "A big national chain with a near perfect rating",
+        "doctor": null,
+        "hours": "Monday to Friday 6:30 AM to 6:00 PM",
+        "image_url": "https://winnie.imgix.net/446b3722-93db-4006-82d3-6fa373d0311b?w=600&h=600&dpr=3&fit=crop&auto=compress%2Cformat",
+        "insurance_accepted": null,
+        "languages": null,
+        "license_warning": null,
+        "limited_reviews": false,
+        "name": "KinderCare",
+        "phone": "(505) 881-2295",
+        "price_range": null,
+        "rank": 4,
+        "rating": 4.9,
+        "review_count": 39,
+        "review_source": "Google",
+        "reviews": [
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "Google reviewers give KinderCare on McLeod Road 4.9 stars across 39 reviews, for a national chain center in the northeast heights."
+          },
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "The center takes children from six weeks to ten years with infant care, toddler rooms, preschool and prekindergarten under one roof."
+          }
+        ],
+        "services": [
+          "Infant care",
+          "Toddler care",
+          "Preschool",
+          "Prekindergarten",
+          "Before and after school care"
+        ],
+        "specialty": "Daycare and preschool",
+        "website": "https://www.kindercare.com",
+        "why_it_ranks": "A 4.9 rating on 39 Google reviews, for a national chain center taking children from six weeks to ten years in the northeast heights.",
+        "years_experience": null
+      },
+      {
+        "address": "7615 Anaheim Ave NE, Albuquerque, NM 87122",
+        "best_for": "A 5 star rated academy in the far northeast heights",
+        "doctor": null,
+        "hours": "Monday to Friday 6:30 AM to 6:00 PM",
+        "image_url": "https://assets.sagemenu.com/la-petite-academy-on-anaheim-ave-ne-albuquerque/header/header00-4.webp",
+        "insurance_accepted": null,
+        "languages": null,
+        "license_warning": null,
+        "limited_reviews": false,
+        "name": "La Petite Academy",
+        "phone": "(877) 271-6466",
+        "price_range": null,
+        "rank": 5,
+        "rating": 4.7,
+        "review_count": 45,
+        "review_source": "Google",
+        "reviews": [
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "Google reviewers give La Petite Academy on Anaheim Avenue 4.7 stars across 45 reviews, for a far northeast heights academy with a 5 star state quality rating."
+          },
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "The school takes children from infancy through prekindergarten in seven classrooms, with weekday hours from 6:30 in the morning to 6 in the evening."
+          }
+        ],
+        "services": [
+          "Infant care",
+          "Toddler care",
+          "Preschool",
+          "Prekindergarten",
+          "Before and after school care"
+        ],
+        "specialty": "Daycare and preschool",
+        "website": "https://www.lapetite.com",
+        "why_it_ranks": "A 4.7 rating on 45 Google reviews, for a far northeast heights academy with a 5 star state quality rating.",
+        "years_experience": null
+      },
+      {
+        "address": "7010 Alameda Blvd NE, Albuquerque, NM 87113",
+        "best_for": "A big academy on Alameda with long weekday hours",
+        "doctor": null,
+        "hours": "Monday to Friday 6:30 AM to 6:00 PM",
+        "image_url": "https://kiddieacademy.com/academies/wp-content/uploads/2017/02/hero-photo-kana.jpg",
+        "insurance_accepted": null,
+        "languages": null,
+        "license_warning": null,
+        "limited_reviews": false,
+        "name": "Kiddie Academy",
+        "phone": "(505) 359-0000",
+        "price_range": null,
+        "rank": 6,
+        "rating": 3.9,
+        "review_count": 99,
+        "review_source": "Google",
+        "reviews": [
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "Google reviewers give Kiddie Academy of North Albuquerque 3.9 stars across 99 reviews, the lowest rating on this list, for a big academy on Alameda Boulevard."
+          },
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "The academy runs age specific programs from infancy through prekindergarten, with a curriculum built around early academics and character development."
+          }
+        ],
+        "services": [
+          "Infant care",
+          "Toddler care",
+          "Preschool",
+          "Prekindergarten",
+          "Before and after school care"
+        ],
+        "specialty": "Daycare and preschool",
+        "website": "https://kiddieacademy.com/academies/north-albuquerque/",
+        "why_it_ranks": "A 3.9 rating on 99 Google reviews, the lowest rating on this list but the second largest review count, for a big academy on Alameda Boulevard.",
+        "years_experience": null
+      },
+      {
+        "address": "12120 Copper Ave NE, Albuquerque, NM 87123",
+        "best_for": "Faith based care with a Reggio Emilia approach",
+        "doctor": null,
+        "hours": "Monday to Friday 7:00 AM to 6:00 PM",
+        "image_url": "https://delivery.totmap.com/1736791299155-lvo7d.jpg",
+        "insurance_accepted": null,
+        "languages": null,
+        "license_warning": null,
+        "limited_reviews": false,
+        "name": "East Gate Kids",
+        "phone": "(505) 299-1887",
+        "price_range": null,
+        "rank": 7,
+        "rating": 4.7,
+        "review_count": 38,
+        "review_source": "Google",
+        "reviews": [
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "Google reviewers give the center 4.7 stars across 38 reviews, for a faith based daycare and preschool on Copper Avenue that follows the Reggio Emilia approach."
+          },
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "Readers of Albuquerque the Magazine voted East Gate Kids among the top five daycares in the city in both 2024 and 2025."
+          }
+        ],
+        "services": [
+          "Infant care",
+          "Toddler care",
+          "Preschool",
+          "Prekindergarten",
+          "Reggio Emilia curriculum"
+        ],
+        "specialty": "Faith based daycare and preschool",
+        "website": "https://eastgatekids.com",
+        "why_it_ranks": "A 4.7 rating on 38 Google reviews, for a faith based daycare and preschool with a Reggio Emilia approach and a 5 star state quality rating.",
+        "years_experience": null
+      },
+      {
+        "address": "239 Truman St NE, Albuquerque, NM 87108",
+        "best_for": "A small academy with early hours near Nob Hill",
+        "doctor": null,
+        "hours": "Monday to Friday 6:00 AM to 6:00 PM",
+        "image_url": "https://firstchapteracademy.com/images/home/hero-teacher-960.webp",
+        "insurance_accepted": null,
+        "languages": null,
+        "license_warning": null,
+        "limited_reviews": false,
+        "name": "First Chapter Academy",
+        "phone": "(505) 433-3742",
+        "price_range": null,
+        "rank": 8,
+        "rating": 4.9,
+        "review_count": 30,
+        "review_source": "Google",
+        "reviews": [
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "Google reviewers give First Chapter Academy 4.9 stars across 30 reviews, for a small academy on Truman Street near Nob Hill."
+          },
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "The academy takes children from three months through twelve years, with infant care, toddler rooms, preschool and school age care under one roof."
+          }
+        ],
+        "services": [
+          "Infant care",
+          "Toddler care",
+          "Preschool",
+          "Prekindergarten",
+          "School age care"
+        ],
+        "specialty": "Daycare and preschool",
+        "website": "https://firstchapteracademy.com",
+        "why_it_ranks": "A 4.9 rating on 30 Google reviews, for a small academy near Nob Hill taking children from three months through twelve years.",
+        "years_experience": null
+      },
+      {
+        "address": "7800 Sage Rd SW, Albuquerque, NM 87121",
+        "best_for": "Infant through school age care on the southwest side",
+        "doctor": null,
+        "hours": "Monday to Friday 6:30 AM to 6:00 PM",
+        "image_url": "https://img.localitybiz.com/ANXAkqHJ_ePFkcFLekOzvrXdYHX1KheohlKfOWUdcrgxDp6B1o1QXbrUttX8FmJ0k14ssjZAeG62sQ462n4g_E7WrxIAzV2J8rm_5Q=s1600-w480",
+        "insurance_accepted": null,
+        "languages": null,
+        "license_warning": null,
+        "limited_reviews": false,
+        "name": "Kidz Academy Preschool",
+        "phone": "(505) 481-8555",
+        "price_range": null,
+        "rank": 9,
+        "rating": 4.8,
+        "review_count": 28,
+        "review_source": "Google",
+        "reviews": [
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "Google reviewers give Kidz Academy Preschool 4.8 stars across 28 reviews, for a daycare and preschool on Sage Road Southwest covering children from infancy through school age."
+          },
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "The center runs infant care, toddler rooms, preschool and school age care, so families can keep siblings in one place as they grow."
+          }
+        ],
+        "services": [
+          "Infant care",
+          "Toddler care",
+          "Preschool",
+          "School age care"
+        ],
+        "specialty": "Daycare and preschool",
+        "website": "https://kidzacademynm.com",
+        "why_it_ranks": "A 4.8 rating on 28 Google reviews, for a daycare and preschool on the southwest side covering children from infancy through school age.",
+        "years_experience": null
+      },
+      {
+        "address": "7700 Zuni Rd SE, Albuquerque, NM 87108",
+        "best_for": "A perfect 5.0 rating in the southeast heights",
+        "doctor": null,
+        "hours": "Monday to Friday 6:30 AM to 6:00 PM",
+        "image_url": "https://www.abqchildcare.com/_next/image?url=%2Fimages%2Flocations%2Fall-seasons-sign.jpg&w=3840&q=75&dpl=dpl_LoqncWG3cy1sbc75KbA2sGwjdsch",
+        "insurance_accepted": null,
+        "languages": null,
+        "license_warning": null,
+        "limited_reviews": false,
+        "name": "ABQ Childcare - All Seasons Day School",
+        "phone": null,
+        "price_range": null,
+        "rank": 10,
+        "rating": 5.0,
+        "review_count": 22,
+        "review_source": "Google",
+        "reviews": [
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "Google reviewers give All Seasons Day School 5.0 stars across 22 reviews, tied for the highest rating on this list, for an ABQ Childcare center on Zuni Road."
+          },
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "The school takes children from six weeks through twelve years, is a New Mexico Free Pre K provider for ages three to five, and holds national accreditation plus a 5 star state rating."
+          }
+        ],
+        "services": [
+          "Infant care",
+          "Toddler care",
+          "Preschool",
+          "Prekindergarten",
+          "Before and after school care"
+        ],
+        "specialty": "Daycare and preschool",
+        "website": "https://abqchildcare.com",
+        "why_it_ranks": "A 5.0 rating on 22 Google reviews, tied for the highest rating on this list, for an ABQ Childcare center in the southeast heights.",
+        "years_experience": null
+      }
+    ],
+    "cat": "Education",
+    "keyword": "best daycare in albuquerque",
+    "ratings_pulled": "Google",
+    "slug": "best-daycare-in-albuquerque"
+  },
+  {
+    "businesses": [
+      {
+        "address": "9226 Menaul Blvd NE, Albuquerque, NM 87112",
+        "best_for": "A proven shop with the biggest review count",
+        "doctor": null,
+        "hours": null,
+        "image_url": "https://img.localitybiz.com/ANXAkqFftJXmNE5AjYF8dO75mFPc7xEM38gHuxZXfG7yHMnXifFazsewF7EXQzZmLmWXO482HBrTB3oxroS5OqZTSGzV3FJFWzardw=s1600-w480",
+        "insurance_accepted": null,
+        "languages": null,
+        "license_warning": null,
+        "limited_reviews": false,
+        "name": "Legends Barbershop",
+        "phone": "(505) 991-3190",
+        "price_range": null,
+        "rank": 1,
+        "rating": 4.8,
+        "review_count": 385,
+        "review_source": "Google",
+        "reviews": [
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "Google reviewers give Legends Barbershop 4.8 stars across 385 reviews, the largest review count on this list, for a barbershop on Menaul Boulevard."
+          },
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "Hundreds of clients have rated the shop, which puts it ahead of newer shops with higher ratings but far fewer reviews."
+          }
+        ],
+        "services": [
+          "Haircuts",
+          "Fades",
+          "Beard trims"
+        ],
+        "specialty": "Barbershop",
+        "website": null,
+        "why_it_ranks": "A 4.8 rating on 385 Google reviews, the largest review count on this list by far, for a barbershop on Menaul Boulevard.",
+        "years_experience": null
+      },
+      {
+        "address": "5105 Menaul Blvd NE, Albuquerque, NM 87110",
+        "best_for": "Sharp fades on Menaul with online booking",
+        "doctor": null,
+        "hours": "Tuesday to Friday 10:00 AM to 6:00 PM, Saturday 9:00 AM to 3:00 PM",
+        "image_url": "https://lh3.googleusercontent.com/p/AF1QipOIRwaWfFnKL6ZDgP77M6_DK_N40K_iRtQGR6BV=s1600-w600-h600",
+        "insurance_accepted": null,
+        "languages": null,
+        "license_warning": null,
+        "limited_reviews": false,
+        "name": "Fade Station",
+        "phone": "(505) 881-3233",
+        "price_range": null,
+        "rank": 2,
+        "rating": 4.5,
+        "review_count": 369,
+        "review_source": "Google",
+        "reviews": [
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "Google reviewers give Fade Station 4.5 stars across 369 reviews, for a barbershop on Menaul Boulevard near San Mateo that puts fades first."
+          },
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "The shop lists fades, beard work, line ups and clean cuts, takes bookings through Booksy, and welcomes walk ins when time allows."
+          }
+        ],
+        "services": [
+          "Haircuts",
+          "Fades",
+          "Beard trims",
+          "Line ups"
+        ],
+        "specialty": "Barbershop",
+        "website": null,
+        "why_it_ranks": "A 4.5 rating on 369 Google reviews, for a barbershop on Menaul Boulevard near San Mateo that puts fades first.",
+        "years_experience": null
+      },
+      {
+        "address": "507 San Mateo Blvd NE, Albuquerque, NM 87108",
+        "best_for": "A high volume shop on San Mateo",
+        "doctor": null,
+        "hours": null,
+        "image_url": "https://lh3.googleusercontent.com/places/ANXAkqFfm60T6meUJFT13EAyPMjV8FQUnQCBacFXCFk5vX7Rf68YPkvVxwvC-0Wn6mLotSAXJmovvJS9Z0wH5pWlDzHMieY3HprmDw=s1600-w480",
+        "insurance_accepted": null,
+        "languages": null,
+        "license_warning": null,
+        "limited_reviews": false,
+        "name": "Top Tier Barber Shop",
+        "phone": "(505) 255-1918",
+        "price_range": null,
+        "rank": 3,
+        "rating": 4.5,
+        "review_count": 340,
+        "review_source": "Google",
+        "reviews": [
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "Google reviewers give Top Tier Barber Shop 4.5 stars across 340 reviews, the third largest review count on this list, for a high volume shop on San Mateo Boulevard."
+          },
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "Hundreds of clients have rated the shop, which speaks to steady traffic in a busy corridor just north of downtown."
+          }
+        ],
+        "services": [
+          "Haircuts",
+          "Fades",
+          "Beard trims"
+        ],
+        "specialty": "Barbershop",
+        "website": null,
+        "why_it_ranks": "A 4.5 rating on 340 Google reviews, the third largest review count on this list, for a high volume shop on San Mateo Boulevard.",
+        "years_experience": null
+      },
+      {
+        "address": "109 4th St SW, Albuquerque, NM 87102",
+        "best_for": "A downtown classic cutting hair since 2004",
+        "doctor": null,
+        "hours": "Monday to Thursday 9:00 AM to 7:00 PM, Friday 9:00 AM to 3:00 PM",
+        "image_url": "https://lh3.googleusercontent.com/p/AF1QipPSz4Z6jxEZOL1CZrP7Nee68huiAvc2O8xxznVC=s1600-w600-h600",
+        "insurance_accepted": null,
+        "languages": null,
+        "license_warning": null,
+        "limited_reviews": false,
+        "name": "Ace Barber Shop",
+        "phone": "(505) 242-7735",
+        "price_range": null,
+        "rank": 4,
+        "rating": 4.7,
+        "review_count": 253,
+        "review_source": "Google",
+        "reviews": [
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "Google reviewers give Ace Barber Shop 4.7 stars across 253 reviews, for a downtown barbershop on 4th Street that has cut hair since 2004."
+          },
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "The shop welcomes all styles, keeps its walls covered in art, and puts on a free art show for customers and neighbors every month."
+          }
+        ],
+        "services": [
+          "Haircuts",
+          "Fades",
+          "Beard trims"
+        ],
+        "specialty": "Barbershop",
+        "website": "https://acebarbershop.com",
+        "why_it_ranks": "A 4.7 rating on 253 Google reviews, for a downtown barbershop on 4th Street that has cut hair since 2004.",
+        "years_experience": null
+      },
+      {
+        "address": "3107 Eubank Blvd NE #25, Albuquerque, NM 87111",
+        "best_for": "Near perfect rating in a small shop",
+        "doctor": null,
+        "hours": null,
+        "image_url": "https://lh3.googleusercontent.com/p/AF1QipN_PFysjJeK-0Xhv8lVJsNAFBLOctGpWwN8r7Fv=s1600-w600-h600",
+        "insurance_accepted": null,
+        "languages": null,
+        "license_warning": null,
+        "limited_reviews": false,
+        "name": "Fate Barber Co",
+        "phone": "(505) 225-8713",
+        "price_range": null,
+        "rank": 5,
+        "rating": 4.9,
+        "review_count": 189,
+        "review_source": "Google",
+        "reviews": [
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "Google reviewers give Fate Barber Co 4.9 stars across 189 reviews, for a small barbershop in Scottsdale Village that opened in 2018."
+          },
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "The shop has built one of the strongest ratings in town, with nearly two hundred clients rating it close to perfect."
+          }
+        ],
+        "services": [
+          "Haircuts",
+          "Fades",
+          "Beard trims"
+        ],
+        "specialty": "Barbershop",
+        "website": null,
+        "why_it_ranks": "A 4.9 rating on 189 Google reviews, for a small barbershop in Scottsdale Village that opened in 2018.",
+        "years_experience": null
+      },
+      {
+        "address": "9605 Menaul Blvd NE, Albuquerque, NM 87112",
+        "best_for": "Classic cuts with clear prices",
+        "doctor": null,
+        "hours": "Tuesday to Friday 9:00 AM to 5:30 PM, Saturday 8:00 AM to 4:00 PM",
+        "image_url": "https://albuquerquerecycling.net/img/jesses-barber-shop-conchas-park-albuquerque.jpg",
+        "insurance_accepted": null,
+        "languages": null,
+        "license_warning": null,
+        "limited_reviews": false,
+        "name": "Jesse's Barber Shop",
+        "phone": "(505) 299-2611",
+        "price_range": "$$",
+        "rank": 6,
+        "rating": 4.8,
+        "review_count": 206,
+        "review_source": "Google",
+        "reviews": [
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "Google reviewers give Jesse's Barber Shop 4.8 stars across 206 reviews, for a barbershop on Menaul Boulevard cutting hair in Albuquerque since 2011."
+          },
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "The shop publishes its prices in plain sight, with a skin fade at 35 dollars, a haircut and beard at 40 dollars and a kids cut at 30 dollars."
+          }
+        ],
+        "services": [
+          "Haircuts",
+          "Skin fades",
+          "Beard trims",
+          "Straight razor shaves",
+          "Kids cuts"
+        ],
+        "specialty": "Barbershop",
+        "website": null,
+        "why_it_ranks": "A 4.8 rating on 206 Google reviews, for a barbershop cutting hair in Albuquerque since 2011 with prices published in plain sight.",
+        "years_experience": null
+      },
+      {
+        "address": "1627 San Pedro Dr NE, Albuquerque, NM 87110",
+        "best_for": "A barber shop and salon in one on San Pedro",
+        "doctor": null,
+        "hours": null,
+        "image_url": "https://s3-media3.fl.yelpcdn.com/bphoto/41jPJW1qPqz8FqlDhA33qg/o.jpg",
+        "insurance_accepted": null,
+        "languages": null,
+        "license_warning": null,
+        "limited_reviews": false,
+        "name": "Goodfellas Barber and Salon",
+        "phone": "(505) 697-9852",
+        "price_range": null,
+        "rank": 7,
+        "rating": 4.6,
+        "review_count": 240,
+        "review_source": "Google",
+        "reviews": [
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "Google reviewers give Goodfellas Barber and Salon 4.6 stars across 240 reviews, for a barber shop and salon on San Pedro Drive."
+          },
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "The shop pairs barber chairs with a full salon side, covering classic cuts, long layers, razor trims and flat tops alongside salon services."
+          }
+        ],
+        "services": [
+          "Haircuts",
+          "Fades",
+          "Beard trims",
+          "Salon services",
+          "Razor trims"
+        ],
+        "specialty": "Barbershop",
+        "website": null,
+        "why_it_ranks": "A 4.6 rating on 240 Google reviews, for a barber shop and salon on San Pedro Drive.",
+        "years_experience": null
+      },
+      {
+        "address": "3005 Monte Vista Blvd NE, Albuquerque, NM 87106",
+        "best_for": "Classic cuts and fades in Nob Hill",
+        "doctor": null,
+        "hours": null,
+        "image_url": "https://legacytreecompany.com/wp-content/uploads/2023/03/fonzys-barbershop-in-nob-hill-albuquerque.jpg",
+        "insurance_accepted": null,
+        "languages": null,
+        "license_warning": null,
+        "limited_reviews": false,
+        "name": "Fonzy's Barbershop",
+        "phone": "(505) 525-9313",
+        "price_range": null,
+        "rank": 8,
+        "rating": 4.6,
+        "review_count": 234,
+        "review_source": "Google",
+        "reviews": [
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "Google reviewers give Fonzy's Barbershop 4.6 stars across 234 reviews, for a Nob Hill shop on Monte Vista Boulevard that has cut hair since 2011."
+          },
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "The shop was started by Abel Otero, a construction worker turned barber, and it covers everything from classic gentlemen's cuts to the latest undercuts and fades."
+          }
+        ],
+        "services": [
+          "Haircuts",
+          "Fades",
+          "Beard trims"
+        ],
+        "specialty": "Barbershop",
+        "website": null,
+        "why_it_ranks": "A 4.6 rating on 234 Google reviews, for a Nob Hill shop on Monte Vista Boulevard that has cut hair since 2011.",
+        "years_experience": null
+      },
+      {
+        "address": "2122 Juan Tabo Blvd NE, Albuquerque, NM 87112",
+        "best_for": "Fades and beard work on Juan Tabo",
+        "doctor": null,
+        "hours": "Monday to Friday 9:00 AM to 6:00 PM",
+        "image_url": "https://poyst.b-cdn.net/storage/v1/object/public/business-photos/covers/bd4379e3-0c2a-486f-a0b9-9d5b3027a691.jpg?width=1920&quality=60",
+        "insurance_accepted": null,
+        "languages": null,
+        "license_warning": null,
+        "limited_reviews": false,
+        "name": "Shaves And Fades barbershop",
+        "phone": "(505) 300-6869",
+        "price_range": "$",
+        "rank": 9,
+        "rating": 4.5,
+        "review_count": 250,
+        "review_source": "Google",
+        "reviews": [
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "Google reviewers give Shaves And Fades barbershop 4.5 stars across 250 reviews, for a Juan Tabo shop with ten years of barbering behind it."
+          },
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "The shop covers timeless classic cuts, modern styles, clean fades and precise beard work, and it moved into its current Juan Tabo Boulevard shop in the spring of 2026."
+          }
+        ],
+        "services": [
+          "Haircuts",
+          "Fades",
+          "Beard trims",
+          "Hot towel shaves"
+        ],
+        "specialty": "Barbershop",
+        "website": "https://shavesandfades.sites.getsquire.com/",
+        "why_it_ranks": "A 4.5 rating on 250 Google reviews, for a Juan Tabo shop with ten years of barbering behind it.",
+        "years_experience": null
+      },
+      {
+        "address": "9250 Golf Course Rd NW Ste E, Albuquerque, NM 87114",
+        "best_for": "A modern westside shop built on customer service",
+        "doctor": null,
+        "hours": null,
+        "image_url": "https://lh5.googleusercontent.com/p/AF1QipPun_0c-O2nQENwHndDlOmZlmyuKIe75z3pkqsz=s1024",
+        "insurance_accepted": null,
+        "languages": null,
+        "license_warning": null,
+        "limited_reviews": false,
+        "name": "Marz Barbershop Abq",
+        "phone": "(505) 899-8969",
+        "price_range": "$",
+        "rank": 10,
+        "rating": 4.4,
+        "review_count": 283,
+        "review_source": "Google",
+        "reviews": [
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "Google reviewers give Marz Barbershop Abq 4.4 stars across 283 reviews, the lowest rating on this list, for a modern westside shop on Golf Course Road."
+          },
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "Its barbers specialize in zero fades, hot towel shaves, eyebrow trims and beard trims, with discounts for kids, seniors and military."
+          }
+        ],
+        "services": [
+          "Haircuts",
+          "Zero fades",
+          "Hot towel shaves",
+          "Beard trims",
+          "Eyebrow trims"
+        ],
+        "specialty": "Barbershop",
+        "website": "https://www.marzbarbershops.com",
+        "why_it_ranks": "A 4.4 rating on 283 Google reviews, the lowest rating on this list, for a modern westside shop on Golf Course Road.",
+        "years_experience": null
+      }
+    ],
+    "cat": "Beauty and Wellness",
+    "keyword": "best barber in albuquerque",
+    "ratings_pulled": "Google",
+    "slug": "best-barber-in-albuquerque"
+  }
+]

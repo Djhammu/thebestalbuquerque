@@ -1,0 +1,896 @@
+[
+  {
+    "keyword": "best hamburger in albuquerque",
+    "slug": "best-hamburger-in-albuquerque",
+    "cat": "Restaurants and Hotels",
+    "ratings_pulled": "Google",
+    "businesses": [
+      {
+        "address": "1216 Central Ave NW, Albuquerque, NM 87102",
+        "best_for": "A Route 66 classic burger and shake stop",
+        "doctor": null,
+        "hours": "Monday to Saturday 10:30 AM to 9:00 PM; Sunday closed",
+        "image_url": "https://www.islands.com/img/gallery/albuquerque-must-visit-stops-retro-vibes-route-66/dog-house-drive-in-1785176680.jpg",
+        "insurance_accepted": null,
+        "languages": null,
+        "license_warning": null,
+        "limited_reviews": false,
+        "name": "Dog House Drive In",
+        "phone": "(505) 243-1019",
+        "price_range": "$",
+        "rank": 1,
+        "rating": 4.5,
+        "review_count": 4733,
+        "review_source": "Google",
+        "reviews": [
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "Reviewers call it a Route 66 classic, praising the unfussy burgers, chili cheese dogs and shakes from the old takeout window."
+          },
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "Reviewers also note the patio only setup and the Sunday closure, so a sit down dinner is not on the menu."
+          }
+        ],
+        "services": [
+          "Green chile cheeseburger",
+          "Chili cheese dogs",
+          "Burgers",
+          "French fries",
+          "Milkshakes",
+          "Takeout",
+          "Patio seating",
+          "Kids welcome"
+        ],
+        "specialty": "Old school drive in burger and hot dog stand",
+        "website": "https://www.doghousedrivein.com",
+        "why_it_ranks": "A 4.5 on 4,733 Google reviews, the most reviewed fast food spot in Albuquerque, for green chile cheeseburgers, chili cheese dogs and shakes from an old school drive in.",
+        "years_experience": null
+      },
+      {
+        "address": "2808 Carlisle Blvd NE, Albuquerque, NM 87110",
+        "best_for": "A made to order burger any hour of the day",
+        "doctor": null,
+        "hours": "Open 24 hours",
+        "image_url": "https://abq-it.com/img/whataburger-fast-food-restaurant-in-bel-air-albuquerque.jpg",
+        "insurance_accepted": null,
+        "languages": null,
+        "license_warning": null,
+        "limited_reviews": false,
+        "name": "Whataburger",
+        "phone": "(505) 888-3868",
+        "price_range": "$",
+        "rank": 2,
+        "rating": 4.2,
+        "review_count": 3713,
+        "review_source": "Google",
+        "reviews": [
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "Reviewers praise the made to order burgers and the round the clock hours, with the green chile double burger the local pick."
+          },
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "Reviewers also report occasional cold food or incorrect orders, especially with delivery."
+          }
+        ],
+        "services": [
+          "Green chile double burger",
+          "Patty melt",
+          "Honey butter chicken biscuit",
+          "Banana pudding shake",
+          "All day breakfast",
+          "Drive through",
+          "Open 24 hours",
+          "Curbside pickup"
+        ],
+        "specialty": "24 hour made to order burger chain",
+        "website": "https://whataburger.com",
+        "why_it_ranks": "A 4.2 on 3,713 Google reviews, the best rated Whataburger in Albuquerque, for made to order burgers served around the clock.",
+        "years_experience": null
+      },
+      {
+        "address": "11225 Montgomery Blvd NE Ste C, Albuquerque, NM 87111",
+        "best_for": "Grass fed burgers on a relaxed patio",
+        "doctor": null,
+        "hours": "Monday to Wednesday 11:00 AM to 8:00 PM; Thursday to Saturday 11:00 AM to 9:00 PM; Sunday 11:00 AM to 8:00 PM",
+        "image_url": "https://img.localitybiz.com/ANXAkqEAFlx4E_0agphbv78ktrzBBFcsC5x_xsbCK4msS-cj1ZSt4HIH51DGw2VZEA8laVyxcJ4uFxNuEQFhQh-F3MhapYTBJwdOWg=s1600-w480",
+        "insurance_accepted": null,
+        "languages": null,
+        "license_warning": null,
+        "limited_reviews": false,
+        "name": "Grassburger",
+        "phone": "(505) 200-0571",
+        "price_range": "$",
+        "rank": 3,
+        "rating": 4.5,
+        "review_count": 1809,
+        "review_source": "Google",
+        "reviews": [
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "Reviewers praise the quality of the beef and the fresh toppings, and the patio and beer make it a relaxed lunch stop."
+          },
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "Reviewers also note the small dining room and the early closing time, so a late dinner is out."
+          }
+        ],
+        "services": [
+          "Grass fed beef burgers",
+          "Veggie burgers",
+          "French fries",
+          "Milkshakes",
+          "Beer on tap",
+          "Patio seating",
+          "Takeout",
+          "Delivery"
+        ],
+        "specialty": "Grass fed beef burger counter",
+        "website": "https://www.grassburger.com",
+        "why_it_ranks": "A 4.5 on 1,809 Google reviews for grass fed beef burgers, fries and shakes from a small northeast heights counter.",
+        "years_experience": null
+      },
+      {
+        "address": "2400 12th Street NW, Albuquerque, NM 87104",
+        "best_for": "The original green chile cheeseburger on 12th Street",
+        "doctor": null,
+        "hours": "Sunday to Thursday 11:00 AM to 8:00 PM; Friday to Saturday 11:00 AM to 9:00 PM",
+        "image_url": "https://cdn10.localdatacdn.com/nm/albuquerque/2329362/original/JWoeBlA4uP.jpg",
+        "insurance_accepted": null,
+        "languages": null,
+        "license_warning": null,
+        "limited_reviews": false,
+        "name": "Laguna Burger",
+        "phone": "(505) 352-8282",
+        "price_range": null,
+        "rank": 4,
+        "rating": 4.1,
+        "review_count": 3538,
+        "review_source": "Google",
+        "reviews": [
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "Reviewers praise the half pound green chile cheeseburger, fresh never frozen beef on a locally baked bun with homegrown green chile."
+          },
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "Reviewers note the original shop closes at 8 most nights, so a late dinner is out, and the newer Bricklight restaurant has the bigger modern room."
+          }
+        ],
+        "services": [
+          "Green Chile Cheeseburger",
+          "Certified Angus Beef Burgers",
+          "Milkshakes",
+          "Breakfast",
+          "Full Bar",
+          "Patio Seating"
+        ],
+        "specialty": "Original Laguna Burger location, opened 2017",
+        "website": "https://thelagunaburger.com",
+        "why_it_ranks": "A 4.1 on 3,538 Google reviews for the original 12th Street Laguna Burger, serving the same half pound green chile cheeseburger that made the name famous.",
+        "years_experience": null
+      },
+      {
+        "address": "200 Eubank Blvd SE, Albuquerque, NM 87123",
+        "best_for": "A flame grilled Whopper on the go",
+        "doctor": null,
+        "hours": "Monday to Sunday 5:30 AM to 12:00 AM",
+        "image_url": "https://img.localitybiz.com/ANXAkqGXLaKYHcJQNEo_3ra8UXpABcs7qd2zOG-GhK1wcfZk-GFtXf_R5O-XB2-62N8jTDwVvMvqioz525PGPc_1Nr0D9wdH1PfONw=s1600-w480",
+        "insurance_accepted": null,
+        "languages": null,
+        "license_warning": null,
+        "limited_reviews": false,
+        "name": "Burger King",
+        "phone": "(505) 292-5329",
+        "price_range": "$",
+        "rank": 5,
+        "rating": 4.4,
+        "review_count": 1846,
+        "review_source": "Google",
+        "reviews": [
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "Google reviewers give this store a 4.4 across 1,846 reviews, the best rated Burger King in Albuquerque."
+          },
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "The drive through is open from 5:30 in the morning until midnight, with breakfast served early."
+          }
+        ],
+        "services": [
+          "Whopper",
+          "Burgers",
+          "Chicken sandwiches",
+          "French fries",
+          "Breakfast menu",
+          "Drive through",
+          "Takeout",
+          "Delivery"
+        ],
+        "specialty": "Flame grilled burger chain",
+        "website": "https://www.bk.com",
+        "why_it_ranks": "A 4.4 on 1,846 Google reviews, the best rated Burger King in Albuquerque, for flame grilled burgers and breakfast from 5:30 in the morning.",
+        "years_experience": null
+      },
+      {
+        "address": "4275 Isleta Blvd SW, Albuquerque, NM 87105",
+        "best_for": "A burger and burrito stop open at dawn",
+        "doctor": null,
+        "hours": "Monday to Sunday 5:30 AM to 8:00 PM",
+        "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9a/Twisters_on_4257_Isleta_Blvd_SW_-_panoramio.jpg/1280px-Twisters_on_4257_Isleta_Blvd_SW_-_panoramio.jpg",
+        "insurance_accepted": null,
+        "languages": null,
+        "license_warning": null,
+        "limited_reviews": false,
+        "name": "Twisters Burgers and Burritos",
+        "phone": "(505) 877-2727",
+        "price_range": "$",
+        "rank": 6,
+        "rating": 4.2,
+        "review_count": 2466,
+        "review_source": "Google",
+        "reviews": [
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "Reviewers praise the early hours and the fast counter, with burgers, breakfast burritos and green chile dishes on the menu from 5:30 in the morning."
+          },
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "Reviewers also note quality varies across Twisters locations, so this Isleta store's rating does not speak for every store."
+          }
+        ],
+        "services": [
+          "Breakfast burritos",
+          "Burgers",
+          "Green chile dishes",
+          "All day breakfast",
+          "Takeout",
+          "Delivery",
+          "Brunch",
+          "Kids welcome"
+        ],
+        "specialty": "New Mexican fast food chain",
+        "website": "https://mytwisters.com",
+        "why_it_ranks": "A 4.2 on 2,466 Google reviews, the best rated Twisters in Albuquerque, for burgers, breakfast burritos and green chile dishes from 5:30 in the morning.",
+        "years_experience": null
+      },
+      {
+        "address": "6240 Paseo Del Norte NE, Albuquerque, NM 87113",
+        "best_for": "A steakburger and custard family meal",
+        "doctor": null,
+        "hours": "Monday to Thursday 10:30 AM to 10:00 PM; Friday to Saturday 10:30 AM to 11:00 PM; Sunday 10:30 AM to 10:00 PM",
+        "image_url": "http://tekindevelopment.com/wp-content/uploads/2016/03/Scrolling-2-FFC-Paseo-Del-Norte.jpg",
+        "insurance_accepted": null,
+        "languages": null,
+        "license_warning": null,
+        "limited_reviews": false,
+        "name": "Freddy's Frozen Custard & Steakburgers",
+        "phone": "(505) 796-9020",
+        "price_range": "$",
+        "rank": 7,
+        "rating": 4.2,
+        "review_count": 2409,
+        "review_source": "Google",
+        "reviews": [
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "Google reviewers give this store a 4.2 across 2,409 reviews for steakburgers and frozen custard on Paseo del Norte."
+          },
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "The patio works for a family meal, and the drive through keeps the line moving."
+          }
+        ],
+        "services": [
+          "Steakburgers",
+          "Shoestring fries",
+          "Frozen custard",
+          "Hot dogs",
+          "Chicken sandwiches",
+          "Drive through",
+          "Patio seating",
+          "Takeout"
+        ],
+        "specialty": "Steakburger and frozen custard chain",
+        "website": "https://freddys.com",
+        "why_it_ranks": "A 4.2 on 2,409 Google reviews for steakburgers and frozen custard on Paseo del Norte.",
+        "years_experience": null
+      },
+      {
+        "address": "4506 Central Ave SW, Albuquerque, NM 87105",
+        "best_for": "A local chain burger with green chile sauce",
+        "doctor": null,
+        "hours": "Monday to Thursday 8:00 AM to 9:00 PM; Friday to Saturday 8:00 AM to 10:00 PM; Sunday 8:00 AM to 9:30 PM",
+        "image_url": "https://www.bobsburgersnewmexico.com/spillover/proto/bobsburgersnewmexico/images/design/Central.webp",
+        "insurance_accepted": null,
+        "languages": null,
+        "license_warning": null,
+        "limited_reviews": false,
+        "name": "Bob's Burgers",
+        "phone": "(505) 831-2111",
+        "price_range": "$",
+        "rank": 8,
+        "rating": 4.1,
+        "review_count": 2249,
+        "review_source": "Google",
+        "reviews": [
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "Bob's Burgers on Central Avenue holds 4.1 stars across 2,249 Google reviews, the most reviewed Bob's in town and its original Route 66 shop."
+          },
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "Reviewers praise the green chile sauce on the Ranchero burger and the taco burger as local favorites."
+          }
+        ],
+        "services": [
+          "Green chile cheeseburger",
+          "Ranchero Burger",
+          "Taco burger",
+          "Fries",
+          "Onion rings",
+          "Milkshakes",
+          "Breakfast",
+          "Drive through"
+        ],
+        "specialty": "Family owned Route 66 burger counter",
+        "website": "http://bobsburgersnewmexico.com/",
+        "why_it_ranks": "A 4.1 on 2,249 Google reviews for the Central Avenue shop of a family owned chain going since the 1960s, home of the Ranchero Burger with green chile sauce.",
+        "years_experience": null
+      },
+      {
+        "address": "10250 Cottonwood Park NW Suite 400 H, Albuquerque, NM 87114",
+        "best_for": "Smash burgers and hot dogs with craft beer",
+        "doctor": null,
+        "hours": null,
+        "image_url": "https://assets.sagemenu.com/urban-hotdog-company-albuquerque/gallery/gallery02-2.webp",
+        "insurance_accepted": null,
+        "languages": null,
+        "license_warning": null,
+        "limited_reviews": false,
+        "name": "Urban Hotdog Company",
+        "phone": "(505) 898-5671",
+        "price_range": "$",
+        "rank": 9,
+        "rating": 4.5,
+        "review_count": 1076,
+        "review_source": "Google",
+        "reviews": [
+          {
+            "source": "DoorDash",
+            "summary": true,
+            "text": "Reviewers praise the smash burgers and the hot dogs, with the East Coast Chili Dog, the Chicago Dog and the rosemary and garlic fries the dishes named most."
+          },
+          {
+            "source": "DoorDash",
+            "summary": true,
+            "text": "One reviewer found the burger small for the price, calling it half the size of a fast food burger at four times the price."
+          }
+        ],
+        "services": [
+          "Classic Smash Burger",
+          "Duke City Smash Burger",
+          "East Coast Chili Dog",
+          "Chicago Dog",
+          "Rosemary and Garlic Fries",
+          "Patio seating",
+          "Beer and cocktails",
+          "Takeout"
+        ],
+        "specialty": "Independent burger and hot dog place",
+        "website": "https://www.urbanhotdogcompany.com",
+        "why_it_ranks": "A 4.5 on 1,076 Google reviews for the Cottonwood location, the best rated Urban Hotdog in town, for smash burgers, hot dogs and craft beer.",
+        "years_experience": null
+      },
+      {
+        "address": "5555 Montgomery Blvd NE Unit 16, Albuquerque, NM 87109",
+        "best_for": "An old school burger counter with The Gavster and malts",
+        "doctor": null,
+        "hours": null,
+        "image_url": "https://lh3.googleusercontent.com/p/AF1QipNliJN5ux9Ac7HmAS1LwB9eFRskIc1WQeEyI2LH=w1024-k",
+        "insurance_accepted": null,
+        "languages": null,
+        "license_warning": null,
+        "limited_reviews": false,
+        "name": "Rex's Hamburgers",
+        "phone": "(505) 837-2827",
+        "price_range": "$$",
+        "rank": 10,
+        "rating": 4.4,
+        "review_count": 1015,
+        "review_source": "Google",
+        "reviews": [
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "Reviewers praise The Gavster with chile sauce, mushrooms, bacon and cheese, plus the green chile cheeseburger, the big onion rings and the malts."
+          },
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "Reviewers also warn the place can be hit or miss, with menu items sometimes unavailable and the shake machine out of order on repeat visits."
+          }
+        ],
+        "services": [
+          "Green chile cheeseburger",
+          "The Gavster",
+          "Double cheeseburger",
+          "Onion rings",
+          "Malts and shakes",
+          "Breakfast burritos",
+          "Steak strips",
+          "Kids menu"
+        ],
+        "specialty": "Mom and pop burger counter since 1988",
+        "website": null,
+        "why_it_ranks": "A 4.4 on 1,015 Google reviews for a mom and pop burger counter open since 1988, home of The Gavster and the big onion rings.",
+        "years_experience": null
+      }
+    ]
+  },
+  {
+    "keyword": "best sunday brunch albuquerque",
+    "slug": "best-sunday-brunch-albuquerque",
+    "cat": "Restaurants and Hotels",
+    "ratings_pulled": "Google",
+    "businesses": [
+      {
+        "address": "2400 Central Ave SE, Albuquerque, NM 87106",
+        "best_for": "A big Sunday breakfast at a University institution",
+        "doctor": null,
+        "hours": "Daily 5:00 AM-12:00 AM",
+        "image_url": "https://images.fineartamerica.com/images/artworkimages/mediumlarge/3/frontier-restaurant-albuquerque-new-mexico-usa-bob-pardue.jpg",
+        "insurance_accepted": null,
+        "languages": null,
+        "license_warning": null,
+        "limited_reviews": false,
+        "name": "Frontier Restaurant",
+        "phone": "(505) 266-0550",
+        "price_range": "$",
+        "rank": 1,
+        "rating": 4.5,
+        "review_count": 11113,
+        "review_source": "Google",
+        "reviews": [
+          {
+            "source": "Google",
+            "summary": false,
+            "text": "This restaurant has the most amazing cinnammon rolls! They don't have nuts nor are they covered in glaze like in other states. Instead the sweet rolls are smothered in warm melted butter and you will need a knife and fork to eat it! The western hash browns with red and green chiles is both spicy and delicious. But best of all is the coffee which is served in to-go cups."
+          },
+          {
+            "source": "Google",
+            "summary": false,
+            "text": "The Frontier is an old Alburqueque institution, serving up heaping portions of old American and New Mexican standbys cafeteria style. The green chile stew is probably the single best item on the large menu and thankfully it can be added to just about any dish. Every city should have a place like this, where you can go any hour of the day for a home cooked hot meal at a good price. The Frontier Burrito smothered with the green stuff is best item on the menu and consistently excellent."
+          }
+        ],
+        "services": [
+          "Breakfast burritos",
+          "Green chile stew",
+          "Carne adovada",
+          "Handmade flour tortillas",
+          "Fresh squeezed orange juice",
+          "Sweet rolls",
+          "Green chile cheeseburgers",
+          "Pancakes"
+        ],
+        "specialty": "New Mexican restaurant",
+        "website": "https://www.frontierrestaurant.com/",
+        "why_it_ranks": "A 4.5 on 11,113 Google reviews, the largest review base on this list, for a University institution open since 1971 where pancakes share the menu with green chile stew and handmade tortillas.",
+        "years_experience": null
+      },
+      {
+        "address": "1405 Central Ave NE, Albuquerque, NM 87106",
+        "best_for": "A retro Route 66 brunch with hand spun shakes",
+        "doctor": null,
+        "hours": "Sunday to Thursday 11:00 AM to 9:00 PM; Friday to Saturday 11:00 AM to 10:00 PM",
+        "image_url": "https://images.familydestinationsguide.com/wp-content/uploads/2025/04/2a.-66-Diner-Albuquerque.jpg",
+        "insurance_accepted": null,
+        "languages": null,
+        "license_warning": null,
+        "limited_reviews": false,
+        "name": "66 Diner",
+        "phone": "(505) 247-1421",
+        "price_range": "$$",
+        "rank": 2,
+        "rating": 4.5,
+        "review_count": 5797,
+        "review_source": "Google",
+        "reviews": [
+          {
+            "source": "Google",
+            "summary": false,
+            "text": "66 Diner is a great stop on our travels the milkshakes were outstanding. The food was good but a bit overpriced. The atmosphere was just what you want for a route 66 diner. Highly recommend the banana split, only if you have enough people with you. 9 scoops of ice-cream covered with whipped cream. We watched them make it."
+          },
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "Reviewers praise the retro 1950s atmosphere, the hand spun milkshakes and the huge portions, with the chicken fried steak and the chicken fried steak ranchero the dishes regulars name most."
+          }
+        ],
+        "services": [
+          "Chicken fried steak",
+          "Chicken fried steak ranchero",
+          "Burgers",
+          "Hand spun milkshakes",
+          "Banana splits",
+          "Green chile cheeseburgers",
+          "Breakfast all day",
+          "Takeout"
+        ],
+        "specialty": "American diner",
+        "website": "https://66diner.com/",
+        "why_it_ranks": "A 4.5 on 5,797 Google reviews for a 1950s Route 66 diner in East Downtown with breakfast all day, hand spun milkshakes and banana splits.",
+        "years_experience": null
+      },
+      {
+        "address": "3600 Osuna Rd NE #105, Albuquerque, NM 87109",
+        "best_for": "A hearty Sunday brunch with chicken fried steak",
+        "doctor": null,
+        "hours": "Monday to Friday 6:30 AM to 2:30 PM; Saturday to Sunday 7:30 AM to 2:00 PM",
+        "image_url": "https://images.familydestinationsguide.com/wp-content/uploads/2025/11/1.-This-Homey-Diner-In-New-Mexico-Has-A-Chicken-Fried-Steak-Thats-Absolutely-To-Die-For.jpg",
+        "insurance_accepted": null,
+        "languages": null,
+        "license_warning": null,
+        "limited_reviews": false,
+        "name": "Vic's Daily Cafe",
+        "phone": "(505) 341-9710",
+        "price_range": "$",
+        "rank": 3,
+        "rating": 4.7,
+        "review_count": 3996,
+        "review_source": "Google",
+        "reviews": [
+          {
+            "source": "TripAdvisor",
+            "summary": false,
+            "text": "The chicken fried steak is amazing, delicious, and HUGE. It covers the entire platter with the steamed veggies and (very good) mashed potatoes and cream gravy underneath."
+          },
+          {
+            "source": "TripAdvisor",
+            "summary": false,
+            "text": "The chicken fried steak was amazing! Plenty of food for 2 people to share!"
+          }
+        ],
+        "services": [
+          "Vaqueros chicken fried steak",
+          "Chicken fried steak and eggs",
+          "Carne adovada burrito",
+          "Greek salad",
+          "Belgian waffles",
+          "Breakfast burritos",
+          "Homemade biscuits",
+          "Pies and desserts"
+        ],
+        "specialty": "American diner",
+        "website": "https://vicsdailycafe.com/",
+        "why_it_ranks": "A 4.7 rating on 3,996 Google reviews, the highest rating on this list, for a family owned cafe whose chicken fried steak reviewers call the best west of Omaha, pounded thin enough to cut with a fork.",
+        "years_experience": null
+      },
+      {
+        "address": "800 Eubank Blvd NE, Albuquerque, NM 87123",
+        "best_for": "Sunday breakfast in an owl shaped diner",
+        "doctor": null,
+        "hours": "Monday to Thursday 7:30 AM to 8:00 PM; Friday to Saturday 7:00 AM to 8:30 PM; Sunday 7:00 AM to 7:00 PM",
+        "image_url": "https://images.familydestinationsguide.com/wp-content/uploads/2025/04/7b.-The-Owl-Cafe-Albuquerque.jpg",
+        "insurance_accepted": null,
+        "languages": null,
+        "license_warning": null,
+        "limited_reviews": false,
+        "name": "Owl Cafe",
+        "phone": "(505) 379-0577",
+        "price_range": "$$",
+        "rank": 4,
+        "rating": 4.3,
+        "review_count": 4477,
+        "review_source": "Google",
+        "reviews": [
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "Google reviewers give Owl Cafe 4.3 stars across 4,477 reviews for a diner in an owl shaped building on Eubank Boulevard."
+          },
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "The diner serves breakfast, lunch and dinner every day, with chicken fried steak, green chile cheeseburgers, milkshakes and pancakes on the menu."
+          }
+        ],
+        "services": [
+          "Chicken fried steak",
+          "Chicken fried steak sandwich",
+          "Green chile cheeseburger",
+          "Carne adovada plate",
+          "Milkshakes",
+          "Biscuits and gravy",
+          "Owlchiladas",
+          "Pancakes"
+        ],
+        "specialty": "Diner",
+        "website": "https://www.owlcafenm.com/",
+        "why_it_ranks": "A 4.3 rating on 4,477 Google reviews for a diner in an owl shaped building on Eubank Boulevard, open Sunday from 7 in the morning to 7 in the evening.",
+        "years_experience": null
+      },
+      {
+        "address": "6909 Menaul Blvd NE Ste A, Albuquerque, NM 87110",
+        "best_for": "A bright Uptown brunch of pancakes and eggs Benedict",
+        "doctor": null,
+        "hours": "Monday to Friday 7:00 AM to 2:00 PM; Saturday to Sunday 7:00 AM to 2:30 PM",
+        "image_url": "https://www.petersonproperties.net/wp-content/uploads/2022/06/Photo-2-scaled.jpeg",
+        "insurance_accepted": null,
+        "languages": null,
+        "license_warning": null,
+        "limited_reviews": false,
+        "name": "Sunnyside Up Breakfast and Lunch Cafe",
+        "phone": "(505) 888-3447",
+        "price_range": "$",
+        "rank": 5,
+        "rating": 4.5,
+        "review_count": 3027,
+        "review_source": "Google",
+        "reviews": [
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "Google reviewers give Sunnyside Up 4.5 stars across 3,027 reviews for a breakfast and lunch cafe in Uptown."
+          },
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "The cafe serves breakfast and lunch only, closing in the early afternoon, with pancakes, omelettes, eggs Benedict and fresh juices on the menu."
+          }
+        ],
+        "services": [
+          "Pancakes",
+          "Omelettes",
+          "Eggs Benedict",
+          "Avocado toast",
+          "Breakfast bowls",
+          "Skillets",
+          "Waffles",
+          "Fresh juices"
+        ],
+        "specialty": "Breakfast and lunch cafe",
+        "website": "https://www.sunnysideupabq.com/",
+        "why_it_ranks": "A 4.5 rating on 3,027 Google reviews for a breakfast and lunch cafe in Uptown, serving pancakes, omelettes and eggs Benedict until the early afternoon.",
+        "years_experience": null
+      },
+      {
+        "address": "1025 4th St NW, Albuquerque, NM 87102",
+        "best_for": "A New Mexican Sunday brunch downtown",
+        "doctor": null,
+        "hours": "Monday to Tuesday 10:00 AM to 8:00 PM; Wednesday Closed; Thursday to Saturday 10:00 AM to 8:00 PM; Sunday 9:00 AM to 8:00 PM",
+        "image_url": "https://monroeschile.com/images/design/slide1.webp",
+        "insurance_accepted": null,
+        "languages": null,
+        "license_warning": null,
+        "limited_reviews": false,
+        "name": "Monroe's Restaurant",
+        "phone": "(505) 242-1111",
+        "price_range": "$",
+        "rank": 6,
+        "rating": 4.4,
+        "review_count": 2984,
+        "review_source": "Google",
+        "reviews": [
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "Monroe's is a family run restaurant serving New Mexican food since 1962, and the downtown dining room on 4th Street is the original."
+          },
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "The menu covers red and green chile plates, enchiladas and sopapillas, with a gluten free and low carb menu as well."
+          }
+        ],
+        "services": [
+          "Red chile plates",
+          "Green chile plates",
+          "Enchiladas",
+          "Sopapillas",
+          "Carne adovada",
+          "Gluten free options",
+          "Low carb options",
+          "Takeout"
+        ],
+        "specialty": "New Mexican restaurant",
+        "website": "https://monroeschile.com/",
+        "why_it_ranks": "A 4.4 on 2,984 Google reviews for the original downtown dining room of a family run New Mexican restaurant serving the city since 1962.",
+        "years_experience": null
+      },
+      {
+        "address": "2056 Central Ave SW, Albuquerque, NM 87104",
+        "best_for": "An Old Town brunch with breakfast all day",
+        "doctor": null,
+        "hours": "Daily 7:00 AM to 2:00 PM",
+        "image_url": "https://images.familydestinationsguide.com/wp-content/uploads/2025/12/8a.-Central-Grill-and-Coffee-House-Albuquerque.jpg",
+        "insurance_accepted": null,
+        "languages": null,
+        "license_warning": null,
+        "limited_reviews": false,
+        "name": "Central Grill and Coffee House",
+        "phone": "(505) 554-1424",
+        "price_range": "$",
+        "rank": 7,
+        "rating": 4.6,
+        "review_count": 2083,
+        "review_source": "Google",
+        "reviews": [
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "Google reviewers give Central Grill and Coffee House 4.6 stars across 2,083 reviews for a breakfast grill and coffee house in Old Town."
+          },
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "The grill serves breakfast all day, with pancakes, breakfast burritos, huevos rancheros and burgers, plus a full espresso coffee bar and a drive thru."
+          }
+        ],
+        "services": [
+          "Pancakes",
+          "Apple Brie pancake",
+          "Breakfast burritos",
+          "Huevos rancheros",
+          "Burgers",
+          "Breakfast served all day",
+          "Drive thru",
+          "Catering"
+        ],
+        "specialty": "Breakfast and lunch grill",
+        "website": "https://centralgrillandcoffeehouse.com",
+        "why_it_ranks": "A 4.6 rating on 2,083 Google reviews for a breakfast grill and coffee house in Old Town, serving breakfast all day, seven days a week.",
+        "years_experience": null
+      },
+      {
+        "address": "2111 Church St NW, Albuquerque, NM 87104",
+        "best_for": "A Sunday brunch in a historic adobe",
+        "doctor": null,
+        "hours": "Monday Closed; Tuesday to Saturday 8:00 AM to 9:00 PM; Sunday 8:00 AM to 4:00 PM",
+        "image_url": "https://upload.wikimedia.org/wikipedia/commons/a/a6/Church_Street_Cafe_-_panoramio.jpg",
+        "insurance_accepted": null,
+        "languages": null,
+        "license_warning": null,
+        "limited_reviews": false,
+        "name": "Church Street Cafe",
+        "phone": "(505) 247-8522",
+        "price_range": null,
+        "rank": 8,
+        "rating": 4.3,
+        "review_count": 3478,
+        "review_source": "Google",
+        "reviews": [
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "Google reviewers give Church Street Cafe 4.3 stars across 3,478 reviews for a cafe in a 1700s adobe building by the Old Town plaza."
+          },
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "The cafe serves New Mexican food all day, with enchiladas, posole, chile con queso, fajitas and natillas, plus patio dining when the weather is kind."
+          }
+        ],
+        "services": [
+          "Enchiladas",
+          "Posole",
+          "Chile con queso",
+          "Fried ice cream",
+          "Natillas",
+          "Fajitas",
+          "Patio dining",
+          "Blueberry pancakes"
+        ],
+        "specialty": "New Mexican restaurant",
+        "website": "https://churchstreetcafe.com",
+        "why_it_ranks": "A 4.3 rating on 3,478 Google reviews for a cafe in a 1700s adobe by the Old Town plaza, open Sunday from 8 in the morning to 4 in the afternoon.",
+        "years_experience": null
+      },
+      {
+        "address": "600 Central Ave SE Ste A, Albuquerque, NM 87102",
+        "best_for": "A downtown brunch at a counter service cafe",
+        "doctor": null,
+        "hours": "Tuesday-Sunday 8:00 AM-2:00 PM; Monday closed",
+        "image_url": "https://assets.simpleviewinc.com/simpleview/image/upload/c_fill,h_652,q_75,w_977/v1/clients/albuquerque/_DSC0062_ce75fcaf-0cd5-463c-b981-bf741dd754fa.jpg",
+        "insurance_accepted": null,
+        "languages": null,
+        "license_warning": null,
+        "limited_reviews": false,
+        "name": "The Grove Cafe & Market",
+        "phone": "(505) 248-9800",
+        "price_range": "$$",
+        "rank": 9,
+        "rating": 4.5,
+        "review_count": 2352,
+        "review_source": "Google",
+        "reviews": [
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "Google reviewers give The Grove Cafe and Market 4.5 stars across 2,352 reviews for a counter service cafe and market downtown."
+          },
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "The cafe serves breakfast and brunch until 2 PM, with the Grove BLT, Croque Madame, Lemon Herb Turkey and a Classic Scramble among the plates on the menu."
+          }
+        ],
+        "services": [
+          "Grove BLT",
+          "Lemon Herb Turkey",
+          "The Beef",
+          "Italian",
+          "House Mozzarella",
+          "Croque Madame",
+          "Classic Scramble",
+          "Fancy Breakfast Sandwich"
+        ],
+        "specialty": "Counter service cafe and market with all day breakfast",
+        "website": "https://www.thegrovecafemarket.com/",
+        "why_it_ranks": "A 4.5 rating on 2,352 Google reviews for a counter service cafe and market downtown, serving breakfast and brunch until 2 in the afternoon, Tuesday through Sunday.",
+        "years_experience": null
+      },
+      {
+        "address": "730 Juan Tabo Blvd NE, Albuquerque, NM 87123",
+        "best_for": "A classic Albuquerque breakfast burrito brunch",
+        "doctor": null,
+        "hours": "Monday to Sunday 6:30 AM to 2:00 PM",
+        "image_url": "https://img.cdn4dd.com/cdn-cgi/image/fit=cover,width=1000,height=300,format=auto,quality=80/https://doordash-static.s3.amazonaws.com/media/store/header/4b28e726-795c-4fcc-b924-8c2bef0e23a7.jpg",
+        "insurance_accepted": null,
+        "languages": null,
+        "license_warning": null,
+        "limited_reviews": false,
+        "name": "Weck's",
+        "phone": "(505) 293-3154",
+        "price_range": "$",
+        "rank": 10,
+        "rating": 4.6,
+        "review_count": 1821,
+        "review_source": "Google",
+        "reviews": [
+          {
+            "source": "Google",
+            "summary": false,
+            "text": "Our go to place for breakfast. Wonderful food and service. Friendly family environment. Had the breakfast burrito smothered in red and green chili, best in town!!! My wife had chicken fried steak breakfast, she loved it!!! Highly recommend."
+          },
+          {
+            "source": "Google",
+            "summary": false,
+            "text": "Best breakfast so far. Their service is excellent too. It is super packed and I still got sat in 8 mins."
+          }
+        ],
+        "services": [
+          "Breakfast burritos",
+          "Chicken fried steak burrito",
+          "Papas plates",
+          "Huevos rancheros",
+          "Breakfast enchiladas",
+          "Red chile",
+          "Green chile",
+          "Pancakes"
+        ],
+        "specialty": "Breakfast Burritos",
+        "website": "https://www.wecksinc.com/",
+        "why_it_ranks": "A 4.6 on 1,821 Google reviews for the Juan Tabo breakfast room where pancakes sit on the menu beside smothered burritos and chicken fried steak breakfasts.",
+        "years_experience": null
+      }
+    ]
+  }
+]

@@ -1,0 +1,885 @@
+[
+  {
+    "businesses": [
+      {
+        "address": "11601 Montgomery Blvd NE, Albuquerque, NM 87111",
+        "best_for": "A highly rated walk in visit seven days a week",
+        "doctor": null,
+        "hours": "Monday to Friday 9:00 AM to 7:00 PM; Saturday and Sunday 10:00 AM to 6:00 PM",
+        "image_url": "https://lh5.googleusercontent.com/p/AF1QipN1v2kPJVw2bdi2VFLGwKIO2nsMymESMkS7malM=w800-h500-k-no",
+        "insurance_accepted": null,
+        "languages": null,
+        "license_warning": null,
+        "limited_reviews": false,
+        "name": "Duke City Urgent Care (11601 Montgomery)",
+        "phone": "(505) 814-1995",
+        "price_range": null,
+        "rank": 1,
+        "rating": 4.5,
+        "review_count": 2167,
+        "review_source": "Google",
+        "reviews": [
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "Google reviewers give this clinic a 4.5 across 2,167 reviews, the strongest urgent care record in Albuquerque."
+          },
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "The clinic is open seven days a week, so a weekend illness does not have to wait until Monday."
+          }
+        ],
+        "services": [
+          "Urgent care visits",
+          "Walk in appointments",
+          "Same day appointments",
+          "Minor illness care",
+          "Minor injury care",
+          "Sports physicals"
+        ],
+        "specialty": "Walk in urgent care clinic",
+        "website": "https://dukecityurgentcare.com",
+        "why_it_ranks": "A 4.5 on 2,167 Google reviews, the best reviewed urgent care clinic in Albuquerque, for walk in visits seven days a week.",
+        "years_experience": null
+      },
+      {
+        "address": "5504 Menaul Blvd NE Ste F, Albuquerque, NM 87110",
+        "best_for": "A walk in visit with evening hours every day",
+        "doctor": null,
+        "hours": "Monday to Sunday 8:00 AM to 8:00 PM",
+        "image_url": "https://clinicalgiassociates.com/sites/clinical-gi/hotels/lovelace-urgent-care-menaul-2540/20260415220210-lovelace-urgent-care-menaul-2540-01.webp",
+        "insurance_accepted": null,
+        "languages": null,
+        "license_warning": null,
+        "limited_reviews": false,
+        "name": "Lovelace Urgent Care (Menaul)",
+        "phone": "(505) 348-2868",
+        "price_range": null,
+        "rank": 2,
+        "rating": 4.3,
+        "review_count": 2585,
+        "review_source": "Google",
+        "reviews": [
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "Google reviewers give this clinic a 4.3 across 2,585 reviews, the largest review base of any urgent care clinic in the city."
+          },
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "The clinic is open every day from 8 in the morning until 8 at night, so an evening visit fits most schedules."
+          }
+        ],
+        "services": [
+          "Urgent care visits",
+          "Walk in appointments",
+          "Same day appointments",
+          "Minor illness care",
+          "Minor injury care",
+          "Online scheduling",
+          "MyChart scheduling"
+        ],
+        "specialty": "Urgent care clinic",
+        "website": "https://lovelace.com",
+        "why_it_ranks": "A 4.3 on 2,585 Google reviews, the most reviewed urgent care clinic in Albuquerque, for walk in visits seven days a week.",
+        "years_experience": null
+      },
+      {
+        "address": "8201 Golf Course Rd NW Ste A3, Albuquerque, NM 87120",
+        "best_for": "A west side walk in visit with weekend hours",
+        "doctor": null,
+        "hours": "Monday to Friday 8:00 AM to 8:00 PM; Saturday and Sunday 9:00 AM to 4:00 PM",
+        "image_url": "https://clinicalgiassociates.com/sites/clinical-gi/hotels/lovelace-urgent-care-petroglyph-2548/20260415220248-lovelace-urgent-care-petroglyph-2548-02.webp",
+        "insurance_accepted": null,
+        "languages": null,
+        "license_warning": null,
+        "limited_reviews": false,
+        "name": "Lovelace Urgent Care (Petroglyph)",
+        "phone": "(505) 800-7070",
+        "price_range": null,
+        "rank": 3,
+        "rating": 4.4,
+        "review_count": 1772,
+        "review_source": "Google",
+        "reviews": [
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "Google reviewers give this clinic a 4.4 across 1,772 reviews, one of the strongest records on the west side."
+          },
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "Weekday hours run until 8 at night, with Saturday and Sunday hours from 9 until 4."
+          }
+        ],
+        "services": [
+          "Urgent care visits",
+          "Walk in appointments",
+          "Same day appointments",
+          "Minor illness care",
+          "Minor injury care",
+          "Online scheduling",
+          "MyChart scheduling"
+        ],
+        "specialty": "Urgent care clinic",
+        "website": "https://lovelace.com",
+        "why_it_ranks": "A 4.4 on 1,772 Google reviews for walk in urgent care on the west side.",
+        "years_experience": null
+      },
+      {
+        "address": "5850 Eubank Blvd NE Ste B-32, Albuquerque, NM 87111",
+        "best_for": "A walk in visit or a video visit without the emergency room wait",
+        "doctor": null,
+        "hours": "Monday to Sunday 7:30 AM to 8:00 PM",
+        "image_url": "https://static.where-e.com/United_States/Doctors-Urgent-Care-Albuquerque-Albuquerque-Urgent-Care-Telemedicine_d0c712bc9548fe69f645e15c46bc9300.jpg",
+        "insurance_accepted": null,
+        "languages": null,
+        "license_warning": null,
+        "limited_reviews": false,
+        "name": "Doctors Urgent Care Albuquerque",
+        "phone": "(505) 200-2860",
+        "price_range": null,
+        "rank": 4,
+        "rating": 4.5,
+        "review_count": 1399,
+        "review_source": "Google",
+        "reviews": [
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "Patients praise the convenience of walk in visits and telemedicine, with same day appointments that skip the emergency room wait."
+          },
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "Recent Google reviews are mixed, with five star visits alongside one star visits, so the experience can vary by provider and day."
+          }
+        ],
+        "services": [
+          "Urgent care visits",
+          "Telemedicine",
+          "Walk in appointments",
+          "Same day appointments",
+          "Minor illness care",
+          "Minor injury care"
+        ],
+        "specialty": "Urgent care and telemedicine clinic",
+        "website": "https://urgentcarealbuquerquenm.com",
+        "why_it_ranks": "A 4.5 on 1,399 Google reviews, one of the best reviewed urgent care clinics in Albuquerque, for walk in visits and telemedicine.",
+        "years_experience": null
+      },
+      {
+        "address": "7200 Montgomery Blvd NE, Albuquerque, NM 87109",
+        "best_for": "A highly rated weekday walk in on Montgomery",
+        "doctor": null,
+        "hours": "Monday to Friday 8:00 AM to 5:00 PM; Saturday and Sunday closed",
+        "image_url": "https://www.petersonproperties.net/wp-content/uploads/2019/05/P6080409.jpg",
+        "insurance_accepted": null,
+        "languages": null,
+        "license_warning": null,
+        "limited_reviews": false,
+        "name": "Duke City Urgent Care (7200 Montgomery)",
+        "phone": "(505) 814-1995",
+        "price_range": null,
+        "rank": 5,
+        "rating": 4.5,
+        "review_count": 1297,
+        "review_source": "Google",
+        "reviews": [
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "Google reviewers give this clinic a 4.5 across 1,297 reviews, matching the rating of its sister clinic up the road."
+          },
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "The clinic is open weekdays from 8 in the morning until 5 in the afternoon."
+          }
+        ],
+        "services": [
+          "Urgent care visits",
+          "Walk in appointments",
+          "Same day appointments",
+          "Minor illness care",
+          "Minor injury care",
+          "Sports physicals"
+        ],
+        "specialty": "Walk in urgent care clinic",
+        "website": "https://dukecityurgentcare.com",
+        "why_it_ranks": "A 4.5 on 1,297 Google reviews for walk in urgent care on Montgomery Boulevard.",
+        "years_experience": null
+      },
+      {
+        "address": "10820 Comanche Rd NE Ste A, Albuquerque, NM 87111",
+        "best_for": "A highly rated walk in in the northeast heights",
+        "doctor": null,
+        "hours": null,
+        "image_url": "https://lh5.googleusercontent.com/p/AF1QipNYdF0_1PxoRqfKNYvXIjnmWiweiVzRCy92XV8l=w800-h500-k-no",
+        "insurance_accepted": null,
+        "languages": null,
+        "license_warning": null,
+        "limited_reviews": false,
+        "name": "New Mexico Urgent Care (Juan Tabo)",
+        "phone": "(505) 508-4068",
+        "price_range": null,
+        "rank": 6,
+        "rating": 4.5,
+        "review_count": 1152,
+        "review_source": "Google",
+        "reviews": [
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "Google reviewers give this clinic a 4.5 across 1,152 reviews, a strong record for an independent local clinic."
+          },
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "The northeast heights location serves the neighborhoods around Comanche Road and Juan Tabo Boulevard."
+          }
+        ],
+        "services": [
+          "Urgent care visits",
+          "Walk in appointments",
+          "Same day appointments",
+          "Minor illness care",
+          "Minor injury care"
+        ],
+        "specialty": "Walk in urgent care clinic",
+        "website": "https://www.nmurgentcare.com",
+        "why_it_ranks": "A 4.5 on 1,152 Google reviews for walk in urgent care in the northeast heights.",
+        "years_experience": null
+      },
+      {
+        "address": "4515 Coors Blvd NW, Albuquerque, NM 87120",
+        "best_for": "Urgent and emergency care open around the clock",
+        "doctor": null,
+        "hours": "Open 24 hours",
+        "image_url": "https://images.ctfassets.net/ur6wos4mo6ci/737TwhT10uB5X1GT30xgXc/0c82aa12a90d10d4fc4dcd341b5b3f56/presnow-coors-600x340.jpg",
+        "insurance_accepted": null,
+        "languages": null,
+        "license_warning": null,
+        "limited_reviews": false,
+        "name": "PRESNow (Coors)",
+        "phone": "(505) 596-2200",
+        "price_range": null,
+        "rank": 7,
+        "rating": 4.1,
+        "review_count": 2287,
+        "review_source": "Google",
+        "reviews": [
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "Google reviewers give this clinic a 4.1 across 2,287 reviews, a large base for a clinic that never closes."
+          },
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "The facility is open 24 hours, with urgent and emergency care under one roof."
+          }
+        ],
+        "services": [
+          "Urgent care visits",
+          "Emergency care",
+          "Walk in appointments",
+          "X-rays",
+          "CT scans",
+          "Ultrasounds",
+          "Lab testing",
+          "Open 24 hours"
+        ],
+        "specialty": "24 hour urgent and emergency care",
+        "website": "https://www.presnow247.org",
+        "why_it_ranks": "A 4.1 on 2,287 Google reviews for urgent and emergency care under one roof, open around the clock.",
+        "years_experience": null
+      },
+      {
+        "address": "6400 Paseo Del Norte Blvd NE, Albuquerque, NM 87113",
+        "best_for": "The most reviewed 24 hour urgent and emergency care",
+        "doctor": null,
+        "hours": "Open 24 hours",
+        "image_url": "https://lh5.googleusercontent.com/p/AF1QipNw77NNT4Y5gHes-f1YLcAIva4kTuhAp7cdF6X-=w800-h500-k-no",
+        "insurance_accepted": null,
+        "languages": null,
+        "license_warning": null,
+        "limited_reviews": false,
+        "name": "PRESNow (Paseo)",
+        "phone": "(505) 596-2100",
+        "price_range": null,
+        "rank": 8,
+        "rating": 4.0,
+        "review_count": 2673,
+        "review_source": "Google",
+        "reviews": [
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "Google reviewers give this clinic a 4.0 across 2,673 reviews, the largest review base of any PRESNow location in the city."
+          },
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "The facility is open 24 hours, with urgent and emergency care under one roof."
+          }
+        ],
+        "services": [
+          "Urgent care visits",
+          "Emergency care",
+          "Walk in appointments",
+          "X-rays",
+          "CT scans",
+          "Ultrasounds",
+          "Lab testing",
+          "Open 24 hours"
+        ],
+        "specialty": "24 hour urgent and emergency care",
+        "website": "https://www.presnow247.org",
+        "why_it_ranks": "A 4.0 on 2,673 Google reviews, the most reviewed PRESNow location in Albuquerque, for urgent and emergency care open around the clock.",
+        "years_experience": null
+      },
+      {
+        "address": "1800 Unser Blvd NW Ste 500, Albuquerque, NM 87120",
+        "best_for": "A west side walk in with evening hours",
+        "doctor": null,
+        "hours": "Monday to Friday 8:00 AM to 8:00 PM; Saturday and Sunday 9:00 AM to 4:00 PM",
+        "image_url": "https://clinicalgiassociates.com/sites/clinical-gi/hotels/lovelace-urgent-care-unser-2546/20260415220239-lovelace-urgent-care-unser-2546-02.webp",
+        "insurance_accepted": null,
+        "languages": null,
+        "license_warning": null,
+        "limited_reviews": false,
+        "name": "Lovelace Urgent Care (Unser)",
+        "phone": "(505) 205-1271",
+        "price_range": null,
+        "rank": 9,
+        "rating": 4.3,
+        "review_count": 1422,
+        "review_source": "Google",
+        "reviews": [
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "Google reviewers give this clinic a 4.3 across 1,422 reviews, a solid record for the west side."
+          },
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "Weekday hours run until 8 at night, with Saturday and Sunday hours from 9 until 4."
+          }
+        ],
+        "services": [
+          "Urgent care visits",
+          "Walk in appointments",
+          "Same day appointments",
+          "Minor illness care",
+          "Minor injury care",
+          "Online scheduling",
+          "MyChart scheduling"
+        ],
+        "specialty": "Urgent care clinic",
+        "website": "https://lovelace.com",
+        "why_it_ranks": "A 4.3 on 1,422 Google reviews for walk in urgent care on the west side.",
+        "years_experience": null
+      },
+      {
+        "address": "9551 Paseo Del Norte NE Ste D-106, Albuquerque, NM 87122",
+        "best_for": "A far northeast walk in with weekend hours",
+        "doctor": null,
+        "hours": "Monday to Friday 8:00 AM to 8:00 PM; Saturday and Sunday 9:00 AM to 4:00 PM",
+        "image_url": "https://clinicalgiassociates.com/sites/clinical-gi/hotels/lovelace-urgent-care-paseo-del-norte-2547/20260415220242-lovelace-urgent-care-paseo-del-norte-2547-01.webp",
+        "insurance_accepted": null,
+        "languages": null,
+        "license_warning": null,
+        "limited_reviews": false,
+        "name": "Lovelace Urgent Care (Paseo del Norte)",
+        "phone": "(505) 800-7050",
+        "price_range": null,
+        "rank": 10,
+        "rating": 4.3,
+        "review_count": 1206,
+        "review_source": "Google",
+        "reviews": [
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "Google reviewers give this clinic a 4.3 across 1,206 reviews, a solid record for the far northeast heights."
+          },
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "Weekday hours run until 8 at night, with Saturday and Sunday hours from 9 until 4."
+          }
+        ],
+        "services": [
+          "Urgent care visits",
+          "Walk in appointments",
+          "Same day appointments",
+          "Minor illness care",
+          "Minor injury care",
+          "Online scheduling",
+          "MyChart scheduling"
+        ],
+        "specialty": "Urgent care clinic",
+        "website": "https://lovelace.com",
+        "why_it_ranks": "A 4.3 on 1,206 Google reviews for walk in urgent care in the far northeast heights.",
+        "years_experience": null
+      }
+    ],
+    "cat": "Doctors and Health",
+    "keyword": "best urgent care in albuquerque",
+    "ratings_pulled": "Google",
+    "slug": "best-urgent-care-in-albuquerque"
+  },
+  {
+    "businesses": [
+      {
+        "address": "1216 Central Ave NW, Albuquerque, NM 87102",
+        "best_for": "A Route 66 classic for burgers and chili cheese dogs",
+        "doctor": null,
+        "hours": "Monday to Saturday 10:30 AM to 9:00 PM; Sunday closed",
+        "image_url": "https://www.islands.com/img/gallery/albuquerque-must-visit-stops-retro-vibes-route-66/dog-house-drive-in-1785176680.jpg",
+        "insurance_accepted": null,
+        "languages": null,
+        "license_warning": null,
+        "limited_reviews": false,
+        "name": "Dog House Drive In",
+        "phone": "(505) 243-1019",
+        "price_range": "$",
+        "rank": 1,
+        "rating": 4.5,
+        "review_count": 4718,
+        "review_source": "Google",
+        "reviews": [
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "Reviewers call it a Route 66 classic, praising the unfussy burgers, chili cheese dogs and shakes from the old takeout window."
+          },
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "Reviewers also note the patio only setup and the Sunday closure, so a sit down dinner is not on the menu."
+          }
+        ],
+        "services": [
+          "Green chile cheeseburger",
+          "Chili cheese dogs",
+          "Burgers",
+          "French fries",
+          "Milkshakes",
+          "Takeout",
+          "Patio seating",
+          "Kids welcome"
+        ],
+        "specialty": "Old school drive in burger and hot dog stand",
+        "website": "https://www.doghousedrivein.com",
+        "why_it_ranks": "A 4.5 on 4,718 Google reviews, the most reviewed fast food spot in Albuquerque, for burgers and chili cheese dogs from an old school drive in.",
+        "years_experience": null
+      },
+      {
+        "address": "1600 Gibson Blvd SE, Albuquerque, NM 87106",
+        "best_for": "Chicken sandwiches and waffle fries done fast",
+        "doctor": null,
+        "hours": "Monday 6:00 AM to 10:30 PM; Tuesday 6:00 AM to 11:00 PM; Wednesday to Saturday 6:00 AM to 10:45 PM; Sunday closed",
+        "image_url": "https://itin-dev.wanderlogstatic.com/freeImageSmall/G3xSiJu833xYTTtYLD3NjMh2xFkdrSzX",
+        "insurance_accepted": null,
+        "languages": null,
+        "license_warning": null,
+        "limited_reviews": false,
+        "name": "Chick-fil-A",
+        "phone": "(505) 317-3731",
+        "price_range": "$",
+        "rank": 2,
+        "rating": 4.5,
+        "review_count": 4252,
+        "review_source": "Google",
+        "reviews": [
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "Google reviewers give this store a 4.5 across 4,252 reviews, the best rated Chick-fil-A in Albuquerque."
+          },
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "Reviewers praise the fast drive through and the mobile ordering that finds your table inside."
+          }
+        ],
+        "services": [
+          "Chicken sandwich",
+          "Chicken nuggets",
+          "Waffle fries",
+          "Grilled nuggets",
+          "Breakfast menu",
+          "Salads",
+          "Catering",
+          "Drive through"
+        ],
+        "specialty": "Fast food chicken sandwich chain",
+        "website": "https://www.chick-fil-a.com/locations/nm/gibsonboulevard",
+        "why_it_ranks": "A 4.5 on 4,252 Google reviews, the best rated Chick-fil-A in Albuquerque, for chicken sandwiches, waffle fries and fast service.",
+        "years_experience": null
+      },
+      {
+        "address": "11000 Central Ave SE, Albuquerque, NM 87123",
+        "best_for": "Counter service pizza the New Mexico way",
+        "doctor": null,
+        "hours": "Monday to Sunday 10:30 AM to 10:00 PM",
+        "image_url": "https://dyn.mktgcdn.com/p/Cixdq7t8no7R-KMA5hwZkVnAgLA5ZdvOKs31UyQjfvw/width=500,height=500",
+        "insurance_accepted": null,
+        "languages": null,
+        "license_warning": null,
+        "limited_reviews": false,
+        "name": "Dion's Pizza",
+        "phone": "(505) 296-0771",
+        "price_range": "$",
+        "rank": 3,
+        "rating": 4.5,
+        "review_count": 3355,
+        "review_source": "Google",
+        "reviews": [
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "Reviewers praise the fast counter service and the specialty pies, with the ranch dressing named often."
+          },
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "Reviewers also note the counter service format, with no table service, and a menu that sticks to pizza, subs and salads."
+          }
+        ],
+        "services": [
+          "Specialty pizzas",
+          "Subs",
+          "Salads",
+          "Ranch dressing",
+          "Takeout",
+          "Counter service",
+          "Family friendly",
+          "Soft drinks"
+        ],
+        "specialty": "Counter serve pizza and Italian chain",
+        "website": "https://www.dions.com",
+        "why_it_ranks": "A 4.5 on 3,355 Google reviews for counter service pizza, subs and salads from the chain Albuquerque grew up on.",
+        "years_experience": null
+      },
+      {
+        "address": "1500 Gibson Blvd SE, Albuquerque, NM 87106",
+        "best_for": "Tacos and burritos around the clock",
+        "doctor": null,
+        "hours": "Open 24 hours",
+        "image_url": "https://cdn6.localdatacdn.com/images/7722915/d_del_taco_photo.jpg?q=6a061414a1cfb",
+        "insurance_accepted": null,
+        "languages": null,
+        "license_warning": null,
+        "limited_reviews": false,
+        "name": "Del Taco",
+        "phone": "(505) 433-4248",
+        "price_range": "$",
+        "rank": 4,
+        "rating": 4.7,
+        "review_count": 1593,
+        "review_source": "Google",
+        "reviews": [
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "Google reviewers give this store a 4.7 across 1,593 reviews, the highest rating of any fast food chain in Albuquerque."
+          },
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "The store is open 24 hours, with tacos, burritos and crinkle cut fries at any hour."
+          }
+        ],
+        "services": [
+          "Tacos",
+          "Burritos",
+          "Crinkle cut fries",
+          "Burgers",
+          "Shakes",
+          "Drive through",
+          "Open 24 hours",
+          "Takeout"
+        ],
+        "specialty": "Fast food Mexican chain",
+        "website": "https://deltaco.com",
+        "why_it_ranks": "A 4.7 on 1,593 Google reviews, the highest rated fast food chain in Albuquerque, for tacos and burritos around the clock.",
+        "years_experience": null
+      },
+      {
+        "address": "2808 Carlisle Blvd NE, Albuquerque, NM 87110",
+        "best_for": "A made to order burger at any hour",
+        "doctor": null,
+        "hours": "Open 24 hours",
+        "image_url": "https://abq-it.com/img/whataburger-fast-food-restaurant-in-bel-air-albuquerque.jpg",
+        "insurance_accepted": null,
+        "languages": null,
+        "license_warning": null,
+        "limited_reviews": false,
+        "name": "Whataburger",
+        "phone": "(505) 888-3868",
+        "price_range": "$",
+        "rank": 5,
+        "rating": 4.2,
+        "review_count": 3713,
+        "review_source": "Google",
+        "reviews": [
+          {
+            "source": "Google",
+            "summary": false,
+            "text": "The hot honey chicken was delicious but the toppings kept sliding off. The packaging could have been a little more substantial for the sandwich. The fries were hot and flavorful. I enjoyed this location."
+          },
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "Reviewers also report occasional cold food or incorrect orders, especially with delivery."
+          }
+        ],
+        "services": [
+          "Green chile double burger",
+          "Patty melt",
+          "Honey butter chicken biscuit",
+          "Banana pudding shake",
+          "All day breakfast",
+          "Drive through",
+          "Open 24 hours",
+          "Curbside pickup"
+        ],
+        "specialty": "24 hour made to order burger chain",
+        "website": "https://whataburger.com",
+        "why_it_ranks": "A 4.2 on 3,713 Google reviews, the best rated Whataburger in Albuquerque, for made to order burgers around the clock.",
+        "years_experience": null
+      },
+      {
+        "address": "11225 Montgomery Blvd NE Ste C, Albuquerque, NM 87111",
+        "best_for": "A grass fed burger in a hurry",
+        "doctor": null,
+        "hours": "Monday to Wednesday 11:00 AM to 8:00 PM; Thursday to Saturday 11:00 AM to 9:00 PM; Sunday 11:00 AM to 8:00 PM",
+        "image_url": "https://img.localitybiz.com/ANXAkqEAFlx4E_0agphbv78ktrzBBFcsC5x_xsbCK4msS-cj1ZSt4HIH51DGw2VZEA8laVyxcJ4uFxNuEQFhQh-F3MhapYTBJwdOWg=s1600-w480",
+        "insurance_accepted": null,
+        "languages": null,
+        "license_warning": null,
+        "limited_reviews": false,
+        "name": "Grassburger",
+        "phone": "(505) 200-0571",
+        "price_range": "$",
+        "rank": 6,
+        "rating": 4.5,
+        "review_count": 1798,
+        "review_source": "Google",
+        "reviews": [
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "Reviewers praise the quality of the beef and the fresh toppings, and the patio and beer make it a relaxed lunch stop."
+          },
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "Reviewers also note the small dining room and the early closing time, so a late dinner is out."
+          }
+        ],
+        "services": [
+          "Grass fed beef burgers",
+          "Veggie burgers",
+          "French fries",
+          "Milkshakes",
+          "Beer on tap",
+          "Patio seating",
+          "Takeout",
+          "Delivery"
+        ],
+        "specialty": "Grass fed beef burger counter",
+        "website": "https://www.grassburger.com",
+        "why_it_ranks": "A 4.5 on 1,798 Google reviews for grass fed beef burgers, fries and shakes from a small northeast heights counter.",
+        "years_experience": null
+      },
+      {
+        "address": "200 Eubank Blvd SE, Albuquerque, NM 87123",
+        "best_for": "A flame grilled Whopper at any hour",
+        "doctor": null,
+        "hours": "Monday to Sunday 5:30 AM to 12:00 AM",
+        "image_url": "https://img.localitybiz.com/ANXAkqGXLaKYHcJQNEo_3ra8UXpABcs7qd2zOG-GhK1wcfZk-GFtXf_R5O-XB2-62N8jTDwVvMvqioz525PGPc_1Nr0D9wdH1PfONw=s1600-w480",
+        "insurance_accepted": null,
+        "languages": null,
+        "license_warning": null,
+        "limited_reviews": false,
+        "name": "Burger King",
+        "phone": "(505) 292-5329",
+        "price_range": "$",
+        "rank": 7,
+        "rating": 4.4,
+        "review_count": 1846,
+        "review_source": "Google",
+        "reviews": [
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "Google reviewers give this store a 4.4 across 1,846 reviews, the best rated Burger King in Albuquerque."
+          },
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "The drive through is open from 5:30 in the morning until midnight, with breakfast served early."
+          }
+        ],
+        "services": [
+          "Whopper",
+          "Burgers",
+          "Chicken sandwiches",
+          "French fries",
+          "Breakfast menu",
+          "Drive through",
+          "Takeout",
+          "Delivery"
+        ],
+        "specialty": "Flame grilled burger chain",
+        "website": "https://www.bk.com",
+        "why_it_ranks": "A 4.4 on 1,846 Google reviews, the best rated Burger King in Albuquerque, for flame grilled burgers and breakfast from 5:30 in the morning.",
+        "years_experience": null
+      },
+      {
+        "address": "4275 Isleta Blvd SW, Albuquerque, NM 87105",
+        "best_for": "A green chile breakfast burrito before dawn",
+        "doctor": null,
+        "hours": "Monday to Sunday 5:30 AM to 8:00 PM",
+        "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9a/Twisters_on_4257_Isleta_Blvd_SW_-_panoramio.jpg/1280px-Twisters_on_4257_Isleta_Blvd_SW_-_panoramio.jpg",
+        "insurance_accepted": null,
+        "languages": null,
+        "license_warning": null,
+        "limited_reviews": false,
+        "name": "Twisters Burgers and Burritos",
+        "phone": "(505) 877-2727",
+        "price_range": "$",
+        "rank": 8,
+        "rating": 4.2,
+        "review_count": 2449,
+        "review_source": "Google",
+        "reviews": [
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "Reviewers praise the breakfast burritos and the early hours, with the counter moving fast even at dawn."
+          },
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "Reviewers also note quality varies across Twisters locations, so this Isleta store's rating does not speak for every store."
+          }
+        ],
+        "services": [
+          "Breakfast burritos",
+          "Burgers",
+          "Green chile dishes",
+          "All day breakfast",
+          "Takeout",
+          "Delivery",
+          "Brunch",
+          "Kids welcome"
+        ],
+        "specialty": "New Mexican fast food chain",
+        "website": "https://mytwisters.com",
+        "why_it_ranks": "A 4.2 on 2,449 Google reviews, the best rated Twisters in Albuquerque, for breakfast burritos and green chile dishes from 5:30 in the morning.",
+        "years_experience": null
+      },
+      {
+        "address": "6240 Paseo Del Norte NE, Albuquerque, NM 87113",
+        "best_for": "A steakburger and frozen custard in one stop",
+        "doctor": null,
+        "hours": "Monday to Thursday 10:30 AM to 10:00 PM; Friday to Saturday 10:30 AM to 11:00 PM; Sunday 10:30 AM to 10:00 PM",
+        "image_url": "http://tekindevelopment.com/wp-content/uploads/2016/03/Scrolling-2-FFC-Paseo-Del-Norte.jpg",
+        "insurance_accepted": null,
+        "languages": null,
+        "license_warning": null,
+        "limited_reviews": false,
+        "name": "Freddy's Frozen Custard & Steakburgers",
+        "phone": "(505) 796-9020",
+        "price_range": "$",
+        "rank": 9,
+        "rating": 4.2,
+        "review_count": 2409,
+        "review_source": "Google",
+        "reviews": [
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "Google reviewers give this store a 4.2 across 2,409 reviews for steakburgers and frozen custard on Paseo del Norte."
+          },
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "The patio works for a family meal, and the drive through keeps the line moving."
+          }
+        ],
+        "services": [
+          "Steakburgers",
+          "Shoestring fries",
+          "Frozen custard",
+          "Hot dogs",
+          "Chicken sandwiches",
+          "Drive through",
+          "Patio seating",
+          "Takeout"
+        ],
+        "specialty": "Steakburger and frozen custard chain",
+        "website": "https://freddys.com",
+        "why_it_ranks": "A 4.2 on 2,409 Google reviews for steakburgers and frozen custard on Paseo del Norte.",
+        "years_experience": null
+      },
+      {
+        "address": "4240 San Mateo Blvd NE, Albuquerque, NM 87110",
+        "best_for": "The chicken sandwich and Louisiana fried chicken",
+        "doctor": null,
+        "hours": "Monday to Sunday 10:00 AM to 10:30 PM",
+        "image_url": "https://fastly.4sqi.net/img/general/699x268/1620689_ZKr3083TqHmjJ0C7PiU_RWNMw1JlAhrt4peaK27BRAk.jpg",
+        "insurance_accepted": null,
+        "languages": null,
+        "license_warning": null,
+        "limited_reviews": false,
+        "name": "Popeyes",
+        "phone": "(505) 830-1300",
+        "price_range": "$",
+        "rank": 10,
+        "rating": 3.8,
+        "review_count": 4157,
+        "review_source": "Google",
+        "reviews": [
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "Google reviewers give this store a 3.8 across 4,157 reviews, the most reviewed Popeyes in Albuquerque."
+          },
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "The chicken sandwich leads a Louisiana menu of fried chicken, tenders, biscuits and red beans and rice."
+          }
+        ],
+        "services": [
+          "Chicken sandwich",
+          "Fried chicken",
+          "Chicken tenders",
+          "Biscuits",
+          "Red beans and rice",
+          "Cajun fries",
+          "Drive through",
+          "Takeout"
+        ],
+        "specialty": "Louisiana fried chicken chain",
+        "website": "https://www.popeyes.com",
+        "why_it_ranks": "A 3.8 on 4,157 Google reviews, the most reviewed Popeyes in Albuquerque, for the chicken sandwich and Louisiana fried chicken.",
+        "years_experience": null
+      }
+    ],
+    "cat": "Restaurants and Hotels",
+    "keyword": "best fast food albuquerque",
+    "ratings_pulled": "Google",
+    "slug": "best-fast-food-albuquerque"
+  }
+]

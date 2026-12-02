@@ -1,0 +1,898 @@
+[
+  {
+    "businesses": [
+      {
+        "address": "4803 Rio Grande Blvd NW, Los Ranchos de Albuquerque, NM 87107",
+        "best_for": "A farm to table dinner on a historic organic farm",
+        "doctor": null,
+        "hours": null,
+        "image_url": "https://www.goworldtravel.com/wp-content/uploads/2019/01/Poblanos-outside-dining.jpg",
+        "insurance_accepted": null,
+        "languages": null,
+        "license_warning": null,
+        "limited_reviews": false,
+        "name": "Campo at Los Poblanos",
+        "phone": "(505) 344-9297",
+        "price_range": "$$$",
+        "rank": 1,
+        "rating": 4.7,
+        "review_count": 2613,
+        "review_source": "Google",
+        "reviews": [
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "Google reviewers praise the farm to table cooking and the lavender duck breast, and call the lemon mirror dessert a standout."
+          },
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "Reviewers call Campo a special occasion spot and say the farm setting and the service make the meal feel like an event."
+          }
+        ],
+        "services": [
+          "Seasonal farm to table dishes",
+          "Lavender duck breast",
+          "Lemon mirror dessert",
+          "Organic farm setting",
+          "Reservations recommended",
+          "Breakfast",
+          "Lunch",
+          "Dinner"
+        ],
+        "specialty": "Farm to table fine dining restaurant",
+        "website": "https://lospoblanos.com/dining",
+        "why_it_ranks": "A 4.7 on 2,613 Google reviews, tied for the highest rating and the highest score on this list, for farm to table dining on a historic organic farm in Los Ranchos.",
+        "years_experience": null
+      },
+      {
+        "address": "6600 Menaul Blvd NE PAD 2, Albuquerque, NM 87110",
+        "best_for": "Seasonal dishes and a long wine list on the Uptown patio",
+        "doctor": null,
+        "hours": "Sunday 11:00 AM to 9:00 PM; Monday to Thursday 11:00 AM to 9:30 PM; Friday to Saturday 11:00 AM to 10:00 PM",
+        "image_url": "https://media.seasons52.com/en_us/images/marketing/albuquerque-s52-exterior-599x430.jpg",
+        "insurance_accepted": null,
+        "languages": null,
+        "license_warning": null,
+        "limited_reviews": false,
+        "name": "Seasons 52",
+        "phone": "(505) 348-5852",
+        "price_range": "$$$",
+        "rank": 2,
+        "rating": 4.5,
+        "review_count": 3073,
+        "review_source": "Google",
+        "reviews": [
+          {
+            "source": "Google",
+            "summary": false,
+            "text": "I took my wife here for her birthday and it was very good. We had salmon salad and trout and we can highly recommend them. The service was good with a very knowledgeable server who exhibited patience and friendliness. The dessert selection is pretty good and the serving size seems small, but they seemed fine! Highly recommended!"
+          },
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "Other reviewers praise the seasonal menu and the wine list, and say the room suits a long anniversary dinner."
+          }
+        ],
+        "services": [
+          "Happy hour Monday to Friday 3 to 6 PM",
+          "Wood grilled filet mignon",
+          "Pork chop",
+          "Chilean sea bass",
+          "Caramelized grilled sea scallops",
+          "Cedar plank roasted salmon",
+          "Wood grilled kona crusted lamb loin",
+          "Mini indulgence desserts"
+        ],
+        "specialty": "Seasonal American restaurant and wine bar",
+        "website": "https://www.seasons52.com/",
+        "why_it_ranks": "A 4.5 on 3,073 Google reviews, the largest review base on this list, for seasonal dishes, a long wine list and a polished room on the Uptown patio.",
+        "years_experience": null
+      },
+      {
+        "address": "2031 Mountain Rd NW, Albuquerque, NM 87104",
+        "best_for": "Rotisserie dishes and cocktails above Old Town",
+        "doctor": null,
+        "hours": null,
+        "image_url": "https://assets.simpleviewinc.com/simpleview/image/upload/c_fill,h_531,q_75,w_800/v1/clients/albuquerque/seasons_patio_ab03d7fa-7103-44b2-a6da-715dafcd32c7.jpg",
+        "insurance_accepted": null,
+        "languages": null,
+        "license_warning": null,
+        "limited_reviews": false,
+        "name": "Seasons Rotisserie & Grill",
+        "phone": "(505) 766-5100",
+        "price_range": null,
+        "rank": 3,
+        "rating": 4.5,
+        "review_count": 1463,
+        "review_source": "Google",
+        "reviews": [
+          {
+            "source": "OpenTable",
+            "summary": true,
+            "text": "OpenTable reviewers praise the food and the service, and call the room a local favorite for special evenings."
+          },
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "Google reviewers praise the rotisserie dishes and the second story cantina, and say the rooftop setting makes it a good pick for a celebration."
+          }
+        ],
+        "services": [
+          "Rotisserie chicken",
+          "Seasonal American dishes",
+          "Second story cantina",
+          "Specialty cocktails",
+          "Live jazz",
+          "Happy hour 4 to 6 PM",
+          "Rooftop seating",
+          "Reservations"
+        ],
+        "specialty": "American restaurant with a second story cantina",
+        "website": "https://seasonsabq.com",
+        "why_it_ranks": "A 4.5 on 1,463 Google reviews for rotisserie dishes, a second story cantina and live jazz in the Sawmill District.",
+        "years_experience": null
+      },
+      {
+        "address": "8917 4th St NW, Albuquerque, NM 87114",
+        "best_for": "A sunset dinner in the garden of a working farm",
+        "doctor": null,
+        "hours": "Tuesday to Saturday 5:00 PM to 9:00 PM",
+        "image_url": "https://www.insidehook.com/wp-content/uploads/2023/01/farmandtable.jpg?w=1500&resize=1500%2C1000",
+        "insurance_accepted": null,
+        "languages": null,
+        "license_warning": null,
+        "limited_reviews": false,
+        "name": "Farm & Table",
+        "phone": "(505) 503-7124",
+        "price_range": "$$$$",
+        "rank": 4,
+        "rating": 4.5,
+        "review_count": 1439,
+        "review_source": "Google",
+        "reviews": [
+          {
+            "source": "OpenTable",
+            "summary": true,
+            "text": "OpenTable notes the intimate indoor dining, the patio with farm views and the thoughtful wine pairings make it a popular choice for anniversaries and special evenings."
+          },
+          {
+            "source": "OpenTable",
+            "summary": true,
+            "text": "Guests recommend timing dinner for sunset in spring and summer, when the gardens are at their best."
+          }
+        ],
+        "services": [
+          "Seasonal farm to table dishes",
+          "NY strip steak",
+          "Trout",
+          "Charcuterie",
+          "Pork chop with chicos and posole",
+          "Craft beer",
+          "Wine list",
+          "Garden patio"
+        ],
+        "specialty": "Farm to table fine dining restaurant",
+        "website": "https://www.farmandtablenm.com/",
+        "why_it_ranks": "A 4.5 on 1,439 Google reviews for seasonal farm to table dining on a working farm in the North Valley, with dinner in the garden at sunset.",
+        "years_experience": null
+      },
+      {
+        "address": "949 Montoya St NW, Albuquerque, NM 87104",
+        "best_for": "Coffee and breakfast in a farm garden by the bike trail",
+        "doctor": null,
+        "hours": null,
+        "image_url": "https://mycurlyadventures.com/wp-content/uploads/2025/08/outdoor-activities-in-albuquerque-Old-Town-Farm-1.jpg",
+        "insurance_accepted": null,
+        "languages": null,
+        "license_warning": null,
+        "limited_reviews": false,
+        "name": "Bike In Coffee",
+        "phone": "(505) 764-9116",
+        "price_range": null,
+        "rank": 5,
+        "rating": 4.7,
+        "review_count": 902,
+        "review_source": "Google",
+        "reviews": [
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "Google reviewers call the staff welcoming and kind, and praise the Santa Fe burger with green chile cheese fries and the fish tacos."
+          },
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "Reviewers love that the farm setting welcomes kids and dogs, and say the garden shaded by cottonwoods feels far from the city."
+          }
+        ],
+        "services": [
+          "Coffee",
+          "Breakfast",
+          "Lunch",
+          "Green chile breakfast bagel",
+          "Santa Fe burger",
+          "Fish tacos",
+          "Outdoor garden seating",
+          "Bike trail access"
+        ],
+        "specialty": "Cafe on a 12 acre urban farm",
+        "website": null,
+        "why_it_ranks": "A 4.7 on 902 Google reviews, tied for the highest rating on this list, for coffee and breakfast on a 12 acre urban farm beside the bike trail.",
+        "years_experience": null
+      },
+      {
+        "address": "8000 Paseo Del Norte NE Ste A1, Albuquerque, NM 87122",
+        "best_for": "Prime steaks and Sandia views from the rooftop",
+        "doctor": null,
+        "hours": "Lunch daily 11:00 AM to 4:00 PM; Dinner Sunday to Thursday 4:00 PM to 10:00 PM, Friday to Saturday 4:00 PM to 11:00 PM; Sunday brunch 11:00 AM to 2:00 PM",
+        "image_url": "https://423vintage.com/images/august/aug-11.jpg",
+        "insurance_accepted": null,
+        "languages": null,
+        "license_warning": null,
+        "limited_reviews": false,
+        "name": "Vintage 423",
+        "phone": "(505) 821-1918",
+        "price_range": "$$$$",
+        "rank": 6,
+        "rating": 4.2,
+        "review_count": 1590,
+        "review_source": "Google",
+        "reviews": [
+          {
+            "source": "OpenTable",
+            "summary": true,
+            "text": "OpenTable reviewers call the patio at sunset incredible and praise the wine list, the service and the lively room."
+          },
+          {
+            "source": "OpenTable",
+            "summary": true,
+            "text": "Some reviewers say the mains do not always meet expectations, though the appetizers and the rooftop setting earn consistent praise."
+          }
+        ],
+        "services": [
+          "USDA Prime steaks",
+          "Fresh seafood",
+          "Handcrafted cocktails",
+          "Wine Spectator honored wine list",
+          "Rooftop bar",
+          "Ground floor patio",
+          "Sunday brunch",
+          "Private room"
+        ],
+        "specialty": "Steakhouse and cocktail lounge with a rooftop",
+        "website": "https://423vintage.com/",
+        "why_it_ranks": "A 4.2 on 1,590 Google reviews for a Northeast Heights steakhouse whose rooftop bar looks east to the Sandia Mountains and west to the city lights.",
+        "years_experience": null
+      },
+      {
+        "address": "2400 12th St NW, Albuquerque, NM 87104",
+        "best_for": "A casual patio lunch with Sandia views",
+        "doctor": null,
+        "hours": "Sunday 11:00 AM to 8:00 PM; Monday to Saturday 11:00 AM to 9:00 PM",
+        "image_url": "https://s3.us-east-1.amazonaws.com/uploads.thevendry.co/36210/1692125241050_unnamed-%281%29.jpg",
+        "insurance_accepted": null,
+        "languages": null,
+        "license_warning": null,
+        "limited_reviews": false,
+        "name": "Sixty Six Acres",
+        "phone": "(505) 243-2230",
+        "price_range": "$$",
+        "rank": 7,
+        "rating": 4.5,
+        "review_count": 964,
+        "review_source": "Google",
+        "reviews": [
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "Google reviewers praise the generous portions and the fresh ingredients, and call the patio a great place to linger over lunch."
+          },
+          {
+            "source": "Tripadvisor",
+            "summary": true,
+            "text": "Tripadvisor reviewers call the food delicious and fresh, and praise the nice outdoor patio and the modern dining room."
+          }
+        ],
+        "services": [
+          "Sandwiches",
+          "Flatbreads",
+          "Craft salads",
+          "Local craft beer",
+          "Cocktails",
+          "Dog friendly patio",
+          "Outdoor fireplace",
+          "Kids menu"
+        ],
+        "specialty": "Modern bar and grill with a garden patio",
+        "website": "https://www.sixtysixacres.com",
+        "why_it_ranks": "A 4.5 on 964 Google reviews for a modern bar and grill in Avanyu Plaza whose wraparound patio looks out to the Sandia Mountains.",
+        "years_experience": null
+      },
+      {
+        "address": "30 Tramway Rd NE, Albuquerque, NM 87122",
+        "best_for": "Dinner at 10,300 feet above the city lights",
+        "doctor": null,
+        "hours": "Monday 10:30 AM to 7:00 PM; Tuesday to Wednesday Closed; Thursday to Sunday 10:30 AM to 7:00 PM",
+        "image_url": "https://www.travelmag.com/wp-content/uploads/2026/11/TEN-3.jpg",
+        "insurance_accepted": null,
+        "languages": null,
+        "license_warning": null,
+        "limited_reviews": false,
+        "name": "TEN3",
+        "phone": "(505) 764-8363",
+        "price_range": "$$$$",
+        "rank": 8,
+        "rating": 4.0,
+        "review_count": 2199,
+        "review_source": "Google",
+        "reviews": [
+          {
+            "source": "OpenTable",
+            "summary": true,
+            "text": "OpenTable reviewers praise the food and the view, and say the tram ride up makes the evening feel like an occasion."
+          },
+          {
+            "source": "OpenTable",
+            "summary": true,
+            "text": "Reviewers note the two hour table limit can feel rushed, and say to arrive early for the tram so the reservation is not squeezed."
+          }
+        ],
+        "services": [
+          "New Mexican dishes",
+          "Global dishes",
+          "Cocktails",
+          "Beer",
+          "Vegetarian options",
+          "Reservations",
+          "Ride and Dine package",
+          "Tram access only"
+        ],
+        "specialty": "Fine dining restaurant at 10,300 feet",
+        "website": "https://ten3tram.com",
+        "why_it_ranks": "A 4.0 on 2,199 Google reviews for fine dining at 10,300 feet, reached only by the Sandia Peak Tramway.",
+        "years_experience": null
+      },
+      {
+        "address": "9600 Tramway Blvd NE, Albuquerque, NM 87122",
+        "best_for": "Brisket and sunset views at the foot of the Sandias",
+        "doctor": null,
+        "hours": "Tuesday to Thursday 5:00 PM to 9:00 PM; Friday to Saturday 11:30 AM to 9:30 PM; Sunday 11:30 AM to 9:00 PM; Monday Closed",
+        "image_url": "https://www.travelmag.com/wp-content/uploads/2026/07/A-Southwestern-Roadhouse-Below-The-Sandias.jpg",
+        "insurance_accepted": null,
+        "languages": null,
+        "license_warning": null,
+        "limited_reviews": false,
+        "name": "County Line Barbeque of Albuquerque",
+        "phone": "(505) 856-7477",
+        "price_range": "$$",
+        "rank": 9,
+        "rating": 4.1,
+        "review_count": 1808,
+        "review_source": "Google",
+        "reviews": [
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "Google reviewers call the brisket among the best in the city and praise the roadhouse room and the mountain views."
+          },
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "Reviewers say the patio is the place to sit at sunset, though the drive up Tramway takes extra time and the room fills fast."
+          }
+        ],
+        "services": [
+          "Slow smoked brisket",
+          "Beef ribs",
+          "Texas barbecue",
+          "Full bar",
+          "Outdoor patio",
+          "Live music",
+          "Private events",
+          "Catering"
+        ],
+        "specialty": "Texas barbecue roadhouse at the Sandia foothills",
+        "website": "https://www.countyline.com",
+        "why_it_ranks": "A 4.1 on 1,808 Google reviews for a Texas barbecue roadhouse at the foot of the Sandia Mountains, with a patio facing the peaks and city lights from the dining room.",
+        "years_experience": null
+      },
+      {
+        "address": "119 San Pasquale Ave SW, Albuquerque, NM 87104",
+        "best_for": "Scallops and salmon on the Old Town patio",
+        "doctor": null,
+        "hours": "Monday to Thursday 5:00 PM to 8:00 PM; Friday to Saturday 5:00 PM to 9:00 PM; Sunday Closed",
+        "image_url": "https://assets.sagemenu.com/seared-albuquerque/gallery/gallery10-0.webp",
+        "insurance_accepted": null,
+        "languages": null,
+        "license_warning": null,
+        "limited_reviews": false,
+        "name": "Seared Bistro",
+        "phone": "(505) 999-8414",
+        "price_range": "$$",
+        "rank": 10,
+        "rating": 4.5,
+        "review_count": 809,
+        "review_source": "Google",
+        "reviews": [
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "Reviewers praise the seared scallops, the salmon and the deep wine list, calling the room a polished stop on Route 66."
+          },
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "Happy hour regulars single out the charcuterie board and the cocktails as the best value in the room."
+          }
+        ],
+        "services": [
+          "Jan's spicy scallops",
+          "Seared salmon",
+          "Duck breast",
+          "Cowboy ribeye with bone marrow",
+          "Drunken mussels",
+          "Charcuterie board",
+          "Happy hour Monday to Saturday 4 to 6 PM",
+          "Patio"
+        ],
+        "specialty": "American bistro",
+        "website": "https://www.searedabq.com/",
+        "why_it_ranks": "A 4.5 rating on 809 Google reviews for a Route 66 bistro where the seafood plates, Jan's spicy scallops and seared salmon, anchor a market driven menu.",
+        "years_experience": null
+      }
+    ],
+    "cat": "Restaurants and Hotels",
+    "keyword": "best restaurants in albuquerque with a view",
+    "ratings_pulled": "Google",
+    "slug": "best-restaurants-in-albuquerque-with-a-view"
+  },
+  {
+    "businesses": [
+      {
+        "address": "6001 San Mateo Blvd NE Ste F2, Albuquerque, NM 87109",
+        "best_for": "Industrial and shift work",
+        "doctor": null,
+        "hours": null,
+        "image_url": "https://trabajo.enestadosunidos.com/wp-content/uploads/2025/11/AG0ilSwuDb33RdeQe0b81tvzE_nMSBKQts6NP8m-DAO3skLT6u_d2vNdliGyV6ybsTXnX-mBwwJJV3ZqaFF75GrY9p3oZv8e20uIQPgFGml3ij4JNTHbudjE6os-ikgYKSj_BZPk_Q9cw800-h500-k-no.jpeg",
+        "insurance_accepted": null,
+        "languages": null,
+        "license_warning": null,
+        "limited_reviews": false,
+        "name": "Onin Staffing",
+        "phone": "(505) 933-8866",
+        "price_range": null,
+        "rank": 1,
+        "rating": 4.9,
+        "review_count": 392,
+        "review_source": "Google",
+        "reviews": [
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "Google reviewers say recruiters took time to understand what work they wanted, and call the staff patient and welcoming."
+          },
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "Reviewers say they were matched with jobs they were qualified for, not just any opening, and praise the quick communication."
+          }
+        ],
+        "services": [
+          "Manufacturing staffing",
+          "Warehousing staffing",
+          "Logistics staffing",
+          "Food processing staffing",
+          "On site employer support",
+          "Shift work",
+          "Industrial temp staffing",
+          "Temp to hire"
+        ],
+        "specialty": "Industrial staffing agency",
+        "website": "https://www.oninstaffing.com",
+        "why_it_ranks": "A 4.9 on 392 Google reviews, tied for the highest rating on this list, for industrial staffing in manufacturing, warehousing, logistics and food processing.",
+        "years_experience": null
+      },
+      {
+        "address": "9664 Eagle Ranch Rd NW #2, Albuquerque, NM 87114",
+        "best_for": "Temp work and office hires",
+        "doctor": null,
+        "hours": null,
+        "image_url": "https://www.allensigmon.com/wp-content/uploads/2025/11/c26ab8_b2e289da5a8a4eea9a80304565dccf87mv2.avif",
+        "insurance_accepted": null,
+        "languages": null,
+        "license_warning": null,
+        "limited_reviews": false,
+        "name": "Express Employment Professionals",
+        "phone": "(505) 508-2162",
+        "price_range": null,
+        "rank": 2,
+        "rating": 4.6,
+        "review_count": 479,
+        "review_source": "Google",
+        "reviews": [
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "A Google reviewer says they were out working within a day of applying, and an employer says a reception position was filled within a couple of days."
+          },
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "Reviewers call the staff friendly and say communication is easy, though one reviewer said calls went unanswered and pay did not arrive by their chosen method."
+          }
+        ],
+        "services": [
+          "Office services",
+          "Light industrial",
+          "Skilled trades",
+          "Temp staffing",
+          "Temp to hire",
+          "Direct hire",
+          "Reception staffing",
+          "Warehouse staffing"
+        ],
+        "specialty": "Temp agency and recruiter",
+        "website": "https://www.expresspros.com/",
+        "why_it_ranks": "A 4.6 on 479 Google reviews, the largest review base on this list, for temp work, office services, light industrial and skilled trades.",
+        "years_experience": null
+      },
+      {
+        "address": "609 Broadway Blvd NE #232, Albuquerque, NM 87102",
+        "best_for": "Tech and defense contract roles",
+        "doctor": null,
+        "hours": null,
+        "image_url": "https://staffingdirectory.net/photos/keenbee-talent-solutions-albuquerque-nm/0.webp",
+        "insurance_accepted": null,
+        "languages": null,
+        "license_warning": null,
+        "limited_reviews": false,
+        "name": "Keenbee Talent Solutions",
+        "phone": "(505) 872-1880",
+        "price_range": null,
+        "rank": 3,
+        "rating": 4.9,
+        "review_count": 102,
+        "review_source": "Google",
+        "reviews": [
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "The firm earns a 4.9 rating across 102 Google reviews, tied for the highest rating on this list, for its work in defense, technology and finance roles."
+          },
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "Keenbee offers temporary and contract IT roles alongside direct hire and executive search, with a focus on cleared and hard to fill positions."
+          }
+        ],
+        "services": [
+          "Temporary IT staffing",
+          "Contract staffing",
+          "Direct hire",
+          "Executive search",
+          "Defense and government roles",
+          "Technology staffing",
+          "Finance staffing",
+          "Biotech staffing"
+        ],
+        "specialty": "Staffing agency for tech, defense and finance",
+        "website": "https://keenbeetalent.com",
+        "why_it_ranks": "A 4.9 on 102 Google reviews, tied for the highest rating on this list, for temporary and contract staffing in defense, technology and finance roles.",
+        "years_experience": null
+      },
+      {
+        "address": "4520 Montgomery Blvd NE Ste 7, Albuquerque, NM 87109",
+        "best_for": "Career matched placements",
+        "doctor": null,
+        "hours": null,
+        "image_url": "https://lh5.googleusercontent.com/p/AF1QipNNzRONBr0ij7l--c99HGT1pRVKnItcdHaAX8P_=w800-h500-k-no",
+        "insurance_accepted": null,
+        "languages": null,
+        "license_warning": null,
+        "limited_reviews": false,
+        "name": "Sabio Systems",
+        "phone": "(505) 792-8604",
+        "price_range": null,
+        "rank": 4,
+        "rating": 4.3,
+        "review_count": 152,
+        "review_source": "Google",
+        "reviews": [
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "Google reviewers describe a recruiter who called daily and kept them updated, and say placement was quick and matched their career skills."
+          },
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "One reviewer says a month passed with no interviews, and the agency replied that it sees job seekers by appointment only."
+          }
+        ],
+        "services": [
+          "Accounting staffing",
+          "Office support",
+          "Technology staffing",
+          "Legal staffing",
+          "Career matched placement",
+          "Temp staffing",
+          "Direct hire",
+          "Personal recruiter follow up"
+        ],
+        "specialty": "Employment agency and recruiter",
+        "website": "https://www.sabiosystems.com",
+        "why_it_ranks": "A 4.3 on 152 Google reviews for career matched placements in accounting, office support, technology and legal roles.",
+        "years_experience": null
+      },
+      {
+        "address": "2626 San Pedro Dr NE Ste C, Albuquerque, NM 87110",
+        "best_for": "Fast placement with weekly check ins",
+        "doctor": null,
+        "hours": null,
+        "image_url": "https://www.vip-staffing.com/wp-content/uploads/2025/01/vip-staffing-VIP-Staffing-Albuquerque.jpg",
+        "insurance_accepted": null,
+        "languages": null,
+        "license_warning": null,
+        "limited_reviews": false,
+        "name": "VIP Staffing",
+        "phone": "(505) 889-3787",
+        "price_range": null,
+        "rank": 5,
+        "rating": 4.2,
+        "review_count": 162,
+        "review_source": "Google",
+        "reviews": [
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "Google reviewers say they were placed quickly, one looking at two positions within an hour, and praise the weekly check ins after starting work."
+          },
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "Reviewers describe a quick onboarding process, and say a recruiter moved to a new lead right away when a position was filled."
+          }
+        ],
+        "services": [
+          "Short term staffing",
+          "Temp to hire",
+          "Direct hire",
+          "Light industrial",
+          "Skilled trades",
+          "Professional roles",
+          "Weekly check ins",
+          "Fast placement"
+        ],
+        "specialty": "Staffing agency",
+        "website": "https://www.vip-staffing.com",
+        "why_it_ranks": "A 4.2 on 162 Google reviews for short term, temp to hire and direct hire staffing with weekly check ins after placement.",
+        "years_experience": null
+      },
+      {
+        "address": "6121 Indian School Rd NE Ste 121, Albuquerque, NM 87110",
+        "best_for": "Temp, temp to hire and direct placement",
+        "doctor": null,
+        "hours": null,
+        "image_url": "https://s3.us-east-2.amazonaws.com/media.myelisting.com/listings/9/232015/6121-indian-school-road-northeast-albuquerque-nm-871.jpg?tr=w-800",
+        "insurance_accepted": null,
+        "languages": null,
+        "license_warning": null,
+        "limited_reviews": false,
+        "name": "Manpower New Mexico",
+        "phone": "(505) 998-6200",
+        "price_range": null,
+        "rank": 6,
+        "rating": 4.3,
+        "review_count": 122,
+        "review_source": "Google",
+        "reviews": [
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "A Google reviewer says they have contracted with the company for 12 years, and others say their recruiter responded quickly and followed up regularly."
+          },
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "Reviewers note most feedback describes one recruiter, so the experience may vary by who you work with."
+          }
+        ],
+        "services": [
+          "Temp staffing",
+          "Temp to hire",
+          "Direct placement",
+          "Administrative staffing",
+          "Call center staffing",
+          "Engineering staffing",
+          "Healthcare staffing",
+          "Logistics staffing"
+        ],
+        "specialty": "Employment agency",
+        "website": "https://www.manpowernewmexico.com",
+        "why_it_ranks": "A 4.3 on 122 Google reviews for temp, temp to hire and direct placement across administrative, call center, engineering, healthcare and logistics roles.",
+        "years_experience": null
+      },
+      {
+        "address": "6403 Menaul Blvd NE, Albuquerque, NM 87110",
+        "best_for": "Hospitality and event shifts on short notice",
+        "doctor": null,
+        "hours": null,
+        "image_url": "http://trabajo.enestadosunidos.com/wp-content/uploads/2025/11/AG0ilSyEoAiZanQDV1gu48LRoxatDp6UePvX9CJpnvIdPV4gbFm1Bi5DPx8xMmi-RW1RpaKEy1vL99UkqEjt_vcH62VZFERBSiQsMIU6Pe-a54UQtti_Sv_wAIl3RmLp8kbGHtPkSD2Ow800-h500-k-no.jpeg",
+        "insurance_accepted": null,
+        "languages": null,
+        "license_warning": null,
+        "limited_reviews": false,
+        "name": "Xclusive Staffing Services of Albuquerque",
+        "phone": "(505) 234-7377",
+        "price_range": null,
+        "rank": 7,
+        "rating": 4.8,
+        "review_count": 36,
+        "review_source": "Google",
+        "reviews": [
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "The firm earns a 4.8 rating across 36 Google reviews for hospitality staffing that can fill shifts in a matter of hours."
+          },
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "Xclusive staffs hotels, convention centers, stadiums and restaurants with servers, cooks, housekeepers and banquet crews."
+          }
+        ],
+        "services": [
+          "Hospitality staffing",
+          "Event staffing",
+          "Banquet servers",
+          "Cooks and stewards",
+          "Housekeeping",
+          "Concessions",
+          "Temporary staffing",
+          "Seasonal staffing"
+        ],
+        "specialty": "Hospitality and event staffing agency",
+        "website": "https://xclusivestaffing.com",
+        "why_it_ranks": "A 4.8 on 36 Google reviews for hospitality and event staffing that can fill a shift in a matter of hours.",
+        "years_experience": null
+      },
+      {
+        "address": "6100 Uptown Blvd NE Ste 100, Albuquerque, NM 87110",
+        "best_for": "Industrial and skilled trades contract work",
+        "doctor": null,
+        "hours": null,
+        "image_url": null,
+        "insurance_accepted": null,
+        "languages": null,
+        "license_warning": null,
+        "limited_reviews": false,
+        "name": "Aerotek",
+        "phone": "(505) 342-5000",
+        "price_range": null,
+        "rank": 8,
+        "rating": 3.8,
+        "review_count": 83,
+        "review_source": "Google",
+        "reviews": [
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "With a 3.8 rating across 83 Google reviews, Aerotek is the national staffing firm behind many of the city industrial and trades placements."
+          },
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "The agency covers construction, manufacturing, logistics, aviation and engineering roles, with temporary and permanent placements and contractor benefits."
+          }
+        ],
+        "services": [
+          "Light industrial staffing",
+          "Skilled trades",
+          "Construction staffing",
+          "Manufacturing staffing",
+          "Logistics staffing",
+          "Engineering staffing",
+          "Temp staffing",
+          "Contractor benefits"
+        ],
+        "specialty": "Industrial and skilled trades staffing agency",
+        "website": "https://www.aerotek.com",
+        "why_it_ranks": "A 3.8 on 83 Google reviews for industrial and skilled trades staffing in construction, manufacturing, logistics and engineering.",
+        "years_experience": null
+      },
+      {
+        "address": "6000 Uptown Blvd NE Ste 110, Albuquerque, NM 87110",
+        "best_for": "CDL truck driver placements",
+        "doctor": null,
+        "hours": null,
+        "image_url": "https://staffingdirectory.net/photos/prodrivers-albuquerque-nm/0.webp",
+        "insurance_accepted": null,
+        "languages": null,
+        "license_warning": null,
+        "limited_reviews": false,
+        "name": "ProDrivers",
+        "phone": "(505) 341-3500",
+        "price_range": null,
+        "rank": 9,
+        "rating": 4.4,
+        "review_count": 42,
+        "review_source": "Google",
+        "reviews": [
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "ProDrivers places CDL and non CDL drivers in local, regional and over the road roles, with weekly pay and direct deposit."
+          },
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "Open roles run local and regional, with weekly pay, direct deposit, and hotel and per diem covered on overnight trips."
+          }
+        ],
+        "services": [
+          "CDL driver staffing",
+          "Local driving roles",
+          "Regional driving roles",
+          "Over the road roles",
+          "Weekly pay",
+          "Direct deposit",
+          "Medical benefits",
+          "Driver training"
+        ],
+        "specialty": "Truck driver staffing agency",
+        "website": "https://www.prodrivers.com",
+        "why_it_ranks": "A 4.4 on 42 Google reviews for a specialized agency placing CDL and non CDL drivers in local, regional and over the road roles.",
+        "years_experience": null
+      },
+      {
+        "address": "6100 Seagull St NE Ste B-203, Albuquerque, NM 87109",
+        "best_for": "Contingent and temp staffing across industries",
+        "doctor": null,
+        "hours": null,
+        "image_url": null,
+        "insurance_accepted": null,
+        "languages": null,
+        "license_warning": null,
+        "limited_reviews": false,
+        "name": "Volt Workforce Solutions",
+        "phone": null,
+        "price_range": null,
+        "rank": 10,
+        "rating": 4.1,
+        "review_count": 51,
+        "review_source": "Google",
+        "reviews": [
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "Volt provides contingent, temporary and full time staffing across industries from retail and automotive to aerospace."
+          },
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "With a 4.1 rating across 51 Google reviews, Volt closes this list as a national firm with a local Albuquerque office."
+          }
+        ],
+        "services": [
+          "Contingent staffing",
+          "Temporary staffing",
+          "Direct hire",
+          "Retail staffing",
+          "Automotive staffing",
+          "Aerospace staffing",
+          "Light industrial",
+          "Professional roles"
+        ],
+        "specialty": "Workforce and recruiting solutions provider",
+        "website": "https://jobs.volt.com",
+        "why_it_ranks": "A 4.1 on 51 Google reviews for a national workforce firm providing contingent, temporary and full time staffing.",
+        "years_experience": null
+      }
+    ],
+    "cat": "Business Services",
+    "keyword": "best temp agencies in albuquerque",
+    "ratings_pulled": "Google",
+    "slug": "best-temp-agencies-in-albuquerque"
+  }
+]

@@ -1,0 +1,850 @@
+[
+  {
+    "businesses": [
+      {
+        "address": "2321 Carlisle Blvd NE, Albuquerque, NM 87110",
+        "best_for": "Classic Texas style brisket by the pound",
+        "doctor": null,
+        "hours": "Monday to Wednesday 7:00 AM to 9:30 PM, Thursday to Friday 7:00 AM to 10:00 PM, Saturday 7:00 AM to 9:30 PM, Sunday 12:00 PM to 9:30 PM",
+        "image_url": "https://rudysbbq.com/media/sqvanjtd/carlisle_sign_1801.jpg",
+        "insurance_accepted": null,
+        "languages": null,
+        "license_warning": null,
+        "limited_reviews": false,
+        "name": "Rudy's Country Store and Bar-B-Q",
+        "phone": "(505) 884-4000",
+        "price_range": null,
+        "rank": 1,
+        "rating": 4.6,
+        "review_count": 5655,
+        "review_source": "Google",
+        "reviews": [
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "Google reviewers praise the brisket and the breakfast tacos, and the counter service keeps the lunch line moving even at the busiest hour."
+          },
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "Reviewers call the Carlisle store the reliable pick of the two Albuquerque locations, with steady portions and fair prices for barbecue sold by the pound."
+          }
+        ],
+        "services": [
+          "Brisket",
+          "Pulled pork",
+          "Smoked turkey",
+          "Baby back ribs",
+          "Barbecue chicken",
+          "Breakfast tacos",
+          "Country store",
+          "Dine in and takeout"
+        ],
+        "specialty": "Texas style barbecue",
+        "website": "https://rudysbbq.com/location/detail/albuquerque-carlisle-nm",
+        "why_it_ranks": "A 4.6 rating on 5,655 Google reviews, the highest figure of any barbecue spot in Albuquerque, for a Texas style smokehouse that has anchored Carlisle Boulevard for decades.",
+        "years_experience": null
+      },
+      {
+        "address": "1511 Broadway Blvd SE, Albuquerque, NM 87102",
+        "best_for": "Slow smoked meat near downtown",
+        "doctor": null,
+        "hours": null,
+        "image_url": "https://albuquerquerecycling.net/img/nexus-blue-smokehouse-south-broadway-albuquerque.jpg",
+        "insurance_accepted": null,
+        "languages": null,
+        "license_warning": null,
+        "limited_reviews": false,
+        "name": "Nexus Blue Smokehouse",
+        "phone": "(505) 445-1545",
+        "price_range": null,
+        "rank": 2,
+        "rating": 4.4,
+        "review_count": 1124,
+        "review_source": "Google",
+        "reviews": [
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "Google reviewers praise the smoked brisket and ribs, and the small Broadway room keeps the meal relaxed."
+          },
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "Reviewers like the craft beer list and the local feel, and the short menu keeps the focus on the smoker."
+          }
+        ],
+        "services": [
+          "Smoked brisket",
+          "Pulled pork",
+          "Barbecue ribs",
+          "Smoked sausage",
+          "Barbecue chicken",
+          "Craft beer",
+          "Dine in",
+          "Takeout"
+        ],
+        "specialty": "Neighborhood smokehouse",
+        "website": null,
+        "why_it_ranks": "A 4.4 rating on 1,124 Google reviews for a Broadway Boulevard smokehouse built on slow smoked brisket and ribs a short drive from downtown.",
+        "years_experience": null
+      },
+      {
+        "address": "9600 Tramway Blvd NE, Albuquerque, NM 87122",
+        "best_for": "Ribs on a patio facing the Sandias",
+        "doctor": null,
+        "hours": "Tuesday to Thursday 5:00 PM to 9:00 PM, Friday to Saturday 11:30 AM to 9:30 PM, Sunday 11:30 AM to 9:00 PM, Monday closed",
+        "image_url": "https://www.travelmag.com/wp-content/uploads/2026/07/A-Southwestern-Roadhouse-Below-The-Sandias.jpg",
+        "insurance_accepted": null,
+        "languages": null,
+        "license_warning": null,
+        "limited_reviews": false,
+        "name": "The County Line Barbeque of Albuquerque",
+        "phone": "(505) 856-7477",
+        "price_range": "$$",
+        "rank": 3,
+        "rating": 4.1,
+        "review_count": 1808,
+        "review_source": "Google",
+        "reviews": [
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "Google reviewers praise the patio views of the Sandia Mountains and the ribs, calling it a good pick for a sunset dinner."
+          },
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "Reviewers note the dinner only weekday hours, so plan for an evening visit rather than lunch."
+          }
+        ],
+        "services": [
+          "Barbecue ribs",
+          "Smoked brisket",
+          "Barbecue chicken",
+          "Patio dining",
+          "Sandia Mountain views",
+          "Full bar",
+          "Takeout"
+        ],
+        "specialty": "Barbecue restaurant with patio views",
+        "website": "https://countyline.com",
+        "why_it_ranks": "A 4.1 rating on 1,808 Google reviews for a Tramway Boulevard barbecue house whose patio faces the Sandia Mountains, the only view barbecue spot on this list.",
+        "years_experience": null
+      },
+      {
+        "address": "9880 Montgomery Blvd NE #1, Albuquerque, NM 87111",
+        "best_for": "Memphis style pulled pork with seven sauces",
+        "doctor": null,
+        "hours": "Daily 11:00 AM to 8:00 PM",
+        "image_url": "https://photos.prod.cirrussystem.net/863/e501614162ccebc50611c72bfc68ac97/2153775883.jpeg",
+        "insurance_accepted": null,
+        "languages": null,
+        "license_warning": null,
+        "limited_reviews": false,
+        "name": "Whole Hog Cafe",
+        "phone": "(505) 323-1688",
+        "price_range": "$$",
+        "rank": 4,
+        "rating": 4.1,
+        "review_count": 1197,
+        "review_source": "Google",
+        "reviews": [
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "Google reviewers praise the dry rubbed pulled pork and the seven house made sauces, calling the Memphis style plates the draw."
+          },
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "Reviewers note the meat can run dry on a given day, and the room is a plain counter spot rather than a polished dining room."
+          }
+        ],
+        "services": [
+          "Memphis style barbecue",
+          "Pulled pork",
+          "Smoked brisket",
+          "Smoked ribs",
+          "Seven house sauces",
+          "Banana pudding",
+          "Counter service",
+          "Takeout"
+        ],
+        "specialty": "Memphis style barbecue",
+        "website": "https://wholehogcafenm.com",
+        "why_it_ranks": "A 4.1 rating on 1,197 Google reviews for a Montgomery Boulevard barbecue spot that smokes Memphis style meats over pecan and pours seven house made sauces.",
+        "years_experience": null
+      },
+      {
+        "address": "5500 San Mateo Blvd NE, Albuquerque, NM 87109",
+        "best_for": "Borderland barbecue with weekend Dino ribs",
+        "doctor": null,
+        "hours": "Monday to Thursday 11:00 AM to 9:00 PM; Friday to Sunday 10:00 AM to 9:00 PM",
+        "image_url": "https://images.familydestinationsguide.com/wp-content/uploads/2025/10/2a.-Duke-City-BBQ-Albuquerque.jpg",
+        "insurance_accepted": null,
+        "languages": null,
+        "license_warning": null,
+        "limited_reviews": false,
+        "name": "Duke City BBQ",
+        "phone": "(505) 308-8138",
+        "price_range": null,
+        "rank": 5,
+        "rating": 4.3,
+        "review_count": 734,
+        "review_source": "Google",
+        "reviews": [
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "Google reviewers praise the brisket and the Dino ribs, calling the San Mateo room the best of the local barbecue newcomers."
+          },
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "Reviewers note the Saturday crowd around the Dino ribs special, so the counter line can run long on weekends."
+          }
+        ],
+        "services": [
+          "Brisket",
+          "Pulled pork",
+          "Barbecue turkey",
+          "Barbecue chicken",
+          "Dino ribs",
+          "Jalape\u00f1o torpedoes",
+          "Catering",
+          "Takeout"
+        ],
+        "specialty": "Borderland barbecue",
+        "website": "https://dukecitybbq.com",
+        "why_it_ranks": "A 4.3 rating on 734 Google reviews for a San Mateo Boulevard barbecue house with El Paso and Chaparral roots, house made rubs and a weekend Dino ribs special.",
+        "years_experience": null
+      },
+      {
+        "address": "1410 Wyoming Blvd NE Ste C&D, Albuquerque, NM 87112",
+        "best_for": "Texas style barbecue by the plate",
+        "doctor": null,
+        "hours": "Monday to Tuesday 11:00 AM to 9:00 PM; Wednesday 11:00 AM to 7:00 PM; Thursday to Sunday 11:00 AM to 9:00 PM",
+        "image_url": "https://img.localitybiz.com/ANXAkqE_CCEjzt9dsguD7afrIto2eTiWdiOXUnT5l9J0ARkx3JNFwcs2Kkhxjtli6tE7qbwGCKWk3pxmQNex5f_2z5sHFFZyiV4SIA=s1600-w480",
+        "insurance_accepted": null,
+        "languages": null,
+        "license_warning": null,
+        "limited_reviews": false,
+        "name": "Dickey's Barbecue Pit",
+        "phone": "(505) 750-3331",
+        "price_range": null,
+        "rank": 6,
+        "rating": 3.8,
+        "review_count": 1198,
+        "review_source": "Google",
+        "reviews": [
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "Google reviewers praise the pit smoked brisket and the loaded baked potatoes, calling the Wyoming room a steady lunch stop."
+          },
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "Reviewers note the chain format, so the room feels the same as any other Dickey's and the menu rarely changes."
+          }
+        ],
+        "services": [
+          "Pit smoked brisket",
+          "Pulled pork",
+          "Spare ribs",
+          "Smoked chicken",
+          "Smoked sausage",
+          "Loaded baked potatoes",
+          "Wings",
+          "Catering"
+        ],
+        "specialty": "Texas style barbecue",
+        "website": "https://www.dickeys.com/locations/new-mexico/albuquerque/wyoming",
+        "why_it_ranks": "A 3.8 rating on 1,198 Google reviews for a Wyoming Boulevard Texas style barbecue pit with brisket, ribs and loaded baked potatoes.",
+        "years_experience": null
+      },
+      {
+        "address": "7200 Montgomery Blvd NE Ste F1, Albuquerque, NM 87109",
+        "best_for": "Oklahoma style barbecue from a 2023 newcomer",
+        "doctor": null,
+        "hours": "Monday to Thursday 7:00 AM to 8:00 PM; Friday to Saturday 7:00 AM to 8:30 PM; Sunday 11:00 AM to 6:00 PM",
+        "image_url": "https://b4385483.assetcdn.net/2.0/4385483/wp-content/uploads/2023/12/JaysVarB-Q-scaled.png?lossy=2&strip=1&webp=1",
+        "insurance_accepted": null,
+        "languages": null,
+        "license_warning": null,
+        "limited_reviews": false,
+        "name": "J's Var-B-Q",
+        "phone": "(505) 508-0379",
+        "price_range": null,
+        "rank": 7,
+        "rating": 4.4,
+        "review_count": 401,
+        "review_source": "Google",
+        "reviews": [
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "Google reviewers praise the brisket and the turkey sandwich, calling the Oklahoma style plates a fresh find on Montgomery."
+          },
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "Reviewers note the room is young and small, so the menu is short and the tables fill fast at lunch."
+          }
+        ],
+        "services": [
+          "Oklahoma style barbecue",
+          "Brisket",
+          "Pulled pork",
+          "Smoked turkey",
+          "Ribs",
+          "Baked beans",
+          "Coleslaw",
+          "Cobbler"
+        ],
+        "specialty": "Oklahoma style barbecue",
+        "website": null,
+        "why_it_ranks": "A 4.4 rating on 401 Google reviews for a Montgomery Boulevard Oklahoma style barbecue room that opened in 2023 and built a local following fast.",
+        "years_experience": null
+      },
+      {
+        "address": "905 Yale Blvd SE, Albuquerque, NM 87106",
+        "best_for": "Halal smokehouse brisket with a weekday buffet",
+        "doctor": null,
+        "hours": "Monday to Wednesday 11:00 AM to 7:00 PM; Thursday to Friday 11:00 AM to 9:00 PM; Saturday to Sunday 11:00 AM to 7:00 PM",
+        "image_url": "https://lh5.googleusercontent.com/p/AF1QipPaVOc8ZlCm0H77iNLLqoakKjumrN-OAC4f8DgM=w1200-h630-k-n-rw",
+        "insurance_accepted": null,
+        "languages": null,
+        "license_warning": null,
+        "limited_reviews": false,
+        "name": "Oak & Fire",
+        "phone": "(505) 990-0050",
+        "price_range": "$$",
+        "rank": 8,
+        "rating": 4.4,
+        "review_count": 136,
+        "review_source": "Google",
+        "reviews": [
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "Google reviewers praise the slow smoked brisket and the glazed ribs, calling the Yale Boulevard room a halal barbecue find."
+          },
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "Reviewers note the weekday lunch buffet, a twenty dollar all you can eat spread that runs Monday to Friday."
+          }
+        ],
+        "services": [
+          "Halal barbecue",
+          "Smoked brisket",
+          "Glazed ribs",
+          "Turkey leg",
+          "Lunch buffet",
+          "Dine in",
+          "Takeout",
+          "Delivery"
+        ],
+        "specialty": "Halal smokehouse barbecue",
+        "website": null,
+        "why_it_ranks": "A 4.4 rating on 136 Google reviews for a Yale Boulevard halal smokehouse with slow smoked brisket, glazed ribs and a weekday lunch buffet.",
+        "years_experience": null
+      },
+      {
+        "address": "1540 Candelaria Rd NE, Albuquerque, NM 87107",
+        "best_for": "Brisket plates inside a shipping container food hall",
+        "doctor": null,
+        "hours": null,
+        "image_url": "https://a.mktgcdn.com/p/V4Co8lZ3_IAeLKD48SbPmRcnbgup52kmQVnY50UyGrA/4032x3024.jpg",
+        "insurance_accepted": null,
+        "languages": null,
+        "license_warning": null,
+        "limited_reviews": false,
+        "name": "S-A BBQ by Loco Local",
+        "phone": "(505) 313-0046",
+        "price_range": "$",
+        "rank": 9,
+        "rating": 4.7,
+        "review_count": 56,
+        "review_source": "Google",
+        "reviews": [
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "Google reviewers praise the brisket plate with macaroni and cheese and the rib plate with beans, calling it some of the best barbecue they have had."
+          },
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "Reviewers note the green chile cheeseburger and the brisket stuffed baked potato as standouts from a small stall menu."
+          }
+        ],
+        "services": [
+          "Smoked brisket",
+          "Rib plate",
+          "Brisket stuffed baked potato",
+          "Brisket fiesta bowl",
+          "Green chile cheeseburger",
+          "Pulled pork",
+          "House made sauces",
+          "Takeout"
+        ],
+        "specialty": "New Mexico style barbecue",
+        "website": null,
+        "why_it_ranks": "A 4.7 rating on 56 Google reviews for a barbecue stall inside the Loco Local food hall on Candelaria Road, with brisket plates and a green chile cheeseburger.",
+        "years_experience": null
+      }
+    ],
+    "cat": "Restaurants and Hotels",
+    "keyword": "best bbq in albuquerque",
+    "ratings_pulled": "Google",
+    "slug": "best-bbq-in-albuquerque"
+  },
+  {
+    "businesses": [
+      {
+        "address": "5995 Alameda Blvd NE, Albuquerque, NM 87113",
+        "best_for": "Buying a Toyota mostly online",
+        "doctor": null,
+        "hours": "Sales open seven days a week",
+        "image_url": "https://pictures.dealer.com/l/lhmtoyotaalb/1854/8fc18e043c2151f5988f98064024fb97x.jpg",
+        "insurance_accepted": null,
+        "languages": null,
+        "license_warning": null,
+        "limited_reviews": false,
+        "name": "Larry H. Miller American Toyota Albuquerque",
+        "phone": "(505) 796-4282",
+        "price_range": null,
+        "rank": 1,
+        "rating": 4.6,
+        "review_count": 14155,
+        "review_source": "Google",
+        "reviews": [
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "Google reviewers praise the Clicklane online purchase and the no pressure sales team."
+          },
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "Reviewers say the online process is smooth, though the store can feel busy on weekends."
+          }
+        ],
+        "services": [
+          "New Toyota sales",
+          "Certified pre owned",
+          "Used cars",
+          "Online purchase",
+          "Home delivery",
+          "Service and parts",
+          "Financing",
+          "Trade ins"
+        ],
+        "specialty": "Toyota dealership",
+        "website": "https://www.americantoyota.com",
+        "why_it_ranks": "A 4.6 rating on 14,155 Google reviews, the most reviewed dealership in Albuquerque, for an Alameda Boulevard Toyota store whose Clicklane platform can handle the whole purchase online, with home or work delivery.",
+        "years_experience": null
+      },
+      {
+        "address": "8601 Lomas Blvd NE, Albuquerque, NM 87112",
+        "best_for": "Ford trucks from a 1961 family store",
+        "doctor": null,
+        "hours": "Monday to Saturday 8:00 AM to 7:00 PM; Sunday 10:00 AM to 6:00 PM",
+        "image_url": "https://cdn.businessyab.com/assets/uploads2/ed0f90741e8ea082eb36dab4374d8545_-united-states-new-mexico-bernalillo-county-albuquerque-east-end-addition-lomas-boulevard-northeast-8601-rich-ford-800-950-6529.jpg",
+        "insurance_accepted": null,
+        "languages": null,
+        "license_warning": null,
+        "limited_reviews": false,
+        "name": "Rich Ford",
+        "phone": "(800) 950-6529",
+        "price_range": null,
+        "rank": 2,
+        "rating": 4.5,
+        "review_count": 7523,
+        "review_source": "Google",
+        "reviews": [
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "Google reviewers praise the huge inventory and the no pressure sales team, calling Rich Ford the most trusted Ford store in town."
+          },
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "Reviewers note the store is big and busy, so a Saturday visit can mean a wait before a salesperson is free."
+          }
+        ],
+        "services": [
+          "New Ford sales",
+          "Used cars",
+          "Certified pre owned",
+          "Service and parts",
+          "Quick Lane service",
+          "Financing",
+          "Trade ins",
+          "Rental cars"
+        ],
+        "specialty": "Ford dealership",
+        "website": "https://www.rich-ford.com",
+        "why_it_ranks": "A 4.5 rating on 7,523 Google reviews for a Lomas Boulevard Ford store in business since 1961, with the largest inventory in New Mexico.",
+        "years_experience": null
+      },
+      {
+        "address": "700 Wyoming Blvd NE, Albuquerque, NM 87109",
+        "best_for": "No haggle used car buying online",
+        "doctor": null,
+        "hours": "Monday to Saturday, closed Sunday",
+        "image_url": "http://cdn-user.dealerrater.com/images/dealer/103243/photos/main-103243-e64e11e67784_large.jpg",
+        "insurance_accepted": null,
+        "languages": null,
+        "license_warning": null,
+        "limited_reviews": false,
+        "name": "DriveTime Used Cars",
+        "phone": "(505) 332-2580",
+        "price_range": null,
+        "rank": 3,
+        "rating": 4.9,
+        "review_count": 3495,
+        "review_source": "Google",
+        "reviews": [
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "Google reviewers praise the online purchase and home delivery, calling it the easiest car buying experience in town."
+          },
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "Reviewers note the no haggle price runs higher than a small lot for the same car, though the process is fast and clear."
+          }
+        ],
+        "services": [
+          "Used car sales",
+          "Financing",
+          "Trade ins",
+          "Online purchase",
+          "Home delivery",
+          "Vehicle history reports"
+        ],
+        "specialty": "Used car dealership",
+        "website": "https://drivetime.com",
+        "why_it_ranks": "A 4.9 rating on 3,495 Google reviews, the highest rating of any dealership in Albuquerque, for a used car store that lets you shop, finance and buy online with home delivery.",
+        "years_experience": null
+      },
+      {
+        "address": "7707 Lomas Blvd NE, Albuquerque, NM 87110",
+        "best_for": "Family owned Nissan buying since 1963",
+        "doctor": null,
+        "hours": "Monday to Friday 9:00 AM to 8:00 PM, Saturday 9:00 AM to 7:00 PM, Sunday 11:00 AM to 5:00 PM",
+        "image_url": "https://cdn-user.dealerrater.com/images/dealer/9269/photos/main-9269-ad752cd94fe0.jpg",
+        "insurance_accepted": null,
+        "languages": null,
+        "license_warning": null,
+        "limited_reviews": false,
+        "name": "Melloy Nissan",
+        "phone": "(505) 545-6420",
+        "price_range": null,
+        "rank": 4,
+        "rating": 4.6,
+        "review_count": 5447,
+        "review_source": "Google",
+        "reviews": [
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "Google reviewers praise the pressure free sales pace and the family owned feel of the Lomas store."
+          },
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "Reviewers note the lot is smaller and older than the big west side showrooms."
+          }
+        ],
+        "services": [
+          "New Nissan sales",
+          "Used cars",
+          "Certified pre owned",
+          "Service and parts",
+          "Financing",
+          "Trade ins",
+          "Body shop",
+          "Express service"
+        ],
+        "specialty": "Nissan dealership",
+        "website": "https://www.melloynissan.com",
+        "why_it_ranks": "A 4.6 rating on 5,447 Google reviews for a locally owned Nissan store that has served Albuquerque since 1963, the only family owned Nissan dealership in town.",
+        "years_experience": null
+      },
+      {
+        "address": "9951 Coors Blvd NW, Albuquerque, NM 87114",
+        "best_for": "New Nissans with an in house body shop",
+        "doctor": null,
+        "hours": "Sales open seven days a week",
+        "image_url": "https://pictures.dealer.com/b/berkshirehathawayautomotive/0017/cc88b243e2772bae095753d37fff850dx.jpg",
+        "insurance_accepted": null,
+        "languages": null,
+        "license_warning": null,
+        "limited_reviews": false,
+        "name": "Reliable Nissan",
+        "phone": "(505) 435-9825",
+        "price_range": null,
+        "rank": 5,
+        "rating": 4.5,
+        "review_count": 5985,
+        "review_source": "Google",
+        "reviews": [
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "Google reviewers praise the in house body shop and the sales team, with families buying from the same salesperson for years."
+          },
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "Reviewers say the store can feel busy on weekends, and service experiences vary across such a large operation."
+          }
+        ],
+        "services": [
+          "New Nissan sales",
+          "Certified pre owned",
+          "Used cars",
+          "Collision repair",
+          "Service and parts",
+          "Financing",
+          "Trade ins",
+          "Express service"
+        ],
+        "specialty": "Nissan dealership",
+        "website": "https://reliablenissan.com",
+        "why_it_ranks": "A 4.5 rating on 5,985 Google reviews for a Coors Boulevard Nissan store with its own collision repair shop and express service.",
+        "years_experience": null
+      },
+      {
+        "address": "1101 Monta\u00f1o Rd NE, Albuquerque, NM 87107",
+        "best_for": "Ford trucks with pickup and delivery service",
+        "doctor": null,
+        "hours": "Sales open seven days a week",
+        "image_url": "https://www.powerfordnm.com/inventoryphotos/5366/3fttw8h31tra76291/ip/3.jpg",
+        "insurance_accepted": null,
+        "languages": null,
+        "license_warning": null,
+        "limited_reviews": false,
+        "name": "Power Ford",
+        "phone": "(505) 225-7288",
+        "price_range": null,
+        "rank": 6,
+        "rating": 4.5,
+        "review_count": 5150,
+        "review_source": "Google",
+        "reviews": [
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "Google reviewers praise the pickup and delivery service and the mobile service program."
+          },
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "Reviewers note the service side earns more praise than the sales floor."
+          }
+        ],
+        "services": [
+          "New Ford sales",
+          "Used cars",
+          "Certified pre owned",
+          "Quick Lane service",
+          "Mobile service",
+          "Pickup and delivery",
+          "Financing",
+          "Trade ins"
+        ],
+        "specialty": "Ford dealership",
+        "website": "https://powerfordnm.com",
+        "why_it_ranks": "A 4.5 rating on 5,150 Google reviews for a Monta\u00f1o Road Ford store that runs pickup and delivery and mobile service, so owners can skip the waiting room.",
+        "years_experience": null
+      },
+      {
+        "address": "9901 Coors Blvd NW, Albuquerque, NM 87114",
+        "best_for": "Chevy trucks with fast online pickup",
+        "doctor": null,
+        "hours": "Sales open seven days a week",
+        "image_url": "https://cdn2.localdatacdn.com/nm/albuquerque/4351940/original/JSveERHubo.jpg",
+        "insurance_accepted": null,
+        "languages": null,
+        "license_warning": null,
+        "limited_reviews": false,
+        "name": "Reliable Chevrolet",
+        "phone": "(505) 216-2993",
+        "price_range": null,
+        "rank": 7,
+        "rating": 4.4,
+        "review_count": 5272,
+        "review_source": "Google",
+        "reviews": [
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "Google reviewers praise the quick online pickup and the knowledgeable truck sales team."
+          },
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "Reviewers say the store is busy on weekends, so expect a crowd on a Saturday."
+          }
+        ],
+        "services": [
+          "New Chevrolet sales",
+          "Certified pre owned",
+          "Used cars",
+          "Collision center",
+          "Service and parts",
+          "Financing",
+          "Trade ins",
+          "Online purchase"
+        ],
+        "specialty": "Chevrolet dealership",
+        "website": "https://reliable-chevrolet.com",
+        "why_it_ranks": "A 4.4 rating on 5,272 Google reviews for a Coors Boulevard Chevrolet store with a full truck lineup, a collision center and online checkout with quick pickup.",
+        "years_experience": null
+      },
+      {
+        "address": "5150 Ellison St NE, Albuquerque, NM 87109",
+        "best_for": "Volkswagen and Mazda under one family owned roof",
+        "doctor": null,
+        "hours": "Monday to Friday 8:00 AM to 7:00 PM; Saturday 8:00 AM to 6:00 PM; Sunday closed",
+        "image_url": "https://assets.cai-media-management.com/dealership/c16b3ed9-7fae-4d3a-86a4-98eedafdc2b4.jpg",
+        "insurance_accepted": null,
+        "languages": null,
+        "license_warning": null,
+        "limited_reviews": false,
+        "name": "University Volkswagen Mazda",
+        "phone": "(505) 761-1900",
+        "price_range": null,
+        "rank": 8,
+        "rating": 4.6,
+        "review_count": 3195,
+        "review_source": "Google",
+        "reviews": [
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "Google reviewers praise the laid back, family owned feel and the straightforward buying experience."
+          },
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "Reviewers note the single location keeps things simple, though the lot is smaller than the big franchise groups."
+          }
+        ],
+        "services": [
+          "New Volkswagen sales",
+          "New Mazda sales",
+          "Certified pre owned",
+          "Used cars",
+          "Service and parts",
+          "Financing",
+          "Trade ins",
+          "Online scheduling"
+        ],
+        "specialty": "Volkswagen and Mazda dealership",
+        "website": "https://www.universityvwmazda.com",
+        "why_it_ranks": "A 4.6 rating on 3,195 Google reviews for a local family owned Volkswagen and Mazda store on Ellison Street that sells and services both makes under one roof.",
+        "years_experience": null
+      },
+      {
+        "address": "6001 Pan American Fwy NE, Albuquerque, NM 87109",
+        "best_for": "New BMWs and certified pre owned luxury",
+        "doctor": null,
+        "hours": "Monday to Thursday 8:30 AM to 6:00 PM; Friday to Saturday 9:00 AM to 6:00 PM",
+        "image_url": "http://jonandersonarchitecture.com//images/work-images/projects/sandia-bmw/hero-2.jpg",
+        "insurance_accepted": null,
+        "languages": null,
+        "license_warning": null,
+        "limited_reviews": false,
+        "name": "BMW of Albuquerque",
+        "phone": "(505) 884-0066",
+        "price_range": null,
+        "rank": 9,
+        "rating": 4.7,
+        "review_count": 2490,
+        "review_source": "Google",
+        "reviews": [
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "Google reviewers praise the service department and the knowledgeable staff, calling the store the place for BMW owners in town."
+          },
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "Reviewers note the store changed its name from Sandia BMW in November 2026, so older reviews and listings still carry the old name."
+          }
+        ],
+        "services": [
+          "New BMW sales",
+          "Certified pre owned",
+          "Used cars",
+          "BMW motorcycles",
+          "Service and parts",
+          "Financing",
+          "Trade ins",
+          "Parts department"
+        ],
+        "specialty": "BMW dealership",
+        "website": "https://www.bmwofalbuquerque.com",
+        "why_it_ranks": "A 4.7 rating on 2,490 Google reviews for the Pan American Freeway BMW store, renamed from Sandia BMW in November 2026, with new cars, certified pre owned and motorcycles.",
+        "years_experience": null
+      },
+      {
+        "address": "4821 Pan American Fwy NE, Albuquerque, NM 87109",
+        "best_for": "Luxury Lexus SUVs and sedans",
+        "doctor": null,
+        "hours": "Monday to Saturday 9:00 AM to 6:00 PM; Sunday closed",
+        "image_url": "https://s3-media3.fl.yelpcdn.com/bphoto/WNbbe3YysQGkWJLjpRePpg/l.jpg",
+        "insurance_accepted": null,
+        "languages": null,
+        "license_warning": null,
+        "limited_reviews": false,
+        "name": "Lexus of Albuquerque",
+        "phone": "(575) 489-2300",
+        "price_range": null,
+        "rank": 10,
+        "rating": 4.7,
+        "review_count": 2060,
+        "review_source": "Google",
+        "reviews": [
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "Google reviewers praise the quiet showroom and the attentive sales team, calling the store a calm place to buy a luxury car."
+          },
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "Reviewers note the service center earns as much praise as the sales floor, and appointments can be booked online."
+          }
+        ],
+        "services": [
+          "New Lexus sales",
+          "Certified pre owned",
+          "Used cars",
+          "Service and parts",
+          "Financing",
+          "Trade ins",
+          "Online service scheduling"
+        ],
+        "specialty": "Lexus dealership",
+        "website": "https://www.lexusofalbuquerque.com",
+        "why_it_ranks": "A 4.7 rating on 2,060 Google reviews for the Pan American Freeway Lexus store, with new Lexus cars, certified pre owned and a service center that books online.",
+        "years_experience": null
+      }
+    ],
+    "cat": "Cars and Dealerships",
+    "keyword": "best car dealerships albuquerque",
+    "ratings_pulled": "Google",
+    "slug": "best-car-dealerships-albuquerque"
+  }
+]

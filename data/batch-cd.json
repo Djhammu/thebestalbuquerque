@@ -1,0 +1,877 @@
+[
+  {
+    "businesses": [
+      {
+        "address": "8801 Horizon Blvd NE Ste 130, Albuquerque, NM 87113",
+        "best_for": "Laser vision correction and cataract surgery",
+        "doctor": "Dr. Robert F. Melendez, MD",
+        "hours": "Monday to Friday, 8 in the morning to 5 in the afternoon",
+        "image_url": "https://www.julietteeye.com/wp-content/uploads/dr-photos-in-laser--scaled.jpg",
+        "insurance_accepted": null,
+        "languages": [
+          "English"
+        ],
+        "license_warning": null,
+        "limited_reviews": false,
+        "name": "Dr. Robert F. Melendez, MD",
+        "phone": "(505) 355-2020",
+        "price_range": null,
+        "rank": 1,
+        "rating": 5.0,
+        "review_count": 21,
+        "review_source": "WebMD",
+        "reviews": [
+          {
+            "source": "WebMD",
+            "summary": false,
+            "text": "Dr. Melendez is super knowledgeable and explains everything great. My vision has never been better!"
+          },
+          {
+            "source": "WebMD",
+            "summary": false,
+            "text": "I had SMILE laser eye surgery with Dr. M two years ago and I am so happy with my vision! Best decision I've ever made! Consider JEI for your vision correction surgery!"
+          }
+        ],
+        "services": [
+          "LASIK",
+          "SMILE",
+          "Cataract surgery",
+          "Refractive lens exchange",
+          "Premium intraocular lenses",
+          "Comprehensive eye exams"
+        ],
+        "specialty": "Ophthalmology",
+        "website": "https://www.julietteeye.com/",
+        "why_it_ranks": "5.0 stars across 21 WebMD ratings, the best score on this list, with 26 years of experience and LASIK and SMILE laser vision correction at Juliette Eye Institute.",
+        "years_experience": 26
+      },
+      {
+        "address": "5757 Harper Dr NE, Albuquerque, NM 87109",
+        "best_for": "Most experienced eye surgeon on this list",
+        "doctor": "Dr. Arthur Jay Weinstein, MD",
+        "hours": "Monday to Friday 7:30 AM to 5:00 PM; Saturday 8:00 AM to 11:00 AM; Sunday Closed",
+        "image_url": "https://mdxvitals-res.cloudinary.com/private_images/h_400,w_400,c_fill,g_face,f_auto,dpr_auto/professionals/1936393/photo.jpg",
+        "insurance_accepted": null,
+        "languages": [
+          "English",
+          "Spanish"
+        ],
+        "license_warning": null,
+        "limited_reviews": false,
+        "name": "Dr. Arthur Jay Weinstein, MD",
+        "phone": "(505) 888-5757",
+        "price_range": null,
+        "rank": 2,
+        "rating": 4.5,
+        "review_count": 27,
+        "review_source": "WebMD",
+        "reviews": [
+          {
+            "source": "WebMD",
+            "summary": false,
+            "text": "The staff was overwhelming knowledgeable and friendly I really enjoyed my appointment with the staff and the Doctor who was very professional and courteous I'm looking forward to future visits with Eye Associates of New Mexico."
+          },
+          {
+            "source": "WebMD",
+            "summary": false,
+            "text": "Dr Weinstein, provided excellent care. He was compassionate And explained the surgery procedure very clearly."
+          }
+        ],
+        "services": [
+          "Cataract surgery",
+          "LASIK",
+          "Epi LASIK",
+          "LASEK",
+          "Comprehensive eye exams"
+        ],
+        "specialty": "Ophthalmology",
+        "website": "https://www.eyenm.com/",
+        "why_it_ranks": "4.5 stars across 27 WebMD ratings, the most ratings of any ophthalmologist on this list, with 57 years of experience, the most on this list, at Eye Associates of New Mexico.",
+        "years_experience": 57
+      },
+      {
+        "address": "5757 Harper Dr NE, Albuquerque, NM 87109",
+        "best_for": "Comprehensive eye care and cataract care",
+        "doctor": "Dr. Rebekah Camelia Allen, MD",
+        "hours": "Monday to Friday 7:30 AM to 5:00 PM; Saturday 8:00 AM to 11:00 AM; Sunday Closed",
+        "image_url": "https://www.eyenm.com/wp-content/uploads/2023/12/Allen-WebBkrd-819x1024.jpg",
+        "insurance_accepted": null,
+        "languages": null,
+        "license_warning": null,
+        "limited_reviews": true,
+        "name": "Dr. Rebekah Camelia Allen, MD",
+        "phone": "(505) 888-5757",
+        "price_range": null,
+        "rank": 3,
+        "rating": 5.0,
+        "review_count": 17,
+        "review_source": "WebMD",
+        "reviews": [
+          {
+            "source": "WebMD",
+            "summary": false,
+            "text": "Assessed situation and discussed options to be reviewed after follow up visit. Has always been pleasant and great listener to any questions of concern."
+          },
+          {
+            "source": "WebMD",
+            "summary": true,
+            "text": "WebMD reviewers rate Dr. Allen 5.0 across 17 ratings for comprehensive ophthalmology and cataract care at Eye Associates of New Mexico."
+          }
+        ],
+        "services": [
+          "Comprehensive ophthalmology",
+          "Cataract care",
+          "Cataract surgery",
+          "Comprehensive eye exams"
+        ],
+        "specialty": "Ophthalmology",
+        "website": "https://www.eyenm.com/",
+        "why_it_ranks": "5.0 stars across 17 WebMD ratings for comprehensive ophthalmology and cataract care at Eye Associates of New Mexico, with a medical degree from the University of New Mexico School of Medicine.",
+        "years_experience": 19
+      },
+      {
+        "address": "3901 Georgia St NE Ste G2, Albuquerque, NM 87110",
+        "best_for": "Complex nerve and eye conditions",
+        "doctor": "Dr. Ana Genoveva Huaman, MD",
+        "hours": null,
+        "image_url": null,
+        "insurance_accepted": null,
+        "languages": [
+          "English",
+          "Spanish"
+        ],
+        "license_warning": null,
+        "limited_reviews": false,
+        "name": "Dr. Ana Genoveva Huaman, MD",
+        "phone": null,
+        "price_range": null,
+        "rank": 4,
+        "rating": 4.5,
+        "review_count": 23,
+        "review_source": "WebMD",
+        "reviews": [
+          {
+            "source": "WebMD",
+            "summary": false,
+            "text": "had to wait 20 minutes. Office staff chatty. Doctor gave me the most thorough exam I've ever had. She showed me on her little eye model what was going on with my eye."
+          },
+          {
+            "source": "WebMD",
+            "summary": true,
+            "text": "WebMD reviewers rate Dr. Huaman 4.5 across 23 ratings for neuro ophthalmology, including optic neuritis, thyroid eye disease and sixth nerve palsy."
+          }
+        ],
+        "services": [
+          "Neuro ophthalmology",
+          "Optic neuritis care",
+          "Thyroid eye disease care",
+          "Sixth nerve palsy care",
+          "Sarcoidosis eye care",
+          "Comprehensive eye exams"
+        ],
+        "specialty": "Neuro ophthalmology",
+        "website": null,
+        "why_it_ranks": "4.5 stars across 23 WebMD ratings for neuro ophthalmology, including optic neuritis, thyroid eye disease and sixth nerve palsy, with 42 years of experience.",
+        "years_experience": 42
+      },
+      {
+        "address": "5757 Harper Dr NE, Albuquerque, NM 87109",
+        "best_for": "Cataracts and laser vision correction",
+        "doctor": "Dr. Mark Phillip Lesher, MD",
+        "hours": "Monday to Friday 7:30 AM to 5:00 PM; Saturday 8:00 AM to 11:00 AM; Sunday Closed",
+        "image_url": "https://mdxvitals-res.cloudinary.com/private_images/h_400,w_400,c_fill,g_face,f_auto,dpr_auto/professionals/1936444/photo.jpg",
+        "insurance_accepted": null,
+        "languages": [
+          "English"
+        ],
+        "license_warning": null,
+        "limited_reviews": false,
+        "name": "Dr. Mark Phillip Lesher, MD",
+        "phone": "(505) 888-5757",
+        "price_range": null,
+        "rank": 5,
+        "rating": 4.5,
+        "review_count": 21,
+        "review_source": "WebMD",
+        "reviews": [
+          {
+            "source": "WebMD",
+            "summary": false,
+            "text": "Dr. Mark Lesher is fantastic! He is highly professional, thorough, and has a great bedside manner."
+          },
+          {
+            "source": "WebMD",
+            "summary": false,
+            "text": "He explained everything very well was friendly and professional"
+          }
+        ],
+        "services": [
+          "Cataract surgery with IOL implants",
+          "YAG laser capsulotomy",
+          "VEGF injections",
+          "LASIK",
+          "Comprehensive eye exams",
+          "Dry eye care",
+          "Glaucoma care",
+          "Diabetic retinopathy care"
+        ],
+        "specialty": "Ophthalmology",
+        "website": "https://www.eyenm.com/",
+        "why_it_ranks": "4.5 stars across 21 WebMD ratings, with 38 years of experience and a cornea and refractive fellowship, for cataract surgery, YAG laser capsulotomy and VEGF treatment at Eye Associates of New Mexico.",
+        "years_experience": 38
+      },
+      {
+        "address": "5901 Harper Dr NE, Albuquerque, NM 87109",
+        "best_for": "Cataract care in Albuquerque and Santa Fe",
+        "doctor": "Dr. Kristin Eileen Reidy, DO",
+        "hours": "Monday to Friday 7:30 AM to 5:00 PM; Saturday 8:00 AM to 11:00 AM; Sunday Closed",
+        "image_url": "https://www.eyenm.com/wp-content/uploads/2023/06/Reidy-819x1024.jpeg",
+        "insurance_accepted": null,
+        "languages": null,
+        "license_warning": null,
+        "limited_reviews": false,
+        "name": "Dr. Kristin Eileen Reidy, DO",
+        "phone": "(505) 888-5757",
+        "price_range": null,
+        "rank": 6,
+        "rating": 4.5,
+        "review_count": 21,
+        "review_source": "WebMD",
+        "reviews": [
+          {
+            "source": "WebMD",
+            "summary": false,
+            "text": "Dr. Reidy was professional, knowledgable, patient, and courteous. Highly recommended."
+          },
+          {
+            "source": "WebMD",
+            "summary": true,
+            "text": "WebMD reviewers rate Dr. Reidy 4.5 across 21 ratings for cataract care at Eye Associates of New Mexico."
+          }
+        ],
+        "services": [
+          "Cataract surgery",
+          "Cataract care",
+          "Comprehensive eye exams"
+        ],
+        "specialty": "Ophthalmology",
+        "website": "https://www.eyenm.com/",
+        "why_it_ranks": "4.5 stars across 21 WebMD ratings for cataract care, seeing patients in Albuquerque at 5901 Harper Dr NE as well as at Eye Associates in Santa Fe, with 28 years of experience.",
+        "years_experience": 28
+      },
+      {
+        "address": "7110 Wyoming Blvd NE, Albuquerque, NM 87109",
+        "best_for": "A thorough exam from a veteran eye doctor",
+        "doctor": "Dr. John Joseph Teahan, MD",
+        "hours": "Monday to Friday 7:00 AM to 5:00 PM",
+        "image_url": "https://swec777.wpengine.com/wp-content/uploads/2018/05/SouthwestEyecare_StaffImagesSq5.jpg",
+        "insurance_accepted": null,
+        "languages": null,
+        "license_warning": null,
+        "limited_reviews": true,
+        "name": "Dr. John Joseph Teahan, MD",
+        "phone": "(505) 346-0500",
+        "price_range": null,
+        "rank": 7,
+        "rating": 5.0,
+        "review_count": 14,
+        "review_source": "WebMD",
+        "reviews": [
+          {
+            "source": "WebMD",
+            "summary": false,
+            "text": "He was very efficient, thorough, and answered all my questions."
+          },
+          {
+            "source": "WebMD",
+            "summary": true,
+            "text": "WebMD reviewers rate Dr. Teahan 5.0 across 14 ratings for comprehensive eye care at Southwest Eyecare."
+          }
+        ],
+        "services": [
+          "Comprehensive eye exams",
+          "Cataract surgery",
+          "Glaucoma care",
+          "Diabetic eye care"
+        ],
+        "specialty": "Ophthalmology",
+        "website": "https://southwesteyecare.com/",
+        "why_it_ranks": "5.0 stars across 14 WebMD ratings, with 43 years of experience and a residency at Walter Reed, for comprehensive eye care at Southwest Eyecare.",
+        "years_experience": 43
+      },
+      {
+        "address": "4411 The 25 Way Ste 25 East, Albuquerque, NM 87109",
+        "best_for": "Eyelid surgery and eye care at Eye Associates",
+        "doctor": "Dr. Craig Richard Vroman, MD",
+        "hours": "Monday to Friday 7:30 AM to 5:00 PM; Saturday 8:00 AM to 11:00 AM; Sunday Closed",
+        "image_url": "https://www.eyenm.com/wp-content/uploads/2024/08/Vroman-WebBkgrd-819x1024.png",
+        "insurance_accepted": null,
+        "languages": null,
+        "license_warning": null,
+        "limited_reviews": true,
+        "name": "Dr. Craig Richard Vroman, MD",
+        "phone": "(505) 343-6062",
+        "price_range": null,
+        "rank": 8,
+        "rating": 5.0,
+        "review_count": 14,
+        "review_source": "WebMD",
+        "reviews": [
+          {
+            "source": "WebMD",
+            "summary": false,
+            "text": "Dr Vroman is very kind and professional. He is an excellent doctor"
+          },
+          {
+            "source": "WebMD",
+            "summary": true,
+            "text": "WebMD reviewers rate Dr. Vroman 5.0 across 14 ratings for drooping eyelid care at Eye Associates of New Mexico."
+          }
+        ],
+        "services": [
+          "Drooping eyelid care",
+          "Eyelid surgery",
+          "Periocular reconstruction",
+          "Cosmetic eyelid treatments",
+          "Comprehensive eye exams"
+        ],
+        "specialty": "Ophthalmology",
+        "website": "https://www.eyenm.com/",
+        "why_it_ranks": "5.0 stars across 14 WebMD ratings for drooping eyelid care at Eye Associates of New Mexico, with 23 years of experience and a fellowship in oculoplastic and reconstructive surgery at Wills Eye Institute.",
+        "years_experience": 23
+      },
+      {
+        "address": "7110 Wyoming Blvd NE, Albuquerque, NM 87109",
+        "best_for": "Medical eye care from macular degeneration to dry eye",
+        "doctor": "Dr. Paul A. Sanchez, MD",
+        "hours": "Monday to Friday 7:00 AM to 5:00 PM",
+        "image_url": "https://img.lb.wbmdstatic.com/lhd/provider/1047097_providerprofileimage_2508643e-b72b-44c4-8e16-2938a818f7fd.png",
+        "insurance_accepted": null,
+        "languages": null,
+        "license_warning": null,
+        "limited_reviews": true,
+        "name": "Dr. Paul A. Sanchez, MD",
+        "phone": "(505) 346-0500",
+        "price_range": null,
+        "rank": 9,
+        "rating": 5.0,
+        "review_count": 13,
+        "review_source": "WebMD",
+        "reviews": [
+          {
+            "source": "WebMD",
+            "summary": false,
+            "text": "The whole experience was pleasant and efficient from start to finish."
+          },
+          {
+            "source": "WebMD",
+            "summary": true,
+            "text": "WebMD reviewers rate Dr. Sanchez 5.0 across 13 ratings for medical eye care at Southwest Eyecare."
+          }
+        ],
+        "services": [
+          "Macular degeneration care",
+          "Diabetic retinopathy care",
+          "Glaucoma care",
+          "Dry eye care",
+          "Blepharitis care",
+          "Cataract care",
+          "Comprehensive eye exams"
+        ],
+        "specialty": "Ophthalmology",
+        "website": "https://southwesteyecare.com/",
+        "why_it_ranks": "5.0 stars across 13 WebMD ratings for medical eye care from macular degeneration and diabetic retinopathy to dry eye and glaucoma at Southwest Eyecare.",
+        "years_experience": 23
+      },
+      {
+        "address": "5757 Harper Dr NE, Albuquerque, NM 87109",
+        "best_for": "Cornea and eye surface care",
+        "doctor": "Dr. Kenneth Steven Himmel, MD",
+        "hours": "Monday to Friday 7:30 AM to 5:00 PM; Saturday 8:00 AM to 11:00 AM; Sunday Closed",
+        "image_url": "https://www.eyenm.com/wp-content/uploads/2023/06/Himmel-819x1024.jpeg",
+        "insurance_accepted": null,
+        "languages": null,
+        "license_warning": null,
+        "limited_reviews": true,
+        "name": "Dr. Kenneth Steven Himmel, MD",
+        "phone": "(505) 888-5757",
+        "price_range": null,
+        "rank": 10,
+        "rating": 4.5,
+        "review_count": 17,
+        "review_source": "WebMD",
+        "reviews": [
+          {
+            "source": "WebMD",
+            "summary": false,
+            "text": "Excellent doctor. Focused on patients. Competent. Knowledgeable. Empathetic. So grateful for him."
+          },
+          {
+            "source": "WebMD",
+            "summary": true,
+            "text": "WebMD reviewers rate Dr. Himmel 4.5 across 17 ratings for keratitis and cornea care at Eye Associates of New Mexico."
+          }
+        ],
+        "services": [
+          "Keratitis care",
+          "Cornea care",
+          "Comprehensive eye exams",
+          "Cataract care"
+        ],
+        "specialty": "Ophthalmology",
+        "website": "https://www.eyenm.com/",
+        "why_it_ranks": "4.5 stars across 17 WebMD ratings, with 30 years of experience and a residency at Baylor, for keratitis and cornea care at Eye Associates of New Mexico.",
+        "years_experience": 30
+      }
+    ],
+    "cat": "Doctors and Health",
+    "keyword": "best ophthalmologist in albuquerque",
+    "ratings_pulled": "WebMD 2026-12-02",
+    "slug": "best-ophthalmologist-in-albuquerque"
+  },
+  {
+    "businesses": [
+      {
+        "address": "1405 Central Ave NE, Albuquerque, NM 87106",
+        "best_for": "Route 66 diner with a famous chicken fried steak",
+        "doctor": null,
+        "hours": "Sunday to Thursday 11:00 AM to 9:00 PM; Friday to Saturday 11:00 AM to 10:00 PM",
+        "image_url": "https://images.familydestinationsguide.com/wp-content/uploads/2025/04/2a.-66-Diner-Albuquerque.jpg",
+        "insurance_accepted": null,
+        "languages": null,
+        "license_warning": null,
+        "limited_reviews": false,
+        "name": "66 Diner",
+        "phone": "(505) 247-1421",
+        "price_range": "$$",
+        "rank": 1,
+        "rating": 4.5,
+        "review_count": 5797,
+        "review_source": "Google",
+        "reviews": [
+          {
+            "source": "Google",
+            "summary": false,
+            "text": "66 Diner is a great stop on our travels the milkshakes were outstanding. The food was good but a bit overpriced. The atmosphere was just what you want for a route 66 diner. Highly recommend the banana split, only if you have enough people with you. 9 scoops of ice-cream covered with whipped cream. We watched them make it."
+          },
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "Reviewers praise the retro 1950s atmosphere, the hand spun milkshakes and the huge portions, with the chicken fried steak and the chicken fried steak ranchero the dishes regulars name most."
+          }
+        ],
+        "services": [
+          "Chicken fried steak",
+          "Chicken fried steak ranchero",
+          "Burgers",
+          "Hand spun milkshakes",
+          "Banana splits",
+          "Green chile cheeseburgers",
+          "Breakfast all day",
+          "Takeout"
+        ],
+        "specialty": "American diner",
+        "website": "https://66diner.com/",
+        "why_it_ranks": "A 4.5 rating on 5,797 Google reviews for a 1950s Route 66 diner with hand spun milkshakes, banana splits and breakfast all day, the most reviewed diner on this list.",
+        "years_experience": null
+      },
+      {
+        "address": "6217 Central Ave NW, Albuquerque, NM 87105",
+        "best_for": "An old school lunch on Route 66",
+        "doctor": null,
+        "hours": "Monday to Saturday 7:00 AM to 9:00 PM; Sunday 7:00 AM to 8:00 PM",
+        "image_url": "https://frumvintxhwwdlxdneim.supabase.co/storage/v1/object/public/article_images/0f6821a3-f48b-4e4e-941e-1c12e0c1e86c/PV83pkOBgt-wrnsK.jpeg",
+        "insurance_accepted": null,
+        "languages": null,
+        "license_warning": null,
+        "limited_reviews": false,
+        "name": "Mac's La Sierra Coffee Shop",
+        "phone": "(505) 836-1212",
+        "price_range": "$",
+        "rank": 2,
+        "rating": 4.6,
+        "review_count": 3342,
+        "review_source": "Google",
+        "reviews": [
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "Reviewers praise the steak fingers, the green chile stew and the old school Route 66 atmosphere, with the chicken fried steak breakfast a regular favorite."
+          },
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "Regulars call the portions generous and the prices fair, though some note the room shows its age and the service can be slow on busy mornings."
+          }
+        ],
+        "services": [
+          "Chicken fried steak",
+          "Steak fingers",
+          "Green chile stew",
+          "Enchiladas",
+          "Tamale plates",
+          "Breakfast specials",
+          "Burgers",
+          "Fried chicken"
+        ],
+        "specialty": "New Mexican diner",
+        "website": "https://macslasierraabq.com/",
+        "why_it_ranks": "A 4.6 on 3,342 Google reviews for a family owned Route 66 coffee shop serving since 1952, with chicken fried steak and green chile stew on the lunch menu.",
+        "years_experience": null
+      },
+      {
+        "address": "1502 4th St SW, Albuquerque, NM 87102",
+        "best_for": "Old school New Mexican breakfast and lunch",
+        "doctor": null,
+        "hours": "Monday to Friday 7:30 AM to 3:00 PM; Saturday 7:30 AM to 2:30 PM; Sunday Closed",
+        "image_url": "https://newmexiconomad.com/wp-content/uploads/2024/01/Barelas-Coffee-House-breakfast-burrito-green.jpg",
+        "insurance_accepted": null,
+        "languages": null,
+        "license_warning": null,
+        "limited_reviews": false,
+        "name": "Barelas Coffee House",
+        "phone": "(505) 843-7577",
+        "price_range": "$",
+        "rank": 3,
+        "rating": 4.6,
+        "review_count": 2205,
+        "review_source": "Google",
+        "reviews": [
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "Google reviewers give Barelas Coffee House 4.6 stars across 2,205 reviews for an old school coffee shop serving New Mexican comfort food for breakfast and lunch."
+          },
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "Regulars praise the breakfast plates and the low prices, though the kitchen closes at 3 in the afternoon and the doors stay shut on Sundays."
+          }
+        ],
+        "services": [
+          "New Mexican breakfast",
+          "New Mexican lunch",
+          "Takeout",
+          "Patio dining",
+          "Vegetarian options",
+          "Brunch",
+          "Kids menu"
+        ],
+        "specialty": "New Mexican diner",
+        "website": "https://barelas-coffee-house.site",
+        "why_it_ranks": "A 4.6 rating on 2,205 Google reviews for an old school coffee shop serving New Mexican comfort food for breakfast and lunch, the third most reviewed diner on this list.",
+        "years_experience": null
+      },
+      {
+        "address": "2250 Yale Blvd SE, Albuquerque, NM 87106",
+        "best_for": "Waffles and hash browns around the clock",
+        "doctor": null,
+        "hours": "Monday to Sunday open 24 hours",
+        "image_url": "https://albuquerquerecycling.net/img/waffle-house-yale-village-albuquerque.jpg",
+        "insurance_accepted": null,
+        "languages": null,
+        "license_warning": null,
+        "limited_reviews": false,
+        "name": "Waffle House",
+        "phone": "(505) 843-9194",
+        "price_range": "$",
+        "rank": 4,
+        "rating": 4.2,
+        "review_count": 3558,
+        "review_source": "Google",
+        "reviews": [
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "Reviewers call the Yale Waffle House a fast, friendly stop with fair prices, open around the clock, and praise the hash browns ordered scattered, smothered and covered."
+          },
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "Regulars also note waits can stretch to around 40 minutes on busy nights and some dishes come out greasy, so the small room can feel rushed at peak times."
+          }
+        ],
+        "services": [
+          "Classic waffles",
+          "Hash browns",
+          "All Star Special",
+          "Steak and eggs",
+          "Burgers",
+          "Texas melts",
+          "Omelets",
+          "Takeout"
+        ],
+        "specialty": "American diner",
+        "website": "https://locations.wafflehouse.com/albuquerque-nm-952/",
+        "why_it_ranks": "A 4.2 on 3,558 Google reviews for the only Waffle House in Albuquerque, open 24 hours at the Yale exit off I-25, with waffles and hash browns any time of day or night.",
+        "years_experience": null
+      },
+      {
+        "address": "2400 San Mateo Blvd NE, Albuquerque, NM 87110",
+        "best_for": "Pancakes at 3 in the morning",
+        "doctor": null,
+        "hours": "Monday to Sunday open 24 hours",
+        "image_url": "https://lh5.googleusercontent.com/p/AF1QipNgFX0N4ZltZHs9leO0Zr_8sIjC-JSEPi3Unj6y=s1024",
+        "insurance_accepted": null,
+        "languages": null,
+        "license_warning": null,
+        "limited_reviews": false,
+        "name": "Denny's",
+        "phone": "(505) 884-6574",
+        "price_range": "$$",
+        "rank": 5,
+        "rating": 4.1,
+        "review_count": 4083,
+        "review_source": "Google",
+        "reviews": [
+          {
+            "source": "DoorDash",
+            "summary": true,
+            "text": "Reviewers call the Grand Slam the order to get, with the Build Your Own Grand Slam the most ordered dish, and they praise the pancake slams, with the Choconana version a house favorite."
+          },
+          {
+            "source": "DoorDash",
+            "summary": true,
+            "text": "Reviewers also note the consistency and the fair prices, though some orders come out greasy or overcooked, with the hash browns and eggs the items named most."
+          }
+        ],
+        "services": [
+          "Buttermilk pancakes",
+          "Pancake Slams",
+          "Grand Slam breakfasts",
+          "Moons Over My Hammy",
+          "Country Fried Steak & Eggs",
+          "Sizzlin' Breakfast Skillets",
+          "Slamburgers",
+          "Takeout"
+        ],
+        "specialty": "American diner",
+        "website": "https://locations.dennys.com/nm/albuquerque/246212",
+        "why_it_ranks": "A 4.1 on 4,083 Google reviews for the 24 hour San Mateo diner where pancakes and Grand Slams run around the clock, the best scoring Denny's in town.",
+        "years_experience": null
+      },
+      {
+        "address": "2500 Broadway Blvd SE, Albuquerque, NM 87102",
+        "best_for": "Giant breakfast burritos and New Mexican plates",
+        "doctor": null,
+        "hours": "Monday to Sunday 7:00 AM to 3:00 PM",
+        "image_url": "https://s3-media0.fl.yelpcdn.com/bphoto/S9awYL9Q7zSks93o0KU0ZQ/o.jpg",
+        "insurance_accepted": null,
+        "languages": null,
+        "license_warning": null,
+        "limited_reviews": false,
+        "name": "Grandma's K & I Diner",
+        "phone": "(505) 243-1881",
+        "price_range": "$",
+        "rank": 6,
+        "rating": 4.4,
+        "review_count": 1738,
+        "review_source": "Google",
+        "reviews": [
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "Google reviewers give Grandma's K and I Diner 4.4 stars across 1,738 reviews for giant portions of New Mexican comfort food in a homey diner on South Broadway."
+          },
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "Regulars rave about the Travis breakfast burrito, a mountain of hash browns, eggs and chile, though the kitchen closes at 3 in the afternoon so late lunchers need to plan ahead."
+          }
+        ],
+        "services": [
+          "Travis breakfast burrito",
+          "Carne adovada plate",
+          "Chili fries",
+          "Enchilada plate",
+          "Biscuits and gravy",
+          "Breakfast all day",
+          "Takeout",
+          "Delivery"
+        ],
+        "specialty": "New Mexican diner",
+        "website": null,
+        "why_it_ranks": "A 4.4 rating on 1,738 Google reviews for a homey diner on South Broadway serving giant portions for over 60 years, home of the Travis breakfast burrito.",
+        "years_experience": null
+      },
+      {
+        "address": "4500 Central Ave SE, Albuquerque, NM 87108",
+        "best_for": "New Mexican breakfast in Nob Hill",
+        "doctor": null,
+        "hours": "Monday Closed; Tuesday to Saturday 7:00 AM to 1:30 PM; Sunday Closed",
+        "image_url": "http://www.loyolasfamilyrestaurant.com/uploads/2/9/8/5/29856269/original-view-of-restaurant.jpg",
+        "insurance_accepted": null,
+        "languages": null,
+        "license_warning": null,
+        "limited_reviews": false,
+        "name": "Loyola's Family Restaurant",
+        "phone": "(505) 268-6478",
+        "price_range": "$",
+        "rank": 7,
+        "rating": 4.6,
+        "review_count": 1136,
+        "review_source": "Google",
+        "reviews": [
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "Google reviewers give Loyola's 4.6 stars across 1,136 reviews for New Mexican favorites in a humble Nob Hill standby open for breakfast and lunch."
+          },
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "Regulars praise the breakfast plates and the fair prices, though the doors open only Tuesday through Saturday and close at 1:30 in the afternoon."
+          }
+        ],
+        "services": [
+          "New Mexican breakfast",
+          "New Mexican lunch",
+          "Takeout",
+          "Brunch",
+          "Reservations",
+          "Kids menu"
+        ],
+        "specialty": "New Mexican diner",
+        "website": "https://www.loyolasfamilyrestaurant.com/",
+        "why_it_ranks": "A 4.6 rating on 1,136 Google reviews for New Mexican favorites in a humble Nob Hill standby, open for breakfast and lunch Tuesday through Saturday.",
+        "years_experience": null
+      },
+      {
+        "address": "2340 Yale Blvd SE, Albuquerque, NM 87106",
+        "best_for": "A freshly renovated classic diner with famous pies",
+        "doctor": null,
+        "hours": "Sunday to Thursday 7:00 AM to 9:00 PM; Friday to Saturday 7:00 AM to 10:00 PM",
+        "image_url": "https://albuquerquerecycling.net/img/village-inn-yale-village-albuquerque.jpg",
+        "insurance_accepted": null,
+        "languages": null,
+        "license_warning": null,
+        "limited_reviews": false,
+        "name": "Village Inn",
+        "phone": "(505) 243-5476",
+        "price_range": "$$",
+        "rank": 8,
+        "rating": 4.2,
+        "review_count": 1915,
+        "review_source": "Google",
+        "reviews": [
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "Reviewers praise the breakfast plates and the long hours, and recent reviews note the room was freshly renovated, with space to linger over coffee for hours."
+          },
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "Some long time regulars say the renovation erased the nostalgic charm the old room had, and the space now feels colder and more impersonal than before."
+          }
+        ],
+        "services": [
+          "Pancakes",
+          "French toast",
+          "Omelets",
+          "Breakfast skillets",
+          "Pies",
+          "Friday fish fry",
+          "Brunch",
+          "Takeout"
+        ],
+        "specialty": "American diner",
+        "website": "https://www.villageinn.com/albuquerque-nm-yale",
+        "why_it_ranks": "A 4.2 on 1,915 Google reviews for a freshly renovated Village Inn on Yale Boulevard, open for breakfast, lunch and dinner, with pancakes, skillets and the chain's famous pies.",
+        "years_experience": null
+      },
+      {
+        "address": "4330 Lomas Blvd NE, Albuquerque, NM 87110",
+        "best_for": "A 1950s drive in and the Disaster Burrito",
+        "doctor": null,
+        "hours": "Monday Closed; Tuesday to Sunday 6:30 AM to 3:00 PM",
+        "image_url": "https://s3-media0.fl.yelpcdn.com/bphoto/mrFUQXfNbJB_xyNLgWzpPQ/o.jpg",
+        "insurance_accepted": null,
+        "languages": null,
+        "license_warning": null,
+        "limited_reviews": false,
+        "name": "Hurricane's Cafe",
+        "phone": "(505) 255-4248",
+        "price_range": "$",
+        "rank": 9,
+        "rating": 4.4,
+        "review_count": 1192,
+        "review_source": "Google",
+        "reviews": [
+          {
+            "source": "TripAdvisor",
+            "summary": false,
+            "text": "The breakfasts are outstanding! The red and green chili are both as good as mom's."
+          },
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "Google reviewers give Hurricane's Cafe 4.4 stars across 1,192 reviews for a 1950s drive in with carhop service and the Disaster Burrito, a beef, egg and bean burrito smothered with potatoes and chile."
+          }
+        ],
+        "services": [
+          "Disaster Burrito",
+          "Cyclone green chile cheeseburger",
+          "Belgian waffles",
+          "Chicken fried steak",
+          "Huevos rancheros",
+          "Burgers",
+          "Breakfast all day",
+          "Drive in service"
+        ],
+        "specialty": "American diner",
+        "website": null,
+        "why_it_ranks": "A 4.4 rating on 1,192 Google reviews for a 1950s drive in on Lomas Boulevard, launched in 1987 on the site of Frank's Drive In, home of the Disaster Burrito.",
+        "years_experience": null
+      },
+      {
+        "address": "6411 Central Ave NW, Albuquerque, NM 87105",
+        "best_for": "Route 66 steak diner on the west side",
+        "doctor": null,
+        "hours": "Monday to Saturday 7:00 AM to 9:00 PM; Sunday 7:00 AM to 3:00 PM",
+        "image_url": "https://assets.sagemenu.com/western-view-diner-and-steakhouse-albuquerque/gallery/gallery03-2.webp",
+        "insurance_accepted": null,
+        "languages": null,
+        "license_warning": null,
+        "limited_reviews": false,
+        "name": "Western View Diner & Steakhouse",
+        "phone": "(505) 836-2200",
+        "price_range": null,
+        "rank": 10,
+        "rating": 4.4,
+        "review_count": 1105,
+        "review_source": "Google",
+        "reviews": [
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "Google reviewers give Western View 4.4 stars across 1,105 reviews for a Route 66 steak diner on west Central Avenue that has served the same spot for more than 40 years."
+          },
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "Regulars praise the made from scratch gravy, the tortillas and the green chile sauce, though Sunday visits need to be early since the kitchen closes at 3 in the afternoon."
+          }
+        ],
+        "services": [
+          "Liver and onions",
+          "Chicken fried steak",
+          "Steaks smothered New Mexico style",
+          "Biscuits and gravy",
+          "Burgers",
+          "Enchilada plate",
+          "Breakfast",
+          "Meatloaf"
+        ],
+        "specialty": "American diner",
+        "website": null,
+        "why_it_ranks": "A 4.4 rating on 1,105 Google reviews for a Route 66 steak diner on west Central Avenue, known as Western View for more than 40 years, with breakfast from 7 in the morning and steaks at dinner.",
+        "years_experience": null
+      }
+    ],
+    "cat": "Restaurants and Hotels",
+    "keyword": "best diners albuquerque",
+    "ratings_pulled": "Google",
+    "slug": "best-diners-albuquerque"
+  }
+]

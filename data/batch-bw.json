@@ -1,0 +1,894 @@
+[
+  {
+    "businesses": [
+      {
+        "address": "800 Eubank Blvd NE, Albuquerque, NM 87123",
+        "best_for": "A classic diner breakfast in an owl shaped building",
+        "doctor": null,
+        "hours": "Monday to Thursday 7:30 AM to 8:00 PM; Friday to Saturday 7:00 AM to 8:30 PM; Sunday 7:00 AM to 5:00 PM",
+        "image_url": "https://images.familydestinationsguide.com/wp-content/uploads/2025/04/7b.-The-Owl-Cafe-Albuquerque.jpg",
+        "insurance_accepted": null,
+        "languages": null,
+        "license_warning": null,
+        "limited_reviews": false,
+        "name": "Owl Cafe",
+        "phone": "(505) 379-0577",
+        "price_range": "$$",
+        "rank": 1,
+        "rating": 4.3,
+        "review_count": 4477,
+        "review_source": "Google",
+        "reviews": [
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "Google reviewers give Owl Cafe 4.3 stars across 4,477 reviews, the most reviews of any cafe on this list, for a diner in an owl shaped building on Eubank Boulevard."
+          },
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "The diner serves breakfast, lunch and dinner every day, with chicken fried steak, green chile cheeseburgers, milkshakes and pancakes on the menu."
+          }
+        ],
+        "services": [
+          "Chicken fried steak",
+          "Chicken fried steak sandwich",
+          "Green chile cheeseburger",
+          "Carne adovada plate",
+          "Milkshakes",
+          "Biscuits and gravy",
+          "Owlchiladas",
+          "Pancakes"
+        ],
+        "specialty": "Diner",
+        "website": "https://www.owlcafenm.com/",
+        "why_it_ranks": "A 4.3 rating on 4,477 Google reviews, the most reviews of any cafe in Albuquerque.",
+        "years_experience": null
+      },
+      {
+        "address": "6909 Menaul Blvd NE Ste A, Albuquerque, NM 87110",
+        "best_for": "Hearty breakfast plates in Uptown",
+        "doctor": null,
+        "hours": "Monday to Friday 7:00 AM to 2:00 PM; Saturday to Sunday 7:00 AM to 2:30 PM",
+        "image_url": "https://www.petersonproperties.net/wp-content/uploads/2022/06/Photo-2-scaled.jpeg",
+        "insurance_accepted": null,
+        "languages": null,
+        "license_warning": null,
+        "limited_reviews": false,
+        "name": "Sunnyside Up Breakfast and Lunch Cafe",
+        "phone": "(505) 888-3447",
+        "price_range": "$",
+        "rank": 2,
+        "rating": 4.5,
+        "review_count": 3027,
+        "review_source": "Google",
+        "reviews": [
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "Google reviewers give Sunnyside Up 4.5 stars across 3,027 reviews, the second highest review count on this list, for a breakfast and lunch cafe in Uptown."
+          },
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "The cafe serves breakfast and lunch only, closing in the early afternoon, with pancakes, omelettes, eggs Benedict and fresh juices on the menu."
+          }
+        ],
+        "services": [
+          "Pancakes",
+          "Omelettes",
+          "Eggs Benedict",
+          "Avocado toast",
+          "Breakfast bowls",
+          "Skillets",
+          "Waffles",
+          "Fresh juices"
+        ],
+        "specialty": "Breakfast and lunch cafe",
+        "website": "https://www.sunnysideupabq.com/",
+        "why_it_ranks": "A 4.5 rating on 3,027 Google reviews for a breakfast and lunch cafe in Uptown.",
+        "years_experience": null
+      },
+      {
+        "address": "1502 4th St SW, Albuquerque, NM 87102",
+        "best_for": "Old school New Mexican breakfast and coffee",
+        "doctor": null,
+        "hours": "Monday to Friday 7:30 AM to 3:00 PM; Saturday 7:30 AM to 2:30 PM; Sunday Closed",
+        "image_url": "https://newmexiconomad.com/wp-content/uploads/2024/01/Barelas-Coffee-House-breakfast-burrito-green.jpg",
+        "insurance_accepted": null,
+        "languages": null,
+        "license_warning": null,
+        "limited_reviews": false,
+        "name": "Barelas Coffee House",
+        "phone": "(505) 843-7577",
+        "price_range": "$$",
+        "rank": 3,
+        "rating": 4.6,
+        "review_count": 2205,
+        "review_source": "Google",
+        "reviews": [
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "Google reviewers give Barelas Coffee House 4.6 stars across 2,198 reviews for a coffee house on 4th Street serving New Mexican breakfast and lunch."
+          },
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "The menu runs on breakfast burritos, huevos rancheros, carne adovada enchiladas, posole and menudo, with homemade tortillas and red and green chile."
+          }
+        ],
+        "services": [
+          "Breakfast burritos",
+          "Huevos rancheros",
+          "Carne adovada enchiladas",
+          "Posole",
+          "Menudo",
+          "Homemade tortillas",
+          "Red chile",
+          "Green chile"
+        ],
+        "specialty": "Coffee house",
+        "website": "https://barelas-coffee-house.site/",
+        "why_it_ranks": "A 4.6 rating on 2,205 Google reviews for a coffee house on 4th Street serving New Mexican breakfast.",
+        "years_experience": null
+      },
+      {
+        "address": "2056 Central Ave SW, Albuquerque, NM 87104",
+        "best_for": "Big breakfasts and coffee in Old Town",
+        "doctor": null,
+        "hours": "Daily 7:00 AM to 2:00 PM",
+        "image_url": "https://images.familydestinationsguide.com/wp-content/uploads/2025/12/8a.-Central-Grill-and-Coffee-House-Albuquerque.jpg",
+        "insurance_accepted": null,
+        "languages": null,
+        "license_warning": null,
+        "limited_reviews": false,
+        "name": "Central Grill and Coffee House",
+        "phone": "(505) 554-1424",
+        "price_range": "$",
+        "rank": 4,
+        "rating": 4.6,
+        "review_count": 2083,
+        "review_source": "Google",
+        "reviews": [
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "Google reviewers give Central Grill and Coffee House 4.6 stars across 2,083 reviews for a breakfast grill and coffee house in Old Town."
+          },
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "The grill serves breakfast all day, with pancakes, breakfast burritos, huevos rancheros and burgers, plus a full espresso coffee bar and a drive thru."
+          }
+        ],
+        "services": [
+          "Pancakes",
+          "Apple Brie pancake",
+          "Breakfast burritos",
+          "Huevos rancheros",
+          "Burgers",
+          "Breakfast served all day",
+          "Drive thru",
+          "Catering"
+        ],
+        "specialty": "Breakfast and lunch grill",
+        "website": "https://centralgrillandcoffeehouse.com",
+        "why_it_ranks": "A 4.6 rating on 2,083 Google reviews for a breakfast grill and coffee house in Old Town.",
+        "years_experience": null
+      },
+      {
+        "address": "2111 Church St NW, Albuquerque, NM 87104",
+        "best_for": "New Mexican food in a 1700s adobe by the plaza",
+        "doctor": null,
+        "hours": "Monday Closed; Tuesday to Saturday 8:00 AM to 9:00 PM; Sunday 8:00 AM to 4:00 PM",
+        "image_url": "https://upload.wikimedia.org/wikipedia/commons/a/a6/Church_Street_Cafe_-_panoramio.jpg",
+        "insurance_accepted": null,
+        "languages": null,
+        "license_warning": null,
+        "limited_reviews": false,
+        "name": "Church Street Cafe",
+        "phone": "(505) 247-8522",
+        "price_range": null,
+        "rank": 5,
+        "rating": 4.3,
+        "review_count": 3477,
+        "review_source": "Google",
+        "reviews": [
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "Google reviewers give Church Street Cafe 4.3 stars across 3,477 reviews for a cafe in a 1700s adobe building by the Old Town plaza."
+          },
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "The cafe serves New Mexican food all day, with enchiladas, posole, chile con queso, fajitas and natillas, plus patio dining when the weather is kind."
+          }
+        ],
+        "services": [
+          "Enchiladas",
+          "Posole",
+          "Chile con queso",
+          "Fried ice cream",
+          "Natillas",
+          "Fajitas",
+          "Patio dining",
+          "Blueberry pancakes"
+        ],
+        "specialty": "New Mexican restaurant",
+        "website": "https://churchstreetcafe.com",
+        "why_it_ranks": "A 4.3 rating on 3,477 Google reviews for a cafe in a 1700s adobe by the Old Town plaza.",
+        "years_experience": null
+      },
+      {
+        "address": "600 Central Ave SE Ste A, Albuquerque, NM 87102",
+        "best_for": "Brunch and the Croque Madame downtown",
+        "doctor": null,
+        "hours": "Tuesday to Sunday 8:00 AM to 2:00 PM; Monday Closed",
+        "image_url": "https://assets.simpleviewinc.com/simpleview/image/upload/c_fill,h_652,q_75,w_977/v1/clients/albuquerque/_DSC0062_ce75fcaf-0cd5-463c-b981-bf741dd754fa.jpg",
+        "insurance_accepted": null,
+        "languages": null,
+        "license_warning": null,
+        "limited_reviews": false,
+        "name": "The Grove Cafe & Market",
+        "phone": "(505) 248-9800",
+        "price_range": "$$",
+        "rank": 6,
+        "rating": 4.5,
+        "review_count": 2352,
+        "review_source": "Google",
+        "reviews": [
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "Google reviewers give The Grove Cafe and Market 4.5 stars across 2,352 reviews for a counter service cafe and market downtown."
+          },
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "The cafe serves breakfast and brunch until 2 PM, with the Grove BLT, Croque Madame, Lemon Herb Turkey and a Classic Scramble among the plates on the menu."
+          }
+        ],
+        "services": [
+          "Grove BLT",
+          "Lemon Herb Turkey",
+          "The Beef",
+          "Italian",
+          "House Mozzarella",
+          "Croque Madame",
+          "Classic Scramble",
+          "Fancy Breakfast Sandwich"
+        ],
+        "specialty": "Counter service cafe and market with all day breakfast",
+        "website": "https://thegrovecafemarket.com",
+        "why_it_ranks": "A 4.5 rating on 2,352 Google reviews for a counter service cafe and market downtown.",
+        "years_experience": null
+      },
+      {
+        "address": "413 2nd St SW, Albuquerque, NM 87102",
+        "best_for": "Art filled Downtown cafe and Aztec Latte",
+        "doctor": null,
+        "hours": "Monday to Sunday 7:00 AM to 7:00 PM",
+        "image_url": "https://media.jorts.horse/horse-media/media_attachments/files/111/666/366/377/643/514/original/c8c4983439cd1517.jpg",
+        "insurance_accepted": null,
+        "languages": null,
+        "license_warning": null,
+        "limited_reviews": false,
+        "name": "Zendo Coffee",
+        "phone": "(505) 926-1636",
+        "price_range": "$1 to $10",
+        "rank": 7,
+        "rating": 4.7,
+        "review_count": 1392,
+        "review_source": "Google",
+        "reviews": [
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "Google reviewers give Zendo Coffee 4.7 stars across 1,381 reviews, the highest rating on this list, for a Downtown coffee shop and art gallery."
+          },
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "The shop pours locally roasted coffee, with the Aztec Latte and the Zia Latte as house drinks, plus pour over coffee, espresso drinks, organic baked goods and bagels."
+          }
+        ],
+        "services": [
+          "Aztec Latte",
+          "Zia Latte",
+          "Pour over coffee",
+          "Espresso drinks",
+          "Organic baked goods",
+          "Bagels",
+          "Breakfast burritos",
+          "Tea"
+        ],
+        "specialty": "Art gallery cafe with locally roasted coffee",
+        "website": "zendocoffee.com",
+        "why_it_ranks": "A 4.7 rating on 1,392 Google reviews, the highest rating on this list, for a Downtown coffee shop and art gallery.",
+        "years_experience": null
+      },
+      {
+        "address": "2711 4th St NW, Albuquerque, NM 87107",
+        "best_for": "Red chile and carne adovada since 1963",
+        "doctor": null,
+        "hours": "Monday to Thursday 11:00 AM to 3:00 PM; Friday to Saturday 11:00 AM to 5:00 PM; Sunday Closed",
+        "image_url": "https://abqmom.com/wp-content/uploads/2025/12/IMG_5489-scaled.jpg",
+        "insurance_accepted": null,
+        "languages": null,
+        "license_warning": null,
+        "limited_reviews": false,
+        "name": "Mary & Tito's Cafe",
+        "phone": "(505) 344-6266",
+        "price_range": "$",
+        "rank": 8,
+        "rating": 4.5,
+        "review_count": 1913,
+        "review_source": "Google",
+        "reviews": [
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "Google reviewers give Mary & Tito's Cafe 4.5 stars across 1,904 reviews for a New Mexican cafe on 4th Street in the North Valley."
+          },
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "The cafe has served New Mexican food since 1963, with burritos, carne adovada, chicken stuffed sopapilla, chicharrones and chile queso on the menu."
+          }
+        ],
+        "services": [
+          "Burritos",
+          "Carne adovada",
+          "Chicken stuffed sopapilla",
+          "Chicharrones",
+          "Chile queso",
+          "Red chile",
+          "Green chile",
+          "Takeout"
+        ],
+        "specialty": "New Mexican cafe",
+        "website": null,
+        "why_it_ranks": "A 4.5 rating on 1,913 Google reviews for a New Mexican cafe serving red chile since 1963.",
+        "years_experience": null
+      },
+      {
+        "address": "10700 Corrales Rd, Albuquerque, NM 87114",
+        "best_for": "All day breakfast and a big patio in Corrales",
+        "doctor": null,
+        "hours": "Monday to Saturday 7:00 AM to 10:00 PM; Sunday 7:00 AM to 9:00 PM",
+        "image_url": "https://b4385483.smushcdn.com/4385483/wp-content/uploads/2017/05/FlyingStar26-scaled.jpeg?lossy=2&strip=1&webp=1",
+        "insurance_accepted": null,
+        "languages": null,
+        "license_warning": null,
+        "limited_reviews": false,
+        "name": "Flying Star Cafe",
+        "phone": "(505) 938-4717",
+        "price_range": "$$",
+        "rank": 9,
+        "rating": 4.2,
+        "review_count": 3010,
+        "review_source": "Google",
+        "reviews": [
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "Google reviewers give Flying Star Cafe in Corrales 4.2 stars across 3,010 reviews, the highest review count of any Flying Star location."
+          },
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "The cafe serves breakfast, lunch and dinner, with a full bakery case, pies, salads and coffee, and a big patio shaded by trees."
+          }
+        ],
+        "services": [
+          "Breakfast",
+          "Lunch",
+          "Dinner",
+          "Bakery",
+          "Pies",
+          "Coffee",
+          "Salads",
+          "Takeout"
+        ],
+        "specialty": "Local cafe chain",
+        "website": "https://www.flyingstarcafe.com/locations/corrales/",
+        "why_it_ranks": "A 4.2 rating on 3,010 Google reviews for the Corrales location of a local cafe chain.",
+        "years_experience": null
+      },
+      {
+        "address": "4316 The 25 Way, Albuquerque, NM 87109",
+        "best_for": "All day brunch and French American comfort food",
+        "doctor": null,
+        "hours": "Daily 7:00 AM to 9:00 PM",
+        "image_url": "https://secure.meetupstatic.com/photos/event/2/9/6/0/highres_532090592.jpeg",
+        "insurance_accepted": null,
+        "languages": null,
+        "license_warning": null,
+        "limited_reviews": false,
+        "name": "Mimi's Cafe",
+        "phone": "(505) 341-0300",
+        "price_range": null,
+        "rank": 10,
+        "rating": 4.2,
+        "review_count": 2691,
+        "review_source": "Google",
+        "reviews": [
+          {
+            "text": "Google reviewers praise the all day brunch and French American comfort food, with breakfast, lunch and dinner on the menu from morning to night.",
+            "source": "Google",
+            "summary": true
+          },
+          {
+            "text": "Reviewers call the room a comfortable neighborhood cafe and say the long hours suit both an early breakfast and a late dinner.",
+            "source": "Google",
+            "summary": true
+          }
+        ],
+        "services": [
+          "All day brunch",
+          "Strawberry French toast",
+          "Omelets",
+          "French American comfort food",
+          "Lunch",
+          "Dinner",
+          "Desserts",
+          "Reservations"
+        ],
+        "specialty": "French American cafe and bistro",
+        "website": "https://www.mimiscafe.com/locations/albuquerque/",
+        "why_it_ranks": "A 4.2 rating on 2,691 Google reviews for a French American cafe on The 25 Way, open daily from 7 in the morning to 9 at night.",
+        "years_experience": null
+      }
+    ],
+    "cat": "Restaurants and Hotels",
+    "keyword": "best cafe in albuquerque",
+    "ratings_pulled": "Google",
+    "slug": "best-cafe-in-albuquerque"
+  },
+  {
+    "businesses": [
+      {
+        "address": "3600 Osuna Rd NE Ste 110, Albuquerque, NM 87109",
+        "best_for": "Top rated service with evening and Saturday hours",
+        "doctor": null,
+        "hours": "Monday to Friday 7:00 AM to 7:00 PM; Saturday 8:00 AM to 5:00 PM; Sunday Closed",
+        "image_url": "https://insightpest.com/wp-content/uploads/2026/07/IMG_3741-optimized.webp",
+        "insurance_accepted": null,
+        "languages": null,
+        "license_warning": null,
+        "limited_reviews": false,
+        "name": "Insight Pest Control Albuquerque",
+        "phone": "(505) 531-8458",
+        "price_range": null,
+        "rank": 1,
+        "rating": 4.9,
+        "review_count": 3221,
+        "review_source": "Google",
+        "reviews": [
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "Google reviewers give Insight Pest Control Albuquerque 4.9 stars across 3,221 reviews, the most reviews of any 4.9 rated pest control company in Albuquerque."
+          },
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "The company treats ants, spiders, termites, rodents, cockroaches, mosquitoes and bed bugs, with evening hours on weekdays and Saturday hours."
+          }
+        ],
+        "services": [
+          "Ant control",
+          "Spider control",
+          "Termite control",
+          "Rodent control",
+          "Cockroach control",
+          "Mosquito control",
+          "Bed bug control",
+          "Flying insect control"
+        ],
+        "specialty": "Pest control service",
+        "website": "https://insightpest.com/albuquerque",
+        "why_it_ranks": "A 4.9 rating on 3,221 Google reviews, the most reviews of any 4.9 rated pest control company in Albuquerque.",
+        "years_experience": null
+      },
+      {
+        "address": "109 Veranda Rd NW, Albuquerque, NM 87107",
+        "best_for": "Most reviewed pest control company in Albuquerque",
+        "doctor": null,
+        "hours": "Monday to Friday 7:00 AM to 6:00 PM; Saturday 7:00 AM to 1:00 PM; Sunday Closed",
+        "image_url": "https://img4.cleaners10.com/665/219/1621572686652190.jpg",
+        "insurance_accepted": null,
+        "languages": null,
+        "license_warning": null,
+        "limited_reviews": false,
+        "name": "Polaris Pest Control",
+        "phone": "(505) 576-8584",
+        "price_range": null,
+        "rank": 2,
+        "rating": 4.7,
+        "review_count": 3940,
+        "review_source": "Google",
+        "reviews": [
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "Google reviewers give Polaris Pest Control 4.7 stars across 3,931 reviews, the most reviews of any pest control company in Albuquerque."
+          },
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "The company is the new name for Greenway Pest Solutions, with the same team, and it treats ants, bees and wasps, bed bugs, fleas and ticks, mosquitoes and termites."
+          }
+        ],
+        "services": [
+          "Ant control",
+          "Bee and wasp removal",
+          "Bed bug control",
+          "Flea and tick control",
+          "Mosquito control",
+          "Termite control",
+          "Weed control",
+          "Bird control"
+        ],
+        "specialty": "Pest control service",
+        "website": "https://polarispestcontrol.com",
+        "why_it_ranks": "A 4.7 rating on 3,940 Google reviews, the most reviews of any pest control company in Albuquerque.",
+        "years_experience": null
+      },
+      {
+        "address": "3220 Candelaria Rd NE, Albuquerque, NM 87107",
+        "best_for": "National brand with 24 hour service",
+        "doctor": null,
+        "hours": "Open 24 hours",
+        "image_url": "https://albuquerquerecycling.net/img/orkin-pest-control-in-duke-city-industrial-albuquerque.jpg",
+        "insurance_accepted": null,
+        "languages": null,
+        "license_warning": null,
+        "limited_reviews": false,
+        "name": "Orkin",
+        "phone": "(575) 518-7016",
+        "price_range": null,
+        "rank": 3,
+        "rating": 4.7,
+        "review_count": 1942,
+        "review_source": "Google",
+        "reviews": [
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "Google reviewers give Orkin 4.7 stars across 1,942 reviews for the national brand's Albuquerque branch on Candelaria Road."
+          },
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "The branch offers same or next day service and answers the phone around the clock, covering homes and businesses across Albuquerque and nearby towns."
+          }
+        ],
+        "services": [
+          "General pest control",
+          "Termite control",
+          "Mosquito control",
+          "Rodent control",
+          "Bed bug control",
+          "Cockroach control",
+          "Ant control",
+          "Commercial pest control"
+        ],
+        "specialty": "Pest control service",
+        "website": "https://www.orkin.com/locations/new-mexico-nm/albuquerque-pest-control/branch-886",
+        "why_it_ranks": "A 4.7 rating on 1,942 Google reviews for a national brand with a branch on Candelaria Road and service around the clock.",
+        "years_experience": null
+      },
+      {
+        "address": "5130 2nd St NW, Albuquerque, NM 87107",
+        "best_for": "Roaches, scorpions and next day visits",
+        "doctor": null,
+        "hours": "Monday to Friday 8:00 AM to 5:00 PM; Saturday 8:00 AM to 12:00 PM; Sunday Closed",
+        "image_url": "https://lh5.googleusercontent.com/p/AF1QipMpcOYx6ZdFeoCvNOCxOvPSEW5xLO2V7wPi_ySC=w375-h500-k-no",
+        "insurance_accepted": null,
+        "languages": null,
+        "license_warning": null,
+        "limited_reviews": false,
+        "name": "Preventive Pest Control - Albuquerque",
+        "phone": "(505) 792-8380",
+        "price_range": null,
+        "rank": 4,
+        "rating": 4.8,
+        "review_count": 1290,
+        "review_source": "Google",
+        "reviews": [
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "Google reviewers give Preventive Pest Control - Albuquerque 4.8 stars across 1,290 reviews for a local company on 2nd Street."
+          },
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "The company focuses on stopping pests from getting back in, with general pest control, termite control and lawn and weed control, and reviewers note roach and scorpion work and next day visits."
+          }
+        ],
+        "services": [
+          "General pest control",
+          "Termite control",
+          "Lawn and weed control",
+          "Ant control",
+          "Roach control",
+          "Scorpion control",
+          "Rodent control",
+          "Mosquito control"
+        ],
+        "specialty": "Pest control service",
+        "website": null,
+        "why_it_ranks": "A 4.8 rating on 1,290 Google reviews for a local company on 2nd Street.",
+        "years_experience": null
+      },
+      {
+        "address": "2835 Pan American Fwy NE Ste H, Albuquerque, NM 87107",
+        "best_for": "Regular quarterly treatments for the whole home",
+        "doctor": null,
+        "hours": "Monday to Friday 8:00 AM to 6:00 PM",
+        "image_url": "https://images.cdn.manheim.com/20250109203851-0d1be03b-7302-4020-b895-4917f6b5948c.jpg",
+        "insurance_accepted": null,
+        "languages": null,
+        "license_warning": null,
+        "limited_reviews": false,
+        "name": "HomeTeam Pest Defense",
+        "phone": "(505) 265-1113",
+        "price_range": null,
+        "rank": 5,
+        "rating": 4.9,
+        "review_count": 1001,
+        "review_source": "Google",
+        "reviews": [
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "Google reviewers give HomeTeam Pest Defense 4.9 stars across 1,001 reviews for the national company's branch on Pan American Freeway."
+          },
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "The company works on a regular quarterly schedule, with general pest control, termite control and mosquito control for homes across Albuquerque."
+          }
+        ],
+        "services": [
+          "General pest control",
+          "Termite control",
+          "Mosquito control",
+          "Ant control",
+          "Spider control",
+          "Rodent control",
+          "Cockroach control",
+          "Scorpion control"
+        ],
+        "specialty": "Pest control service",
+        "website": "https://pestdefense.com/albuquerque",
+        "why_it_ranks": "A 4.9 rating on 1,001 Google reviews for a national company with a branch on Pan American Freeway.",
+        "years_experience": null
+      },
+      {
+        "address": "2315 San Pedro Dr NE Ste F-8, Albuquerque, NM 87110",
+        "best_for": "Highly rated pest control with commercial experience",
+        "doctor": null,
+        "hours": null,
+        "image_url": "https://s3-media0.fl.yelpcdn.com/bphoto/d48pEasCD27pWEvymCGUTg/l.jpg",
+        "insurance_accepted": null,
+        "languages": null,
+        "license_warning": null,
+        "limited_reviews": false,
+        "name": "EnviroGuard Pest Control",
+        "phone": "(505) 532-2353",
+        "price_range": null,
+        "rank": 6,
+        "rating": 4.9,
+        "review_count": 689,
+        "review_source": "Google",
+        "reviews": [
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "Google reviewers give EnviroGuard Pest Control 4.9 stars across 685 reviews, one of the highest ratings on this list."
+          },
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "The company works in commercial pest control as well as homes, with a focus on food processing plants alongside residential and mosquito work."
+          }
+        ],
+        "services": [
+          "General pest control",
+          "Mosquito control",
+          "Commercial pest control",
+          "Food processing pest control",
+          "Termite control",
+          "Rodent control"
+        ],
+        "specialty": "Pest control service",
+        "website": "https://envirogpc.com",
+        "why_it_ranks": "A 4.9 rating on 689 Google reviews, the sixth highest score on this list.",
+        "years_experience": null
+      },
+      {
+        "address": "228 Candelaria Rd NW, Albuquerque, NM 87107",
+        "best_for": "Scorpion control and the Scorpion Wall",
+        "doctor": null,
+        "hours": null,
+        "image_url": "https://s3-media3.fl.yelpcdn.com/bphoto/yuVD2ekyCbDXAoeyTKswvA/l.jpg",
+        "insurance_accepted": null,
+        "languages": null,
+        "license_warning": null,
+        "limited_reviews": false,
+        "name": "Bulwark Exterminating",
+        "phone": "(888) 590-3502",
+        "price_range": null,
+        "rank": 7,
+        "rating": 4.9,
+        "review_count": 627,
+        "review_source": "Google",
+        "reviews": [
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "Google reviewers give Bulwark Exterminating 4.9 stars across 609 reviews for the family company's Albuquerque office on Candelaria Road."
+          },
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "The company started in 1999 and offers general pest control, termite control, mosquito control, scorpion control and its Scorpion Wall coating, with a technician out within 24 to 48 hours for most requests."
+          }
+        ],
+        "services": [
+          "General pest control",
+          "Termite control",
+          "Mosquito control",
+          "Scorpion control",
+          "Scorpion Wall",
+          "Rodent control"
+        ],
+        "specialty": "Pest control service",
+        "website": "https://bulwarkpestcontrol.com",
+        "why_it_ranks": "A 4.9 rating on 627 Google reviews for a family company founded in 1999.",
+        "years_experience": null
+      },
+      {
+        "address": "7100 Osuna Rd NE, Albuquerque, NM 87109",
+        "best_for": "Green pest control from a company in business since 1986",
+        "doctor": null,
+        "hours": "Monday to Thursday 9:00 AM to 5:00 PM; Friday 9:00 AM to 4:00 PM; Saturday and Sunday Closed",
+        "image_url": "https://assets.sagemenu.com/a-extreme-services-green-pest-management-albuquerque-3/gallery/gallery04-2.webp",
+        "insurance_accepted": null,
+        "languages": null,
+        "license_warning": null,
+        "limited_reviews": false,
+        "name": "A-Extreme Services Green Pest Management",
+        "phone": "(505) 922-0066",
+        "price_range": null,
+        "rank": 8,
+        "rating": 5.0,
+        "review_count": 539,
+        "review_source": "Google",
+        "reviews": [
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "Google reviewers give A-Extreme Services Green Pest Management a perfect 5.0 stars across 535 reviews, the only perfect rating on this list."
+          },
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "The Albuquerque company has worked in green pest management since 1986, using eco friendly treatments for ants, spiders, rodents, termites and cockroaches."
+          }
+        ],
+        "services": [
+          "Green pest control",
+          "Ant control",
+          "Spider control",
+          "Rodent control",
+          "Termite control",
+          "Cockroach control",
+          "Mosquito control",
+          "Wasp control"
+        ],
+        "specialty": "Green pest management",
+        "website": "https://albuquerquepestcontrolaes.com/",
+        "why_it_ranks": "A perfect 5.0 rating on 539 Google reviews, the only perfect rating on this list, for a local green pest control company in business since 1986.",
+        "years_experience": null
+      },
+      {
+        "address": "3816 Academy Pkwy NE, Albuquerque, NM 87109",
+        "best_for": "Termite control from a national brand",
+        "doctor": null,
+        "hours": "Open 24 hours",
+        "image_url": null,
+        "insurance_accepted": null,
+        "languages": null,
+        "license_warning": null,
+        "limited_reviews": false,
+        "name": "Terminix",
+        "phone": "(505) 297-1453",
+        "price_range": null,
+        "rank": 9,
+        "rating": 4.5,
+        "review_count": 773,
+        "review_source": "Google",
+        "reviews": [
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "Google reviewers give Terminix 4.5 stars across 773 reviews for the national brand's branch on Academy Parkway."
+          },
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "The branch offers termite control, general pest control, mosquito control, bed bug control and rodent control, with service around the clock."
+          }
+        ],
+        "services": [
+          "General pest control",
+          "Termite control",
+          "Mosquito control",
+          "Bed bug control",
+          "Rodent control",
+          "Cockroach control",
+          "Ant control",
+          "Wildlife control"
+        ],
+        "specialty": "Pest control service",
+        "website": "https://www.terminix.com",
+        "why_it_ranks": "A 4.5 rating on 773 Google reviews for a national brand with a branch on Academy Parkway.",
+        "years_experience": null
+      },
+      {
+        "address": "7921 Lorraine Ct NE, Albuquerque, NM 87113",
+        "best_for": "Pest and termite control from a national brand",
+        "doctor": null,
+        "hours": null,
+        "image_url": null,
+        "insurance_accepted": null,
+        "languages": null,
+        "license_warning": null,
+        "limited_reviews": false,
+        "name": "Truly Nolen Pest & Termite Control",
+        "phone": "(505) 856-9565",
+        "price_range": null,
+        "rank": 10,
+        "rating": 4.7,
+        "review_count": 556,
+        "review_source": "Google",
+        "reviews": [
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "Google reviewers give Truly Nolen Pest & Termite Control 4.7 stars across 556 reviews for the national company's branch on Lorraine Court."
+          },
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "The branch offers general pest control, termite control, rodent control, mosquito control and bed bug control for homes and businesses across Albuquerque."
+          }
+        ],
+        "services": [
+          "General pest control",
+          "Termite control",
+          "Rodent control",
+          "Mosquito control",
+          "Bed bug control",
+          "Ant control",
+          "Cockroach control",
+          "Commercial pest control"
+        ],
+        "specialty": "Pest and termite control",
+        "website": "https://trulynolen.com/locations/NM/Albuquerque/Albuquerque.asp",
+        "why_it_ranks": "A 4.7 rating on 556 Google reviews for a national company with a branch on Lorraine Court.",
+        "years_experience": null
+      }
+    ],
+    "cat": "Home Services",
+    "keyword": "best pest control albuquerque",
+    "ratings_pulled": "Google",
+    "slug": "best-pest-control-albuquerque"
+  }
+]
