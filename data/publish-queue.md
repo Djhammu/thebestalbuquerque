@@ -2,42 +2,42 @@
 
 - Raw keywords in the list: **2060** (matches the user's Google Sheet albuquerque_refined_keywords, verified 2026-11-29 — identical lists)
 - Canonical pages after dedup: **814**
-- Already published (done): **122**
-- Still to publish (queued): **979**
+- Already published (done): **182**
+- Still to publish (queued): **919**
 - Skipped: **5**
 
 ## Pages per category
 
 | Category | Total | Done | Queued |
 |---|---:|---:|---:|
-| Doctors and Health | 124 | 57 | 64 |
-| Legal Services | 63 | 5 | 58 |
-| Home Services | 119 | 5 | 114 |
-| Cars and Dealerships | 55 | 4 | 51 |
+| Doctors and Health | 124 | 65 | 56 |
+| Legal Services | 63 | 9 | 54 |
+| Home Services | 119 | 9 | 110 |
+| Cars and Dealerships | 55 | 5 | 50 |
 | Trucks and Commercial Vehicles | 33 | 4 | 28 |
-| Restaurants and Hotels | 305 | 32 | 272 |
-| Real Estate | 32 | 2 | 30 |
-| Financial Services | 37 | 1 | 36 |
-| Beauty and Wellness | 77 | 2 | 75 |
-| Shopping and Gifts | 69 | 6 | 63 |
-| Education | 46 | 0 | 46 |
-| Business Services | 47 | 1 | 46 |
+| Restaurants and Hotels | 305 | 66 | 238 |
+| Real Estate | 32 | 3 | 29 |
+| Financial Services | 37 | 2 | 35 |
+| Beauty and Wellness | 77 | 4 | 73 |
+| Shopping and Gifts | 69 | 8 | 61 |
+| Education | 46 | 1 | 45 |
+| Business Services | 47 | 2 | 45 |
 | Pets and Animals | 32 | 1 | 31 |
-| Events and Entertainment | 32 | 2 | 30 |
+| Events and Entertainment | 32 | 3 | 29 |
 | Other Services | 35 | 0 | 35 |
 
 ## First 10 queued pages (publishing order)
 
 1. **best dentist albuquerque journal** (`best-dentist-albuquerque-journal`) — Doctors and Health
-2. **best clinical psychologists in albuquerque** (`best-clinical-psychologists-in-albuquerque`) — Doctors and Health
-3. **best clinical psychology in albuquerque** (`best-clinical-psychology-in-albuquerque`) — Doctors and Health
-4. **best counseling albuquerque** (`best-counseling-albuquerque`) — Doctors and Health
-5. **best counselors in albuquerque** (`best-counselors-in-albuquerque`) — Doctors and Health
-6. **best critical care specialists in albuquerque** (`best-critical-care-specialists-in-albuquerque`) — Doctors and Health
-7. **best dental care albuquerque** (`best-dental-care-albuquerque`) — Doctors and Health
-8. **best dental implants albuquerque** (`best-dental-implants-albuquerque`) — Doctors and Health
-9. **best dental in albuquerque** (`best-dental-in-albuquerque`) — Doctors and Health
-10. **best dental office albuquerque** (`best-dental-office-albuquerque`) — Doctors and Health
+2. **best clinical psychology in albuquerque** (`best-clinical-psychology-in-albuquerque`) — Doctors and Health
+3. **best counseling albuquerque** (`best-counseling-albuquerque`) — Doctors and Health
+4. **best counselors in albuquerque** (`best-counselors-in-albuquerque`) — Doctors and Health
+5. **best critical care specialists in albuquerque** (`best-critical-care-specialists-in-albuquerque`) — Doctors and Health
+6. **best dental care albuquerque** (`best-dental-care-albuquerque`) — Doctors and Health
+7. **best dental implants albuquerque** (`best-dental-implants-albuquerque`) — Doctors and Health
+8. **best dental in albuquerque** (`best-dental-in-albuquerque`) — Doctors and Health
+9. **best dental office albuquerque** (`best-dental-office-albuquerque`) — Doctors and Health
+10. **best dental practice albuquerque** (`best-dental-practice-albuquerque`) — Doctors and Health
 
 ## Notes
 
