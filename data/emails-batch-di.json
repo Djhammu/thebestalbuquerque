@@ -1,0 +1,114 @@
+[
+  {
+    "keyword": "best vet in albuquerque",
+    "slug": "best-vet-in-albuquerque",
+    "businesses": [
+      {
+        "name": "Manzano Animal Clinic",
+        "email": "manzano@nvanet.com",
+        "source": "own website"
+      },
+      {
+        "name": "Taylor Ranch Veterinary Hospital",
+        "email": "info@taylorranchveterinaryhospital.com",
+        "source": "own website"
+      },
+      {
+        "name": "Aztec Animal Clinic",
+        "email": "comm@aztecanimalclinic.com",
+        "source": "own website (careers page) + ThreeBestRated"
+      },
+      {
+        "name": "ABQ Pet Care Hospital",
+        "email": "abqpetcare@nva.com",
+        "source": "own website"
+      },
+      {
+        "name": "TLC Pet Hospital",
+        "email": "receptiondesk@tlcpethospital.net",
+        "source": "own website"
+      },
+      {
+        "name": "Blue Cross Animal Clinic",
+        "email": "bluecrossanimalclinic@gmail.com",
+        "source": "own website"
+      },
+      {
+        "name": "Valley Vetco",
+        "email": "info@valleyvetcopets.com",
+        "source": "own website"
+      },
+      {
+        "name": "ABQ Spay and Neuter",
+        "email": "info@abqspayneuter.com",
+        "source": "own website"
+      },
+      {
+        "name": "Rio Bravo Veterinary Hospital",
+        "email": "reception@riobravovet.com",
+        "source": "own website"
+      },
+      {
+        "name": "4 Paws Animal Clinic",
+        "email": "4pawspethosp@gmail.com",
+        "source": "Animal Protection New Mexico resource guide (Jan 2021)"
+      }
+    ]
+  },
+  {
+    "keyword": "best orthodontist in albuquerque",
+    "slug": "best-orthodontist-in-albuquerque",
+    "businesses": [
+      {
+        "name": "Success Smiles Orthodontics",
+        "email": "info@successsmiles.com",
+        "source": "ThreeBestRated"
+      },
+      {
+        "name": "Smiles For Kids Dentistry & Orthodontics, East",
+        "email": null,
+        "source": null
+      },
+      {
+        "name": "Straightline Orthodontics",
+        "email": null,
+        "source": null
+      },
+      {
+        "name": "ABQ Orthodontics",
+        "email": "nmbraces@gmail.com",
+        "source": "own website"
+      },
+      {
+        "name": "Haltom Orthodontics",
+        "email": "accounts@haltomorthodontics.com",
+        "source": "ThreeBestRated"
+      },
+      {
+        "name": "Dunn Orthodontics",
+        "email": null,
+        "source": null
+      },
+      {
+        "name": "Dr. Dana Casaus",
+        "email": null,
+        "source": null
+      },
+      {
+        "name": "Dr. Monica Boehmer",
+        "email": "smileteam@boehmerdds.com",
+        "source": "own website"
+      },
+      {
+        "name": "Padilla Dentistry & Orthodontics",
+        "email": "info@padilladental.com",
+        "source": "own website (privacy policy page)"
+      },
+      {
+        "name": "Mohr Orthodontics",
+        "email": null,
+        "source": null
+      }
+    ]
+  }
+]

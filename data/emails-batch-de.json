@@ -1,0 +1,114 @@
+[
+ {
+  "keyword": "best hair salon albuquerque",
+  "slug": "best-hair-salon-albuquerque",
+  "businesses": [
+   {
+    "name": "Lavish Hair Lounge",
+    "email": "hello@lavishhairlounge.com",
+    "source": "own website (lavishhairlounge.com homepage JSON-LD)"
+   },
+   {
+    "name": "Casa Verde Salon Spa",
+    "email": "casaverdesalonspa@gmail.com",
+    "source": "own website (casaverdesalonspa.com)"
+   },
+   {
+    "name": "Ella Rose Hair Boutique",
+    "email": "hello@ellaroseboutique.com",
+    "source": "own website (ellarosehairboutique.com new-clients page)"
+   },
+   {
+    "name": "ALT SALON",
+    "email": "info@altsalon.com",
+    "source": "own website (altsalon.com)"
+   },
+   {
+    "name": "Roots Salon",
+    "email": "sarakay82@gmail.com",
+    "source": "own website (rootsabq.com FAQs page, only published email)"
+   },
+   {
+    "name": "Moxi Hair Studio",
+    "email": "moxi@moxievo.com",
+    "source": "own website (moxievo.com contact page)"
+   },
+   {
+    "name": "Craft Hair Studio",
+    "email": "crafthairstudio@gmail.com",
+    "source": "own website (crafthairstudio.com)"
+   },
+   {
+    "name": "Lorenco's Salon",
+    "email": null,
+    "source": null
+   },
+   {
+    "name": "Alternate Styles Hair Extension Supply and Salon",
+    "email": null,
+    "source": null
+   },
+   {
+    "name": "Sergio's Hair Studio",
+    "email": null,
+    "source": null
+   }
+  ]
+ },
+ {
+  "keyword": "best med spa in albuquerque",
+  "slug": "best-med-spa-in-albuquerque",
+  "businesses": [
+   {
+    "name": "AlluraDerm MD Med Spa",
+    "email": "info@alluraderm.com",
+    "source": "ThreeBestRated (threebestrated.com med-spa-in-albuquerque-nm)"
+   },
+   {
+    "name": "LaserAway Albuquerque",
+    "email": null,
+    "source": null
+   },
+   {
+    "name": "Chrome Aesthetics Spa",
+    "email": "betweenuandmespa@gmail.com",
+    "source": "own website (chromeaestheticsspa.com)"
+   },
+   {
+    "name": "Flawless Med Spa & Wellness",
+    "email": "info@stayflawless.com",
+    "source": "PMUBook (pmubook.com) + ThreeBestRated"
+   },
+   {
+    "name": "Freya's Lair Medical Spa",
+    "email": "frontoffice@freyaslair.com",
+    "source": "own website (freyaslair.com)"
+   },
+   {
+    "name": "Dynasty Day & Med Spa",
+    "email": "dynastydaymedspa@gmail.com",
+    "source": "own website (dynastydaymedspa.com)"
+   },
+   {
+    "name": "Fitshop Med Spa",
+    "email": "nutrishop.fitshop@yahoo.com",
+    "source": "own website (fitshopnm.com JSON-LD)"
+   },
+   {
+    "name": "dermani MEDSPA",
+    "email": "albuquerque@dermanimedspa.com",
+    "source": "own website (dermanimedspa.com Albuquerque pages footer)"
+   },
+   {
+    "name": "Love Laser & Med Spa",
+    "email": "lovelasertoo@gmail.com",
+    "source": "own website (lovelaserandmedspa.com)"
+   },
+   {
+    "name": "Silhouette Medical Spa",
+    "email": null,
+    "source": null
+   }
+  ]
+ }
+]

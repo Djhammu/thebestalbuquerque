@@ -2,28 +2,28 @@
 
 - Raw keywords in the list: **2060** (matches the user's Google Sheet albuquerque_refined_keywords, verified 2026-11-29 — identical lists)
 - Canonical pages after dedup: **814**
-- Already published (done): **184**
-- Still to publish (queued): **909**
-- Skipped: **13**
+- Already published (done): **212**
+- Still to publish (queued): **875**
+- Skipped: **19**
 
 ## Pages per category
 
 | Category | Total | Done | Queued |
 |---|---:|---:|---:|
-| Doctors and Health | 124 | 64 | 55 |
-| Legal Services | 63 | 8 | 54 |
-| Home Services | 119 | 12 | 106 |
-| Cars and Dealerships | 55 | 5 | 50 |
+| Doctors and Health | 124 | 67 | 51 |
+| Legal Services | 63 | 10 | 51 |
+| Home Services | 119 | 15 | 102 |
+| Cars and Dealerships | 55 | 7 | 47 |
 | Trucks and Commercial Vehicles | 33 | 4 | 28 |
-| Restaurants and Hotels | 305 | 63 | 237 |
-| Real Estate | 32 | 3 | 29 |
+| Restaurants and Hotels | 305 | 67 | 233 |
+| Real Estate | 32 | 4 | 28 |
 | Financial Services | 37 | 2 | 35 |
-| Beauty and Wellness | 77 | 6 | 71 |
+| Beauty and Wellness | 77 | 10 | 65 |
 | Shopping and Gifts | 69 | 8 | 61 |
-| Education | 46 | 1 | 45 |
-| Business Services | 47 | 2 | 45 |
-| Pets and Animals | 32 | 2 | 30 |
-| Events and Entertainment | 32 | 4 | 28 |
+| Education | 46 | 4 | 42 |
+| Business Services | 47 | 3 | 44 |
+| Pets and Animals | 32 | 5 | 27 |
+| Events and Entertainment | 32 | 6 | 26 |
 | Other Services | 35 | 0 | 35 |
 
 ## First 10 queued pages (publishing order)

@@ -1,0 +1,114 @@
+[
+  {
+    "keyword": "best fence companies in albuquerque",
+    "slug": "best-fence-companies-in-albuquerque",
+    "businesses": [
+      {
+        "name": "SW Vinyl Fence",
+        "email": null,
+        "source": null
+      },
+      {
+        "name": "City Iron",
+        "email": "cityiron.abq@gmail.com",
+        "source": "own site homepage (mailto)"
+      },
+      {
+        "name": "Freddy's Albuquerque Fence & Walls",
+        "email": "fredy@fhlsnm.com",
+        "source": "own site homepage (mailto, only published email)"
+      },
+      {
+        "name": "The Ace of Gates",
+        "email": null,
+        "source": null
+      },
+      {
+        "name": "Action Security Iron Inc",
+        "email": "sales@actionsecurityiron.com",
+        "source": "own site homepage (mailto, only published email)"
+      },
+      {
+        "name": "Albuquerque Fence Company",
+        "email": "sales@abqfence.com",
+        "source": "own site contact section, displayed as Email (jimmy@abqfence.com also in org schema)"
+      },
+      {
+        "name": "All Fence Co",
+        "email": "allfenceco10@gmail.com",
+        "source": "own site homepage (mailto, only published email)"
+      },
+      {
+        "name": "Scott's Fencing Co Inc",
+        "email": null,
+        "source": null
+      },
+      {
+        "name": "Delgado Wrought Iron",
+        "email": null,
+        "source": null
+      },
+      {
+        "name": "Acme Fences Inc",
+        "email": null,
+        "source": null
+      }
+    ]
+  },
+  {
+    "keyword": "best civil lawyers in albuquerque",
+    "slug": "best-civil-lawyers-in-albuquerque",
+    "businesses": [
+      {
+        "name": "New Mexico Probate and Estate Lawyers",
+        "email": null,
+        "source": null
+      },
+      {
+        "name": "Business Law Southwest, LLC",
+        "email": "learnmore@businesslawsw.com",
+        "source": "own site, every page footer + AI info page"
+      },
+      {
+        "name": "Rodey, Dickason, Sloan, Akin & Robb, P.A.",
+        "email": null,
+        "source": null
+      },
+      {
+        "name": "Modrall Sperling",
+        "email": "contact@modrall.com",
+        "source": "own site homepage HTML"
+      },
+      {
+        "name": "deGraauw Law Firm, P.C.",
+        "email": "info@dglawfirmpc.com",
+        "source": "own site homepage HTML (firm general inbox)"
+      },
+      {
+        "name": "Sutin, Thayer & Browne",
+        "email": "emb@sutinfirm.com",
+        "source": "own site JSON-LD Organization schema email (only published email)"
+      },
+      {
+        "name": "Jennings Haug Keleher McLeod Waterfall LLP",
+        "email": null,
+        "source": null
+      },
+      {
+        "name": "Robles Rael & Anaya",
+        "email": null,
+        "source": null
+      },
+      {
+        "name": "The Jaffe Law Firm",
+        "email": null,
+        "source": null
+      },
+      {
+        "name": "Butt Thornton & Baehr PC",
+        "email": "btblaw@btblaw.com",
+        "source": "own site homepage HTML"
+      }
+    ]
+  }
+]

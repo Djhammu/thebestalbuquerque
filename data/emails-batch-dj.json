@@ -1,0 +1,53 @@
+[
+  {
+    "businesses": [
+      {
+        "email": "sales@1perfectionautospa.com",
+        "name": "1 Perfection Auto Spa",
+        "source": "own website (1perfectionautospa.com, Cloudflare-protected mailto decoded)"
+      },
+      {
+        "email": "apexmobilecarclean@gmail.com",
+        "name": "Apex Mobile Car Clean",
+        "source": "own website (apexmobilecarclean.com mailto)"
+      },
+      {
+        "email": null,
+        "name": "Hampton Auto Detailing",
+        "source": null
+      },
+      {
+        "email": "info@sparklingmobiledetailing.com",
+        "name": "Sparkling Mobile Detailing",
+        "source": "own website (sparklingmobiledetailing.com mailto)"
+      },
+      {
+        "email": "abqplatinumdetail@gmail.com",
+        "name": "Platinum Mobile Detailing",
+        "source": "own website (abqplatinumdetail.com mailto)"
+      },
+      {
+        "email": "attentiontodetail3@yahoo.com",
+        "name": "Attention to Detail Mobile Car Services",
+        "source": "own website (attentiontodetail3.com mailto)"
+      },
+      {
+        "email": "info@dkmobilewash.com",
+        "name": "DK Mobile Wash",
+        "source": "own website (dkmobilewash.com JS bundle)"
+      },
+      {
+        "email": "mobiledetailpros1@gmail.com",
+        "name": "Mobile Detail Pros",
+        "source": "own website (mobiledetailprosalbuquerque.com JS bundle)"
+      },
+      {
+        "email": "info@abqdetailingpros.com",
+        "name": "ABQ Detailing Pros",
+        "source": "own website (albuquerquedetailing.com JS bundle)"
+      }
+    ],
+    "keyword": "best car detailing in albuquerque",
+    "slug": "best-car-detailing-in-albuquerque"
+  }
+]

@@ -1,0 +1,58 @@
+[
+  {
+    "keyword": "best pizza albuquerque",
+    "slug": "best-pizza-albuquerque",
+    "businesses": [
+      {
+        "name": "Dion's Pizza",
+        "email": "support@dions.com",
+        "source": "Own website (dions.com policies page)"
+      },
+      {
+        "name": "Saggio's",
+        "email": "saggiosabq@gmail.com",
+        "source": "ThreeBestRated (Italian restaurants in Albuquerque)"
+      },
+      {
+        "name": "Golden Crown Panaderia",
+        "email": "chrismorales@goldencrown.biz",
+        "source": "ThreeBestRated (bakeries in Albuquerque) - owner's inbox, only published email"
+      },
+      {
+        "name": "M'tucci's Italian",
+        "email": "catering@mtuccis.com",
+        "source": "Own website (mtuccis.com catering page) - only published email"
+      },
+      {
+        "name": "Farina Pizzeria & Wine Bar",
+        "email": "pie@farinapizzeria.com",
+        "source": "ThreeBestRated (pizza in Albuquerque); also in own-site HTML"
+      },
+      {
+        "name": "Mario's Pizza & Ristorante",
+        "email": "mariospizzaabq@comcast.net",
+        "source": "ThreeBestRated (pizza in Albuquerque)"
+      },
+      {
+        "name": "Giovanni's Pizzeria",
+        "email": null,
+        "source": null
+      },
+      {
+        "name": "Restoration Pizza",
+        "email": "info@restorationpizza.com",
+        "source": "Own website (restorationpizza.com/our-mission)"
+      },
+      {
+        "name": "Il Vicino Wood Oven Pizza",
+        "email": "ilvicinoheights@gmail.com",
+        "source": "Own website (ilvicinoabq.com contact page form)"
+      },
+      {
+        "name": "Gimani",
+        "email": null,
+        "source": null
+      }
+    ]
+  }
+]

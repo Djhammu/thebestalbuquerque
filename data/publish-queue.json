@@ -698,8 +698,8 @@
         "keyword": "best neuropsychologists in albuquerque",
         "slug": "best-neuropsychologists-in-albuquerque",
         "aliases": [],
-        "status": "queued",
-        "batch": null
+        "status": "done",
+        "batch": "df"
       },
       {
         "keyword": "best nursing homes in albuquerque",
@@ -752,7 +752,7 @@
           "best optometrist in albuquerque",
           "best optometrists in albuquerque"
         ],
-        "status": "queued",
+        "status": "skipped",
         "batch": null
       },
       {
@@ -761,8 +761,8 @@
         "aliases": [
           "best orthodontist albuquerque"
         ],
-        "status": "queued",
-        "batch": null
+        "status": "done",
+        "batch": "di"
       },
       {
         "keyword": "best orthopedist in albuquerque",
@@ -931,8 +931,8 @@
           "best therapist albuquerque",
           "best therapists in albuquerque"
         ],
-        "status": "queued",
-        "batch": null
+        "status": "done",
+        "batch": "dc"
       },
       {
         "keyword": "best urgent care in albuquerque",
@@ -1145,8 +1145,8 @@
         "keyword": "best civil lawyers in albuquerque",
         "slug": "best-civil-lawyers-in-albuquerque",
         "aliases": [],
-        "status": "queued",
-        "batch": null
+        "status": "done",
+        "batch": "cu"
       },
       {
         "keyword": "best criminal defense lawyers in albuquerque",
@@ -1208,8 +1208,8 @@
           "best divorce lawyers albuquerque nm",
           "best divorce lawyers in albuquerque"
         ],
-        "status": "queued",
-        "batch": null
+        "status": "done",
+        "batch": "dh"
       },
       {
         "keyword": "best dui attorney albuquerque",
@@ -1248,7 +1248,7 @@
         "aliases": [
           "best family law attorney albuquerque"
         ],
-        "status": "queued",
+        "status": "skipped",
         "batch": null
       },
       {
@@ -1784,8 +1784,8 @@
         "aliases": [
           "best carpet cleaning albuquerque"
         ],
-        "status": "queued",
-        "batch": null
+        "status": "done",
+        "batch": "cx"
       },
       {
         "keyword": "best carpet cleaning service albuquerque",
@@ -1861,8 +1861,8 @@
         "keyword": "best fence companies in albuquerque",
         "slug": "best-fence-companies-in-albuquerque",
         "aliases": [],
-        "status": "queued",
-        "batch": null
+        "status": "done",
+        "batch": "cu"
       },
       {
         "keyword": "best foundation repair in albuquerque",
@@ -2099,8 +2099,8 @@
           "the best albuquerque movers",
           "who are the best movers in albuquerque"
         ],
-        "status": "queued",
-        "batch": null
+        "status": "done",
+        "batch": "cz"
       },
       {
         "keyword": "best moving companies albuquerque",
@@ -2282,7 +2282,7 @@
           "best roofing company albuquerque nm",
           "best roofing company in albuquerque"
         ],
-        "status": "queued",
+        "status": "skipped",
         "batch": null
       },
       {
@@ -2753,8 +2753,8 @@
         "aliases": [
           "best auto repair shops albuquerque nm"
         ],
-        "status": "queued",
-        "batch": null
+        "status": "done",
+        "batch": "cw"
       },
       {
         "keyword": "best body shop in albuquerque",
@@ -2781,8 +2781,8 @@
         "aliases": [
           "best car detailing albuquerque"
         ],
-        "status": "queued",
-        "batch": null
+        "status": "done",
+        "batch": "dj"
       },
       {
         "keyword": "best car rental albuquerque",
@@ -2836,7 +2836,7 @@
         "aliases": [
           "best auto repair albuquerque"
         ],
-        "status": "queued",
+        "status": "skipped",
         "batch": null
       },
       {
@@ -4829,8 +4829,8 @@
           "best indian restaurants albuquerque",
           "best indian restaurants in albuquerque"
         ],
-        "status": "queued",
-        "batch": null
+        "status": "done",
+        "batch": "dh"
       },
       {
         "keyword": "best indian taco in albuquerque",
@@ -5325,8 +5325,8 @@
           "best pizza in albuquerque nm",
           "the best pizza in albuquerque"
         ],
-        "status": "queued",
-        "batch": null
+        "status": "done",
+        "batch": "db"
       },
       {
         "keyword": "best pizza and beer in albuquerque",
@@ -5675,8 +5675,8 @@
           "best rv parks near albuquerque",
           "best rv parks near albuquerque nm"
         ],
-        "status": "queued",
-        "batch": null
+        "status": "done",
+        "batch": "dd"
       },
       {
         "keyword": "best rv resort in albuquerque",
@@ -6098,8 +6098,8 @@
           "best wineries in albuquerque",
           "best winery albuquerque"
         ],
-        "status": "queued",
-        "batch": null
+        "status": "done",
+        "batch": "cx"
       },
       {
         "keyword": "new mexico best restaurants albuquerque",
@@ -6297,8 +6297,8 @@
         "aliases": [
           "best property management companies albuquerque"
         ],
-        "status": "queued",
-        "batch": null
+        "status": "done",
+        "batch": "dg"
       },
       {
         "keyword": "best real estate agents in albuquerque",
@@ -7038,8 +7038,8 @@
           "best hair salons in albuquerque new mexico",
           "best hair salons in albuquerque nm"
         ],
-        "status": "queued",
-        "batch": null
+        "status": "done",
+        "batch": "de"
       },
       {
         "keyword": "best hair salons albuquerque for older ladies",
@@ -7142,8 +7142,8 @@
         "aliases": [
           "best med spa albuquerque"
         ],
-        "status": "queued",
-        "batch": null
+        "status": "done",
+        "batch": "de"
       },
       {
         "keyword": "best medical spa albuquerque",
@@ -7159,8 +7159,8 @@
           "best microblading albuquerque nm",
           "best microblading in albuquerque"
         ],
-        "status": "queued",
-        "batch": null
+        "status": "done",
+        "batch": "da"
       },
       {
         "keyword": "best mma gyms in albuquerque",
@@ -7181,7 +7181,7 @@
           "best nail salons in albuquerque nm",
           "best rated nail salon in albuquerque"
         ],
-        "status": "queued",
+        "status": "skipped",
         "batch": null
       },
       {
@@ -7193,8 +7193,8 @@
           "best pedicures albuquerque",
           "best pedicures in albuquerque"
         ],
-        "status": "queued",
-        "batch": null
+        "status": "done",
+        "batch": "dd"
       },
       {
         "keyword": "best personal trainer in albuquerque",
@@ -7335,7 +7335,7 @@
           "best tattoo shops in albuquerque new mexico",
           "best tattoo shops in albuquerque nm"
         ],
-        "status": "queued",
+        "status": "skipped",
         "batch": null
       },
       {
@@ -8083,8 +8083,8 @@
         "keyword": "best cosmetology schools in albuquerque",
         "slug": "best-cosmetology-schools-in-albuquerque",
         "aliases": [],
-        "status": "queued",
-        "batch": null
+        "status": "done",
+        "batch": "cz"
       },
       {
         "keyword": "best daycare in albuquerque",
@@ -8102,8 +8102,8 @@
         "keyword": "best driving school albuquerque",
         "slug": "best-driving-school-albuquerque",
         "aliases": [],
-        "status": "queued",
-        "batch": null
+        "status": "done",
+        "batch": "dc"
       },
       {
         "keyword": "best dual language schools in albuquerque",
@@ -8216,8 +8216,8 @@
           "best preschools albuquerque",
           "best preschools in albuquerque nm"
         ],
-        "status": "queued",
-        "batch": null
+        "status": "done",
+        "batch": "da"
       },
       {
         "keyword": "best price driving school albuquerque",
@@ -8528,8 +8528,8 @@
         "keyword": "best seo services albuquerque",
         "slug": "best-seo-services-albuquerque",
         "aliases": [],
-        "status": "queued",
-        "batch": null
+        "status": "done",
+        "batch": "cy"
       },
       {
         "keyword": "best social media agency albuquerque",
@@ -8793,8 +8793,8 @@
           "best dog groomer albuquerque",
           "best dog groomers albuquerque"
         ],
-        "status": "queued",
-        "batch": null
+        "status": "done",
+        "batch": "df"
       },
       {
         "keyword": "best dog trainers in albuquerque",
@@ -8809,8 +8809,8 @@
         "keyword": "best dog training albuquerque",
         "slug": "best-dog-training-albuquerque",
         "aliases": [],
-        "status": "queued",
-        "batch": null
+        "status": "done",
+        "batch": "cw"
       },
       {
         "keyword": "best hot dog in albuquerque",
@@ -8844,8 +8844,8 @@
           "best vets albuquerque",
           "best vets in albuquerque"
         ],
-        "status": "queued",
-        "batch": null
+        "status": "done",
+        "batch": "di"
       },
       {
         "keyword": "best animal shelters in albuquerque",
@@ -9025,8 +9025,8 @@
           "best casinos in albuquerque new mexico",
           "best casinos in albuquerque nm"
         ],
-        "status": "queued",
-        "batch": null
+        "status": "done",
+        "batch": "dg"
       },
       {
         "keyword": "best escape room in albuquerque",
@@ -9068,8 +9068,8 @@
         "aliases": [
           "best hot air balloon rides albuquerque"
         ],
-        "status": "queued",
-        "batch": null
+        "status": "done",
+        "batch": "cy"
       },
       {
         "keyword": "best movie theater albuquerque",
@@ -9529,8 +9529,8 @@
     ]
   },
   "summary": {
-    "done": 184,
-    "queued": 909,
-    "skipped": 13
+    "done": 212,
+    "queued": 875,
+    "skipped": 19
   }
 }

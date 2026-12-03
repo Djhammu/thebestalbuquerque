@@ -1,0 +1,109 @@
+[
+  {
+    "businesses": [
+      {
+        "email": "ladera@tlechildcare.com",
+        "name": "The Learning Experience",
+        "source": "Own site thelearningexperience.com/centers/ladera/ publishes this location-specific inbox"
+      },
+      {
+        "email": "montgomery@nacaabq.com",
+        "name": "Noah's Ark Children's Academy",
+        "source": "ThreeBestRated listing for the 4001 Montgomery Blvd NE location"
+      },
+      {
+        "email": "hello@springstone.org",
+        "name": "SpringStone Montessori School",
+        "source": "Own site newmexico.springstone.org/about-us contact block, corroborated by the ThreeBestRated listing"
+      },
+      {
+        "email": "care@kindercare.com",
+        "name": "KinderCare",
+        "source": "Own site kindercare.com/contact-us chain-wide general contact inbox; no location-specific email found for the McLeod Rd NE center on its center/city pages or directories"
+      },
+      {
+        "email": null,
+        "name": "La Petite Academy",
+        "source": null
+      },
+      {
+        "email": "northalbuquerque@kiddieacademy.net",
+        "name": "Kiddie Academy of North Albuquerque",
+        "source": "ThreeBestRated listing for the 7010 Alameda Blvd NE location"
+      },
+      {
+        "email": "inbox@albuquerquepreschool.net",
+        "name": "Learning Tree Academy",
+        "source": "Own site albuquerquepreschool.net publishes this inbox"
+      },
+      {
+        "email": "office@brightmindsabq.com",
+        "name": "Bright Minds Academy",
+        "source": "ThreeBestRated listing for the 3744 Eubank Blvd NE location"
+      },
+      {
+        "email": "weecare@unm.edu",
+        "name": "UNM Children's Campus",
+        "source": "Own site childcare.unm.edu/unmcc-information/index.html contact block (program's published email)"
+      },
+      {
+        "email": "enrollment@montessorione.net",
+        "name": "Montessori ONE Academy",
+        "source": "Own site montessorione.net/contact 'Email Admissions' mailto link; the only email published on the school's current site"
+      }
+    ],
+    "keyword": "best preschools in albuquerque",
+    "slug": "best-preschools-in-albuquerque"
+  },
+  {
+    "businesses": [
+      {
+        "email": "abqnanobrows@gmail.com",
+        "name": "Abq Nano Brows",
+        "source": "Own site abqnanobrows.com/info-1: 'Please reach us at abqnanobrows@gmail.com'"
+      },
+      {
+        "email": "daobrows@gmail.com",
+        "name": "Dao Brows",
+        "source": "Own site daobrows.com/faqs: clients are told to send photos to daobrows@gmail.com"
+      },
+      {
+        "email": null,
+        "name": "Bravo Brows",
+        "source": "No published email found on any source; only the 10124 Coors Blvd NW address/phone appear. Luna Bella Ink at the same suite is a separately listed business, so its email was not attributed here"
+      },
+      {
+        "email": "rachaelrgn@gmail.com",
+        "name": "Skin & Soul",
+        "source": "Own booking site skinandsoul.glossgenius.com/about: business_email in the page's structured data; the studio's only published email"
+      },
+      {
+        "email": "beaute.ink@gmail.com",
+        "name": "Beauté & Ink",
+        "source": "Own site beauteandinkstudio.com footer mailto link"
+      },
+      {
+        "email": null,
+        "name": "Beyond Brows ABQ",
+        "source": "Acuity booking page (app.acuityscheduling.com/schedule/6f6436a2/) publishes phone (505) 362-8385 only; no email found anywhere"
+      },
+      {
+        "email": "preluxbeauty@gmail.com",
+        "name": "Prelux Beauty Studio",
+        "source": "Own site preluxbeauty.com 'Get In Touch' block on every service page"
+      },
+      {
+        "email": "jrosemakeup@yahoo.com",
+        "name": "Derma Dolce",
+        "source": "Own site dermadolce.net/info JSON-LD email field; the studio's only published email"
+      },
+      {
+        "email": null,
+        "name": "Greter Alonso Beauty Studio",
+        "source": "No published email found; former website greteralonsobs.com is now a gambling site (NAGATOTO) and the Booksy listing publishes no email"
+      }
+    ],
+    "keyword": "best microblading albuquerque",
+    "slug": "best-microblading-albuquerque"
+  }
+]
