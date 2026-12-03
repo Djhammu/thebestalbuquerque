@@ -1,0 +1,650 @@
+[
+  {
+    "businesses": [
+      {
+        "address": "218 Broadway Blvd SE, Albuquerque, NM 87102",
+        "best_for": "Holistic addiction and mental health care",
+        "doctor": null,
+        "hours": null,
+        "image_url": "https://www.rehab.com/wp-content/uploads/2024/09/evolution-group-albuquerque-nm-87102-entrance.jpeg",
+        "insurance_accepted": [
+          "Medicaid",
+          "Private insurance",
+          "Military insurance",
+          "Financial aid"
+        ],
+        "languages": null,
+        "license_warning": null,
+        "limited_reviews": false,
+        "name": "The Evolution Group, Inc.",
+        "phone": "(505) 242-6988",
+        "price_range": "$",
+        "rank": 1,
+        "rating": 4.2,
+        "review_count": 90,
+        "review_source": "Google",
+        "reviews": [
+          {
+            "source": "Rehab.com",
+            "summary": false,
+            "text": "I am new to both The Evolution Group and in-person therapy in general, but so far the experience has been lovely. The space is like a protective compound of renovated homes with a central peaceful garden and multiple therapy spaces. My therapist, Crystal, is patient, warm, personable, and genuinely listens."
+          },
+          {
+            "source": "Rehab.com",
+            "summary": false,
+            "text": "Amazing place. Everyone here is incredibly understanding and down to earth. Very nice independent local business here in Albuquerque dedicated to bettering peoples lives, and helping them through recovery."
+          }
+        ],
+        "services": [
+          "Individual therapy",
+          "Group therapy",
+          "Family therapy",
+          "Cognitive behavioral therapy",
+          "Telehealth sessions",
+          "Addiction treatment",
+          "Gambling recovery",
+          "Trauma therapy"
+        ],
+        "specialty": "Counseling and addiction recovery",
+        "website": "https://www.theevolutiongroup.com",
+        "why_it_ranks": "A 4.2 Google rating across 90 reviews and a practice running since 1998, with holistic therapy and addiction care under one roof.",
+        "years_experience": 28
+      },
+      {
+        "address": "8505 San Diego Ct NE, Albuquerque, NM 87122",
+        "best_for": "Couples and relationship counseling",
+        "doctor": null,
+        "hours": null,
+        "image_url": null,
+        "insurance_accepted": null,
+        "languages": null,
+        "license_warning": null,
+        "limited_reviews": false,
+        "name": "Relationship Center of Albuquerque",
+        "phone": "(505) 821-1948",
+        "price_range": null,
+        "rank": 2,
+        "rating": 4.1,
+        "review_count": 85,
+        "review_source": "Google",
+        "reviews": [
+          {
+            "source": "Bark",
+            "summary": false,
+            "text": "Dr. Marji is the best counselor I have ever been to."
+          },
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "Rated 4.1 out of 5 across 85 Google reviews."
+          }
+        ],
+        "services": [
+          "Couples counseling",
+          "Relationship counseling",
+          "Individual counseling"
+        ],
+        "specialty": "Relationship and couples counseling",
+        "website": "https://www.drmarji.com/",
+        "why_it_ranks": "A 4.1 Google rating across 85 reviews and a focused couples practice led by Dr. Marji.",
+        "years_experience": null
+      },
+      {
+        "address": "1721 Girard Blvd NE, Albuquerque, NM 87106",
+        "best_for": "Trauma recovery and family healing",
+        "doctor": null,
+        "hours": "Monday to Friday 9:00 AM to 6:00 PM",
+        "image_url": "https://www.abqgc.com/assets/charmaine-lopez-founder.png",
+        "insurance_accepted": null,
+        "languages": null,
+        "license_warning": null,
+        "limited_reviews": false,
+        "name": "Albuquerque Guidance Center",
+        "phone": "(505) 318-0251",
+        "price_range": null,
+        "rank": 3,
+        "rating": 4.4,
+        "review_count": 34,
+        "review_source": "Google",
+        "reviews": [
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "Rated 4.4 out of 5 across 34 Google reviews."
+          }
+        ],
+        "services": [
+          "Trauma therapy",
+          "Child therapy",
+          "Teen therapy",
+          "Family counseling",
+          "Couples counseling",
+          "Parenting support",
+          "Telehealth sessions"
+        ],
+        "specialty": "Trauma and family therapy",
+        "website": "http://abqgc.com/",
+        "why_it_ranks": "A 4.4 Google rating across 34 reviews and a private practice serving Albuquerque since 2012 with trauma focused care.",
+        "years_experience": 14
+      },
+      {
+        "address": "9400 Holly Ave NE Building 4, Albuquerque, NM 87122",
+        "best_for": "Grief counseling",
+        "doctor": null,
+        "hours": null,
+        "image_url": "https://photos.psychologytoday.com/fda745f4-4e00-412f-a082-b2ea490647bd/1/medium.jpeg",
+        "insurance_accepted": null,
+        "languages": null,
+        "license_warning": null,
+        "limited_reviews": false,
+        "name": "Albuquerque Never Too Late Counseling",
+        "phone": "(505) 299-8989",
+        "price_range": null,
+        "rank": 4,
+        "rating": 4.5,
+        "review_count": 31,
+        "review_source": "Google",
+        "reviews": [
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "Rated 4.5 out of 5 across 31 Google reviews, with grief counseling as the main service."
+          }
+        ],
+        "services": [
+          "Grief counseling",
+          "Individual therapy"
+        ],
+        "specialty": "Grief counseling",
+        "website": "https://abqnevertoolatecounseling.com/",
+        "why_it_ranks": "A 4.5 Google rating across 31 reviews for focused grief counseling in the northeast heights.",
+        "years_experience": null
+      },
+      {
+        "address": "4201 Carlisle Blvd NE, Albuquerque, NM 87107",
+        "best_for": "A calm, judgment free first step into therapy",
+        "doctor": null,
+        "hours": null,
+        "image_url": "https://cdn10.localdatacdn.com/nm/albuquerque/5336160/original/zQX2plc7N3.jpg",
+        "insurance_accepted": null,
+        "languages": null,
+        "license_warning": null,
+        "limited_reviews": false,
+        "name": "High Desert Healing",
+        "phone": "(505) 717-1332",
+        "price_range": null,
+        "rank": 5,
+        "rating": 4.2,
+        "review_count": 39,
+        "review_source": "Google",
+        "reviews": [
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "Rated 4.2 out of 5 across 39 Google reviews."
+          }
+        ],
+        "services": [
+          "Individual therapy",
+          "Evidence based therapy"
+        ],
+        "specialty": "Individual therapy",
+        "website": "https://www.hdhnm.com/",
+        "why_it_ranks": "A 4.2 Google rating across 39 reviews and a mission driven practice with client retention above 82 percent.",
+        "years_experience": null
+      },
+      {
+        "address": "5916 Anaheim Ave NE, Albuquerque, NM 87113",
+        "best_for": "Long term one on one counseling",
+        "doctor": null,
+        "hours": null,
+        "image_url": "https://assets.sagemenu.com/counseling-solutions-rio-rancho/similar/similar01-1.webp",
+        "insurance_accepted": [
+          "True Health",
+          "Anthem",
+          "Friday Health Plans",
+          "BlueCross BlueShield",
+          "Presbyterian"
+        ],
+        "languages": null,
+        "license_warning": null,
+        "limited_reviews": false,
+        "name": "Age to Age Counseling PC",
+        "phone": "(505) 291-6314",
+        "price_range": null,
+        "rank": 6,
+        "rating": 3.2,
+        "review_count": 25,
+        "review_source": "Google",
+        "reviews": [
+          {
+            "source": "Rehab.com",
+            "summary": false,
+            "text": "I cannot say enough about my experience with Age to Age counseling. I have been seeing Kris for almost 3 years. I have grown so much by realizing that I needed someone to help me through this thing called life. I would encourage anyone that is struggling personally, mentally, spiritually and professionally to consider counseling as a part of your tool box."
+          },
+          {
+            "source": "Rehab.com",
+            "summary": false,
+            "text": "Age to Age Counseling is very warm and secure. They have a relaxed ambiance, very inviting. My therapist is amazing. She is very insightful and caring. My life is very different from where I started."
+          }
+        ],
+        "services": [
+          "Individual counseling",
+          "Long term therapy"
+        ],
+        "specialty": "Individual counseling",
+        "website": null,
+        "why_it_ranks": "A 3.2 Google rating across 25 reviews, with long term clients praising a warm and steady practice.",
+        "years_experience": null
+      },
+      {
+        "address": "6121 Indian School Rd NE, Albuquerque, NM 87110",
+        "best_for": "Big team care with fast appointments",
+        "doctor": null,
+        "hours": "Monday to Sunday 8:00 AM to 7:00 PM",
+        "image_url": "https://www.albuquerquetherapycenter.com/wp-content/uploads/2025/11/kira-burgess-elmers-office.jpg",
+        "insurance_accepted": [
+          "Medicaid",
+          "Blue Cross Blue Shield",
+          "Presbyterian",
+          "UnitedHealthcare",
+          "Aetna",
+          "Medicare"
+        ],
+        "languages": null,
+        "license_warning": null,
+        "limited_reviews": true,
+        "name": "Albuquerque Therapy Center",
+        "phone": "(505) 624-8661",
+        "price_range": null,
+        "rank": 7,
+        "rating": 4.4,
+        "review_count": 7,
+        "review_source": "Google",
+        "reviews": [
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "Rated 4.4 out of 5 across 7 Google reviews."
+          }
+        ],
+        "services": [
+          "Individual therapy",
+          "Couples counseling",
+          "Family counseling",
+          "Child therapy",
+          "Teen therapy",
+          "Trauma therapy",
+          "Anxiety therapy",
+          "Depression therapy"
+        ],
+        "specialty": "Individual, couples and family therapy",
+        "website": "https://albuquerquetherapycenter.com/",
+        "why_it_ranks": "The largest therapy team in the city with more than 15 licensed therapists and fast appointments, with a 4.4 Google rating across 7 reviews.",
+        "years_experience": null
+      },
+      {
+        "address": "6612 Gulton Ct NE Ste B, Albuquerque, NM 87109",
+        "best_for": "Teen and adult anxiety and depression care",
+        "doctor": null,
+        "hours": null,
+        "image_url": "https://irp.cdn-website.com/24b7cef5/dms3rep/multi/opt/sandia-therapy-office-albuquerque-640w.jpg",
+        "insurance_accepted": null,
+        "languages": null,
+        "license_warning": null,
+        "limited_reviews": true,
+        "name": "Sandia Therapy and Wellness Center",
+        "phone": "(505) 633-7886",
+        "price_range": null,
+        "rank": 8,
+        "rating": 4.0,
+        "review_count": 4,
+        "review_source": "Google",
+        "reviews": [
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "Rated 4.0 out of 5 across 4 Google reviews."
+          }
+        ],
+        "services": [
+          "Teen therapy",
+          "Adult therapy",
+          "Anxiety therapy",
+          "Depression therapy",
+          "Teletherapy",
+          "Custom treatment plans"
+        ],
+        "specialty": "Teen and adult therapy",
+        "website": "http://www.sandiatherapy.com/",
+        "why_it_ranks": "A teen and adult focused practice reporting about 88 percent symptom reduction, with a 4.0 Google rating across 4 reviews.",
+        "years_experience": null
+      },
+      {
+        "address": "1532 Challedon Dr SE, Albuquerque, NM 87123",
+        "best_for": "Veterans and deep behavioral change",
+        "doctor": null,
+        "hours": null,
+        "image_url": "https://27emotions.com/assets/grand-hall.webp",
+        "insurance_accepted": null,
+        "languages": null,
+        "license_warning": null,
+        "limited_reviews": true,
+        "name": "Brad Stevenson, LLC - Quantum Behavioral Psychology",
+        "phone": "(505) 991-1079",
+        "price_range": null,
+        "rank": 9,
+        "rating": 5.0,
+        "review_count": 1,
+        "review_source": "Google",
+        "reviews": [
+          {
+            "source": "Thervo",
+            "summary": false,
+            "text": "I would highly recommend Mr. Stevenson to anyone who is struggling in their life journey. He is the best that we have found in this field. As a veteran he has a keen insight into the hearts and minds of other veterans."
+          },
+          {
+            "source": "Thervo",
+            "summary": false,
+            "text": "Brad is great and very honest and up front."
+          }
+        ],
+        "services": [
+          "Quantum Behavioral Psychology",
+          "Cognitive behavioral therapy",
+          "Veterans counseling",
+          "Anger management",
+          "Online sessions",
+          "Family counseling"
+        ],
+        "specialty": "Behavioral psychology and counseling",
+        "website": "https://www.27emotions.com/",
+        "why_it_ranks": "A perfect 5.0 Google rating, though from a single review, and more than 24 years in behavioral psychology, with strong praise from veterans.",
+        "years_experience": 24
+      }
+    ],
+    "keyword": "best therapist in albuquerque",
+    "ratings_pulled": "Google (Maps check 2026-12-03)",
+    "slug": "best-therapist-in-albuquerque"
+  },
+  {
+    "businesses": [
+      {
+        "address": "1776 Montaño Rd NW, Los Ranchos de Albuquerque, NM 87107",
+        "best_for": "Patient coaching for nervous new drivers",
+        "doctor": null,
+        "hours": "Monday to Saturday 8:00 AM to 9:00 PM",
+        "image_url": "https://www.coachalsdrivingschool.com/images/service1.jpg",
+        "insurance_accepted": null,
+        "languages": null,
+        "license_warning": null,
+        "limited_reviews": false,
+        "name": "Coach Al's Driving School",
+        "phone": "(505) 771-8334",
+        "price_range": "$",
+        "rank": 1,
+        "rating": 4.8,
+        "review_count": 214,
+        "review_source": "Google",
+        "reviews": [
+          {
+            "source": "TrustReviewers",
+            "summary": false,
+            "text": "Coach Als is the best driving school in the state."
+          },
+          {
+            "source": "TrustReviewers",
+            "summary": false,
+            "text": "Great school, great instructors, real hands on work and learning. Affordable price, and amazing service and experience overall. I had an awesome time at Coach Als Driving School."
+          }
+        ],
+        "services": [
+          "Teen driver education",
+          "Classroom instruction",
+          "Behind the wheel training",
+          "DWI instruction",
+          "MVD knowledge tests",
+          "MVD road tests",
+          "Defensive driving"
+        ],
+        "specialty": "Driving school",
+        "website": "http://coachalsdrivingschool.com/",
+        "why_it_ranks": "A 4.8 Google rating across 214 reviews and a school teaching Albuquerque teens since 2003.",
+        "years_experience": 23
+      },
+      {
+        "address": "4101 Coors Blvd NW Ste C1, Albuquerque, NM 87120",
+        "best_for": "Spanish classes and manual cars",
+        "doctor": null,
+        "hours": null,
+        "image_url": "https://manejaseguro.us/wp-content/uploads/2024/05/AF1QipOVfF_-MolhZXXJpCpQYT7M77oiVKee_z8bFxv8w800-h500-k-no.jpeg",
+        "insurance_accepted": null,
+        "languages": [
+          "English",
+          "Spanish"
+        ],
+        "license_warning": null,
+        "limited_reviews": false,
+        "name": "Old School of Driving",
+        "phone": "(505) 833-0565",
+        "price_range": null,
+        "rank": 2,
+        "rating": 4.1,
+        "review_count": 364,
+        "review_source": "Google",
+        "reviews": [
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "Rated 4.1 out of 5 across 364 Google reviews."
+          }
+        ],
+        "services": [
+          "Teen driver education",
+          "Adult driving lessons",
+          "Spanish classes",
+          "Manual transmission cars",
+          "Automatic cars",
+          "DWI courses",
+          "Defensive driving",
+          "Driver improvement"
+        ],
+        "specialty": "Driving school",
+        "website": "https://oldschoolofdrivinginc.com/",
+        "why_it_ranks": "A 4.1 Google rating across 364 reviews and a school teaching teens and adults since 1996, with Spanish classes and manual cars.",
+        "years_experience": 30
+      },
+      {
+        "address": "333 Montaño Rd NW #D, Albuquerque, NM 87107",
+        "best_for": "One price teen packages with testing included",
+        "doctor": null,
+        "hours": "Monday to Saturday 9:00 AM to 5:00 PM",
+        "image_url": "https://img1.wsimg.com/isteam/ip/64500b7f-c8f0-4bf2-a62d-818485cebc33/36b1f856-47f2-4bbb-8410-3e0594103ffa.jpg",
+        "insurance_accepted": null,
+        "languages": null,
+        "license_warning": null,
+        "limited_reviews": false,
+        "name": "Achievement Driving School",
+        "phone": "(505) 459-7412",
+        "price_range": null,
+        "rank": 3,
+        "rating": 4.6,
+        "review_count": 161,
+        "review_source": "Google",
+        "reviews": [
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "Rated 4.6 out of 5 across 161 Google reviews."
+          }
+        ],
+        "services": [
+          "Teen driver education",
+          "Classroom instruction",
+          "Simulator training",
+          "Behind the wheel lessons",
+          "DWI education",
+          "MVD written tests",
+          "MVD road tests"
+        ],
+        "specialty": "Driving school",
+        "website": "http://www.achievementdrivingschool.com/",
+        "why_it_ranks": "A 4.6 Google rating across 161 reviews and a one price package that covers classes, lessons and both MVD tests.",
+        "years_experience": null
+      },
+      {
+        "address": "3750 Juan Tabo Blvd NE, Albuquerque, NM 87111",
+        "best_for": "Family run lessons with flexible testing",
+        "doctor": null,
+        "hours": null,
+        "image_url": "https://lh5.googleusercontent.com/p/AF1QipOqd_UpBaH3qPausx4b1Kx4ZLIjAKTtd3RK5md2=w650-h317-k-no",
+        "insurance_accepted": null,
+        "languages": null,
+        "license_warning": null,
+        "limited_reviews": false,
+        "name": "Turner's School of Driving",
+        "phone": "(505) 291-8368",
+        "price_range": null,
+        "rank": 4,
+        "rating": 4.5,
+        "review_count": 153,
+        "review_source": "Google",
+        "reviews": [
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "Rated 4.5 out of 5 across 153 Google reviews."
+          }
+        ],
+        "services": [
+          "Teen driver education",
+          "Driver improvement classes",
+          "Private driving lessons",
+          "MVD road tests"
+        ],
+        "specialty": "Driving school",
+        "website": "http://www.turnersschoolofdriving.com/",
+        "why_it_ranks": "A 4.5 Google rating across 153 reviews and a family run school with more than 20 years on the road.",
+        "years_experience": null
+      },
+      {
+        "address": "7120 Wyoming Blvd NE #3A, Albuquerque, NM 87109",
+        "best_for": "Teens who want manual transmission lessons",
+        "doctor": null,
+        "hours": "Monday to Friday 10:00 AM to 6:30 PM; Saturday and Sunday 10:00 AM to 2:00 PM",
+        "image_url": "https://lh5.googleusercontent.com/p/AF1QipOx_4QiTGHyMSg9Lnx_di4em41kxO2sMDSyirdt=w408-h544-k-no",
+        "insurance_accepted": null,
+        "languages": null,
+        "license_warning": null,
+        "limited_reviews": false,
+        "name": "Duke City Driver Education",
+        "phone": "(505) 821-0900",
+        "price_range": null,
+        "rank": 5,
+        "rating": 3.0,
+        "review_count": 69,
+        "review_source": "Google",
+        "reviews": [
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "Rated 3.0 out of 5 across 69 Google reviews."
+          }
+        ],
+        "services": [
+          "Teen driver education",
+          "Adult driving lessons",
+          "Manual transmission lessons",
+          "MVD written tests",
+          "MVD road tests",
+          "Learner permits",
+          "Private lessons",
+          "Weekend classes"
+        ],
+        "specialty": "Driving school",
+        "website": "http://www.dukecitydrivereducation.org/",
+        "why_it_ranks": "A 3.0 Google rating across 69 reviews, though still the only school in New Mexico teaching manual transmission free of extra charge.",
+        "years_experience": null
+      },
+      {
+        "address": "7421 Menaul Blvd NE, Albuquerque, NM 87110",
+        "best_for": "Evening and weekend classes for busy teens",
+        "doctor": null,
+        "hours": "Monday to Thursday 11:00 AM to 7:00 PM; Friday 9:00 AM to 7:00 PM; Saturday 10:00 AM to 7:00 PM",
+        "image_url": "https://img1.wsimg.com/isteam/getty/2213856810",
+        "insurance_accepted": null,
+        "languages": null,
+        "license_warning": null,
+        "limited_reviews": true,
+        "name": "Desert Road Academy LLC",
+        "phone": "(505) 252-1429",
+        "price_range": null,
+        "rank": 6,
+        "rating": 4.5,
+        "review_count": 11,
+        "review_source": "Google",
+        "reviews": [
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "Rated 4.5 out of 5 across 11 Google reviews."
+          }
+        ],
+        "services": [
+          "Drivers education",
+          "MVD testing",
+          "Education support"
+        ],
+        "specialty": "Driving school",
+        "website": "https://desertroadacademy.com/",
+        "why_it_ranks": "A 4.5 Google rating across 11 reviews, with evening and weekend classes on Menaul Boulevard, MVD testing and a schedule built for busy families.",
+        "years_experience": null
+      },
+      {
+        "address": "2745 San Mateo Blvd NE, Albuquerque, NM 87110",
+        "best_for": "Fast permits from the oldest school in town",
+        "doctor": null,
+        "hours": "Monday to Friday 1:00 PM to 7:00 PM",
+        "image_url": "https://cdn2.localdatacdn.com/nm/albuquerque/5939006/original/ETjXoE2kj5.jpg",
+        "insurance_accepted": null,
+        "languages": null,
+        "license_warning": null,
+        "limited_reviews": false,
+        "name": "McGinnis Driver Safety Centers",
+        "phone": "(505) 881-6466",
+        "price_range": null,
+        "rank": 7,
+        "rating": 2.7,
+        "review_count": 60,
+        "review_source": "Google",
+        "reviews": [
+          {
+            "source": "drivinglessonsschool.com",
+            "summary": false,
+            "text": "Got my permit quick did the week class got it done quick and it worked fine for me. Mr McGinnis is old school and gets stuff done fast and would recommend this place if you want something fast, easy, and informative."
+          },
+          {
+            "source": "drivinglessonsschool.com",
+            "summary": false,
+            "text": "At first I was apprehensive to send my son here, because of all the reviews but I am very pleased to say that our experience was very positive my son enjoyed the class and Mr McGinnis was an excellent instructor."
+          }
+        ],
+        "services": [
+          "Teen driver education",
+          "Adult driver education",
+          "Classroom instruction",
+          "Behind the wheel training",
+          "MVD testing",
+          "Financing options"
+        ],
+        "specialty": "Driving school",
+        "website": "http://www.mcginnisdriving.com/",
+        "why_it_ranks": "A 2.7 Google rating across 60 reviews at its main San Mateo campus, and the oldest family owned driving school in New Mexico, running since 1964.",
+        "years_experience": 62
+      }
+    ],
+    "keyword": "best driving school albuquerque",
+    "ratings_pulled": "Google (Maps check 2026-12-03)",
+    "slug": "best-driving-school-albuquerque"
+  }
+]

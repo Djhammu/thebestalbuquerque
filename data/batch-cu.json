@@ -1,0 +1,781 @@
+[
+  {
+    "businesses": [
+      {
+        "address": "5445 Edith Blvd NE Ste K, Albuquerque, NM 87107",
+        "best_for": "Vinyl fencing with a lifetime warranty",
+        "doctor": null,
+        "hours": "Monday to Friday 9:00 AM to 5:00 PM; Saturday and Sunday Closed",
+        "image_url": "https://www.southwestvinylfence.com/images/fence5983a.jpg",
+        "insurance_accepted": null,
+        "languages": null,
+        "license_warning": null,
+        "limited_reviews": false,
+        "name": "SW Vinyl Fence",
+        "phone": "(505) 343-4313",
+        "price_range": null,
+        "rank": 1,
+        "rating": 4.9,
+        "review_count": 505,
+        "review_source": "Google",
+        "reviews": [
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "Reviewers praise the clean installation, the sturdy vinyl and the crew leaving the yard tidy, with many saying the fence still looks new years later."
+          }
+        ],
+        "services": [
+          "Vinyl privacy fences",
+          "Vinyl picket fences",
+          "Vinyl ranch rail",
+          "Vinyl gates",
+          "Fence repair",
+          "Free estimates"
+        ],
+        "specialty": "Vinyl fence company",
+        "website": "https://swvinyl.com",
+        "why_it_ranks": "A 4.9 rating on 505 Google reviews, the largest review base on this list, for vinyl only work backed by a transferable lifetime warranty.",
+        "years_experience": 19
+      },
+      {
+        "address": "206 Wyoming Blvd NE, Albuquerque, NM 87123",
+        "best_for": "Custom iron gates and railings",
+        "doctor": null,
+        "hours": null,
+        "image_url": "https://static.wixstatic.com/media/142049_4a5eb387bc7c4a40a815c718b7e06e05~mv2.jpg/v1/fit/w_960,h_890,q_90,quality_auto/142049_4a5eb387bc7c4a40a815c718b7e06e05~mv2.jpg",
+        "insurance_accepted": null,
+        "languages": null,
+        "license_warning": null,
+        "limited_reviews": false,
+        "name": "City Iron",
+        "phone": "(505) 991-9049",
+        "price_range": null,
+        "rank": 2,
+        "rating": 4.9,
+        "review_count": 267,
+        "review_source": "Google",
+        "reviews": [
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "Reviewers call out careful welding, fair prices and gates that fit and swing right the first time."
+          }
+        ],
+        "services": [
+          "Custom iron gates",
+          "Iron railings",
+          "Welding",
+          "Gate repair",
+          "Iron fencing",
+          "Security doors"
+        ],
+        "specialty": "Custom ironwork and welding",
+        "website": "https://nmcityiron.com",
+        "why_it_ranks": "A 4.9 rating on 267 Google reviews for custom iron gates, railings and welding done by a small local shop.",
+        "years_experience": null
+      },
+      {
+        "address": null,
+        "best_for": "Coyote fences and block walls",
+        "doctor": null,
+        "hours": null,
+        "image_url": "https://img1.wsimg.com/isteam/ip/5b53e871-e811-4e0f-bc8b-c951be80512f/235048272721521934-45b9fea.jpeg",
+        "insurance_accepted": null,
+        "languages": null,
+        "license_warning": null,
+        "limited_reviews": false,
+        "name": "Freddy's Albuquerque Fence & Walls",
+        "phone": "(505) 577-1030",
+        "price_range": null,
+        "rank": 3,
+        "rating": 4.8,
+        "review_count": 118,
+        "review_source": "Google",
+        "reviews": [
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "Reviewers praise fast quotes, tidy crews and fences that stand up to New Mexico wind."
+          }
+        ],
+        "services": [
+          "Wood privacy fences",
+          "Metal fences",
+          "Coyote fences",
+          "Block walls",
+          "Retaining walls",
+          "Horse wire fencing",
+          "Online quotes",
+          "Financing"
+        ],
+        "specialty": "Wood and metal fencing",
+        "website": "https://freddysnm.com",
+        "why_it_ranks": "A 4.8 rating on 118 Google reviews for wood and metal fences, coyote fences and block walls across Albuquerque and Santa Fe.",
+        "years_experience": null
+      },
+      {
+        "address": "1807 Twilight Rd SE, Rio Rancho, NM 87124",
+        "best_for": "Solar powered custom gates",
+        "doctor": null,
+        "hours": null,
+        "image_url": "https://nebula.wsimg.com/ab11f4604adb6d40316f351d5a0cbac4?AccessKeyId=2AF924E9B9516608D52C&disposition=0&alloworigin=1",
+        "insurance_accepted": null,
+        "languages": null,
+        "license_warning": null,
+        "limited_reviews": false,
+        "name": "The Ace of Gates",
+        "phone": "(505) 480-3934",
+        "price_range": null,
+        "rank": 4,
+        "rating": 4.9,
+        "review_count": 63,
+        "review_source": "Google",
+        "reviews": [
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "Reviewers praise Tyler by name for honest pricing, clean welds and gates that work smoothly from day one."
+          }
+        ],
+        "services": [
+          "Custom driveway gates",
+          "Solar powered gates",
+          "Iron railings",
+          "Security doors",
+          "Gate automation",
+          "Gate repair"
+        ],
+        "specialty": "Custom gates and railings",
+        "website": "https://theaceofgates.com",
+        "why_it_ranks": "A 4.9 rating on 63 Google reviews for custom gates built by owner Tyler Nutter, including solar powered options.",
+        "years_experience": null
+      },
+      {
+        "address": "204 Sin Nombre Ct NE, Albuquerque, NM 87113",
+        "best_for": "Wrought iron security doors",
+        "doctor": null,
+        "hours": "Monday to Friday 9:00 AM to 6:00 PM",
+        "image_url": "https://actionsecurityiron.com/wp-content/uploads/2016/06/IMG_1332.jpg",
+        "insurance_accepted": null,
+        "languages": null,
+        "license_warning": null,
+        "limited_reviews": false,
+        "name": "Action Security Iron Inc",
+        "phone": "(505) 344-5471",
+        "price_range": null,
+        "rank": 5,
+        "rating": 4.6,
+        "review_count": 75,
+        "review_source": "Google",
+        "reviews": [
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "Reviewers praise sturdy security doors, fair prices and a family crew that measures twice and installs once."
+          }
+        ],
+        "services": [
+          "Custom security doors",
+          "Wrought iron gates",
+          "Iron railing",
+          "Iron fencing",
+          "CrimSafe screens",
+          "Gate repair"
+        ],
+        "specialty": "Security doors and wrought iron",
+        "website": "https://actionsecurityiron.com",
+        "why_it_ranks": "A 4.6 rating on 75 Google reviews for a family owned shop in business since 1988 with a BBB A plus rating.",
+        "years_experience": 38
+      },
+      {
+        "address": "3807 Academy Pkwy N NE, Albuquerque, NM 87109",
+        "best_for": "Commercial and security fencing",
+        "doctor": null,
+        "hours": "Monday to Friday 8:00 AM to 4:00 PM",
+        "image_url": "https://le-cdn.hibuwebsites.com/f3359ed0bbbd4dc3940a863ec040c218/dms3rep/multi/opt/RSshutterstock_59699863-1920w.jpg",
+        "insurance_accepted": null,
+        "languages": null,
+        "license_warning": null,
+        "limited_reviews": false,
+        "name": "Albuquerque Fence Company",
+        "phone": "(505) 898-3696",
+        "price_range": null,
+        "rank": 6,
+        "rating": 4.1,
+        "review_count": 125,
+        "review_source": "Google",
+        "reviews": [
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "Reviewers note big commercial jobs done on schedule, though a few mention slower replies on small residential quotes."
+          }
+        ],
+        "services": [
+          "Chain link fencing",
+          "Vinyl fencing",
+          "Wood fencing",
+          "Iron fencing",
+          "Aluminum fencing",
+          "Automatic gates",
+          "Guardrails",
+          "Temporary fencing"
+        ],
+        "specialty": "Commercial and residential fencing",
+        "website": "https://abqfence.com",
+        "why_it_ranks": "A 4.1 rating on 125 Google reviews for a company in business since 1968 that handles commercial, security and temporary fencing.",
+        "years_experience": 58
+      },
+      {
+        "address": null,
+        "best_for": "Fast wood fence installs",
+        "doctor": null,
+        "hours": "Monday to Sunday 7:00 AM to 9:00 PM",
+        "image_url": "https://allfencecompany.net/wp-content/uploads/2026/11/ALL-FENCE-CO.-05-1024x576.webp",
+        "insurance_accepted": null,
+        "languages": null,
+        "license_warning": null,
+        "limited_reviews": false,
+        "name": "All Fence Co",
+        "phone": "(505) 557-0468",
+        "price_range": null,
+        "rank": 7,
+        "rating": 5.0,
+        "review_count": 43,
+        "review_source": "Google",
+        "reviews": [
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "Reviewers praise quick scheduling, straight fence lines and crews that finish in a day."
+          }
+        ],
+        "services": [
+          "Wood fencing",
+          "Chain link fencing",
+          "Railing",
+          "Fence installation",
+          "Fence repair",
+          "Fence staining"
+        ],
+        "specialty": "Wood and chain link fencing",
+        "website": "https://allfencecompany.net",
+        "why_it_ranks": "A perfect 5.0 rating on 43 Google reviews for wood and chain link fencing with seven day a week hours.",
+        "years_experience": null
+      },
+      {
+        "address": "5610 San Francisco Rd NE, Albuquerque, NM 87109",
+        "best_for": "Pool fencing and gate operators",
+        "doctor": null,
+        "hours": "Monday to Friday 8:00 AM to 4:00 PM",
+        "image_url": "https://scottsfencing.com/wp-content/uploads/2024/10/New-Fencing-Main-24.jpg",
+        "insurance_accepted": null,
+        "languages": null,
+        "license_warning": null,
+        "limited_reviews": false,
+        "name": "Scott's Fencing Co Inc",
+        "phone": "(505) 821-1114",
+        "price_range": null,
+        "rank": 8,
+        "rating": 3.9,
+        "review_count": 73,
+        "review_source": "Google",
+        "reviews": [
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "Reviewers praise the wide range of fence types and long track record, though the rating shows some jobs have disappointed."
+          }
+        ],
+        "services": [
+          "Chain link fencing",
+          "Vinyl fencing",
+          "Wood fencing",
+          "Ornamental iron",
+          "Custom gates",
+          "Gate operators",
+          "Temporary fencing",
+          "Pool fencing"
+        ],
+        "specialty": "Chain link and vinyl fencing",
+        "website": "https://scottsfencing.com",
+        "why_it_ranks": "A 3.9 rating on 73 Google reviews for a company founded in 1973 that covers chain link, vinyl, wood and pool fencing.",
+        "years_experience": 53
+      },
+      {
+        "address": "2949 Broadway Blvd SE, Albuquerque, NM 87102",
+        "best_for": "Custom wrought iron gates and doors",
+        "doctor": null,
+        "hours": "Monday to Friday 9:00 AM to 6:00 PM",
+        "image_url": "https://images.squarespace-cdn.com/content/v1/686f18d56a35e26bac024108/6efb69c1-0de6-45b4-a18e-51e86906fabd/D6B09981-839D-4543-B0BC-3311D2C674D8.jpeg?format=1500w",
+        "insurance_accepted": null,
+        "languages": null,
+        "license_warning": null,
+        "limited_reviews": false,
+        "name": "Delgado Wrought Iron",
+        "phone": "(505) 836-2223",
+        "price_range": null,
+        "rank": 9,
+        "rating": 4.7,
+        "review_count": 32,
+        "review_source": "Google",
+        "reviews": [
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "Reviewers praise hand built ironwork that fits older homes and security doors that look good as well as strong."
+          }
+        ],
+        "services": [
+          "Wrought iron gates",
+          "Wrought iron fences",
+          "Security doors",
+          "Iron railings",
+          "Iron staircases",
+          "Window bars"
+        ],
+        "specialty": "Custom wrought iron work",
+        "website": "https://www.delgadoiron.com",
+        "why_it_ranks": "A 4.7 rating on 32 Google reviews for custom wrought iron gates, doors and railings from a shop in business since 1972.",
+        "years_experience": 54
+      },
+      {
+        "address": "7001 2nd St NW, Albuquerque, NM 87107",
+        "best_for": "Electric gates and long established service",
+        "doctor": null,
+        "hours": "Monday to Friday 8:00 AM to 5:00 PM",
+        "image_url": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9SbdPb6_CsjeFy53QzjARWzo8zm9oTXt52AeouiDL8QbZ1_0TVEgNe8b0C5C1seWK05upWIqTZWEkOWy7ZCQD0MPXKPizj9fRWho0I5YnmG2v2bcRESDqvWh1SCNRJle73aDyl-uogjogM",
+        "insurance_accepted": null,
+        "languages": null,
+        "license_warning": null,
+        "limited_reviews": false,
+        "name": "Acme Fences Inc",
+        "phone": "(505) 344-2325",
+        "price_range": null,
+        "rank": 10,
+        "rating": 4.7,
+        "review_count": 23,
+        "review_source": "Google",
+        "reviews": [
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "Reviewers praise old school service, solid work and fair prices from a shop that has fenced Albuquerque for decades."
+          }
+        ],
+        "services": [
+          "Custom wood fencing",
+          "Chain link fencing",
+          "Vinyl fencing",
+          "Ornamental iron",
+          "Electric gates",
+          "Fence repair"
+        ],
+        "specialty": "Residential and commercial fencing",
+        "website": "https://acmefencesalbuquerque.com",
+        "why_it_ranks": "A 4.7 rating on 23 Google reviews for a company in business since 1959 with a BBB A plus rating.",
+        "years_experience": 67
+      }
+    ],
+    "keyword": "best fence companies in albuquerque",
+    "ratings_pulled": "2026-12-03",
+    "slug": "best-fence-companies-in-albuquerque"
+  },
+  {
+    "businesses": [
+      {
+        "address": "5203 Juan Tabo Blvd NE Ste 2E, Albuquerque, NM 87111",
+        "best_for": "Contested estates and inheritance disputes",
+        "doctor": null,
+        "hours": "Monday to Thursday 9:00 AM to 5:00 PM; Friday 9:00 AM to 12:00 PM",
+        "image_url": "https://nmprobatelaw.com/wp-content/uploads/2026/01/NMProbateLaw-Firm-Lawyers.jpg",
+        "insurance_accepted": null,
+        "languages": null,
+        "license_warning": null,
+        "limited_reviews": false,
+        "name": "New Mexico Probate and Estate Lawyers",
+        "phone": "(505) 370-1500",
+        "price_range": null,
+        "rank": 1,
+        "rating": 4.7,
+        "review_count": 27,
+        "review_source": "Google",
+        "reviews": [
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "Reviewers praise clear explanations, steady communication and a team that treats a painful family fight with care."
+          }
+        ],
+        "services": [
+          "Contested probate",
+          "Will contests",
+          "Inheritance theft claims",
+          "Trust litigation",
+          "Wrongful death claims",
+          "Guardianship",
+          "Free 30 minute consultation"
+        ],
+        "specialty": "Probate and estate litigation",
+        "website": "https://nmprobatelaw.com",
+        "why_it_ranks": "A 4.7 rating on 27 Google reviews, the largest review base on this list, for a team led by four trial experienced attorneys.",
+        "years_experience": null
+      },
+      {
+        "address": "6801 Jefferson St NE Ste 210, Albuquerque, NM 87109",
+        "best_for": "Business and civil litigation for companies",
+        "doctor": null,
+        "hours": "Monday to Friday 8:00 AM to 5:00 PM",
+        "image_url": "https://businesslawsw.com/wp-content/uploads/2024/03/don-larry-square-bw.png",
+        "insurance_accepted": null,
+        "languages": null,
+        "license_warning": null,
+        "limited_reviews": false,
+        "name": "Business Law Southwest, LLC",
+        "phone": "(505) 848-8581",
+        "price_range": null,
+        "rank": 2,
+        "rating": 4.6,
+        "review_count": 20,
+        "review_source": "Google",
+        "reviews": [
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "Reviewers praise detailed communication and prompt responses from the team, though a few note slower replies at times."
+          }
+        ],
+        "services": [
+          "Business litigation",
+          "Civil litigation",
+          "Dispute resolution",
+          "Business transactions",
+          "Partnership disputes",
+          "Professional licensure",
+          "Corporate criminal defense",
+          "Expungement"
+        ],
+        "specialty": "Business law and civil litigation",
+        "website": "https://businesslawsw.com/",
+        "why_it_ranks": "A 4.6 rating on 20 Google reviews for a business law firm handling civil litigation, business disputes and transactions since 2005.",
+        "years_experience": 21
+      },
+      {
+        "address": "201 3rd St NW Ste 2200, Albuquerque, NM 87102",
+        "best_for": "Big business and commercial disputes",
+        "doctor": null,
+        "hours": "Monday to Friday 8:30 AM to 5:00 PM",
+        "image_url": null,
+        "insurance_accepted": null,
+        "languages": null,
+        "license_warning": null,
+        "limited_reviews": true,
+        "name": "Rodey, Dickason, Sloan, Akin & Robb, P.A.",
+        "phone": "(505) 765-5900",
+        "price_range": null,
+        "rank": 3,
+        "rating": 4.1,
+        "review_count": 18,
+        "review_source": "Google",
+        "reviews": [
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "Reviewers praise deep benches and courtroom experience on large commercial matters, though some note big firm billing."
+          }
+        ],
+        "services": [
+          "Commercial litigation",
+          "Tort litigation",
+          "Business disputes",
+          "Labor and employment",
+          "Real estate",
+          "Tax",
+          "Intellectual property",
+          "Environmental law"
+        ],
+        "specialty": "Commercial and tort litigation",
+        "website": "https://rodey.com",
+        "why_it_ranks": "A 4.1 rating on 18 Google reviews for one of New Mexico's largest full service firms, with more than 50 lawyers in its downtown Albuquerque office.",
+        "years_experience": null
+      },
+      {
+        "address": "500 4th St NW Ste 1000, Albuquerque, NM 87102",
+        "best_for": "Complex business and energy disputes",
+        "doctor": null,
+        "hours": null,
+        "image_url": "https://www.modrall.com/wp-content/uploads/2026/01/slide1.webp",
+        "insurance_accepted": null,
+        "languages": null,
+        "license_warning": null,
+        "limited_reviews": true,
+        "name": "Modrall Sperling",
+        "phone": "(505) 848-1800",
+        "price_range": null,
+        "rank": 4,
+        "rating": 4.5,
+        "review_count": 11,
+        "review_source": "Google",
+        "reviews": [
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "Reviewers praise sharp business counsel and a deep team for complex commercial and energy matters."
+          }
+        ],
+        "services": [
+          "Civil litigation",
+          "Corporate law",
+          "Energy and natural resources",
+          "Public finance",
+          "Real estate",
+          "Business disputes",
+          "Employment law",
+          "Appeals"
+        ],
+        "specialty": "Business and civil litigation",
+        "website": "https://modrall.com",
+        "why_it_ranks": "A 4.5 rating on 11 Google reviews for the largest full service general civil law firm headquartered in New Mexico.",
+        "years_experience": null
+      },
+      {
+        "address": "316 Osuna Rd NE Ste 302, Albuquerque, NM 87107",
+        "best_for": "Wrongful death and insurance bad faith cases",
+        "doctor": null,
+        "hours": "Monday to Thursday 8:30 AM to 5:00 PM; Friday 8:00 AM to 3:00 PM",
+        "image_url": null,
+        "insurance_accepted": null,
+        "languages": null,
+        "license_warning": null,
+        "limited_reviews": true,
+        "name": "deGraauw Law Firm, P.C.",
+        "phone": "(505) 322-2144",
+        "price_range": null,
+        "rank": 5,
+        "rating": 4.7,
+        "review_count": 9,
+        "review_source": "Google",
+        "reviews": [
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "Reviewers praise direct access to the attorneys, honest case assessments and careful preparation for trial."
+          }
+        ],
+        "services": [
+          "Wrongful death",
+          "Personal injury",
+          "Products liability",
+          "Construction disputes",
+          "Insurance bad faith",
+          "Employment disputes",
+          "Civil litigation"
+        ],
+        "specialty": "Civil litigation",
+        "website": "https://dglawfirmpc.com",
+        "why_it_ranks": "A 4.7 rating on 9 Google reviews for a firm that does civil litigation only, led by partner J. Andrew deGraauw.",
+        "years_experience": null
+      },
+      {
+        "address": "6100 Uptown Blvd NE Ste 400, Albuquerque, NM 87110",
+        "best_for": "Commercial litigation and business counsel",
+        "doctor": null,
+        "hours": "Monday to Friday 8:00 AM to 5:00 PM",
+        "image_url": null,
+        "insurance_accepted": null,
+        "languages": null,
+        "license_warning": null,
+        "limited_reviews": true,
+        "name": "Sutin, Thayer & Browne",
+        "phone": "(505) 883-2500",
+        "price_range": null,
+        "rank": 6,
+        "rating": 4.1,
+        "review_count": 11,
+        "review_source": "Google",
+        "reviews": [
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "Reviewers praise steady counsel for businesses and families, with several noting lawyers who return calls fast."
+          }
+        ],
+        "services": [
+          "Commercial litigation",
+          "Business law",
+          "Tax law",
+          "Health law",
+          "Corporate law",
+          "Family law",
+          "Appeals",
+          "Real estate"
+        ],
+        "specialty": "Business law and commercial litigation",
+        "website": "https://sutinfirm.com",
+        "why_it_ranks": "A 4.1 rating on 11 Google reviews for a firm serving New Mexico since 1946, ranked Tier 1 in Albuquerque for commercial litigation.",
+        "years_experience": 80
+      },
+      {
+        "address": "201 3rd St NW Ste 1200, Albuquerque, NM 87102",
+        "best_for": "Insurance and commercial litigation",
+        "doctor": null,
+        "hours": null,
+        "image_url": null,
+        "insurance_accepted": null,
+        "languages": null,
+        "license_warning": null,
+        "limited_reviews": true,
+        "name": "Jennings Haug Keleher McLeod Waterfall LLP",
+        "phone": "(505) 346-4646",
+        "price_range": null,
+        "rank": 7,
+        "rating": 3.7,
+        "review_count": 12,
+        "review_source": "Google",
+        "reviews": [
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "Reviewers praise knowledgeable counsel on insurance and commercial matters, though the rating shows mixed client experiences."
+          }
+        ],
+        "services": [
+          "Commercial litigation",
+          "Insurance litigation",
+          "Corporate law",
+          "Banking law",
+          "Real estate",
+          "Construction disputes",
+          "Employment law"
+        ],
+        "specialty": "Commercial and insurance litigation",
+        "website": "https://jkwlawyers.com",
+        "why_it_ranks": "A 3.7 rating on 12 Google reviews for a large regional firm with 46 attorneys named to the 2027 Best Lawyers list.",
+        "years_experience": null
+      },
+      {
+        "address": "500 Marquette Ave NW Ste 700, Albuquerque, NM 87102",
+        "best_for": "Government and civil rights defense",
+        "doctor": null,
+        "hours": null,
+        "image_url": "https://studiohilldesign.com/wp-content/themes/shd_custom_2016_2/images/rra/2.jpg",
+        "insurance_accepted": null,
+        "languages": null,
+        "license_warning": null,
+        "limited_reviews": true,
+        "name": "Robles Rael & Anaya",
+        "phone": "(505) 242-2228",
+        "price_range": null,
+        "rank": 8,
+        "rating": 4.8,
+        "review_count": 6,
+        "review_source": "Google",
+        "reviews": [
+          {
+            "source": "Google",
+            "summary": false,
+            "text": "Attorney Robles is caring, tough, and most importantly HIGHLY Intelligent."
+          },
+          {
+            "source": "Google",
+            "summary": false,
+            "text": "The best of the best are right here"
+          }
+        ],
+        "services": [
+          "Civil litigation",
+          "Civil rights",
+          "Business law",
+          "Employment law",
+          "Insurance defense",
+          "Environmental law",
+          "Water law",
+          "Government entities"
+        ],
+        "specialty": "Civil litigation and government law",
+        "website": "https://roblesrael.com",
+        "why_it_ranks": "A 4.8 rating on 6 Google reviews for a civil litigation firm serving clients across the Southwest since 2006.",
+        "years_experience": 20
+      },
+      {
+        "address": "1001 Gold Ave SW, Albuquerque, NM 87102",
+        "best_for": "Civil rights and employment cases",
+        "doctor": null,
+        "hours": null,
+        "image_url": null,
+        "insurance_accepted": null,
+        "languages": null,
+        "license_warning": null,
+        "limited_reviews": true,
+        "name": "The Jaffe Law Firm",
+        "phone": "(505) 242-9311",
+        "price_range": null,
+        "rank": 9,
+        "rating": 4.0,
+        "review_count": 9,
+        "review_source": "Google",
+        "reviews": [
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "Reviewers praise a lawyer who listens first and explains the next step in plain language."
+          }
+        ],
+        "services": [
+          "Civil litigation",
+          "Employment law",
+          "Civil rights",
+          "Lemon law",
+          "Personal injury",
+          "Wrongful death"
+        ],
+        "specialty": "Civil litigation and employment law",
+        "website": "https://thejaffelawfirm.com",
+        "why_it_ranks": "A 4.0 rating on 9 Google reviews for a civil litigation firm with more than 40 years in practice, led by Mark S. Jaffe.",
+        "years_experience": 40
+      },
+      {
+        "address": "4101 Indian School Rd NE Ste 300 South, Albuquerque, NM 87110",
+        "best_for": "Mass torts and product liability",
+        "doctor": null,
+        "hours": null,
+        "image_url": "https://btblaw.com/wp-content/uploads/2020/12/office-reception-1200x600-1.jpg",
+        "insurance_accepted": null,
+        "languages": null,
+        "license_warning": null,
+        "limited_reviews": true,
+        "name": "Butt Thornton & Baehr PC",
+        "phone": "(505) 884-0777",
+        "price_range": null,
+        "rank": 10,
+        "rating": 5.0,
+        "review_count": 4,
+        "review_source": "Google",
+        "reviews": [
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "Reviewers praise careful preparation and a team built for long, complex cases."
+          }
+        ],
+        "services": [
+          "Complex civil litigation",
+          "Mass torts",
+          "Product liability",
+          "Class actions",
+          "Construction disputes",
+          "Medical malpractice defense",
+          "Environmental law"
+        ],
+        "specialty": "Complex civil litigation",
+        "website": "https://btblaw.com",
+        "why_it_ranks": "A perfect 5.0 rating on 4 Google reviews for a firm serving New Mexico since 1959, known for complex civil litigation and mass torts.",
+        "years_experience": 67
+      }
+    ],
+    "keyword": "best civil lawyers in albuquerque",
+    "ratings_pulled": "2026-12-03",
+    "slug": "best-civil-lawyers-in-albuquerque"
+  }
+]

@@ -1,0 +1,722 @@
+[
+ {
+  "businesses": [
+   {
+    "address": "901 Rio Grande Blvd NW B-100, Albuquerque, NM 87104",
+    "best_for": "Old Town dinner and wine flights",
+    "doctor": null,
+    "hours": "Mon-Wed 11:00 AM-9:00 PM, Thu closed, Fri-Sat 11:00 AM-10:00 PM, Sun 11:00 AM-8:00 PM",
+    "image_url": "https://lescombeswinery.com/wp-content/uploads/2020/04/ABQ-restaurant-photo-scaled.jpg",
+    "insurance_accepted": null,
+    "languages": null,
+    "license_warning": null,
+    "limited_reviews": false,
+    "name": "D.H. Lescombes Winery & Bistro",
+    "phone": "(505) 317-3998",
+    "price_range": null,
+    "rank": 1,
+    "rating": 4.5,
+    "review_count": 2274,
+    "review_source": "Google",
+    "reviews": [
+     {
+      "source": "Google",
+      "summary": true,
+      "text": "Reviewers praise the bistro food and the wine flights, and many call the patio one of the nicest dinner spots in Old Town."
+     }
+    ],
+    "services": [
+     "Wine tastings",
+     "Bistro dining",
+     "Wine flights",
+     "Patio seating",
+     "Wine club",
+     "Private events"
+    ],
+    "specialty": "Winery and bistro",
+    "website": "https://lescombeswinery.com/locations/albuquerque",
+    "why_it_ranks": "A 4.5 rating on 2,274 Google reviews, the largest review base of any winery on this list.",
+    "years_experience": 45
+   },
+   {
+    "address": "733 Chavez Rd NW, Los Ranchos de Albuquerque, NM 87107",
+    "best_for": "Garden tastings in Los Ranchos",
+    "doctor": null,
+    "hours": "Daily 12:00 PM-7:00 PM",
+    "image_url": "https://i0.wp.com/casarondena.com/wp-content/uploads/2026/04/97b94f2c-abd4-4fc5-aa9a-56d1a7c27d8b.jpg?fit=1008%2C667&ssl=1",
+    "insurance_accepted": null,
+    "languages": null,
+    "license_warning": null,
+    "limited_reviews": false,
+    "name": "Casa Rondeña Winery",
+    "phone": "(505) 344-5911",
+    "price_range": null,
+    "rank": 2,
+    "rating": 4.5,
+    "review_count": 621,
+    "review_source": "Google",
+    "reviews": [
+     {
+      "source": "Wanderlog",
+      "summary": false,
+      "text": "The service is a delight, eager to help walk ya through tastings and suggestions."
+     },
+     {
+      "source": "Google",
+      "summary": true,
+      "text": "Reviewers praise the wine garden and the tasting flights, and many call the hacienda setting one of the prettiest wine stops in the city."
+     }
+    ],
+    "services": [
+     "Wine tastings",
+     "Wine flights",
+     "Guided tours",
+     "Live music",
+     "Wine garden",
+     "Private events",
+     "Weddings"
+    ],
+    "specialty": "Estate winery",
+    "website": "https://www.casarondena.com",
+    "why_it_ranks": "A 4.5 rating on 621 Google reviews for a Los Ranchos estate pouring its own wines since 1995.",
+    "years_experience": 31
+   },
+   {
+    "address": "303 Romero St NW Ste 110, Albuquerque, NM 87104",
+    "best_for": "Small batch New Mexico reds",
+    "doctor": null,
+    "hours": "Daily 12:00 PM-8:00 PM",
+    "image_url": "https://images.squarespace-cdn.com/content/v1/5729651522482eafc958b886/1633912280990-4SFPPNI3YH8RD57AJV8M/NewPhotos+-+1+%284%29.jpg",
+    "insurance_accepted": null,
+    "languages": null,
+    "license_warning": null,
+    "limited_reviews": false,
+    "name": "Sheehan Winery Tasting Room in Old Town",
+    "phone": "(505) 508-1221",
+    "price_range": null,
+    "rank": 3,
+    "rating": 4.8,
+    "review_count": 207,
+    "review_source": "Google",
+    "reviews": [
+     {
+      "source": "Google",
+      "summary": true,
+      "text": "Reviewers praise the small batch reds and the relaxed room, and several say the parking nearby is tight but the visit is worth it."
+     }
+    ],
+    "services": [
+     "Wine tastings",
+     "Wine flights",
+     "Patio seating",
+     "Wine by the glass",
+     "Bottles to go"
+    ],
+    "specialty": "Tasting room",
+    "website": "https://sheehanwinery.com/old-town-tasting-room",
+    "why_it_ranks": "A 4.8 rating on 207 Google reviews, the highest rating among the Old Town tasting rooms.",
+    "years_experience": 11
+   },
+   {
+    "address": "8400 Pan American Fwy NE, Albuquerque, NM 87113",
+    "best_for": "Sparkling wine and winery tours",
+    "doctor": null,
+    "hours": "Sun-Wed 11:00 AM-7:00 PM, Thu-Sat 11:00 AM-9:00 PM",
+    "image_url": "https://images.squarespace-cdn.com/content/v1/66731089cd9d7965ef08c815/cc7b37d5-b39c-469c-b9e2-7b911dfe78a3/Gruet_ABQ_Patio_Photo1.jpg",
+    "insurance_accepted": null,
+    "languages": null,
+    "license_warning": null,
+    "limited_reviews": false,
+    "name": "Gruet Winery & Tasting Room",
+    "phone": "(505) 821-0055",
+    "price_range": null,
+    "rank": 4,
+    "rating": 4.5,
+    "review_count": 295,
+    "review_source": "Google",
+    "reviews": [
+     {
+      "source": "Google",
+      "summary": true,
+      "text": "Reviewers praise the sparkling wines and the tasting room tours, and many say the Brut is the pour to start with."
+     }
+    ],
+    "services": [
+     "Wine tastings",
+     "Sparkling wine",
+     "Winery tours",
+     "Wine flights",
+     "Retail shop"
+    ],
+    "specialty": "Sparkling wine",
+    "website": "https://www.gruetwinery.com",
+    "why_it_ranks": "A 4.5 rating on 295 Google reviews for New Mexico's best known sparkling wine house.",
+    "years_experience": 42
+   },
+   {
+    "address": "301 Romero St NW, Albuquerque, NM 87104",
+    "best_for": "Chile wine and hard cider",
+    "doctor": null,
+    "hours": "Mon-Thu 10:00 AM-5:30 PM, Fri 10:00 AM-6:00 PM, Sat 10:00 AM-7:00 PM, Sun 10:00 AM-5:30 PM",
+    "image_url": "https://noisywaterwinery.com/wp-content/uploads/2025/12/Rincon-Vineyard-Bella-Rossa-scaled.jpg",
+    "insurance_accepted": null,
+    "languages": null,
+    "license_warning": null,
+    "limited_reviews": false,
+    "name": "Noisy Water Winery",
+    "phone": "(505) 842-8022",
+    "price_range": null,
+    "rank": 5,
+    "rating": 4.6,
+    "review_count": 256,
+    "review_source": "Google",
+    "reviews": [
+     {
+      "source": "Google",
+      "summary": true,
+      "text": "Reviewers praise the wide pour list and the chile wines, and many say the cheese plates pair well with a tasting."
+     }
+    ],
+    "services": [
+     "Wine tastings",
+     "Hard cider",
+     "Cheese plates",
+     "Chile wine",
+     "Bottles to go"
+    ],
+    "specialty": "Tasting room",
+    "website": "https://noisywaterwinery.com",
+    "why_it_ranks": "A 4.6 rating on 256 Google reviews for a family owned tasting room pouring more than 30 wines.",
+    "years_experience": null
+   },
+   {
+    "address": "315 Alameda Blvd NE, Albuquerque, NM 87113",
+    "best_for": "Sunset flights by Balloon Fiesta Park",
+    "doctor": null,
+    "hours": "Sun 11:00 AM-4:00 PM, Mon-Tue closed, Wed-Thu 3:00 PM-7:00 PM, Fri-Sat 3:00 PM-9:00 PM",
+    "image_url": "https://varawines.com/wp-content/uploads/2024/06/loc-balloon-fiesta-park.jpg",
+    "insurance_accepted": null,
+    "languages": null,
+    "license_warning": null,
+    "limited_reviews": false,
+    "name": "VARA Winery & Distillery",
+    "phone": "(505) 898-6280",
+    "price_range": null,
+    "rank": 6,
+    "rating": 4.6,
+    "review_count": 162,
+    "review_source": "Google",
+    "reviews": [
+     {
+      "source": "Google",
+      "summary": true,
+      "text": "Reviewers praise the sunset views and the tasting flights, and many call the patio one of the best evening spots near Balloon Fiesta Park."
+     }
+    ],
+    "services": [
+     "Wine tastings",
+     "Craft spirits",
+     "Cocktails",
+     "Tasting flights",
+     "Live music",
+     "Patio seating"
+    ],
+    "specialty": "Winery and distillery",
+    "website": "https://varawines.com",
+    "why_it_ranks": "A 4.6 rating on 162 Google reviews for Spanish style wines and craft spirits by Balloon Fiesta Park.",
+    "years_experience": null
+   },
+   {
+    "address": "26 Camino de los Pueblitos, Placitas, NM 87043",
+    "best_for": "Fruit wines in Placitas",
+    "doctor": null,
+    "hours": "Wed-Sun 12:00 PM-5:00 PM",
+    "image_url": "https://static.wixstatic.com/media/ab4223_d8312708c69f4505a24a3b1b8c3964d3~mv2.jpg/v1/fill/w_1023,h_689,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/Untitled.jpg",
+    "insurance_accepted": null,
+    "languages": null,
+    "license_warning": null,
+    "limited_reviews": true,
+    "name": "Placitas Winery",
+    "phone": "(505) 363-5606",
+    "price_range": null,
+    "rank": 7,
+    "rating": 4.3,
+    "review_count": 9,
+    "review_source": "Google",
+    "reviews": [
+     {
+      "source": "Google",
+      "summary": true,
+      "text": "The few reviewers praise the fruit wines and the friendly tasting room, though the review base is very small."
+     }
+    ],
+    "services": [
+     "Wine tastings",
+     "Fruit wines",
+     "Gift shop"
+    ],
+    "specialty": "Fruit wine winery",
+    "website": "https://placitaswinery.com",
+    "why_it_ranks": "A 4.3 rating on 9 Google reviews for a small Placitas winery pouring its own fruit wines.",
+    "years_experience": 7
+   },
+   {
+    "address": "125 Old Church Rd, Corrales, NM 87048",
+    "best_for": "Old World style estate wines",
+    "doctor": null,
+    "hours": "Open one weekend a month, by appointment",
+    "image_url": "https://assets.simpleviewinc.com/simpleview/image/fetch/c_fill,h_1500,q_75,w_1200/https://assets.simpleviewinc.com/simpleview/image/upload/v1/clients/albuquerque/67403112_2535350089829631_8459914026300735488_o_10d20f01-dfea-4609-8495-3541ceafc9e5.jpg",
+    "insurance_accepted": null,
+    "languages": null,
+    "license_warning": null,
+    "limited_reviews": true,
+    "name": "Milagro Vineyards",
+    "phone": "(505) 280-3115",
+    "price_range": null,
+    "rank": 8,
+    "rating": 4.7,
+    "review_count": 6,
+    "review_source": "Google",
+    "reviews": [
+     {
+      "source": "Google",
+      "summary": true,
+      "text": "The few reviewers praise the estate wines and the quiet vineyard setting, though the review base is very small."
+     }
+    ],
+    "services": [
+     "Wine tastings",
+     "Estate wines",
+     "By appointment"
+    ],
+    "specialty": "Estate winery",
+    "website": null,
+    "why_it_ranks": "A 4.7 rating on just 6 Google reviews for Corrales' last winery.",
+    "years_experience": null
+   },
+   {
+    "address": "2000 Bellamah Ave NW Floor 3, Albuquerque, NM 87104",
+    "best_for": "New Mexico wine flights in Old Town",
+    "doctor": null,
+    "hours": null,
+    "image_url": "https://cdn.prod.website-files.com/64b8339003e5c66b563b99cb/688bf5ca1b83da3def4fc62f_HIPLA_HotelChaco_077_RyanGobuty_170629-700x683.avif",
+    "insurance_accepted": null,
+    "languages": null,
+    "license_warning": null,
+    "limited_reviews": true,
+    "name": "Crafted NM",
+    "phone": "(505) 246-9989",
+    "price_range": null,
+    "rank": 9,
+    "rating": 4.3,
+    "review_count": 6,
+    "review_source": "Google",
+    "reviews": [
+     {
+      "source": "Google",
+      "summary": true,
+      "text": "The few reviewers praise the range of New Mexico wines on offer and the calm hotel setting, though the review base is very small."
+     }
+    ],
+    "services": [
+     "Wine flights",
+     "New Mexico wines",
+     "Wine by the glass",
+     "Small plates"
+    ],
+    "specialty": "Wine tasting room",
+    "website": "https://www.hotelchaco.com",
+    "why_it_ranks": "A 4.3 rating on 6 Google reviews for a tasting room pouring wines from across New Mexico.",
+    "years_experience": 7
+   }
+  ],
+  "keyword": "best winery in albuquerque",
+  "ratings_pulled": "2026-12-03",
+  "slug": "best-winery-in-albuquerque"
+ },
+ {
+  "businesses": [
+   {
+    "address": "608 Tierra Montana Loop, Bernalillo, NM 87004",
+    "best_for": "Deep cleaning from a national chain",
+    "doctor": null,
+    "hours": "Mon-Fri 8:00 AM-5:00 PM, Sat-Sun closed",
+    "image_url": "https://scontent-sjc6-1.xx.fbcdn.net/v/t39.30808-6/483369888_3656294714661647_7231860269418866925_n.jpg?_nc_cat=102&ccb=1-7&_nc_sid=957871&_nc_ohc=m2Nz4WqulwkQ7kNvwHgj7bv&_nc_oc=AdpxW4EPWy5iMa_WgGSYGU97PX7dIvk6EwiPjgCYgsMNEkCC3_CtRrBDr_PY2YgkLv_2xoKlKB5sUmlP0Z1gsnaY&_nc_zt=23&_nc_ht=scontent-sjc6-1.xx&_nc_gid=li1NH2J9opAu00qTNy2yrQ&oh=00_AQW6Qwkf8f-T5TpYVGxDh8vUAhOrlKMWKrAfyX0bw00oVg&oe=6B164FBA",
+    "insurance_accepted": null,
+    "languages": null,
+    "license_warning": null,
+    "limited_reviews": false,
+    "name": "Stanley Steemer",
+    "phone": "(505) 352-5100",
+    "price_range": null,
+    "rank": 1,
+    "rating": 4.8,
+    "review_count": 1895,
+    "review_source": "Google",
+    "reviews": [
+     {
+      "source": "TrustReviewers",
+      "summary": false,
+      "text": "Though I didn't like the 4-hour arrival window, when they did arrive both young men were professional and prompt."
+     },
+     {
+      "source": "TrustReviewers",
+      "summary": false,
+      "text": "Carpet was completely dry within 4 hours (fast on a hot New Mexico afternoon!)"
+     }
+    ],
+    "services": [
+     "Carpet cleaning",
+     "Upholstery cleaning",
+     "Tile and grout cleaning",
+     "Hardwood cleaning",
+     "Air duct cleaning",
+     "Area rug cleaning"
+    ],
+    "specialty": "Carpet cleaning",
+    "website": "https://www.stanleysteemer.com/locations/NM/Albuquerque/219",
+    "why_it_ranks": "A 4.8 rating on 1,895 Google reviews, the largest review base of any carpet cleaner on this list, for a national chain with a Bernalillo base serving Albuquerque homes.",
+    "years_experience": null
+   },
+   {
+    "address": "2615 Quincy St NE, Albuquerque, NM 87110",
+    "best_for": "Five star carpet cleaning",
+    "doctor": null,
+    "hours": null,
+    "image_url": "https://abqcarpetclean.com/wp-content/themes/yootheme/cache/3f/carpet-cleaning-service-3f424331.jpeg",
+    "insurance_accepted": null,
+    "languages": null,
+    "license_warning": null,
+    "limited_reviews": false,
+    "name": "KD Carpet Cleaning",
+    "phone": "(505) 702-8457",
+    "price_range": null,
+    "rank": 2,
+    "rating": 5.0,
+    "review_count": 483,
+    "review_source": "Google",
+    "reviews": [
+     {
+      "source": "Google",
+      "summary": true,
+      "text": "Reviewers praise the careful work and fair prices, and many say the crew treats the house with respect."
+     }
+    ],
+    "services": [
+     "Carpet cleaning",
+     "Upholstery cleaning",
+     "Tile and grout cleaning",
+     "Pet odor removal"
+    ],
+    "specialty": "Carpet cleaning",
+    "website": "https://abqcarpetclean.com",
+    "why_it_ranks": "A perfect 5.0 rating on 483 Google reviews, the highest count among the five star cleaners here.",
+    "years_experience": null
+   },
+   {
+    "address": "310 Ranchitos Rd NE Unit D, Albuquerque, NM 87113",
+    "best_for": "Whole home cleaning and restoration",
+    "doctor": null,
+    "hours": null,
+    "image_url": "https://www.coit.com/sites/default/files/media/2026-05/service-carpet-cleaning.png",
+    "insurance_accepted": null,
+    "languages": null,
+    "license_warning": null,
+    "limited_reviews": false,
+    "name": "COIT Cleaning and Restoration",
+    "phone": "(505) 477-5480",
+    "price_range": null,
+    "rank": 3,
+    "rating": 4.8,
+    "review_count": 625,
+    "review_source": "Google",
+    "reviews": [
+     {
+      "source": "Google",
+      "summary": true,
+      "text": "Reviewers praise the thorough cleaning and the wide service menu, and many use COIT for the whole house in one visit."
+     }
+    ],
+    "services": [
+     "Carpet cleaning",
+     "Upholstery cleaning",
+     "Air duct cleaning",
+     "Tile cleaning",
+     "Wood floor cleaning",
+     "Area rug cleaning"
+    ],
+    "specialty": "Carpet cleaning",
+    "website": "https://www.coit.com",
+    "why_it_ranks": "A 4.8 rating on 625 Google reviews for a national chain with a full cleaning and restoration menu.",
+    "years_experience": null
+   },
+   {
+    "address": "9440 San Mateo Blvd NE Ste J, Albuquerque, NM 87113",
+    "best_for": "Fast drying carpet cleaning",
+    "doctor": null,
+    "hours": null,
+    "image_url": "https://s3-media0.fl.yelpcdn.com/bphoto/S9MaGGQtX9mMQJTvGN9UuQ/o.jpg",
+    "insurance_accepted": null,
+    "languages": null,
+    "license_warning": null,
+    "limited_reviews": false,
+    "name": "Chem-Dry of New Mexico",
+    "phone": "(505) 883-1133",
+    "price_range": null,
+    "rank": 4,
+    "rating": 4.8,
+    "review_count": 603,
+    "review_source": "Google",
+    "reviews": [
+     {
+      "source": "Google",
+      "summary": true,
+      "text": "Reviewers praise the fast drying results and the careful crew, and many say the carpets look new again after a visit."
+     }
+    ],
+    "services": [
+     "Carpet cleaning",
+     "Upholstery cleaning",
+     "Pet urine removal",
+     "Area rug cleaning",
+     "Stain removal"
+    ],
+    "specialty": "Carpet cleaning",
+    "website": "https://cleanercarpet.net",
+    "why_it_ranks": "A 4.8 rating on 603 Google reviews for a fast drying carbonating clean.",
+    "years_experience": null
+   },
+   {
+    "address": "3206 Alta Monte Ave NE, Albuquerque, NM 87107",
+    "best_for": "Truck mounted steam cleaning",
+    "doctor": null,
+    "hours": null,
+    "image_url": "https://abqthoroclean.com/wp-content/uploads/2023/01/carpet-cleaning-albuquerque-3-1024x683.jpg",
+    "insurance_accepted": null,
+    "languages": null,
+    "license_warning": null,
+    "limited_reviews": false,
+    "name": "ThoroClean",
+    "phone": "(505) 883-0437",
+    "price_range": null,
+    "rank": 5,
+    "rating": 4.7,
+    "review_count": 556,
+    "review_source": "Google",
+    "reviews": [
+     {
+      "source": "Google",
+      "summary": true,
+      "text": "Reviewers praise the deep steam cleaning and the family owned service, and many have used the shop for years."
+     }
+    ],
+    "services": [
+     "Carpet cleaning",
+     "Area rug cleaning",
+     "Tile and grout cleaning",
+     "Upholstery cleaning",
+     "Air duct cleaning",
+     "Water damage restoration",
+     "Pet stain removal"
+    ],
+    "specialty": "Carpet cleaning",
+    "website": "https://abqthoroclean.com",
+    "why_it_ranks": "A 4.7 rating on 556 Google reviews for a family owned shop serving Albuquerque since 1996.",
+    "years_experience": 30
+   },
+   {
+    "address": "4135 Sunland Cir NW, Albuquerque, NM 87107",
+    "best_for": "Carpet repair and stretching",
+    "doctor": null,
+    "hours": null,
+    "image_url": "https://newmexicocarpetrepair.com/wp-content/uploads/sites/42/2019/03/carpet-cleaning_after.jpg",
+    "insurance_accepted": null,
+    "languages": null,
+    "license_warning": null,
+    "limited_reviews": false,
+    "name": "New Mexico Carpet Repair and Cleaning",
+    "phone": "(505) 688-1724",
+    "price_range": null,
+    "rank": 6,
+    "rating": 4.9,
+    "review_count": 357,
+    "review_source": "Google",
+    "reviews": [
+     {
+      "source": "Google",
+      "summary": true,
+      "text": "Reviewers praise the repair work most of all, and many say the crew saved carpets other companies wanted to replace."
+     }
+    ],
+    "services": [
+     "Carpet repair",
+     "Carpet stretching",
+     "Carpet patching",
+     "Carpet cleaning",
+     "Seam repair"
+    ],
+    "specialty": "Carpet repair and cleaning",
+    "website": "https://newmexicocarpetrepair.com",
+    "why_it_ranks": "A 4.9 rating on 357 Google reviews, led by carpet repair and stretching as well as cleaning.",
+    "years_experience": null
+   },
+   {
+    "address": "6115 Menaul Blvd NE, Albuquerque, NM 87110",
+    "best_for": "Carpet, rug and tile cleaning",
+    "doctor": null,
+    "hours": null,
+    "image_url": "https://www.sanicareclean.com/wp-content/uploads/2022/01/SaniCare-Carpet-Cleaning.jpg",
+    "insurance_accepted": null,
+    "languages": null,
+    "license_warning": null,
+    "limited_reviews": false,
+    "name": "SaniCare",
+    "phone": "(505) 884-4420",
+    "price_range": null,
+    "rank": 7,
+    "rating": 4.9,
+    "review_count": 342,
+    "review_source": "Google",
+    "reviews": [
+     {
+      "source": "Google",
+      "summary": false,
+      "text": "I have used Sanicare several times; for carpet cleaning, area rug cleaning, and upholstery cleaning."
+     },
+     {
+      "source": "Google",
+      "summary": true,
+      "text": "Reviewers praise the long established service and the range of cleaning on offer, from carpet to tile and air ducts."
+     }
+    ],
+    "services": [
+     "Carpet cleaning",
+     "Area rug cleaning",
+     "Upholstery cleaning",
+     "Tile and grout cleaning",
+     "Air duct cleaning",
+     "Water damage restoration",
+     "Mold remediation"
+    ],
+    "specialty": "Carpet and rug cleaning",
+    "website": "https://sanicareclean.com",
+    "why_it_ranks": "A 4.9 rating on 342 Google reviews for a local cleaner founded in 1984.",
+    "years_experience": 42
+   },
+   {
+    "address": null,
+    "best_for": "Low moisture, fast dry cleaning",
+    "doctor": null,
+    "hours": "Mon-Fri 6:00 AM-7:00 PM, Sat 7:00 AM-6:00 PM",
+    "image_url": "https://www.oxifresh.com/wp-content/uploads/2022/04/oxifresh-open-graph3.jpg",
+    "insurance_accepted": null,
+    "languages": null,
+    "license_warning": null,
+    "limited_reviews": false,
+    "name": "Oxi Fresh Carpet Cleaning",
+    "phone": "(505) 353-9880",
+    "price_range": null,
+    "rank": 8,
+    "rating": 4.9,
+    "review_count": 325,
+    "review_source": "Google",
+    "reviews": [
+     {
+      "source": "Google",
+      "summary": true,
+      "text": "Reviewers praise the fast dry time and the low moisture clean, and many say the carpets are dry within the hour."
+     }
+    ],
+    "services": [
+     "Carpet cleaning",
+     "Upholstery cleaning",
+     "Tile and grout cleaning",
+     "Wood floor cleaning",
+     "Pet urine treatment",
+     "Commercial cleaning"
+    ],
+    "specialty": "Low moisture carpet cleaning",
+    "website": "https://www.oxifresh.com/locations/nm/albuquerque-carpet-cleaning/",
+    "why_it_ranks": "A 4.9 rating on 325 Google reviews for a low moisture system built to dry in about an hour.",
+    "years_experience": null
+   },
+   {
+    "address": "2021 Meadow View Dr NW, Albuquerque, NM 87104",
+    "best_for": "Steam cleaning and carpet dyeing",
+    "doctor": null,
+    "hours": "Mon-Fri 8:00 AM-6:30 PM, Sat closed, Sun 8:00 AM-6:30 PM",
+    "image_url": "https://5stonescarpetcleaning.com/wp-content/uploads/2019/08/residential-carpet-cleaning.jpg",
+    "insurance_accepted": null,
+    "languages": null,
+    "license_warning": null,
+    "limited_reviews": false,
+    "name": "5 Stones Carpet Cleaning",
+    "phone": "(505) 506-5588",
+    "price_range": "$$",
+    "rank": 9,
+    "rating": 5.0,
+    "review_count": 273,
+    "review_source": "Google",
+    "reviews": [
+     {
+      "source": "Google",
+      "summary": true,
+      "text": "Reviewers praise the excellent customer service and attention to detail, and many note the fair prices and eco friendly products."
+     }
+    ],
+    "services": [
+     "Carpet cleaning",
+     "Tile and grout cleaning",
+     "Upholstery cleaning",
+     "Carpet dyeing",
+     "Carpet repairs",
+     "Carpet replacement",
+     "Mattress cleaning"
+    ],
+    "specialty": "Carpet cleaning",
+    "website": "https://5stonescarpetcleaning.com",
+    "why_it_ranks": "A perfect 5.0 rating on 273 Google reviews for a family owned steam cleaning crew.",
+    "years_experience": 10
+   },
+   {
+    "address": "10509 Sorrento Dr NW, Albuquerque, NM 87114",
+    "best_for": "Family owned carpet and flood care",
+    "doctor": null,
+    "hours": "Daily 8:00 AM-6:00 PM",
+    "image_url": "https://albuquerquecarpetcare.com/wp-content/uploads/2025/06/carpet.webp",
+    "insurance_accepted": null,
+    "languages": null,
+    "license_warning": null,
+    "limited_reviews": false,
+    "name": "Albuquerque Carpet Care",
+    "phone": "(505) 899-7847",
+    "price_range": null,
+    "rank": 10,
+    "rating": 5.0,
+    "review_count": 254,
+    "review_source": "Google",
+    "reviews": [
+     {
+      "source": "Google",
+      "summary": true,
+      "text": "Reviewers praise the family owned service and the thorough cleaning, and many mention the quick response on flood calls."
+     }
+    ],
+    "services": [
+     "Carpet cleaning",
+     "Flood emergency",
+     "Oriental rug cleaning",
+     "Tile and grout cleaning",
+     "Upholstery cleaning"
+    ],
+    "specialty": "Carpet cleaning",
+    "website": "https://albuquerquecarpetcare.com",
+    "why_it_ranks": "A perfect 5.0 rating on 254 Google reviews for a family owned cleaner founded in 2003.",
+    "years_experience": 23
+   }
+  ],
+  "keyword": "best carpet cleaning in albuquerque",
+  "ratings_pulled": "2026-12-03",
+  "slug": "best-carpet-cleaning-in-albuquerque"
+ }
+]

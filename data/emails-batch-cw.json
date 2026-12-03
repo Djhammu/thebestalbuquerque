@@ -1,0 +1,109 @@
+[
+  {
+    "businesses": [
+      {
+        "email": "info@doglandabq.com",
+        "name": "Arie's Dogland",
+        "source": "Own website (ariesdogland.com, mailto on homepage)"
+      },
+      {
+        "email": "info@sitmeanssitabq.com",
+        "name": "Sit Means Sit Dog Training Albuquerque",
+        "source": "Own website (sitmeanssit.com Albuquerque page, mailto)"
+      },
+      {
+        "email": "pawsitivetrainingabq@gmail.com",
+        "name": "Pawsitive Training ABQ",
+        "source": "Own website (pawsitivetrainingabq.com, mailto)"
+      },
+      {
+        "email": "info@acomatrainingcenter.com",
+        "name": "Acoma Training Center",
+        "source": "ThreeBestRated (threebestrated.com/dog-training-in-albuquerque-nm); own website contact page lists no email"
+      },
+      {
+        "email": "AbqK9Academy@gmail.com",
+        "name": "The Academy of Canine Excellence",
+        "source": "Own website (abqk9academy.com, Puppy Raiser Application PDF)"
+      },
+      {
+        "email": "brightpawsnm@gmail.com",
+        "name": "Bright Paws Pet Behavior Specialist LLC",
+        "source": "Own website (brightpaws.org, mailto main contact)"
+      },
+      {
+        "email": null,
+        "name": "Inception K9 Academy",
+        "source": null
+      },
+      {
+        "email": null,
+        "name": "Sandia Dog Obedience Club Inc",
+        "source": null
+      },
+      {
+        "email": null,
+        "name": "PetSmart Dog Training (Taylor Ranch)",
+        "source": null
+      }
+    ],
+    "keyword": "best dog training albuquerque",
+    "slug": "best-dog-training-albuquerque"
+  },
+  {
+    "businesses": [
+      {
+        "email": "joe@ziaauto.com",
+        "name": "Zia Automotive Repair",
+        "source": "ThreeBestRated (threebestrated.com/car-repair-shops-in-albuquerque-nm); own website's only mailto is a vendor domain (mailkukui.com) and was not used"
+      },
+      {
+        "email": null,
+        "name": "Advance Team Automotive",
+        "source": null
+      },
+      {
+        "email": "reincarnationnm@gmail.com",
+        "name": "Reincarnation Inc. The Subaru Guys",
+        "source": "Own website (reincarnationnm.com, mailto)"
+      },
+      {
+        "email": "sandi@jaywaltonauto.com",
+        "name": "Jay Walton Automotive",
+        "source": "Own website (jaywaltonauto.com, JSON-LD email on homepage)"
+      },
+      {
+        "email": "onestopauto225@gmail.com",
+        "name": "One Stop Auto Care",
+        "source": "Own website (onestopautoabq.com contact form recipient) and the business's own Indeed job ad listing it as the shop email"
+      },
+      {
+        "email": "service@ivsabq.com",
+        "name": "Independent Vehicle Service",
+        "source": "Own website (ivsabq.com, visible Email button)"
+      },
+      {
+        "email": "hello@mangoautomotive.com",
+        "name": "Mango Automotive (Downtown)",
+        "source": "Own website (mangoautomotive.com Terms of Service / Privacy Policy, group general contact)"
+      },
+      {
+        "email": "abqqualityauto@gmail.com",
+        "name": "ABQ Quality Auto Service",
+        "source": "Own website (abqqualityauto.com contact page, mailto)"
+      },
+      {
+        "email": "aidensautorepair04@gmail.com",
+        "name": "Aiden's Diesel & Auto Repair",
+        "source": "Own website (aidensdieselautorepair.com fleet-service page, Contact & Location)"
+      },
+      {
+        "email": null,
+        "name": "Japanese Car Care",
+        "source": null
+      }
+    ],
+    "keyword": "best auto repair shops in albuquerque",
+    "slug": "best-auto-repair-shops-in-albuquerque"
+  }
+]

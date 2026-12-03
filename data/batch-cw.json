@@ -1,0 +1,747 @@
+[
+  {
+    "businesses": [
+      {
+        "address": "6801 Washington St NE, Albuquerque, NM 87109",
+        "best_for": "Reward based puppy training",
+        "doctor": null,
+        "hours": "Monday to Friday 7:00 AM to 6:00 PM; Saturday 8:00 AM to 1:00 PM; Sunday Closed",
+        "image_url": "https://static.wixstatic.com/media/953d7f_358cb07f3ab64ddb81cc1d553f1d0c79~mv2.png",
+        "insurance_accepted": null,
+        "languages": null,
+        "license_warning": null,
+        "limited_reviews": false,
+        "name": "Arie's Dogland",
+        "phone": "(505) 884-4335",
+        "price_range": null,
+        "rank": 1,
+        "rating": 4.9,
+        "review_count": 231,
+        "review_source": "Google",
+        "reviews": [
+          {
+            "source": "Google",
+            "summary": false,
+            "text": "Best Place to take your Dog in Albuquerque. No One, trains dogs better or gets more well behaved dogs than Arie."
+          },
+          {
+            "source": "Google",
+            "summary": false,
+            "text": "Arie's DogLand is an absolute life saver. The 6 week, REWARD BASED, puppy course gave us so much direction for building a lifelong foundation for our little guy."
+          }
+        ],
+        "services": [
+          "Puppy training classes",
+          "Reward based obedience",
+          "Daycare",
+          "Boarding",
+          "Grooming",
+          "Private training sessions",
+          "Playgroups",
+          "Canine Good Citizen prep"
+        ],
+        "specialty": "Dog training school",
+        "website": "https://www.ariesdogland.com/",
+        "why_it_ranks": "A 4.9 rating on 231 Google reviews, the highest score on this list, for reward based puppy training from a trainer working since 2006.",
+        "years_experience": 20
+      },
+      {
+        "address": "10408 2nd St NW, Albuquerque, NM 87114",
+        "best_for": "Board and train programs",
+        "doctor": null,
+        "hours": "Monday to Friday 8:00 AM to 6:00 PM; Saturday 8:00 AM to 4:00 PM; Sunday Closed",
+        "image_url": "https://sitmeanssit.com/dog-training-mu/albuquerque-NM/files/2024/02/IMG_0235-scaled.jpeg",
+        "insurance_accepted": null,
+        "languages": null,
+        "license_warning": null,
+        "limited_reviews": false,
+        "name": "Sit Means Sit Dog Training Albuquerque",
+        "phone": "(505) 916-1748",
+        "price_range": null,
+        "rank": 2,
+        "rating": 4.7,
+        "review_count": 290,
+        "review_source": "Google",
+        "reviews": [
+          {
+            "source": "Google",
+            "summary": false,
+            "text": "If you're looking for effective, reliable training with people you can truly trust, Sit Means Sit ABQ is the place to go."
+          }
+        ],
+        "services": [
+          "Board and train",
+          "Puppy training",
+          "Reactive dog training",
+          "Aggressive dog training",
+          "Group classes",
+          "Boarding",
+          "Daycare"
+        ],
+        "specialty": "Dog training school",
+        "website": "https://sitmeanssit.com/dog-training-mu/albuquerque-NM/",
+        "why_it_ranks": "A 4.7 rating on 290 Google reviews, the largest review base on this list, for board and train programs run by an owner training since 2008.",
+        "years_experience": 18
+      },
+      {
+        "address": null,
+        "best_for": "Puppy training at home",
+        "doctor": null,
+        "hours": null,
+        "image_url": "https://pawsitivetrainingabq.com/wp-content/uploads/2026/06/20240715_091544-scaled.jpg",
+        "insurance_accepted": null,
+        "languages": null,
+        "license_warning": null,
+        "limited_reviews": false,
+        "name": "Pawsitive Training ABQ",
+        "phone": "(505) 553-5300",
+        "price_range": null,
+        "rank": 3,
+        "rating": 5.0,
+        "review_count": 100,
+        "review_source": "Google",
+        "reviews": [
+          {
+            "source": "ThreeBestRated",
+            "summary": false,
+            "text": "We had Georgette come help us with our brand new puppy Olivander when he was 10 weeks old in the summer of 2024."
+          }
+        ],
+        "services": [
+          "Puppy training",
+          "Clicker training",
+          "In home lessons",
+          "Rescue dog training",
+          "Behavior help",
+          "Private training"
+        ],
+        "specialty": "In home dog training",
+        "website": "https://pawsitivetrainingabq.com/",
+        "why_it_ranks": "A 5.0 rating on 100 Google reviews for in home clicker training from a certified trainer working since 2015.",
+        "years_experience": 11
+      },
+      {
+        "address": "333 Wyoming Blvd SE, Albuquerque, NM 87123",
+        "best_for": "Classic obedience classes",
+        "doctor": null,
+        "hours": "Monday to Friday 9:30 AM to 3:30 PM; classes seven days a week",
+        "image_url": "https://acomatrainingcenter.com/wp-content/uploads/Dog-Laying-1.jpg",
+        "insurance_accepted": null,
+        "languages": null,
+        "license_warning": null,
+        "limited_reviews": false,
+        "name": "Acoma Training Center",
+        "phone": "(505) 266-6436",
+        "price_range": null,
+        "rank": 4,
+        "rating": 4.3,
+        "review_count": 204,
+        "review_source": "Google",
+        "reviews": [
+          {
+            "source": "BestProsInTown",
+            "summary": false,
+            "text": "I like Trishses style You can tell she knows dogs and how they think."
+          }
+        ],
+        "services": [
+          "Novice obedience",
+          "Puppy classes",
+          "Group classes",
+          "Obedience training"
+        ],
+        "specialty": "Dog training school",
+        "website": "https://acomatrainingcenter.com/",
+        "why_it_ranks": "A 4.3 rating on 204 Google reviews for a family owned training center teaching obedience since 1944.",
+        "years_experience": null
+      },
+      {
+        "address": "12700 San Rafael Ave NE Ste 4, Albuquerque, NM 87122",
+        "best_for": "Service dog training",
+        "doctor": null,
+        "hours": "Monday and Tuesday 9:00 AM to 9:00 PM; Wednesday 9:00 AM to 5:00 PM; Thursday to Sunday 9:00 AM to 9:00 PM",
+        "image_url": "https://static.wixstatic.com/media/17f47a_0bb98caec04f49ae9e21e6f199681ad9~mv2.jpg",
+        "insurance_accepted": null,
+        "languages": null,
+        "license_warning": null,
+        "limited_reviews": false,
+        "name": "The Academy of Canine Excellence",
+        "phone": "(505) 274-5048",
+        "price_range": null,
+        "rank": 5,
+        "rating": 4.9,
+        "review_count": 86,
+        "review_source": "Google",
+        "reviews": [
+          {
+            "source": "Google",
+            "summary": false,
+            "text": "I train my service dog with the Academy of Canine Excellence, and it's honestly been such a good fit for us."
+          },
+          {
+            "source": "BestProsInTown",
+            "summary": false,
+            "text": "There isn't a better place in the city for dog training."
+          }
+        ],
+        "services": [
+          "Service dog training",
+          "PTSD service dogs",
+          "Anxiety service dogs",
+          "Seizure alert dogs",
+          "Diabetic alert dogs",
+          "Obedience training",
+          "Boarding"
+        ],
+        "specialty": "Service dog training",
+        "website": "https://www.abqk9academy.com/",
+        "why_it_ranks": "A 4.9 rating on 86 Google reviews for service dog training, including psychiatric and medical alert dogs, from a 2024 Best of the City winner.",
+        "years_experience": null
+      },
+      {
+        "address": null,
+        "best_for": "Reactive and aggressive dogs",
+        "doctor": null,
+        "hours": "Monday to Saturday by appointment; Sunday Closed",
+        "image_url": "https://irp.cdn-website.com/1b799ec7/dms3rep/multi/opt/Persius+with+floatie-1920w.jpg",
+        "insurance_accepted": null,
+        "languages": null,
+        "license_warning": null,
+        "limited_reviews": false,
+        "name": "Bright Paws Pet Behavior Specialist LLC",
+        "phone": "(505) 633-6856",
+        "price_range": null,
+        "rank": 6,
+        "rating": 5.0,
+        "review_count": 47,
+        "review_source": "Google",
+        "reviews": [
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "Google reviewers gave Bright Paws Pet Behavior Specialist LLC a 5.0 rating across 47 reviews."
+          }
+        ],
+        "services": [
+          "Behavior consultations",
+          "Reactivity training",
+          "Aggression cases",
+          "In home training"
+        ],
+        "specialty": "Dog behavior training",
+        "website": "https://www.brightpaws.org/",
+        "why_it_ranks": "A perfect 5.0 rating on 47 Google reviews for behavior work on reactive and aggressive dogs from a certified trainer with over 25 years of experience.",
+        "years_experience": 25
+      },
+      {
+        "address": null,
+        "best_for": "Westside dog training",
+        "doctor": null,
+        "hours": null,
+        "image_url": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9QsKtB-w04WdvHigJSSMwEDAmi8gu1ai-bukAUojFU3i-3guZc4gHRsh90PUXOi3tQjn4awfa01HTZwLgg1U5GYYBYROgxz9GUd7IHZTL6NDpQb7lQyK8Tb_bRysUOQ27o1hcjmoA",
+        "insurance_accepted": null,
+        "languages": null,
+        "license_warning": null,
+        "limited_reviews": false,
+        "name": "Inception K9 Academy",
+        "phone": "(505) 210-4443",
+        "price_range": null,
+        "rank": 7,
+        "rating": 4.6,
+        "review_count": 44,
+        "review_source": "Google",
+        "reviews": [
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "Google reviewers gave Inception K9 Academy a 4.6 rating across 44 reviews."
+          }
+        ],
+        "services": [
+          "Dog training",
+          "K9 training"
+        ],
+        "specialty": "Dog training school",
+        "website": null,
+        "why_it_ranks": "A 4.6 rating on 44 Google reviews, the seventh best score among Albuquerque trainers.",
+        "years_experience": null
+      },
+      {
+        "address": "7050 San Pedro Dr NE, Albuquerque, NM 87109",
+        "best_for": "Affordable group obedience classes",
+        "doctor": null,
+        "hours": null,
+        "image_url": "https://s3-media0.fl.yelpcdn.com/bphoto/UVsYlQFzEdkTJhNnSp5dRA/o.jpg",
+        "insurance_accepted": null,
+        "languages": null,
+        "license_warning": null,
+        "limited_reviews": false,
+        "name": "Sandia Dog Obedience Club Inc",
+        "phone": "(505) 888-4221",
+        "price_range": null,
+        "rank": 8,
+        "rating": 4.3,
+        "review_count": 29,
+        "review_source": "Google",
+        "reviews": [
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "Google reviewers gave Sandia Dog Obedience Club a 4.3 rating across 29 reviews."
+          }
+        ],
+        "services": [
+          "Obedience classes",
+          "Agility",
+          "Rally",
+          "Conformation",
+          "Canine freestyle",
+          "Tracking",
+          "Scent work",
+          "Puppy kindergarten"
+        ],
+        "specialty": "Dog obedience club",
+        "website": "https://www.sdocnm.org/",
+        "why_it_ranks": "A 4.3 rating on 29 Google reviews for a volunteer run AKC member club teaching obedience for over 70 years at some of the lowest class fees in town.",
+        "years_experience": 70
+      },
+      {
+        "address": "5600 Coors Blvd NW Suite A1, Albuquerque, NM 87120",
+        "best_for": "Group puppy classes",
+        "doctor": null,
+        "hours": "Monday to Saturday 9:00 AM to 9:00 PM; Sunday 10:00 AM to 7:00 PM",
+        "image_url": "https://s7d2.scene7.com/is/image/PetSmart/WEB-2268403-Aug24_4CS2_HP_FW27_DT?fmt=webp&wid=1200",
+        "insurance_accepted": null,
+        "languages": null,
+        "license_warning": null,
+        "limited_reviews": true,
+        "name": "PetSmart Dog Training (Taylor Ranch)",
+        "phone": "(505) 348-3997",
+        "price_range": null,
+        "rank": 9,
+        "rating": 4.4,
+        "review_count": 10,
+        "review_source": "Google",
+        "reviews": [
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "Google reviewers gave PetSmart Dog Training at Taylor Ranch a 4.4 rating across 10 reviews."
+          }
+        ],
+        "services": [
+          "Puppy training",
+          "Adult dog training",
+          "Rescue dog training",
+          "Positive reinforcement training"
+        ],
+        "specialty": "Dog training classes",
+        "website": "https://www.petsmart.com/stores/us/nm/albuquerque-store2705.html",
+        "why_it_ranks": "A 4.4 rating on 10 Google reviews for group classes inside the Taylor Ranch pet store, with evening and weekend times.",
+        "years_experience": null
+      }
+    ],
+    "keyword": "best dog training albuquerque",
+    "ratings_pulled": "2026-12-03",
+    "slug": "best-dog-training-albuquerque"
+  },
+  {
+    "businesses": [
+      {
+        "address": "5312 Phoenix Ave NE, Albuquerque, NM 87110",
+        "best_for": "General repair with a big review base",
+        "doctor": null,
+        "hours": "Monday to Friday 7:30 AM to 5:30 PM; Saturday 8:00 AM to 5:00 PM",
+        "image_url": "https://irp.cdn-website.com/44a8ad03/dms3rep/multi/opt/about-us-img-1-1920w.jpg",
+        "insurance_accepted": null,
+        "languages": null,
+        "license_warning": null,
+        "limited_reviews": false,
+        "name": "Zia Automotive Repair",
+        "phone": "(505) 888-4510",
+        "price_range": null,
+        "rank": 1,
+        "rating": 4.7,
+        "review_count": 1036,
+        "review_source": "Google",
+        "reviews": [
+          {
+            "source": "Google",
+            "summary": false,
+            "text": "It was a bit over what I wanted to spend, but much more was fixed, and it was reasonably priced, with warranty."
+          },
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "Google reviewers gave Zia Automotive Repair a 4.7 rating across 1,036 reviews."
+          }
+        ],
+        "services": [
+          "General repair",
+          "Diagnostics",
+          "Scheduled maintenance"
+        ],
+        "specialty": "Auto repair shop",
+        "website": "https://ziaauto.com",
+        "why_it_ranks": "A 4.7 rating on 1,036 Google reviews, the largest review base of any shop on this list, for general repair with diagnostics credited toward the fix.",
+        "years_experience": null
+      },
+      {
+        "address": "3720 Hawkins St NE Ste B, Albuquerque, NM 87109",
+        "best_for": "Ford repair and fleet service",
+        "doctor": null,
+        "hours": "Monday to Friday 7:30 AM to 6:00 PM",
+        "image_url": "https://topabqmechanic.com/wp-content/uploads/work-truck2.jpg",
+        "insurance_accepted": null,
+        "languages": null,
+        "license_warning": null,
+        "limited_reviews": false,
+        "name": "Advance Team Automotive",
+        "phone": "(505) 891-1515",
+        "price_range": null,
+        "rank": 2,
+        "rating": 4.9,
+        "review_count": 648,
+        "review_source": "Google",
+        "reviews": [
+          {
+            "source": "Google",
+            "summary": false,
+            "text": "They are transparent, honest, and will absolutely take care of your vehicle."
+          },
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "Google reviewers gave Advance Team Automotive a 4.9 rating across 648 reviews."
+          }
+        ],
+        "services": [
+          "Ford repair",
+          "General repair",
+          "Diagnostics",
+          "Fleet service"
+        ],
+        "specialty": "Auto repair shop",
+        "website": "https://topabqmechanic.com",
+        "why_it_ranks": "A 4.9 rating on 648 Google reviews for Ford specialists with a 3 year, 36,000 mile warranty and fleet service.",
+        "years_experience": null
+      },
+      {
+        "address": "1300 2nd St NW, Albuquerque, NM 87102",
+        "best_for": "Subaru repair",
+        "doctor": null,
+        "hours": "Monday to Thursday 8:00 AM to 6:00 PM; Friday 8:00 AM to 3:00 PM; Saturday and Sunday Closed",
+        "image_url": "https://static.wixstatic.com/media/30f8e7_b0d1dd235b8c4347b5722664884108b5~mv2.jpg",
+        "insurance_accepted": null,
+        "languages": null,
+        "license_warning": null,
+        "limited_reviews": false,
+        "name": "Reincarnation Inc. The Subaru Guys",
+        "phone": "(505) 933-9293",
+        "price_range": null,
+        "rank": 3,
+        "rating": 4.9,
+        "review_count": 563,
+        "review_source": "Google",
+        "reviews": [
+          {
+            "source": "Google",
+            "summary": false,
+            "text": "Reincarnation ran diagnostics, verified it was just the battery that was the problem, replaced it and got me back on the road in a few hours."
+          },
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "Google reviewers gave Reincarnation Inc. The Subaru Guys a 4.9 rating across 563 reviews."
+          }
+        ],
+        "services": [
+          "Subaru repair",
+          "Toyota repair",
+          "Honda repair",
+          "Volvo repair",
+          "Lexus repair",
+          "Nissan repair",
+          "A/C service",
+          "Diagnostics"
+        ],
+        "specialty": "Import auto repair shop",
+        "website": "https://www.reincarnationnm.com/",
+        "why_it_ranks": "A 4.9 rating on 563 Google reviews for an independent Subaru specialist running an 8 bay shop on solar power since 2011.",
+        "years_experience": 15
+      },
+      {
+        "address": "9401 Central Ave NE, Albuquerque, NM 87123",
+        "best_for": "Mechanical and collision repair in one shop",
+        "doctor": null,
+        "hours": "Monday to Friday 7:30 AM to 5:30 PM",
+        "image_url": "https://irp.cdn-website.com/31cf83c0/dms3rep/multi/opt/EC_Jay+Walton+Automotive_OSM_small_011-c504e6c8-1920w.jpg",
+        "insurance_accepted": null,
+        "languages": null,
+        "license_warning": null,
+        "limited_reviews": false,
+        "name": "Jay Walton Automotive",
+        "phone": "(505) 296-4816",
+        "price_range": null,
+        "rank": 4,
+        "rating": 4.7,
+        "review_count": 648,
+        "review_source": "Google",
+        "reviews": [
+          {
+            "source": "Google",
+            "summary": false,
+            "text": "They took our estimate from State Farm without hesitation and honored pricing."
+          },
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "Google reviewers gave Jay Walton Automotive a 4.7 rating across 648 reviews."
+          }
+        ],
+        "services": [
+          "General repair",
+          "Collision repair",
+          "Diagnostics",
+          "Insurance estimates"
+        ],
+        "specialty": "Auto repair and collision shop",
+        "website": "https://jaywaltonauto.com",
+        "why_it_ranks": "A 4.7 rating on 648 Google reviews for a shop that handles mechanical work and collision repair together, with a 36 month, 36,000 mile warranty.",
+        "years_experience": null
+      },
+      {
+        "address": "225 Eubank Blvd NE, Albuquerque, NM 87123",
+        "best_for": "Family owned full service repair",
+        "doctor": null,
+        "hours": "Monday to Friday 8:00 AM to 5:00 PM",
+        "image_url": "https://www.onestopautoabq.com/custom/homepage12024.webp",
+        "insurance_accepted": null,
+        "languages": null,
+        "license_warning": null,
+        "limited_reviews": false,
+        "name": "One Stop Auto Care",
+        "phone": "(505) 293-1181",
+        "price_range": null,
+        "rank": 5,
+        "rating": 4.8,
+        "review_count": 487,
+        "review_source": "Google",
+        "reviews": [
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "Google reviewers gave One Stop Auto Care a 4.8 rating across 487 reviews."
+          }
+        ],
+        "services": [
+          "General repair",
+          "Diagnostics",
+          "Fleet service",
+          "Scheduled maintenance"
+        ],
+        "specialty": "Auto repair shop",
+        "website": "https://www.onestopautoabq.com",
+        "why_it_ranks": "A 4.8 rating on 487 Google reviews for a family owned shop in business since 2009, with a 24 month, 24,000 mile warranty and fleet accounts.",
+        "years_experience": 17
+      },
+      {
+        "address": "312 Kinley Ave NW, Albuquerque, NM 87102",
+        "best_for": "Volvo and European cars",
+        "doctor": null,
+        "hours": "Monday to Friday 7:30 AM to 5:30 PM; Saturday and Sunday Closed",
+        "image_url": "https://assets.cdn.filesafe.space/PwuXfgnBenwGnnzEBlXF/media/66feaa558ab11212f90d9ab2.jpeg",
+        "insurance_accepted": null,
+        "languages": null,
+        "license_warning": null,
+        "limited_reviews": false,
+        "name": "Independent Vehicle Service",
+        "phone": "(505) 337-4445",
+        "price_range": null,
+        "rank": 6,
+        "rating": 4.7,
+        "review_count": 508,
+        "review_source": "Google",
+        "reviews": [
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "Google reviewers gave Independent Vehicle Service a 4.7 rating across 508 reviews."
+          }
+        ],
+        "services": [
+          "Volvo repair",
+          "European car repair",
+          "Diagnostics",
+          "Transmission repair",
+          "Brake service",
+          "Diesel repair",
+          "Online scheduling"
+        ],
+        "specialty": "European auto repair shop",
+        "website": "https://www.ivsabq.com/",
+        "why_it_ranks": "A 4.7 rating on 508 Google reviews for a Volvo and European car specialist with online scheduling.",
+        "years_experience": null
+      },
+      {
+        "address": "700 Central Ave SW, Albuquerque, NM 87102",
+        "best_for": "Downtown repair with a long warranty",
+        "doctor": null,
+        "hours": "Monday to Thursday 7:00 AM to 5:30 PM; Friday 7:00 AM to 4:00 PM; Saturday and Sunday Closed",
+        "image_url": "https://s3-media0.fl.yelpcdn.com/bphoto/mp1VkDKNk3U5G4mVjDflbw/o.jpg",
+        "insurance_accepted": null,
+        "languages": null,
+        "license_warning": null,
+        "limited_reviews": false,
+        "name": "Mango Automotive (Downtown)",
+        "phone": "(505) 764-8698",
+        "price_range": null,
+        "rank": 7,
+        "rating": 4.7,
+        "review_count": 471,
+        "review_source": "Google",
+        "reviews": [
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "Google reviewers gave Mango Automotive Downtown a 4.7 rating across 471 reviews."
+          }
+        ],
+        "services": [
+          "Brake repair",
+          "A/C repair",
+          "Diagnostics",
+          "Wheel alignment",
+          "Battery service",
+          "EV and hybrid repair",
+          "Diesel repair",
+          "General repair"
+        ],
+        "specialty": "Auto repair shop",
+        "website": "https://www.mangoautomotive.com/locations/downtown",
+        "why_it_ranks": "A 4.7 rating on 471 Google reviews for a downtown shop open from 7 AM, with a 60 month, 60,000 mile warranty.",
+        "years_experience": null
+      },
+      {
+        "address": "810 Arno St NE, Albuquerque, NM 87102",
+        "best_for": "Honda and Acura repair",
+        "doctor": null,
+        "hours": "Monday to Thursday 8:00 AM to 5:30 PM; Friday 8:00 AM to 5:00 PM",
+        "image_url": "https://static.wixstatic.com/media/44a801_f0511baa34734f68a2695f7d11f20fb4.png",
+        "insurance_accepted": null,
+        "languages": null,
+        "license_warning": null,
+        "limited_reviews": false,
+        "name": "ABQ Quality Auto Service",
+        "phone": "(505) 433-2448",
+        "price_range": null,
+        "rank": 8,
+        "rating": 4.9,
+        "review_count": 341,
+        "review_source": "Google",
+        "reviews": [
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "Google reviewers gave ABQ Quality Auto Service a 4.9 rating across 341 reviews."
+          }
+        ],
+        "services": [
+          "Honda repair",
+          "Acura repair",
+          "Tune ups",
+          "Timing belts",
+          "Brake repair",
+          "A/C repair",
+          "Hybrid repair",
+          "State inspections"
+        ],
+        "specialty": "Honda and Acura repair shop",
+        "website": "https://www.abqqualityauto.com/",
+        "why_it_ranks": "A 4.9 rating on 341 Google reviews for a Honda and Acura specialist run by two former Honda Master Technicians, with a 36 month, 36,000 mile warranty.",
+        "years_experience": 8
+      },
+      {
+        "address": "1515 Coors Blvd NW, Albuquerque, NM 87121",
+        "best_for": "Diesel pickups and work trucks",
+        "doctor": null,
+        "hours": "Monday to Friday 8:30 AM to 5:00 PM; Saturday 8:30 AM to 3:00 PM; Sunday Closed",
+        "image_url": "https://vibe.filesafe.space/meta/1779658906244306236/og_image.jpg",
+        "insurance_accepted": null,
+        "languages": null,
+        "license_warning": null,
+        "limited_reviews": false,
+        "name": "Aiden's Diesel & Auto Repair",
+        "phone": "(505) 242-0669",
+        "price_range": null,
+        "rank": 9,
+        "rating": 4.6,
+        "review_count": 469,
+        "review_source": "Google",
+        "reviews": [
+          {
+            "source": "Google",
+            "summary": false,
+            "text": "I stopped by aiden's diesel & auto repair and they took care of me in a timely manner and got me back on the road 100% recommended."
+          },
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "Google reviewers gave Aiden's Diesel & Auto Repair a 4.6 rating across 469 reviews."
+          }
+        ],
+        "services": [
+          "Diesel repair",
+          "Diesel diagnostics",
+          "DPF service",
+          "Brake repair",
+          "Transmission repair",
+          "A/C repair",
+          "Fleet service",
+          "General auto repair"
+        ],
+        "specialty": "Diesel and auto repair",
+        "website": "https://aidensdieselautorepair.com/",
+        "why_it_ranks": "A 4.6 rating on 469 Google reviews for a family owned diesel shop with over 35 years of hands on diesel experience and Saturday hours.",
+        "years_experience": 35
+      },
+      {
+        "address": "2517 Virginia St NE, Albuquerque, NM 87110",
+        "best_for": "Japanese cars and SUVs",
+        "doctor": null,
+        "hours": "Monday to Friday 7:30 AM to 5:30 PM",
+        "image_url": "https://www.japanesecarcareabq.com/wp-content/uploads/2026/06/JAPANESEMAINFEATURED-copy.webp",
+        "insurance_accepted": null,
+        "languages": null,
+        "license_warning": null,
+        "limited_reviews": false,
+        "name": "Japanese Car Care",
+        "phone": "(505) 355-2966",
+        "price_range": null,
+        "rank": 10,
+        "rating": 4.8,
+        "review_count": 317,
+        "review_source": "Google",
+        "reviews": [
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "Google reviewers gave Japanese Car Care a 4.8 rating across 317 reviews."
+          }
+        ],
+        "services": [
+          "General repair",
+          "Diagnostics",
+          "Scheduled maintenance"
+        ],
+        "specialty": "Japanese auto repair",
+        "website": "https://www.japanesecarcareabq.com",
+        "why_it_ranks": "A 4.8 rating on 317 Google reviews for a shop focused on Japanese makes, with a 24 month, 24,000 mile warranty.",
+        "years_experience": null
+      }
+    ],
+    "keyword": "best auto repair shops in albuquerque",
+    "ratings_pulled": "2026-12-03",
+    "slug": "best-auto-repair-shops-in-albuquerque"
+  }
+]

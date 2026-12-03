@@ -1,0 +1,114 @@
+[
+  {
+    "businesses": [
+      {
+        "email": "sushigen2023@gmail.com",
+        "name": "Sushi Gen",
+        "source": "own site (abqsushigen.com contact section)"
+      },
+      {
+        "email": "basilleaff12@gmail.com",
+        "name": "Basil Leaf Vietnamese Restaurant",
+        "source": "own site (embedded site data on homepage)"
+      },
+      {
+        "email": "guest.services@pfchangs.com",
+        "name": "P.F. Chang's",
+        "source": "ThreeBestRated (also listed as support email on the official Google Play app listing)"
+      },
+      {
+        "email": "jianyliu2005@yahoo.com",
+        "name": "Hayashi Japanese Steakhouse",
+        "source": "own site HTML (only email in hayashi-nm.com HTML)"
+      },
+      {
+        "email": "myazuma@gmail.com",
+        "name": "Azuma Sushi & Teppan",
+        "source": "ThreeBestRated"
+      },
+      {
+        "email": null,
+        "name": "Viet Taste",
+        "source": null
+      },
+      {
+        "email": "info@vietspho.com",
+        "name": "Viet's Pho",
+        "source": "own site (mailto link on homepage, only published email)"
+      },
+      {
+        "email": null,
+        "name": "Naruto Ramen",
+        "source": null
+      },
+      {
+        "email": "info@hongkongbuffetabq.com",
+        "name": "Hong Kong Buffet",
+        "source": "own site (mailto link on homepage, only published email)"
+      },
+      {
+        "email": "tspiceabq@gmail.com",
+        "name": "Thai Spice",
+        "source": "own site (embedded site data on homepage)"
+      }
+    ],
+    "keyword": "best asian food in albuquerque",
+    "slug": "best-asian-food-in-albuquerque"
+  },
+  {
+    "businesses": [
+      {
+        "email": "TMS@sageclinic.org",
+        "name": "Dr. Reuben Leroy Sutter, MD",
+        "source": "own site (sageclinic.org schema.org contact email / contact page, only published email on the site)"
+      },
+      {
+        "email": "TMS@sageclinic.org",
+        "name": "Dr. Josip Gazic, MD",
+        "source": "own site (sageclinic.org schema.org contact email / contact page, only published email on the site)"
+      },
+      {
+        "email": "TMS@sageclinic.org",
+        "name": "Dr. Gary Kent Borrell, MD",
+        "source": "own site (sageclinic.org schema.org contact email / contact page, only published email on the site)"
+      },
+      {
+        "email": null,
+        "name": "Dr. Anjali D. Yeolekar-Dasari, MD",
+        "source": null
+      },
+      {
+        "email": null,
+        "name": "Dr. Circe Dee Cooke, MD",
+        "source": null
+      },
+      {
+        "email": null,
+        "name": "Dr. Tien Nguyen, MD",
+        "source": null
+      },
+      {
+        "email": null,
+        "name": "Dr. Kyle Patrick Owen, DO",
+        "source": null
+      },
+      {
+        "email": "TMS@sageclinic.org",
+        "name": "Dr. Anthony James Holzgang, MD",
+        "source": "own site (sageclinic.org schema.org contact email / contact page, only published email on site)"
+      },
+      {
+        "email": "TMS@sageclinic.org",
+        "name": "Dr. Richard Brian Smith, MD",
+        "source": "own site (sageclinic.org schema.org contact email / contact page, only published email on site)"
+      },
+      {
+        "email": null,
+        "name": "Dr. Thai Linh Nguyen, MD",
+        "source": null
+      }
+    ],
+    "keyword": "best psychiatrist albuquerque",
+    "slug": "best-psychiatrist-albuquerque"
+  }
+]

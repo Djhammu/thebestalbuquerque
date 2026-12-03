@@ -1,0 +1,58 @@
+[
+  {
+    "keyword": "best pizza albuquerque",
+    "slug": "best-pizza-albuquerque",
+    "businesses": [
+      {
+        "name": "Dion's Pizza",
+        "best_for": "Green chile pepperoni pizza and ranch",
+        "article": "Dion's is the pizza Albuquerque grew up on, and the Central Avenue location is the busiest of the bunch for a reason. The crust is chewy, the sauce is bright, and the green chile pepperoni pizza with a side of green chile ranch is the order regulars swear by. Salads are big enough to share, the subs are solid, and the drive thru keeps the line moving at lunch. It is counter serve, so grab a table and they call your name when the food is ready. Prices stay fair for a family dinner. The only knock is the wait at peak hours, when the dining room gets loud and crowded."
+      },
+      {
+        "name": "Saggio's",
+        "best_for": "Hearty calzones near UNM",
+        "article": "Saggio's sits a short walk from the UNM campus, and its dining room looks like a pizza place that never stopped being a college hangout. The pies are big and loaded, the calzones are the size of a football, and the pasta dishes give you a break from pizza when the group cannot agree. Prices are kind to a student budget, and the staff keeps the food coming fast even when the place is packed. Beer is on tap and the vegetarian options are real choices, not afterthoughts. The only downside is parking near campus, which can eat up the time you saved on the quick service. Go hungry and bring friends."
+      },
+      {
+        "name": "Golden Crown Panaderia",
+        "best_for": "Green chile crust pizza",
+        "article": "Golden Crown has been baking in Old Town since 1972, and its pizza is the surprise on a menu built around biscochitos and empanadas. The crusts are the draw: green chile and blue corn, both baked in house, with toppings that stay simple so the bread does the talking. Order the basic bakery pizza and add what you like, or try the Guy Fieri Triple D if you want something stacked. It is a bakery first, so seating is casual and the dining room fills up on weekends. The lobby closes Monday and Tuesday, and the cookie ATM outside runs all day and night. Come for the pizza, leave with a box of biscochitos."
+      },
+      {
+        "name": "M'tucci's Italian",
+        "best_for": "Wood fired pizza in a warm dining room",
+        "article": "M'tucci's feels like the neighborhood Italian place every town wishes it had, with wood fired pizza coming out of the kitchen next to handmade pasta and meatballs. The dining room is warm and a little loud, the kind of room where a long dinner with friends feels right. Start with the meatballs, then share a pizza and a pasta and let the table argue over which one wins. The wine list is short but well picked, and the staff knows the menu cold. It is not the cheapest dinner in town, and weekend tables go fast, so book ahead or come early. For a date night or a family celebration, this is one of the best rooms in Albuquerque."
+      },
+      {
+        "name": "Farina Pizzeria & Wine Bar",
+        "best_for": "Artisanal pies and wine downtown",
+        "article": "Farina is the downtown wine bar where the pizza tastes like it came out of a Naples oven, with a light fermented dough and toppings that stay simple on purpose. The Margherita is the test, and it passes, while the Ortolana gives vegetarians something worth ordering. The room is stylish without being stuffy, and the wine list is one of the better ones in the city for a pizza place. Happy hour brings the prices down to a level that makes a weeknight visit easy. The only catch is the Saturday opening time, when the kitchen does not start until late afternoon, and Sundays the doors stay shut. Book a table on Friday nights."
+      },
+      {
+        "name": "Mario's Pizza & Ristorante",
+        "best_for": "Classic red sauce pies and pasta",
+        "article": "Mario's is a relaxed local chain where the pizza shares the menu with pasta, burgers and sandwiches, so nobody at the table has to compromise. The pies are classic red sauce style, the crust holds up to the toppings, and the portions are generous for the price. Patio seating makes it an easy pick on a warm evening, and the staff is quick with refills and extra napkins for the kids. Delivery and takeout run smoothly if you would rather eat at home. It is not fancy, and the dining room can feel plain next to the newer pizza bars in town. For a straightforward family dinner that pleases everyone, Mario's does the job."
+      },
+      {
+        "name": "Giovanni's Pizzeria",
+        "best_for": "New York style slices",
+        "article": "Giovanni's is a small strip mall shop that East Coast transplants talk about like a secret they almost do not want to share. The slices are big and foldable, the crust is crisp on the bottom, and the supreme with green chile is the pie to order if you only come once. Prices run a little higher than the chains, but the pizza eats like a real New York slice, not a copy of one. The dining room is plain, with booths and a television, and it closes on Mondays, so check the hours before you drive over. Service is fast and friendly. If you grew up on New York pizza, this is the closest thing in Albuquerque."
+      },
+      {
+        "name": "Restoration Pizza",
+        "best_for": "Thin crust pizza with a mission",
+        "article": "Restoration Pizza pairs thin crust pies with Bosque beer in a bright room near Journal Center, and the mission is as good as the food. Most of the staff are people with disabilities, hired through local partner agencies, and the service is warm and proud. The thin crust is the move, especially the white pizza with mushroom and spinach, and the cauliflower crust is a real option for anyone skipping gluten. Pretzel bites with beer queso make a fine start. Prices are fair and the room is built for groups. The only gripe is that the thin base can go soft under a heavy load of toppings, so order it well done if you like a crunch."
+      },
+      {
+        "name": "Il Vicino Wood Oven Pizza",
+        "best_for": "Wood fired Margherita",
+        "article": "Il Vicino has been pouring wood fired pies on Montgomery since 1992, and the Heights dining room still feels like the neighborhood spot it always was. The Margherita is the classic order, thin and delicate with fresh basil, and the pesto and mozzarella pie is the one regulars point to on the menu. Pastas and salads are solid backups, the tiramisu is worth saving room for, and the staff treats first timers like regulars. Prices sit a step above the chains, which is fair for the quality. Takeout can be hit or miss, so eat in when you can. For a wood fired pie in the Heights, this is still the benchmark."
+      },
+      {
+        "name": "Gimani",
+        "best_for": "Pizza by the slice and a flight of four",
+        "article": "Gimani is the Winrock slice bar that turned pizza by the slice into a small event. The dough is sourdough, fermented the slow way, and the menu keeps it simple: four specialty slices called Pepp, Margh, Angry and Lemon, plus a daily special. Order the flight and you get all four on one platter, which is the smart first visit. The Pepp with hot honey is the crowd favorite, and the White Lemon with whipped ricotta is the one people talk about after. Salads and soft gelato round out the menu, and wine pairings come with each slice. It is counter serve, closed Mondays, and lines form outside on weekends, so come early or be ready to wait."
+      }
+    ]
+  }
+]

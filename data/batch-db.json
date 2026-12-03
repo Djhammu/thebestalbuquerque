@@ -1,0 +1,428 @@
+[
+  {
+    "keyword": "best pizza albuquerque",
+    "slug": "best-pizza-albuquerque",
+    "ratings_pulled": "2026-12-03",
+    "businesses": [
+      {
+        "address": "11000 Central Ave SE, Albuquerque, NM 87123",
+        "best_for": "Green chile pepperoni pizza and ranch",
+        "doctor": null,
+        "hours": "Monday to Sunday 10:30 AM to 10:00 PM",
+        "image_url": "https://dyn.mktgcdn.com/p/Cixdq7t8no7R-KMA5hwZkVnAgLA5ZdvOKs31UyQjfvw/width=500,height=500",
+        "insurance_accepted": null,
+        "languages": null,
+        "license_warning": null,
+        "limited_reviews": false,
+        "name": "Dion's Pizza",
+        "phone": "(505) 296-0771",
+        "price_range": "$",
+        "rank": 1,
+        "rating": 4.5,
+        "review_count": 3365,
+        "review_source": "Google",
+        "reviews": [
+          {
+            "source": "Google",
+            "summary": false,
+            "text": "Great pizza and salads. Their Ranch and green chile ranch are THE BOMB!"
+          },
+          {
+            "source": "Google",
+            "summary": false,
+            "text": "Had the Green chlie pepperoni pizza and the spinach crunch salad with Green Chile Ranch dressing everyone should try both, great customer service"
+          }
+        ],
+        "services": [
+          "Green chile pepperoni pizza",
+          "505 Pizza",
+          "Duke City Pizza",
+          "Family chef salad",
+          "Subs",
+          "Green chile ranch",
+          "Brownies",
+          "Drive thru"
+        ],
+        "specialty": "Pizza and Italian place",
+        "website": "https://dions.com",
+        "why_it_ranks": "A 4.5 rating on 3,365 Google reviews, the highest scored Dion's location in town, for the local chain New Mexicans swear by.",
+        "years_experience": null
+      },
+      {
+        "address": "107 Cornell Dr SE, Albuquerque, NM 87106",
+        "best_for": "Hearty calzones near UNM",
+        "doctor": null,
+        "hours": "Monday to Thursday 11:00 AM to 9:00 PM, Friday and Saturday 11:00 AM to 10:00 PM, Sunday 11:00 AM to 9:00 PM",
+        "image_url": "https://images.familydestinationsguide.com/wp-content/uploads/2025/11/2b.-Saggios-Albuquerque.jpg",
+        "insurance_accepted": null,
+        "languages": null,
+        "license_warning": null,
+        "limited_reviews": false,
+        "name": "Saggio's",
+        "phone": "(505) 255-5454",
+        "price_range": "$",
+        "rank": 2,
+        "rating": 4.3,
+        "review_count": 4660,
+        "review_source": "Google",
+        "reviews": [
+          {
+            "source": "Summary of reviewer sentiment",
+            "summary": true,
+            "text": "Reviewers commonly praise the big loaded pies and the giant calzones, and call the dining room a fun college area hangout."
+          }
+        ],
+        "services": [
+          "Calzones",
+          "Pizzas",
+          "Pasta",
+          "Salads",
+          "Beer",
+          "Delivery",
+          "Takeout",
+          "Vegetarian options"
+        ],
+        "specialty": "Pizza and Italian place",
+        "website": "https://unmsaggios.com",
+        "why_it_ranks": "A 4.3 rating on 4,660 Google reviews, the largest review count of any pizzeria on this list, for a colorful UNM area favorite.",
+        "years_experience": null
+      },
+      {
+        "address": "1103 Mountain Rd NW, Albuquerque, NM 87102",
+        "best_for": "Green chile crust pizza",
+        "doctor": null,
+        "hours": "Monday and Tuesday closed, Wednesday to Saturday 7:00 AM to 8:00 PM, Sunday 10:00 AM to 8:00 PM",
+        "image_url": "https://tripledlife.com/wp-content/uploads/2024/11/golden-crown-panaderia.jpg",
+        "insurance_accepted": null,
+        "languages": null,
+        "license_warning": null,
+        "limited_reviews": false,
+        "name": "Golden Crown Panaderia",
+        "phone": "(505) 243-2424",
+        "price_range": "$",
+        "rank": 3,
+        "rating": 4.6,
+        "review_count": 2083,
+        "review_source": "Google",
+        "reviews": [
+          {
+            "source": "Summary of reviewer sentiment",
+            "summary": true,
+            "text": "Reviewers commonly praise the green chile crust pizza and the biscochitos, and call the bakery a local treasure worth a special trip."
+          }
+        ],
+        "services": [
+          "Green chile crust pizza",
+          "Blue corn crust pizza",
+          "Biscochitos",
+          "Empanadas",
+          "Pan dulce",
+          "Sandwiches",
+          "Milkshakes",
+          "Green chile bread"
+        ],
+        "specialty": "Bakery and pizzeria",
+        "website": "https://goldencrown.biz",
+        "why_it_ranks": "A 4.6 rating on 2,083 Google reviews for a neighborhood bakery famous for its green chile crust pizza.",
+        "years_experience": null
+      },
+      {
+        "address": "6001 Winter Haven Rd NW M, Albuquerque, NM 87120",
+        "best_for": "Wood fired pizza in a warm dining room",
+        "doctor": null,
+        "hours": null,
+        "image_url": "https://res.cloudinary.com/targetable/image/upload/s--XObSqaNf--/Customers/50179/Mtuccis/PICS/se-interior-9976192203a3.jpg",
+        "insurance_accepted": null,
+        "languages": null,
+        "license_warning": null,
+        "limited_reviews": false,
+        "name": "M'tucci's Italian",
+        "phone": "(505) 503-7327",
+        "price_range": "$$",
+        "rank": 4,
+        "rating": 4.5,
+        "review_count": 2324,
+        "review_source": "Google",
+        "reviews": [
+          {
+            "source": "Summary of reviewer sentiment",
+            "summary": true,
+            "text": "Reviewers commonly praise the wood fired pizza and handmade pasta, and describe the dining room as warm and lively."
+          }
+        ],
+        "services": [
+          "Wood fired pizza",
+          "Pasta",
+          "Meatballs",
+          "Salads",
+          "Wine",
+          "Cocktails",
+          "Private events",
+          "Catering"
+        ],
+        "specialty": "Italian restaurant",
+        "website": "https://mtuccis.com",
+        "why_it_ranks": "A 4.5 rating on 2,324 Google reviews for a local Italian favorite where pizza shares the menu with handmade pasta.",
+        "years_experience": null
+      },
+      {
+        "address": "510 Central Ave SE, Albuquerque, NM 87102",
+        "best_for": "Artisanal pies and wine downtown",
+        "doctor": null,
+        "hours": "Monday to Thursday 11:00 AM to 9:00 PM, Friday 11:00 AM to 10:00 PM, Saturday 4:00 PM to 10:00 PM, Sunday closed",
+        "image_url": "https://s6.localdatacdn.com/images/3532976/m_farina_pizzeria_wine_bar_downtown_photo.jpg?q=6a1c7dd2397fb",
+        "insurance_accepted": null,
+        "languages": null,
+        "license_warning": null,
+        "limited_reviews": false,
+        "name": "Farina Pizzeria & Wine Bar",
+        "phone": "(505) 243-0130",
+        "price_range": "$$",
+        "rank": 5,
+        "rating": 4.7,
+        "review_count": 1533,
+        "review_source": "Google",
+        "reviews": [
+          {
+            "source": "Tripadvisor",
+            "summary": false,
+            "text": "Staff was extremely friendly and efficient. Pizza was great."
+          },
+          {
+            "source": "Summary of reviewer sentiment",
+            "summary": true,
+            "text": "Reviewers commonly praise the artisanal pizzas and the wine list, and describe the downtown room as stylish and welcoming."
+          }
+        ],
+        "services": [
+          "Margherita pizza",
+          "Ortolana pizza",
+          "House made pasta",
+          "Salads",
+          "Wine",
+          "Craft beer",
+          "Happy hour",
+          "Patio"
+        ],
+        "specialty": "Artisanal pizzeria and wine bar",
+        "website": "https://farinapizzeria.com",
+        "why_it_ranks": "A 4.7 rating on 1,533 Google reviews, the highest rating on this list, for artisanal pies and a serious wine list in the heart of downtown.",
+        "years_experience": null
+      },
+      {
+        "address": "2401 San Pedro Dr NE, Albuquerque, NM 87110",
+        "best_for": "Classic red sauce pies and pasta",
+        "doctor": null,
+        "hours": "Monday to Thursday 11:00 AM to 8:00 PM, Friday and Saturday 11:00 AM to 9:00 PM, Sunday 11:00 AM to 8:00 PM",
+        "image_url": "https://b4385483.assetcdn.net/2.0/4385483/wp-content/uploads/2012/03/Mario12-scaled.jpeg?lossy=2&strip=1&webp=1",
+        "insurance_accepted": null,
+        "languages": null,
+        "license_warning": null,
+        "limited_reviews": false,
+        "name": "Mario's Pizza & Ristorante",
+        "phone": "(505) 883-4414",
+        "price_range": "$",
+        "rank": 6,
+        "rating": 4.4,
+        "review_count": 2410,
+        "review_source": "Google",
+        "reviews": [
+          {
+            "source": "Summary of reviewer sentiment",
+            "summary": true,
+            "text": "Reviewers commonly praise the classic red sauce pies and the generous portions, and call the restaurant an easy family dinner pick."
+          }
+        ],
+        "services": [
+          "Pizza",
+          "Pasta",
+          "Burgers",
+          "Sandwiches",
+          "Salads",
+          "Patio dining",
+          "Beer",
+          "Delivery"
+        ],
+        "specialty": "Pizza and Italian restaurant",
+        "website": "https://mariospizzaabq.com",
+        "why_it_ranks": "A 4.4 rating on 2,410 Google reviews for a relaxed local Italian chain that does pizza, pasta, burgers and sandwiches under one roof.",
+        "years_experience": null
+      },
+      {
+        "address": "921 San Pedro Dr SE, Albuquerque, NM 87108",
+        "best_for": "New York style slices",
+        "doctor": null,
+        "hours": "Monday closed, Tuesday to Thursday 11:00 AM to 8:00 PM, Friday and Saturday 11:00 AM to 9:00 PM, Sunday 12:00 PM to 7:00 PM",
+        "image_url": "https://b4385483.smushcdn.com/4385483/wp-content/uploads/2015/02/Giovanni08b-scaled.jpeg?lossy=2&strip=1&webp=1",
+        "insurance_accepted": null,
+        "languages": null,
+        "license_warning": null,
+        "limited_reviews": false,
+        "name": "Giovanni's Pizzeria",
+        "phone": "(505) 255-1233",
+        "price_range": "$$",
+        "rank": 7,
+        "rating": 4.6,
+        "review_count": 1481,
+        "review_source": "Google",
+        "reviews": [
+          {
+            "source": "Tripadvisor",
+            "summary": false,
+            "text": "Recently went to Giovanni's on San Pedro SE, for the first time, and was pleasantly surprised by quick service, polite staff, and a really good pizza and salad."
+          },
+          {
+            "source": "Summary of reviewer sentiment",
+            "summary": true,
+            "text": "Reviewers commonly call the New York style slices the real thing, and praise the crisp crust and the supreme pizza."
+          }
+        ],
+        "services": [
+          "New York style pizza by the slice",
+          "Whole pies",
+          "Supreme pizza",
+          "Salads",
+          "Tiramisu",
+          "Calzones",
+          "Takeout"
+        ],
+        "specialty": "New York style pizzeria",
+        "website": "https://giovannispizzaalbuquerque.com",
+        "why_it_ranks": "A 4.6 rating on 1,481 reviews for the New York style pies that East Coast transplants call the real thing.",
+        "years_experience": null
+      },
+      {
+        "address": "5161 Lang Ave NE Ste A, Albuquerque, NM 87109",
+        "best_for": "Thin crust pizza with a mission",
+        "doctor": null,
+        "hours": "Monday to Sunday 11:00 AM to 10:00 PM",
+        "image_url": "https://b4385483.smushcdn.com/4385483/wp-content/uploads/2019/04/RestorationPizza05-scaled.jpeg?lossy=2&strip=1&webp=1",
+        "insurance_accepted": null,
+        "languages": null,
+        "license_warning": null,
+        "limited_reviews": false,
+        "name": "Restoration Pizza",
+        "phone": "(505) 494-5601",
+        "price_range": "$$",
+        "rank": 8,
+        "rating": 4.5,
+        "review_count": 1384,
+        "review_source": "Google",
+        "reviews": [
+          {
+            "source": "Google",
+            "summary": false,
+            "text": "Very good thin crust pizza! Our waitress was very friendly and attentive."
+          },
+          {
+            "source": "Summary of reviewer sentiment",
+            "summary": true,
+            "text": "Reviewers commonly praise the thin crust pizza and the Bosque beer, and call the mission of hiring people with disabilities inspiring."
+          }
+        ],
+        "services": [
+          "Thin crust pizza",
+          "Cauliflower crust pizza",
+          "Bosque beer",
+          "Pretzel bites",
+          "Meatballs",
+          "Green chile cheeseburger pizza",
+          "Salads",
+          "Brownie"
+        ],
+        "specialty": "Pizza restaurant and brewery",
+        "website": "https://restorationpizza.com",
+        "why_it_ranks": "A 4.5 rating on 1,384 Google reviews for thin crust pizza and Bosque beer from a shop that hires people with disabilities.",
+        "years_experience": null
+      },
+      {
+        "address": "11225 Montgomery Blvd NE, Albuquerque, NM 87111",
+        "best_for": "Wood fired Margherita",
+        "doctor": null,
+        "hours": "Sunday to Thursday 11:00 AM to 9:00 PM, Friday and Saturday 11:00 AM to 10:00 PM",
+        "image_url": "https://images.familydestinationsguide.com/wp-content/uploads/2025/11/4a.-Il-Vicino-Wood-Oven-Pizza-Albuquerque-Heights-11225-Montgomery-Blvd-NE-Albuquerque.jpg",
+        "insurance_accepted": null,
+        "languages": null,
+        "license_warning": null,
+        "limited_reviews": false,
+        "name": "Il Vicino Wood Oven Pizza",
+        "phone": "(505) 271-0882",
+        "price_range": "$$",
+        "rank": 9,
+        "rating": 4.4,
+        "review_count": 1246,
+        "review_source": "Google",
+        "reviews": [
+          {
+            "source": "DoorDash",
+            "summary": false,
+            "text": "taste is immaculate, one of my fav pizza spots. the portions are more than reasonable, it's fresh oven baked, i'm basic so i always get the Margherita - 01 & sometimes a Cannoli. would absolutely order again and again."
+          },
+          {
+            "source": "Summary of reviewer sentiment",
+            "summary": true,
+            "text": "Reviewers commonly praise the wood fired Margherita and the friendly service, and call the Heights dining room a neighborhood favorite."
+          }
+        ],
+        "services": [
+          "Margherita pizza",
+          "Wood fired pizza",
+          "Pasta",
+          "Calzones",
+          "Salads",
+          "Tiramisu",
+          "Cannoli",
+          "Gluten free options"
+        ],
+        "specialty": "Wood oven pizzeria",
+        "website": "https://ilvicino.com",
+        "why_it_ranks": "A 4.4 rating on 1,246 Google reviews for thin wood fired crusts from a pizzeria pouring pies since 1992.",
+        "years_experience": null
+      },
+      {
+        "address": "2100 Louisiana Blvd NE Ste 810, Albuquerque, NM 87110",
+        "best_for": "Pizza by the slice and a flight of four",
+        "doctor": null,
+        "hours": "Monday closed, Tuesday to Sunday 11:00 AM to 9:00 PM",
+        "image_url": "https://images.familydestinationsguide.com/wp-content/uploads/2025/11/3a.-Gimani-Albuquerque.jpg",
+        "insurance_accepted": null,
+        "languages": null,
+        "license_warning": null,
+        "limited_reviews": false,
+        "name": "Gimani",
+        "phone": "(505) 200-9758",
+        "price_range": "$$",
+        "rank": 10,
+        "rating": 4.6,
+        "review_count": 784,
+        "review_source": "Google",
+        "reviews": [
+          {
+            "source": "iReview",
+            "summary": false,
+            "text": "Great experience at Gimani Pizzeria. The lemon and ricotta pizza was absolutely delicious, fresh, flavorful, and perfectly balanced."
+          },
+          {
+            "source": "Summary of reviewer sentiment",
+            "summary": true,
+            "text": "Reviewers commonly praise the sourdough slices and the pizza flight, and call the lemon and ricotta slice a standout."
+          }
+        ],
+        "services": [
+          "Sourdough pizza by the slice",
+          "Pizza flight",
+          "Pepp slice",
+          "Margh slice",
+          "White Lemon slice",
+          "Caesar salad",
+          "Chop salad",
+          "Soft gelato"
+        ],
+        "specialty": "European style sourdough pizza by the slice",
+        "website": "https://www.gimanipizza.com",
+        "why_it_ranks": "A 4.6 rating on 784 Google reviews for a Winrock slice bar serving European style sourdough pies by the slice, with a flight of four for first timers.",
+        "years_experience": null
+      }
+    ]
+  }
+]

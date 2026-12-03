@@ -1,0 +1,845 @@
+[
+  {
+    "keyword": "best asian food in albuquerque",
+    "slug": "best-asian-food-in-albuquerque",
+    "ratings_pulled": "Google",
+    "businesses": [
+      {
+        "address": "5210 San Mateo Blvd NE Ste b, Albuquerque, NM 87109",
+        "best_for": "Fresh sushi and all you can eat value",
+        "doctor": null,
+        "hours": "Sunday 12:00 PM to 8:30 PM; Monday, Wednesday, Thursday 11:30 AM to 8:30 PM; Tuesday Closed; Friday, Saturday 11:30 AM to 9:30 PM",
+        "image_url": "https://www.sushigennm.com/wp-content/uploads/sushigennm.com/2023/02/Albuquerque-Roll.jpg",
+        "insurance_accepted": null,
+        "languages": null,
+        "license_warning": null,
+        "limited_reviews": false,
+        "name": "Sushi Gen",
+        "phone": "(505) 830-0131",
+        "price_range": "$$",
+        "rank": 1,
+        "rating": 4.7,
+        "review_count": 2366,
+        "review_source": "Google",
+        "reviews": [
+          {
+            "source": "Google",
+            "summary": false,
+            "text": "Sushi Gen is consistently amazing! The fish is incredibly fresh, and the service is top-notch. I always get the salmon sashimi and it's perfect."
+          },
+          {
+            "source": "Google",
+            "summary": false,
+            "text": "I would recommend it to anyone who loves sushi, this is my birthday spot every year for 3 years now, the staff is super friendly, the sushi was fresh and tasted amazing"
+          }
+        ],
+        "services": [
+          "All you can eat sushi",
+          "Salmon sashimi",
+          "Salmon nigiri",
+          "Spider roll",
+          "Shrimp tempura roll",
+          "Sashimi lunch special",
+          "Specialty rolls",
+          "Catering"
+        ],
+        "specialty": "Japanese, sushi",
+        "website": "https://www.sushigennm.com/",
+        "why_it_ranks": "One of the highest ratings in the set combined with one of the largest review counts gives it the top score by a clear margin, and reviewers repeatedly praise fresh fish and attentive service.",
+        "years_experience": null
+      },
+      {
+        "address": "1225 Eubank Blvd NE, Albuquerque, NM 87112",
+        "best_for": "Pho and generous vermicelli bowls",
+        "doctor": null,
+        "hours": "Sunday 11:00 AM to 7:30 PM; Monday, Wednesday to Saturday 11:00 AM to 8:30 PM; Tuesday Closed",
+        "image_url": "https://static.where-e.com/United_States/Basil-Leaf-Vietnamese-Restaurant_676cde6b12760254c22455dd1c8e6b8d.jpg",
+        "insurance_accepted": null,
+        "languages": null,
+        "license_warning": null,
+        "limited_reviews": false,
+        "name": "Basil Leaf Vietnamese Restaurant",
+        "phone": "(505) 323-2594",
+        "price_range": "$$",
+        "rank": 2,
+        "rating": 4.6,
+        "review_count": 2471,
+        "review_source": "Google",
+        "reviews": [
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "Reviewers consistently praise generous portions, fragrant pho, grilled pork vermicelli bowls, and reliable quality visit after visit."
+          }
+        ],
+        "services": [
+          "Pho",
+          "Grilled pork banh mi",
+          "Grilled pork vermicelli bowl",
+          "Tofu spring rolls",
+          "Sizzling clay pot",
+          "Lemongrass stir fry",
+          "Vietnamese coffee",
+          "Vegan options"
+        ],
+        "specialty": "Vietnamese",
+        "website": "https://basilleafnm.com/",
+        "why_it_ranks": "The largest review count among the Vietnamese entries with a strong 4.6 rating puts it second overall, and it is the most reviewed Vietnamese restaurant in the city.",
+        "years_experience": null
+      },
+      {
+        "address": "4440 The 25 Way NE, Albuquerque, NM 87109",
+        "best_for": "Classic Chinese American dishes in Uptown",
+        "doctor": null,
+        "hours": "Sunday to Saturday 11:00 AM to 11:00 PM",
+        "image_url": "https://www.pfchangs.com/images/default-source/menu/autumn-in-kyoto/crab-gyoza.jpg?sfvrsn=788e9516_1",
+        "insurance_accepted": null,
+        "languages": null,
+        "license_warning": null,
+        "limited_reviews": false,
+        "name": "P.F. Chang's",
+        "phone": "(505) 344-8282",
+        "price_range": "$$",
+        "rank": 3,
+        "rating": 4.4,
+        "review_count": 3296,
+        "review_source": "Google",
+        "reviews": [
+          {
+            "source": "OpenTable",
+            "summary": true,
+            "text": "Guests praise the moody lighting, bar seating and consistent favorites, and the restaurant is a popular pick for special evenings."
+          }
+        ],
+        "services": [
+          "Chicken Lettuce Wraps",
+          "Mongolian Beef",
+          "Kung Pao Chicken",
+          "Dan Dan Noodles",
+          "Chang's Spicy Chicken",
+          "Shrimp with Lobster Sauce",
+          "Fried Rice",
+          "Lo Mein"
+        ],
+        "specialty": "Chinese, Chinese American",
+        "website": "https://www.pfchangs.com/",
+        "why_it_ranks": "The third highest score in the set, from a 4.4 rating across 3,296 Google reviews, the second largest review base of any Asian restaurant on this list.",
+        "years_experience": null
+      },
+      {
+        "address": "6321 San Mateo Blvd NE, Albuquerque, NM 87109",
+        "best_for": "Hibachi show dinners and group celebrations",
+        "doctor": null,
+        "hours": "Sunday 11:00 AM to 9:30 PM; Monday to Thursday 11:00 AM to 2:30 PM, 4:30 PM to 9:30 PM; Friday, Saturday 11:00 AM to 10:00 PM",
+        "image_url": "https://media.selflane.com/public/img/domain/67d2e46f785451528cd39d5f/pageContent/img/fbb31894-c62c-4325-8552-648d8b0ca6a7.jpg",
+        "insurance_accepted": null,
+        "languages": null,
+        "license_warning": null,
+        "limited_reviews": false,
+        "name": "Hayashi Japanese Steakhouse",
+        "phone": "(505) 884-0694",
+        "price_range": "$$",
+        "rank": 4,
+        "rating": 4.4,
+        "review_count": 2620,
+        "review_source": "Google",
+        "reviews": [
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "Reviewers praise the entertaining table side cooking, generous hibachi portions, and fried rice, with the sushi bar as a popular quieter alternative."
+          }
+        ],
+        "services": [
+          "Teppanyaki steak",
+          "Hibachi chicken",
+          "Hibachi shrimp",
+          "Sushi rolls",
+          "Fried rice",
+          "Miso soup",
+          "Salad",
+          "Sake"
+        ],
+        "specialty": "Japanese, teppanyaki and sushi",
+        "website": "https://www.hayashi-nm.com/",
+        "why_it_ranks": "A large review count lifts it to fourth despite a 4.4 rating, and it is the leading hibachi and teppanyaki name in Albuquerque.",
+        "years_experience": null
+      },
+      {
+        "address": "4701 San Mateo Blvd NE, Albuquerque, NM 87109",
+        "best_for": "Date night teppanyaki and large group dinners",
+        "doctor": null,
+        "hours": "Monday to Thursday 11:00 AM to 9:00 PM; Friday, Saturday 11:00 AM to 9:30 PM; Sunday 11:00 AM to 9:00 PM",
+        "image_url": "https://static.wixstatic.com/media/abf63f_57a35b44a050499883cb3c2d963f3e59~mv2.jpeg/v1/fill/w_557,h_426,al_c,q_80,usm_0.66_1.00_0.01,enc_avif,quality_auto/IMG_0357.jpeg",
+        "insurance_accepted": null,
+        "languages": null,
+        "license_warning": null,
+        "limited_reviews": false,
+        "name": "Azuma Sushi & Teppan",
+        "phone": "(505) 880-9800",
+        "price_range": "$$",
+        "rank": 5,
+        "rating": 4.3,
+        "review_count": 2390,
+        "review_source": "Google",
+        "reviews": [
+          {
+            "source": "Google",
+            "summary": false,
+            "text": "Azuma never disappoints! The only complaint is they make you wait until most of the seats are filled before they take your order."
+          }
+        ],
+        "services": [
+          "Teppanyaki steak",
+          "Hibachi shrimp",
+          "Lobster teppanyaki",
+          "Azuma roll",
+          "Sashimi",
+          "Specialty rolls",
+          "Fried rice",
+          "Miso soup"
+        ],
+        "specialty": "Japanese, sushi and teppanyaki",
+        "website": "https://www.azuma-sushi-teppan-abq.com/",
+        "why_it_ranks": "A very large review count keeps it fifth, and it is one of only two places in the top 10 that pairs a full sushi bar with live teppanyaki grills.",
+        "years_experience": null
+      },
+      {
+        "address": "5721 Menaul Blvd NE, Albuquerque, NM 87110",
+        "best_for": "Quick reliable pho and banh mi lunch",
+        "doctor": null,
+        "hours": "Monday to Saturday 11:00 AM to 9:00 PM; Sunday Closed",
+        "image_url": "https://b4385483.smushcdn.com/4385483/wp-content/uploads/2007/07/VietTaste01-scaled.jpeg?lossy=2&strip=1&webp=1",
+        "insurance_accepted": null,
+        "languages": null,
+        "license_warning": null,
+        "limited_reviews": false,
+        "name": "Viet Taste",
+        "phone": "(505) 888-0101",
+        "price_range": "$",
+        "rank": 6,
+        "rating": 4.5,
+        "review_count": 1643,
+        "review_source": "Google",
+        "reviews": [
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "Reviewers praise clean aromatic pho, crisp banh mi, fair prices, and fast friendly service in a bright compact room."
+          }
+        ],
+        "services": [
+          "Beef pho",
+          "Chicken pho",
+          "Banh mi",
+          "Vermicelli bowls",
+          "Spring rolls",
+          "Fried rice",
+          "Lemongrass chicken",
+          "Vietnamese coffee"
+        ],
+        "specialty": "Vietnamese",
+        "website": "http://www.viettasteabq.com/",
+        "why_it_ranks": "A 4.5 rating with more than 1,600 reviews gives it the narrowest of leads over Viet's Pho, by only 0.0028 on the score.",
+        "years_experience": null
+      },
+      {
+        "address": "4208 Menaul Blvd NE, Albuquerque, NM 87110",
+        "best_for": "Balanced pho broth and fresh herbs",
+        "doctor": null,
+        "hours": "Monday Closed; Tuesday to Saturday 10:00 AM to 3:00 PM, 3:30 PM to 9:00 PM; Sunday 11:00 AM to 3:00 PM, 3:30 PM to 8:30 PM",
+        "image_url": "https://b4385483.assetcdn.net/2.0/4385483/wp-content/uploads/2018/06/Viets01Pho.jpg?lossy=2&strip=1&webp=1",
+        "insurance_accepted": null,
+        "languages": null,
+        "license_warning": null,
+        "limited_reviews": false,
+        "name": "Viet's Pho",
+        "phone": "(505) 717-2359",
+        "price_range": "$$",
+        "rank": 7,
+        "rating": 4.7,
+        "review_count": 1197,
+        "review_source": "Google",
+        "reviews": [
+          {
+            "source": "Facebook",
+            "summary": true,
+            "text": "A January 2026 Facebook review by Eric Schulz rated it 8.5 out of 10, praising a balanced broth compared with sweeter rivals, fresh add ons, and quick friendly service."
+          }
+        ],
+        "services": [
+          "Combination beef noodle soup",
+          "Pho tai",
+          "Nam Vang noodle soup",
+          "Wonton soup",
+          "Shaken beef",
+          "Spring rolls",
+          "Banh mi",
+          "Vermicelli"
+        ],
+        "specialty": "Vietnamese, pho",
+        "website": "http://www.vietspho.com/",
+        "why_it_ranks": "The joint highest rating in the top 10 at 4.7 keeps it seventh, just behind Viet Taste on volume, and it is the highest rated pho specialist in the set.",
+        "years_experience": null
+      },
+      {
+        "address": "2110 Central Ave SE, Albuquerque, NM 87106",
+        "best_for": "Rich tonkotsu ramen in Nob Hill",
+        "doctor": null,
+        "hours": "Monday to Saturday 11:30 AM to 8:00 PM; Sunday Closed",
+        "image_url": "https://cdn6.localdatacdn.com/images/4908233/d_naruto_photo.jpg?q=69f26d301b377",
+        "insurance_accepted": null,
+        "languages": null,
+        "license_warning": null,
+        "limited_reviews": false,
+        "name": "Naruto Ramen",
+        "phone": "(505) 369-1039",
+        "price_range": null,
+        "rank": 8,
+        "rating": 4.5,
+        "review_count": 1598,
+        "review_source": "Google",
+        "reviews": [
+          {
+            "source": "Google",
+            "summary": false,
+            "text": "Mmm, so delicious and well worth the wait."
+          },
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "Reviewers repeatedly call the gyoza fresh, the pork belly tender, and the ramen the best in town."
+          }
+        ],
+        "services": [
+          "Tonkotsu ramen",
+          "Super Rich Tonkotsu ramen",
+          "Gyoza",
+          "Chicken wings",
+          "Seaweed salad",
+          "Curry rice",
+          "Chicken katsu curry",
+          "Soft boiled egg"
+        ],
+        "specialty": "Japanese, ramen",
+        "website": "http://narutonoodle.com/",
+        "why_it_ranks": "A 4.5 rating with nearly 1,600 reviews makes it the clear ramen leader in a pan Asian list, well ahead of the next ramen name.",
+        "years_experience": null
+      },
+      {
+        "address": "10100 Coors Blvd NW, Albuquerque, NM 87114",
+        "best_for": "Big value all you can eat buffet on the Westside",
+        "doctor": null,
+        "hours": "Sunday to Thursday 11:00 AM to 9:00 PM; Friday to Saturday 11:00 AM to 9:30 PM",
+        "image_url": "https://digitalharvest.io/wp-content/uploads/2023/01/hong-kong-buffett-in-cottonwood-crossing-albuquerque.jpg.webp",
+        "insurance_accepted": null,
+        "languages": null,
+        "license_warning": null,
+        "limited_reviews": false,
+        "name": "Hong Kong Buffet",
+        "phone": "(505) 898-6868",
+        "price_range": "$",
+        "rank": 9,
+        "rating": 3.9,
+        "review_count": 4504,
+        "review_source": "Google",
+        "reviews": [
+          {
+            "source": "Google",
+            "summary": false,
+            "text": "Very large buffet with lots of different choices. There is also a good sushi bar here as well. Service has always been good. Very busy on weekends!"
+          },
+          {
+            "source": "Google",
+            "summary": false,
+            "text": "The price is well worth the trip if you are looking for Chinese food!"
+          }
+        ],
+        "services": [
+          "All you can eat buffet",
+          "Mongolian grill",
+          "Hand rolled sushi",
+          "Sweet and sour chicken",
+          "General Tso's chicken",
+          "Fried rice",
+          "Egg rolls",
+          "Ice cream bar"
+        ],
+        "specialty": "Chinese, buffet",
+        "website": "http://www.hongkongbuffetabq.com/",
+        "why_it_ranks": "The largest review count on this list lifts it to ninth despite a 3.9 rating, and it is the biggest all you can eat Asian buffet in the city with more than 200 dishes.",
+        "years_experience": null
+      },
+      {
+        "address": "7441 Paseo Del Norte NE, Albuquerque, NM 87113",
+        "best_for": "Bold Thai curries and pad thai in the far northeast",
+        "doctor": null,
+        "hours": "Monday to Thursday 11:00 AM to 8:00 PM; Friday, Saturday 11:00 AM to 8:30 PM; Sunday 12:00 PM to 8:00 PM",
+        "image_url": "https://media.selflane.com/public/img/domain/670edf879073014697bae0d7/pageContent/img/694be2c6-ecda-4938-9097-4e8756b0074a.jpg",
+        "insurance_accepted": null,
+        "languages": null,
+        "license_warning": null,
+        "limited_reviews": false,
+        "name": "Thai Spice",
+        "phone": "(505) 503-1521",
+        "price_range": "$$",
+        "rank": 10,
+        "rating": 4.5,
+        "review_count": 1455,
+        "review_source": "Google",
+        "reviews": [
+          {
+            "source": "thaispicenm.com",
+            "summary": false,
+            "text": "Great customer service! Fast and very friendly service! Only 2 servers were on the floor and the place was packed, and I had the best service! The food tastes amazing! I got the chicken skewer with the Thai papaya salad."
+          }
+        ],
+        "services": [
+          "Pad Thai",
+          "Green curry",
+          "Red curry",
+          "Chicken skewers",
+          "Thai papaya salad",
+          "Thai basil stir fry with tofu",
+          "Tom yum soup",
+          "Fried rice"
+        ],
+        "specialty": "Thai",
+        "website": "https://www.thaispicenm.com/",
+        "why_it_ranks": "The top rated Thai restaurant by review volume in Albuquerque, it is the only Thai entry that reaches the top 10 on the formula.",
+        "years_experience": null
+      }
+    ]
+  },
+  {
+    "keyword": "best psychiatrist albuquerque",
+    "slug": "best-psychiatrist-albuquerque",
+    "ratings_pulled": "WebMD",
+    "businesses": [
+      {
+        "address": "Sage Neuroscience Center, 7850 Jefferson St NE Ste 300, Albuquerque, NM 87109",
+        "best_for": "Thorough medication care for depression, PTSD and addiction",
+        "doctor": "Dr. Reuben Leroy Sutter, MD",
+        "hours": "Monday to Friday 8:00 AM to 5:00 PM",
+        "image_url": "https://mdxvitals-res.cloudinary.com/private_images/h_600,w_600,c_fill,g_face,f_auto,dpr_auto/professionals/1967562/photo.jpg",
+        "insurance_accepted": null,
+        "languages": [
+          "English"
+        ],
+        "license_warning": null,
+        "limited_reviews": false,
+        "name": "Dr. Reuben Leroy Sutter, MD",
+        "phone": "(505) 884-1114",
+        "price_range": null,
+        "rank": 1,
+        "rating": 4.0,
+        "review_count": 33,
+        "review_source": "WebMD",
+        "reviews": [
+          {
+            "source": "WebMD",
+            "summary": false,
+            "text": "Very thorough, friendly, understanding, and knowledgeable. Highly recommend."
+          },
+          {
+            "source": "WebMD",
+            "summary": false,
+            "text": "it's been several years since I saw Dr. Reuben Sutter all I can say is that he pretty much saved my life!"
+          }
+        ],
+        "services": [
+          "Medication management",
+          "Major depression care",
+          "PTSD care",
+          "ADHD care",
+          "Seasonal affective disorder care",
+          "Suicidal thoughts care",
+          "Addiction treatment",
+          "Telehealth"
+        ],
+        "specialty": "Adult psychiatry, Addiction psychiatry",
+        "website": "https://sageclinic.org",
+        "why_it_ranks": "Highest verified individual rating count among Albuquerque psychiatrists in this set, with a strong WebMD figure and a long record at Sage.",
+        "years_experience": 28
+      },
+      {
+        "address": "Sage Neuroscience Center, 7850 Jefferson St NE Ste 300, Albuquerque, NM 87109",
+        "best_for": "Teens and young adults needing a psychiatrist",
+        "doctor": "Dr. Josip Gazic, MD",
+        "hours": "Monday to Friday 8:00 AM to 5:00 PM",
+        "image_url": "https://mdxvitals-res.cloudinary.com/private_images/h_600,w_600,c_fill,g_face,f_auto,dpr_auto/professionals/1967561/photo.jpg",
+        "insurance_accepted": null,
+        "languages": null,
+        "license_warning": null,
+        "limited_reviews": true,
+        "name": "Dr. Josip Gazic, MD",
+        "phone": "(505) 884-1114",
+        "price_range": null,
+        "rank": 2,
+        "rating": 4.0,
+        "review_count": 12,
+        "review_source": "WebMD",
+        "reviews": [
+          {
+            "source": "WebMD",
+            "summary": false,
+            "text": "I was Dr Gazic's patient when he was a resident at UNM. Best psychiatrist I ever have."
+          }
+        ],
+        "services": [
+          "Medication management",
+          "Adolescent psychiatry",
+          "Teen mood care",
+          "Teen anxiety care",
+          "ADHD care",
+          "Family guidance",
+          "Telehealth",
+          "School related mental health care"
+        ],
+        "specialty": "Child and adolescent psychiatry, Adolescent medicine",
+        "website": "https://sageclinic.org",
+        "why_it_ranks": "The strongest verified figure among Albuquerque child and adolescent psychiatrists in this set, with a loyal patient following from his UNM residency days.",
+        "years_experience": 26
+      },
+      {
+        "address": "Sage Neuroscience Center, 7850 Jefferson St NE Ste 300, Albuquerque, NM 87109",
+        "best_for": "Long term care for complex mood and addiction needs",
+        "doctor": "Dr. Gary Kent Borrell, MD",
+        "hours": "Monday to Friday 8:00 AM to 5:00 PM",
+        "image_url": "https://mdxvitals-res.cloudinary.com/private_images/h_600,w_600,c_fill,g_face,f_auto,dpr_auto/professionals/1967563/photo.jpg",
+        "insurance_accepted": null,
+        "languages": [
+          "English"
+        ],
+        "license_warning": null,
+        "limited_reviews": true,
+        "name": "Dr. Gary Kent Borrell, MD",
+        "phone": "(505) 884-1114",
+        "price_range": null,
+        "rank": 3,
+        "rating": 4.5,
+        "review_count": 7,
+        "review_source": "WebMD",
+        "reviews": [
+          {
+            "source": "Sage",
+            "summary": false,
+            "text": "Gary Borrell as my primary psychiatrist since 2016... He saved my life. He listens very well with his undivided attention."
+          }
+        ],
+        "services": [
+          "Medication management",
+          "Addiction care",
+          "Mood disorder care",
+          "Anxiety care",
+          "Co occurring disorder care",
+          "Long term psychiatric care",
+          "Telehealth",
+          "Medication review"
+        ],
+        "specialty": "Adult psychiatry, Addiction medicine, Neuropsychiatry",
+        "website": "https://sageclinic.org",
+        "why_it_ranks": "The highest rating in the top 10 after the 5.0 doctors, from a psychiatrist with 58 years of experience and very loyal long term patients.",
+        "years_experience": 58
+      },
+      {
+        "address": "Presbyterian Kaseman Hospital, 8300 Constitution Ave NE, Albuquerque, NM 87110",
+        "best_for": "Experienced hospital affiliated adult psychiatric care",
+        "doctor": "Dr. Anjali D. Yeolekar-Dasari, MD",
+        "hours": null,
+        "image_url": "https://mdxvitals-res.cloudinary.com/private_images/h_600,w_600,c_fill,g_face,f_auto,dpr_auto/professionals/1865704/photo.jpg",
+        "insurance_accepted": null,
+        "languages": null,
+        "license_warning": null,
+        "limited_reviews": true,
+        "name": "Dr. Anjali D. Yeolekar-Dasari, MD",
+        "phone": "(505) 291-2000",
+        "price_range": null,
+        "rank": 4,
+        "rating": 4.0,
+        "review_count": 9,
+        "review_source": "WebMD",
+        "reviews": [
+          {
+            "source": "WebMD",
+            "summary": true,
+            "text": "WebMD shows a 4.0 rating across 9 ratings with no written review text published."
+          }
+        ],
+        "services": [
+          "Medication management",
+          "Psychiatric evaluation",
+          "Mood disorder care",
+          "Anxiety care",
+          "Depression care",
+          "Telehealth",
+          "Hospital affiliated care",
+          "Long term psychiatric care"
+        ],
+        "specialty": "Adult psychiatry",
+        "website": "https://www.phs.org",
+        "why_it_ranks": "A 37 year psychiatrist with an active license and a solid WebMD figure, practicing at Presbyterian Kaseman in Albuquerque as well as in Santa Fe.",
+        "years_experience": 37
+      },
+      {
+        "address": "Child and Adolescent Behavioral Health, 8312 Kaseman Ct NE, Albuquerque, NM 87110",
+        "best_for": "Children and teens, and parents who want clear explanations",
+        "doctor": "Dr. Circe Dee Cooke, MD",
+        "hours": "Monday to Friday 8:00 AM to 5:00 PM",
+        "image_url": "https://mdxvitals-res.cloudinary.com/private_images/h_600,w_600,c_fill,g_face,f_auto,dpr_auto/professionals/1944765/photo.jpg",
+        "insurance_accepted": null,
+        "languages": [
+          "English"
+        ],
+        "license_warning": null,
+        "limited_reviews": true,
+        "name": "Dr. Circe Dee Cooke, MD",
+        "phone": "(505) 291-5300",
+        "price_range": null,
+        "rank": 5,
+        "rating": 5.0,
+        "review_count": 5,
+        "review_source": "Healthgrades",
+        "reviews": [
+          {
+            "source": "WebMD",
+            "summary": false,
+            "text": "Dr. Circe Cooke, MD was amazing! She took her time listening to my concerns and concerns from my son and explained everything in an understandable manner."
+          }
+        ],
+        "services": [
+          "Medication management",
+          "Child psychiatry",
+          "Teen psychiatry",
+          "Mood disorder care",
+          "Anxiety care",
+          "ADHD care",
+          "Parent guidance",
+          "Telehealth"
+        ],
+        "specialty": "Child and adolescent psychiatry",
+        "website": "https://www.phs.org",
+        "why_it_ranks": "A perfect 5.0 on Healthgrades with all five ratings at five stars, backed by a 5.0 with 5 reviews on Vitals, for a board certified child and adolescent psychiatrist.",
+        "years_experience": 29
+      },
+      {
+        "address": "PMG Adult and Geriatric Behavioral Health Clinic, 1325 Wyoming Blvd NE, Albuquerque, NM 87112",
+        "best_for": "Adults and older adults with anxiety",
+        "doctor": "Dr. Tien Nguyen, MD",
+        "hours": "Monday to Friday 8:00 AM to 5:00 PM",
+        "image_url": "https://on-mend.com/images/static/places/previews/presbyterian-adult-and-geriatric-behavioral-health-clinic-in-albuquerque-on-wyoming-blvd-albuquerque-new-mexico-united-states-1-logo.png",
+        "insurance_accepted": null,
+        "languages": [
+          "English"
+        ],
+        "license_warning": "WebMD lists Dr. Nguyen's New Mexico medical license as expired in 2026. Confirm his current license before booking.",
+        "limited_reviews": true,
+        "name": "Dr. Tien Nguyen, MD",
+        "phone": "(505) 291-5300",
+        "price_range": null,
+        "rank": 6,
+        "rating": 4.0,
+        "review_count": 7,
+        "review_source": "WebMD",
+        "reviews": [
+          {
+            "source": "WebMD",
+            "summary": true,
+            "text": "WebMD shows a 4.0 rating across 7 ratings with no written review text published."
+          }
+        ],
+        "services": [
+          "Medication management",
+          "Anxiety care",
+          "Generalized anxiety care",
+          "Depression care",
+          "Geriatric psychiatry",
+          "Psychiatric evaluation",
+          "Telehealth",
+          "Mood disorder care"
+        ],
+        "specialty": "Adult psychiatry, Geriatric psychiatry",
+        "website": "https://www.phs.org",
+        "why_it_ranks": "A solid 4.0 WebMD figure at a major Presbyterian clinic, with a clear focus on anxiety and geriatric care.",
+        "years_experience": 24
+      },
+      {
+        "address": "Presbyterian Healthcare Services, 8300 Constitution Ave NE, Albuquerque, NM 87110",
+        "best_for": "Spanish speaking patients and substance use care in a hospital system",
+        "doctor": "Dr. Kyle Patrick Owen, DO",
+        "hours": null,
+        "image_url": "https://mdxvitals-res.cloudinary.com/private_images/h_600,w_600,c_fill,g_face,f_auto,dpr_auto/professionals/1765674/photo.jpg",
+        "insurance_accepted": [
+          "Medicaid",
+          "Medicare"
+        ],
+        "languages": [
+          "English",
+          "Spanish"
+        ],
+        "license_warning": null,
+        "limited_reviews": true,
+        "name": "Dr. Kyle Patrick Owen, DO",
+        "phone": "(505) 291-2500",
+        "price_range": null,
+        "rank": 7,
+        "rating": 3.5,
+        "review_count": 9,
+        "review_source": "WebMD",
+        "reviews": [
+          {
+            "source": "WebMD",
+            "summary": true,
+            "text": "WebMD shows a 3.5 rating across 9 ratings with no written review text published."
+          }
+        ],
+        "services": [
+          "Medication management",
+          "Psychiatric evaluation",
+          "Substance use disorder care",
+          "Alcohol dependence care",
+          "Anxiety care",
+          "Depression care",
+          "ADHD care",
+          "Telehealth"
+        ],
+        "specialty": "Adult psychiatry, Addiction psychiatry",
+        "website": "https://www.phs.org",
+        "why_it_ranks": "A board certified psychiatrist with 26 years of experience and the largest WebMD count in the lower half of this list, in a major Presbyterian setting.",
+        "years_experience": 26
+      },
+      {
+        "address": "Sage Neuroscience Center, 7850 Jefferson St NE Ste 300, Albuquerque, NM 87109",
+        "best_for": "Older adults and OCD focused medication care",
+        "doctor": "Dr. Anthony James Holzgang, MD",
+        "hours": "Monday to Friday 8:00 AM to 5:00 PM",
+        "image_url": "https://sageclinic.org/wp-content/uploads/2020/11/HolzgangAnthony_Medical-Provider.jpg",
+        "insurance_accepted": null,
+        "languages": [
+          "English"
+        ],
+        "license_warning": "WebMD lists Dr. Holzgang's New Mexico medical license as expired in 2026. Confirm his current license before booking.",
+        "limited_reviews": true,
+        "name": "Dr. Anthony James Holzgang, MD",
+        "phone": "(505) 884-1114",
+        "price_range": null,
+        "rank": 8,
+        "rating": 3.5,
+        "review_count": 4,
+        "review_source": "WebMD",
+        "reviews": [
+          {
+            "source": "WebMD",
+            "summary": true,
+            "text": "WebMD shows a 3.5 rating across 4 ratings with no written review text published."
+          }
+        ],
+        "services": [
+          "Medication management",
+          "OCD care",
+          "Geriatric psychiatry",
+          "Psychiatric evaluation",
+          "Anxiety care",
+          "Depression care",
+          "Telehealth",
+          "Medication review"
+        ],
+        "specialty": "Adult psychiatry, Geriatric psychiatry",
+        "website": "https://sageclinic.org",
+        "why_it_ranks": "A Sage psychiatrist with a focus on OCD and geriatric care, ranked here on his verified WebMD figure despite a very small review count.",
+        "years_experience": null
+      },
+      {
+        "address": "Sage Neuroscience Center, 7850 Jefferson St NE Ste 300, Albuquerque, NM 87109",
+        "best_for": "Patients who want a very experienced psychiatrist",
+        "doctor": "Dr. Richard Brian Smith, MD",
+        "hours": "Monday to Friday 8:00 AM to 5:00 PM",
+        "image_url": "https://s3-media0.fl.yelpcdn.com/bphoto/rwhC1ndMq86Wy3ZBuIG6Yw/o.jpg",
+        "insurance_accepted": null,
+        "languages": null,
+        "license_warning": null,
+        "limited_reviews": true,
+        "name": "Dr. Richard Brian Smith, MD",
+        "phone": "(505) 884-1114",
+        "price_range": null,
+        "rank": 9,
+        "rating": 5.0,
+        "review_count": 2,
+        "review_source": "WebMD",
+        "reviews": [
+          {
+            "source": "WebMD",
+            "summary": false,
+            "text": "Dr. Smith is the best psychiatrist that I have ever had!"
+          },
+          {
+            "source": "rater8",
+            "summary": false,
+            "text": "Great psychiatrist that truly cares!!! Highly recommend him!!!"
+          }
+        ],
+        "services": [
+          "Medication management",
+          "Psychiatric evaluation",
+          "Mood disorder care",
+          "Anxiety care",
+          "Depression care",
+          "Telehealth",
+          "Long term psychiatric care",
+          "Medication review"
+        ],
+        "specialty": "Adult psychiatry",
+        "website": "https://sageclinic.org",
+        "why_it_ranks": "A perfect 5.0 on WebMD, from a psychiatrist with 51 years of experience, though on only two ratings.",
+        "years_experience": 51
+      },
+      {
+        "address": "PMG Adult and Geriatric Behavioral Health Clinic, 1325 Wyoming Blvd NE, Albuquerque, NM 87112",
+        "best_for": "Medicaid patients needing attentive medication care",
+        "doctor": "Dr. Thai Linh Nguyen, MD",
+        "hours": "Monday to Friday 8:00 AM to 5:00 PM",
+        "image_url": "https://img.localitybiz.com/ANXAkqG42woucX6OESV-i3K6k5z9z9PAFeZfTdo8glHLOdT9i7JiHWEQ2jfHsQV2r_JuUTAO68XyL_qm20jzm-mxWrNgJqYuufVIFw=s1600-w480",
+        "insurance_accepted": [
+          "Medicare",
+          "Medicaid"
+        ],
+        "languages": null,
+        "license_warning": "WebMD lists Dr. Nguyen's New Mexico medical license as expired in 2026. Confirm his current license before booking.",
+        "limited_reviews": true,
+        "name": "Dr. Thai Linh Nguyen, MD",
+        "phone": "(505) 291-5300",
+        "price_range": null,
+        "rank": 10,
+        "rating": 5.0,
+        "review_count": 1,
+        "review_source": "WebMD",
+        "reviews": [
+          {
+            "source": "WebMD",
+            "summary": false,
+            "text": "Dr. Thai Nguyen is an outstanding psychiatrist. While it can take some time to secure an appointment, especially with Medicaid, the care received is worth the wait."
+          },
+          {
+            "source": "WebMD",
+            "summary": false,
+            "text": "Dr. Nguyen listens attentively and provides excellent treatment. I truly felt like he was on my team"
+          }
+        ],
+        "services": [
+          "Medication management",
+          "Mood disorder care",
+          "Anxiety care",
+          "PTSD care",
+          "ADHD care",
+          "Bipolar care",
+          "Mental health crisis care",
+          "Telehealth"
+        ],
+        "specialty": "Adult psychiatry, Child and adolescent psychiatry",
+        "website": "https://www.phs.org",
+        "why_it_ranks": "A perfect 5.0 with a detailed and specific written review praising attentive listening and quick responses on medication changes, though on only one rating.",
+        "years_experience": 12
+      }
+    ]
+  }
+]

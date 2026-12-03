@@ -861,8 +861,8 @@
           "best psychiatrists albuquerque",
           "best psychiatrists in albuquerque"
         ],
-        "status": "queued",
-        "batch": null
+        "status": "done",
+        "batch": "cs"
       },
       {
         "keyword": "best psychologist in albuquerque",
@@ -1761,8 +1761,8 @@
         "keyword": "best appliance repair albuquerque",
         "slug": "best-appliance-repair-albuquerque",
         "aliases": [],
-        "status": "queued",
-        "batch": null
+        "status": "done",
+        "batch": "ct"
       },
       {
         "keyword": "best appliance repair company in albuquerque",
@@ -3421,8 +3421,8 @@
           "best asian restaurants albuquerque",
           "best asian restaurants in albuquerque"
         ],
-        "status": "queued",
-        "batch": null
+        "status": "done",
+        "batch": "cs"
       },
       {
         "keyword": "best authentic mexican food in albuquerque",
@@ -7294,8 +7294,8 @@
           "best tattoo artists in albuquerque",
           "top 10 best tattoo artist in albuquerque"
         ],
-        "status": "queued",
-        "batch": null
+        "status": "done",
+        "batch": "cv"
       },
       {
         "keyword": "best tattoo in albuquerque",
@@ -8783,8 +8783,8 @@
         "aliases": [
           "best dog boarding albuquerque"
         ],
-        "status": "queued",
-        "batch": null
+        "status": "done",
+        "batch": "ct"
       },
       {
         "keyword": "best dog groomers in albuquerque",
@@ -9080,8 +9080,8 @@
           "best movie theaters albuquerque",
           "best movie theaters in albuquerque"
         ],
-        "status": "queued",
-        "batch": null
+        "status": "done",
+        "batch": "cv"
       },
       {
         "keyword": "best museums albuquerque",
@@ -9529,8 +9529,8 @@
     ]
   },
   "summary": {
-    "done": 178,
-    "queued": 915,
+    "done": 184,
+    "queued": 909,
     "skipped": 13
   }
 }
