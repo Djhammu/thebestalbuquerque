@@ -1,0 +1,696 @@
+[
+  {
+    "businesses": [
+      {
+        "address": "306 Isleta Blvd SW, Albuquerque, NM 87105",
+        "best_for": "Largest review base and national backing",
+        "doctor": null,
+        "hours": "Monday to Friday 9:00 AM to 5:00 PM",
+        "image_url": "https://d3ssz1uz7feir2.cloudfront.net/wp-content/uploads/sites/143/2026/02/03214814/RPMA_WebsiteBanner1.png",
+        "insurance_accepted": null,
+        "languages": null,
+        "license_warning": null,
+        "limited_reviews": false,
+        "name": "Real Property Management Albuquerque",
+        "phone": "(505) 630-2722",
+        "price_range": "7.9% to 9.9% of monthly rent",
+        "rank": 1,
+        "rating": 4.5,
+        "review_count": 829,
+        "review_source": "Google",
+        "reviews": [
+          {
+            "source": "business website",
+            "summary": false,
+            "text": "Gina at Real Property Management is awesome we had a problem with our water heat and she took care of it right away. I didn't have to keep calling to check the status of the work order or like in the past."
+          },
+          {
+            "source": "business website",
+            "summary": false,
+            "text": "Jessica has been doing a great job informing me of my property and providing updates on payment and maintenance. Jessica continues to do a great job for my property. Thanks again!"
+          }
+        ],
+        "services": [
+          "Tenant screening",
+          "Leasing",
+          "Rent collection",
+          "Maintenance",
+          "Inspections",
+          "Evictions",
+          "Owner portal",
+          "Wealth Optimizer"
+        ],
+        "specialty": "Residential property management",
+        "website": "https://www.rpmabq.com/",
+        "why_it_ranks": "A 4.5 rating on 829 Google reviews, the highest score on this list, for full service residential management backed by a national network with more than 30 years of experience.",
+        "years_experience": 30
+      },
+      {
+        "address": "9680 Eagle Ranch Rd NW Ste 6, Albuquerque, NM 87114",
+        "best_for": "Single family rentals across the metro",
+        "doctor": null,
+        "hours": null,
+        "image_url": "https://cdn6.localdatacdn.com/nm/albuquerque/7905605/original/TYW7JyfdTT.jpg",
+        "insurance_accepted": null,
+        "languages": null,
+        "license_warning": null,
+        "limited_reviews": false,
+        "name": "Brickleys Property Solutions",
+        "phone": "(505) 242-2997",
+        "price_range": "10.79% of rent collected, $350 leasing fee",
+        "rank": 2,
+        "rating": 4.2,
+        "review_count": 355,
+        "review_source": "Google",
+        "reviews": [
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "Renters praise Brickleys for a smooth, clear application process and quick responses to maintenance needs after move in."
+          },
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "Owners note repairs estimated and done quickly, though some renters mention a fair amount of paperwork."
+          }
+        ],
+        "services": [
+          "Tenant screening",
+          "Leasing",
+          "Rent collection",
+          "Maintenance",
+          "HD video marketing",
+          "Owner reporting",
+          "Inspections"
+        ],
+        "specialty": "Single family rental management",
+        "website": "https://www.brickleysusa.com/",
+        "why_it_ranks": "A 4.2 rating on 355 Google reviews for single family rental management across the metro, from a BBB accredited, franchise owner operated office.",
+        "years_experience": null
+      },
+      {
+        "address": "211 Monta\u00f1o Rd NW Ste A, Albuquerque, NM 87107",
+        "best_for": "Low 8 percent management fee",
+        "doctor": null,
+        "hours": null,
+        "image_url": "https://www.aimpropertiesnm.com/images/home-banner-3.jpg",
+        "insurance_accepted": null,
+        "languages": null,
+        "license_warning": null,
+        "limited_reviews": false,
+        "name": "AIM Properties",
+        "phone": "(505) 312-8651",
+        "price_range": "8% of monthly rent",
+        "rank": 3,
+        "rating": 3.9,
+        "review_count": 426,
+        "review_source": "Google",
+        "reviews": [
+          {
+            "source": "Google",
+            "summary": false,
+            "text": "At the location of Aim Properties located on Montano NW in Albuquerque, the office staff was pleasant and helpful."
+          },
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "Long term tenants praise the tenant portal and responsive service requests, while some tenants say repairs took months."
+          }
+        ],
+        "services": [
+          "Tenant screening",
+          "Tenant placement",
+          "Rent collection",
+          "Maintenance",
+          "Lease management",
+          "Owner portal",
+          "Vacant home management"
+        ],
+        "specialty": "Residential property management",
+        "website": "https://www.aimpropertiesnm.com/",
+        "why_it_ranks": "A 3.9 rating on 426 Google reviews for low fee residential management, with an 8 percent management fee and owner and tenant portals.",
+        "years_experience": 16
+      },
+      {
+        "address": "7770 Jefferson St NE #102, Albuquerque, NM 87109",
+        "best_for": "HOA and community association management",
+        "doctor": null,
+        "hours": null,
+        "image_url": "https://www.sentrymgt.com/wp-content/uploads/2026/11/home-board-members-1024x970.webp",
+        "insurance_accepted": null,
+        "languages": null,
+        "license_warning": null,
+        "limited_reviews": false,
+        "name": "Sentry Management, Inc.",
+        "phone": "(505) 323-7600",
+        "price_range": null,
+        "rank": 4,
+        "rating": 4.1,
+        "review_count": 214,
+        "review_source": "Google",
+        "reviews": [
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "Residents appreciate Sentry's responsiveness and community involvement in the HOA communities it manages."
+          },
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "Some residents note delays in maintenance and communication challenges."
+          }
+        ],
+        "services": [
+          "HOA management",
+          "Financial management",
+          "Meeting management",
+          "Covenant enforcement",
+          "Vendor coordination",
+          "On-site management"
+        ],
+        "specialty": "HOA and community association management",
+        "website": "https://www.sentrymgt.com/",
+        "why_it_ranks": "A 4.1 rating on 214 Google reviews for HOA and community association management, from a firm serving communities since 1975 with AMO accreditation.",
+        "years_experience": 51
+      },
+      {
+        "address": "4300 Silver Ave SE Ste F, Albuquerque, NM 87108",
+        "best_for": "Portal based rent and maintenance",
+        "doctor": null,
+        "hours": "Monday to Friday 9:00 AM to 5:00 PM",
+        "image_url": "https://lh3.googleusercontent.com/place-photos/AJRVUZPeodvtfia59WeIMG_CTZ7Q9NP5nt1Rv_1pf_cBkq-eEyZNkrhjYa6zkIdkdeeWFEfIS7Fb6Cj6P6AicLaCDN8_jS8q0gWHxIye9aaasqUxCLPEMjF71HVhj8hiL1VeVi_TyU7RLE9DJyYsXA=s1600-w1200",
+        "insurance_accepted": null,
+        "languages": null,
+        "license_warning": null,
+        "limited_reviews": false,
+        "name": "PURE HomeRiver Property Management of New Mexico",
+        "phone": "(505) 265-1241",
+        "price_range": "8% of monthly rent",
+        "rank": 5,
+        "rating": 4.3,
+        "review_count": 153,
+        "review_source": "Google",
+        "reviews": [
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "Tenants say maintenance requests are usually fixed the next day and rent payment through the portal is easy."
+          },
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "An owner with the company for over ten years says issues with rentals were taken care of."
+          }
+        ],
+        "services": [
+          "Tenant screening",
+          "Leasing",
+          "Rent collection",
+          "Maintenance",
+          "Owner portal",
+          "AI driven pricing"
+        ],
+        "specialty": "Single family rental management",
+        "website": "https://www.purehomeriver.com/",
+        "why_it_ranks": "A 4.3 rating on 153 Google reviews for single family and multi family management through an online portal, from the company formed by the January 2026 merger of HomeRiver Group and PURE Property Management.",
+        "years_experience": null
+      },
+      {
+        "address": "6749 Academy Rd NE Ste B, Albuquerque, NM 87109",
+        "best_for": "Full service management for long term owners",
+        "doctor": null,
+        "hours": "Monday to Friday 9:00 AM to 4:00 PM",
+        "image_url": "https://images1.loopnet.com/i2/ZGuXQEb9tPMZeNw1B-g-nUMBUFw3nYBpOXlwIxc993I/112/image.jpg",
+        "insurance_accepted": null,
+        "languages": null,
+        "license_warning": null,
+        "limited_reviews": false,
+        "name": "Rent Builder Property Management",
+        "phone": "(505) 892-4400",
+        "price_range": "8% of collected rent",
+        "rank": 6,
+        "rating": 4.0,
+        "review_count": 191,
+        "review_source": "Google",
+        "reviews": [
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "Owners with the company for years praise its communication and care, with a maintenance lead credited for timely, cost effective repairs."
+          },
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "Tenants note responsive service at annual inspections and fair deposit returns, though lease terms on late fees are strict."
+          }
+        ],
+        "services": [
+          "Marketing",
+          "Tenant screening",
+          "Inspections",
+          "Rent collection",
+          "Maintenance",
+          "Financial reporting",
+          "Evictions"
+        ],
+        "specialty": "Full service residential management",
+        "website": "https://www.rentbuilderpropertymanagement.com/",
+        "why_it_ranks": "A 4.0 rating on 191 Google reviews for full service residential management, with owners praising communication and timely, cost effective repairs.",
+        "years_experience": null
+      },
+      {
+        "address": "2920 Carlisle Blvd NE Ste C2, Albuquerque, NM 87110",
+        "best_for": "Locally owned, hands on management",
+        "doctor": null,
+        "hours": "Monday to Thursday 9:00 AM to 5:00 PM, Friday 9:00 AM to 3:00 PM",
+        "image_url": null,
+        "insurance_accepted": null,
+        "languages": null,
+        "license_warning": null,
+        "limited_reviews": false,
+        "name": "ABQ Property Management",
+        "phone": "(505) 226-0928",
+        "price_range": null,
+        "rank": 7,
+        "rating": 4.3,
+        "review_count": 115,
+        "review_source": "Google",
+        "reviews": [
+          {
+            "source": "BestProsInTown",
+            "summary": false,
+            "text": "Both Daniel and Angel were amazingly compassionate, and very flexible. This company truly understands what it is to be a modern day human in this economy. I would 300% recommend & rent from this company."
+          },
+          {
+            "source": "BestProsInTown",
+            "summary": false,
+            "text": "I had a great experience with ABQ Property Management! Angel was absolutely the best and helped me throughout the entire process."
+          }
+        ],
+        "services": [
+          "Rent collection",
+          "Tenant placement",
+          "Maintenance",
+          "Inspections",
+          "House sitting",
+          "Apartment management"
+        ],
+        "specialty": "Residential and apartment management",
+        "website": null,
+        "why_it_ranks": "A 4.3 rating on 115 Google reviews for locally owned residential and apartment management, with renters praising Daniel and Angel by name.",
+        "years_experience": 11
+      },
+      {
+        "address": "906 Park Ave SW, Albuquerque, NM 87102",
+        "best_for": "Central Albuquerque rentals",
+        "doctor": null,
+        "hours": "Monday to Friday 8:00 AM to 4:00 PM",
+        "image_url": "https://www.elevatedrentalsnm.com/wp-content/uploads/2020/03/EMG-Slider-BG-Last.jpg",
+        "insurance_accepted": null,
+        "languages": null,
+        "license_warning": null,
+        "limited_reviews": false,
+        "name": "Elevated Management Group",
+        "phone": "(505) 405-8420",
+        "price_range": null,
+        "rank": 8,
+        "rating": 3.5,
+        "review_count": 277,
+        "review_source": "Google",
+        "reviews": [
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "Residents appreciate quick issue resolution and clear communication from the management team."
+          },
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "Some residents report challenges with application processes and additional fees."
+          }
+        ],
+        "services": [
+          "Leasing",
+          "Maintenance",
+          "Tenant communication",
+          "Rent collection"
+        ],
+        "specialty": "Residential property management",
+        "website": "https://www.elevatedrentalsnm.com/",
+        "why_it_ranks": "A 3.5 rating on 277 Google reviews for central Albuquerque rental management, with residents praising quick issue resolution.",
+        "years_experience": null
+      },
+      {
+        "address": "2015 Wyoming Blvd NE #J, Albuquerque, NM 87112",
+        "best_for": "Clear pricing and payment portal",
+        "doctor": null,
+        "hours": "Open 24 hours",
+        "image_url": "https://lh5.googleusercontent.com/p/AF1QipOaWMP8lG4a2YrVFiWfdSQD2uzusAzEr4ZHZhi4=w800-c",
+        "insurance_accepted": null,
+        "languages": null,
+        "license_warning": null,
+        "limited_reviews": false,
+        "name": "Utopia Property Management",
+        "phone": "(505) 293-3333",
+        "price_range": "8% to 10% of monthly rent",
+        "rank": 9,
+        "rating": 3.6,
+        "review_count": 192,
+        "review_source": "Google",
+        "reviews": [
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "Residents praise Utopia's user friendly payment portal and clear communication, with prompt responses to maintenance requests."
+          },
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "Residents note smooth move in and move out processes that make for a respectful, well organized rental experience."
+          }
+        ],
+        "services": [
+          "Short term rental management",
+          "Tenant screening",
+          "Rent collection",
+          "Maintenance",
+          "Online payment portal"
+        ],
+        "specialty": "Short term rental management",
+        "website": "https://www.utopiamanagement.com/",
+        "why_it_ranks": "A 3.6 rating on 192 Google reviews for rental management with a user friendly payment portal and published fee comparisons.",
+        "years_experience": null
+      },
+      {
+        "address": "515 Central Ave NE #200, Albuquerque, NM 87102",
+        "best_for": "Residential and commercial management",
+        "doctor": null,
+        "hours": "Monday to Friday 9:00 AM to 5:00 PM",
+        "image_url": "https://maddoxmgmt.com/sites/default/files/slide-office.jpg",
+        "insurance_accepted": null,
+        "languages": null,
+        "license_warning": null,
+        "limited_reviews": false,
+        "name": "Maddox Management LLC",
+        "phone": "(505) 242-0989",
+        "price_range": null,
+        "rank": 10,
+        "rating": 3.6,
+        "review_count": 139,
+        "review_source": "Google",
+        "reviews": [
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "Customers appreciate Maddox's local expertise and green practices, with over 30 years in the Albuquerque market."
+          },
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "Some clients note challenges with communication and responsiveness."
+          }
+        ],
+        "services": [
+          "Marketing",
+          "Tenant screening",
+          "Lease management",
+          "Maintenance",
+          "Rent collection"
+        ],
+        "specialty": "Residential and commercial management",
+        "website": "https://www.maddoxmgmt.com/",
+        "why_it_ranks": "A 3.6 rating on 139 Google reviews for residential and commercial management, from a firm with more than 30 years in the Albuquerque market.",
+        "years_experience": 30
+      }
+    ],
+    "keyword": "best property management companies in albuquerque",
+    "ratings_pulled": "2026-12-03",
+    "slug": "best-property-management-companies-in-albuquerque"
+  },
+  {
+    "businesses": [
+      {
+        "address": "30 Rainbow Rd, Albuquerque, NM 87113",
+        "best_for": "Resort stay with golf and spa",
+        "doctor": null,
+        "hours": "Monday to Wednesday 8:00 AM to 4:00 AM, Thursday 8:00 AM to 12:00 AM, Friday to Sunday open 24 hours",
+        "image_url": "https://www.sandiacasino.com/wp-content/uploads/2018/10/about_sandia_location.jpg",
+        "insurance_accepted": null,
+        "languages": null,
+        "license_warning": null,
+        "limited_reviews": false,
+        "name": "Sandia Resort & Casino",
+        "phone": "(505) 796-7500",
+        "price_range": null,
+        "rank": 1,
+        "rating": 4.2,
+        "review_count": 17681,
+        "review_source": "Google",
+        "reviews": [
+          {
+            "source": "Google",
+            "summary": false,
+            "text": "Best casino out in New Mexico in my opinion. New games all the time so never gets dull. Restaurant's are all good but even the snack bars are really good and cheap. It is a smoking casino but there are sections that are non smoking. Live music or a dj on the main bar floor so it's awesome."
+          },
+          {
+            "source": "Google",
+            "summary": false,
+            "text": "The restaurant was great. Excellent food and so was service. The concert venue is good. I saw an amazing show while I was there and enjoyed it very much."
+          }
+        ],
+        "services": [
+          "Slots",
+          "Table games",
+          "Poker room",
+          "Hotel",
+          "Spa",
+          "Golf course",
+          "Pool",
+          "Live entertainment"
+        ],
+        "specialty": "Casino resort",
+        "website": "https://www.sandiacasino.com/",
+        "why_it_ranks": "A 4.2 rating on 17,681 Google reviews, the largest review base on this list, for a full casino resort with a golf course, spa and amphitheater.",
+        "years_experience": null
+      },
+      {
+        "address": "11000 Broadway Blvd SE #7469, Albuquerque, NM 87105",
+        "best_for": "Casino resort with golf and pools",
+        "doctor": null,
+        "hours": null,
+        "image_url": "https://www.isleta.com/wp-content/uploads/2024/10/IRCMM24_HOSPITALITY_0005.webp",
+        "insurance_accepted": null,
+        "languages": null,
+        "license_warning": null,
+        "limited_reviews": false,
+        "name": "Isleta Resort & Casino",
+        "phone": "(505) 724-3800",
+        "price_range": null,
+        "rank": 2,
+        "rating": 4.1,
+        "review_count": 13999,
+        "review_source": "Google",
+        "reviews": [
+          {
+            "source": "Google",
+            "summary": false,
+            "text": "Room was comfortable. The shower could use better water pressure. They added a new security to the elevators that could use some improvements. The fry bread taco in the restaurant on the 1st floor was really good."
+          },
+          {
+            "source": "Google",
+            "summary": false,
+            "text": "Nice place. A lot of gaming options."
+          }
+        ],
+        "services": [
+          "Slots",
+          "Table games",
+          "Sportsbook",
+          "Poker room",
+          "Golf",
+          "Spa",
+          "Pools",
+          "Restaurants"
+        ],
+        "specialty": "Casino resort",
+        "website": "https://www.isleta.com/",
+        "why_it_ranks": "A 4.1 rating on 13,999 Google reviews for a casino resort with around 1,600 slots, a sportsbook, two golf courses and a spa.",
+        "years_experience": null
+      },
+      {
+        "address": "14500 Central Ave SW, Albuquerque, NM 87121",
+        "best_for": "Route 66 themed casino stop on I-40",
+        "doctor": null,
+        "hours": "Open 24 hours",
+        "image_url": "https://www.worldcasinodirectory.com/assets/images/pop_images/height/600/casinos/31862_route_66_casino_hotel.jpg",
+        "insurance_accepted": null,
+        "languages": null,
+        "license_warning": null,
+        "limited_reviews": false,
+        "name": "Route 66 Casino Hotel",
+        "phone": "(505) 352-7866",
+        "price_range": null,
+        "rank": 3,
+        "rating": 4.1,
+        "review_count": 12239,
+        "review_source": "Google",
+        "reviews": [
+          {
+            "source": "TripAdvisor",
+            "summary": false,
+            "text": "Our last stop on our 4 week vacation. The hotel did not disappoint. It was clean and fresh. Located right off of Route 40 west of Albuquerque, NM."
+          },
+          {
+            "source": "TripAdvisor",
+            "summary": false,
+            "text": "I'd go back to gamble but not to stay the night."
+          }
+        ],
+        "services": [
+          "Slots",
+          "Table games",
+          "Bingo",
+          "Poker room",
+          "Sportsbook",
+          "Hotel",
+          "RV resort",
+          "Restaurants"
+        ],
+        "specialty": "Casino hotel",
+        "website": "https://www.rt66casino.com/",
+        "why_it_ranks": "A 4.1 rating on 12,239 Google reviews for a Route 66 themed casino hotel with more than 1,300 slots, a bingo hall and an RV resort.",
+        "years_experience": null
+      },
+      {
+        "address": "54 Jemez Canyon Dam Rd, Bernalillo, NM 87004",
+        "best_for": "Non smoking casino floor with bowling",
+        "doctor": null,
+        "hours": "Sunday to Thursday 8:00 AM to 4:00 AM, Friday and Saturday open 24 hours",
+        "image_url": "https://www.santaanastar.com/wp-content/uploads/2024/08/Hero-V3-1600X600.webp",
+        "insurance_accepted": null,
+        "languages": null,
+        "license_warning": null,
+        "limited_reviews": false,
+        "name": "Santa Ana Star Casino Hotel",
+        "phone": "(505) 867-0000",
+        "price_range": null,
+        "rank": 4,
+        "rating": 4.2,
+        "review_count": 8734,
+        "review_source": "Google",
+        "reviews": [
+          {
+            "source": "TripAdvisor",
+            "summary": false,
+            "text": "Casino is great, clean no smoking. The slots are good on some days and not so good on others."
+          },
+          {
+            "source": "TripAdvisor",
+            "summary": false,
+            "text": "Horrible management yet nice employees. Be advised ..rated one of worst casinos in the country for management and slots."
+          }
+        ],
+        "services": [
+          "Slots",
+          "Table games",
+          "Sportsbook",
+          "Keno",
+          "Bowling",
+          "Hotel",
+          "Steakhouse",
+          "Comedy club"
+        ],
+        "specialty": "Casino hotel",
+        "website": "https://www.santaanastar.com/",
+        "why_it_ranks": "A 4.2 rating on 8,734 Google reviews for a non smoking casino floor with more than 1,300 slots, bowling and a steakhouse.",
+        "years_experience": null
+      },
+      {
+        "address": "145 Louisiana Blvd NE, Albuquerque, NM 87108",
+        "best_for": "Live horse racing and slots",
+        "doctor": null,
+        "hours": "Monday to Wednesday 11:00 AM to 2:00 AM, Thursday 11:00 AM to 3:00 AM, Friday and Saturday 10:00 AM to 4:00 AM, Sunday 11:00 AM to 2:00 AM",
+        "image_url": "https://assets.talentronic.com/photos/employers/284818/852860_l.jpg",
+        "insurance_accepted": null,
+        "languages": null,
+        "license_warning": null,
+        "limited_reviews": false,
+        "name": "The Downs Racetrack & Casino",
+        "phone": "(505) 767-7171",
+        "price_range": null,
+        "rank": 5,
+        "rating": 3.8,
+        "review_count": 5495,
+        "review_source": "Google",
+        "reviews": [
+          {
+            "source": "Google",
+            "summary": false,
+            "text": "This is a beautiful track with an amazing view. I dont gamble but my husband and his father do.... this is one of the few tracks I dont mind going along to. Doesnt get much better than this view."
+          },
+          {
+            "source": "Google",
+            "summary": false,
+            "text": "This place is always fun to stop at when in the area with some time to kill. It can be a little smokey at times, but thats how I like my casino experiences. The complimentary coffee is always an added plus."
+          }
+        ],
+        "services": [
+          "Live horse racing",
+          "Slots",
+          "Table games",
+          "Restaurants",
+          "Sportsbook",
+          "Live entertainment"
+        ],
+        "specialty": "Racetrack and casino",
+        "website": "https://www.abqdowns.com/",
+        "why_it_ranks": "A 3.8 rating on 5,495 Google reviews for the only live horse racing track and casino on this list.",
+        "years_experience": null
+      },
+      {
+        "address": "25 Hagen Rd, Algodones, NM 87001",
+        "best_for": "Quick casino stop on the way to Santa Fe",
+        "doctor": null,
+        "hours": "Daily 8:00 AM to 4:00 AM",
+        "image_url": "https://blackmesacasino.com/wp-content/uploads/2019/02/BMC_1525-5389HDR_2.jpg",
+        "insurance_accepted": null,
+        "languages": null,
+        "license_warning": null,
+        "limited_reviews": false,
+        "name": "Black Mesa Casino",
+        "phone": "(505) 867-6700",
+        "price_range": null,
+        "rank": 6,
+        "rating": 3.9,
+        "review_count": 2665,
+        "review_source": "Google",
+        "reviews": [
+          {
+            "source": "The Dyrt",
+            "summary": false,
+            "text": "Tried to eat but the main restuarant closed at 3:00pm."
+          },
+          {
+            "source": "The Dyrt",
+            "summary": true,
+            "text": "Campers note the RV lot hookups and the casino's handy spot right off Interstate 25, but the restaurant keeps shorter hours than the casino floor."
+          }
+        ],
+        "services": [
+          "Slots",
+          "Table games",
+          "Restaurant",
+          "RV park",
+          "Travel center"
+        ],
+        "specialty": "Tribal casino",
+        "website": "https://blackmesacasino.com/",
+        "why_it_ranks": "A 3.9 rating on 2,665 Google reviews for a tribal casino with around 600 slots on the drive to Santa Fe.",
+        "years_experience": null
+      }
+    ],
+    "keyword": "best casino in albuquerque",
+    "ratings_pulled": "2026-12-03",
+    "slug": "best-casino-in-albuquerque"
+  }
+]

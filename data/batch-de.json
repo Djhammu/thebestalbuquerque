@@ -1,0 +1,809 @@
+[
+ {
+  "businesses": [
+   {
+    "address": "2505 Quincy St NE, Albuquerque, NM 87110",
+    "best_for": "Cuts, color and extensions",
+    "doctor": null,
+    "hours": "Mon 3-8 PM, Tue-Sun 9 AM-7 PM",
+    "image_url": "https://lavishhairlounge.com/wp-content/uploads/2026/10/lavish-hair-lounge-stylists-lineup-1518.jpg",
+    "insurance_accepted": null,
+    "languages": null,
+    "license_warning": null,
+    "limited_reviews": false,
+    "name": "Lavish Hair Lounge",
+    "phone": "(505) 508-9672",
+    "price_range": "$$",
+    "rank": 1,
+    "rating": 4.9,
+    "review_count": 1684,
+    "review_source": "Google",
+    "reviews": [
+     {
+      "source": "ThreeBestRated",
+      "summary": false,
+      "text": "It was my first time at Lavish and I had the best experience! All of their stylists are so nice and helpful! Mackenzie did my hair just how I wanted it!"
+     }
+    ],
+    "services": [
+     "Haircuts",
+     "Hair color",
+     "Hair extensions",
+     "Blonding",
+     "Balayage",
+     "Styling"
+    ],
+    "specialty": "Cuts, color and extensions",
+    "website": "lavishhairlounge.com",
+    "why_it_ranks": "The highest rated salon in the city with the largest review base by far, at 4.9 stars from more than 1,600 Google reviews.",
+    "years_experience": 12
+   },
+   {
+    "address": "5113 Comanche Rd NE, Albuquerque, NM 87110",
+    "best_for": "A cut that feels like a spa visit",
+    "doctor": null,
+    "hours": "Tue 11 AM-8 PM, Wed-Fri 10 AM-6 PM, Sat 10 AM-4 PM, Sun-Mon closed",
+    "image_url": "https://static.wixstatic.com/media/08a1d5_b5c02afa1f6a45c8bcd0579b57b8c535%7Emv2.jpg/v1/fit/w_2500,h_1330,al_c/08a1d5_b5c02afa1f6a45c8bcd0579b57b8c535%7Emv2.jpg",
+    "insurance_accepted": null,
+    "languages": null,
+    "license_warning": null,
+    "limited_reviews": false,
+    "name": "Casa Verde Salon Spa",
+    "phone": "(505) 295-5262",
+    "price_range": "$$",
+    "rank": 2,
+    "rating": 4.8,
+    "review_count": 880,
+    "review_source": "Google",
+    "reviews": [
+     {
+      "source": "ThreeBestRated",
+      "summary": false,
+      "text": "Jasmyne did an amazing job!"
+     }
+    ],
+    "services": [
+     "Haircuts",
+     "Hair color",
+     "Hair extensions",
+     "Facials",
+     "Waxing",
+     "Scalp massage",
+     "Curls"
+    ],
+    "specialty": "Cuts, color, facials and waxing",
+    "website": "casaverdesalonspa.com",
+    "why_it_ranks": "A 4.8 star rating from 880 Google reviews, the second largest review base among Albuquerque hair salons, with spa style extras in every visit.",
+    "years_experience": 40
+   },
+   {
+    "address": "7103 4th St NW Ste M, Los Ranchos, Albuquerque, NM 87107",
+    "best_for": "Blonde color and luxury extensions",
+    "doctor": null,
+    "hours": "Tue-Sat 9 AM-5 PM, Sun by appointment, Mon closed",
+    "image_url": "https://ellarosehairboutique.com/wp-content/uploads/2024/10/Hair-Colorist-Near-Me-Albuquerque-1024x1024.png",
+    "insurance_accepted": null,
+    "languages": null,
+    "license_warning": null,
+    "limited_reviews": false,
+    "name": "Ella Rose Hair Boutique",
+    "phone": "(505) 379-1829",
+    "price_range": "$$$",
+    "rank": 3,
+    "rating": 4.9,
+    "review_count": 637,
+    "review_source": "Google",
+    "reviews": [
+     {
+      "source": "ThreeBestRated",
+      "summary": false,
+      "text": "I am a brunette who's gone blonde & started coming to Kasaundra four months ago and she has absolutely blown all my expectations out of the water."
+     }
+    ],
+    "services": [
+     "Custom color",
+     "Blonde color",
+     "Luxury extensions",
+     "Haircuts",
+     "Silver hair transitions",
+     "Scalp treatments"
+    ],
+    "specialty": "Custom color and luxury extensions",
+    "website": "ellarosehairboutique.com",
+    "why_it_ranks": "A 4.9 star rating from 637 Google reviews for a women owned boutique that specializes in custom color and luxury extensions.",
+    "years_experience": 8
+   },
+   {
+    "address": "3510 Wyoming Blvd NE Ste B, Albuquerque, NM 87111",
+    "best_for": "Balayage, grey blending and extensions",
+    "doctor": null,
+    "hours": "Tue-Thu 10 AM-6 PM, Fri-Sat 9 AM-5 PM, Sun-Mon closed",
+    "image_url": "https://images.squarespace-cdn.com/content/v1/59655f25ff7c50ce21f4893a/1fbfb851-399a-4e76-b732-b1a0cb4ddacb/170A9463.jpg",
+    "insurance_accepted": null,
+    "languages": null,
+    "license_warning": null,
+    "limited_reviews": false,
+    "name": "ALT SALON",
+    "phone": "(505) 293-4247",
+    "price_range": "$$",
+    "rank": 4,
+    "rating": 4.7,
+    "review_count": 266,
+    "review_source": "Google",
+    "reviews": [
+     {
+      "source": "Yelp",
+      "summary": false,
+      "text": "My cut was scheduled with Janne, the owner, and I could not have asked for a better stylist. This gal knows her stuff."
+     },
+     {
+      "source": "Google",
+      "summary": false,
+      "text": "Brenda is probably the best hair cutter and stylist I have ever had in my 32 years living in Albuquerque! I have naturally curly hair and she knows exactly how to cut it."
+     }
+    ],
+    "services": [
+     "Haircuts",
+     "Hair color",
+     "Highlights",
+     "Balayage",
+     "Grey blending",
+     "Extensions",
+     "Facials",
+     "Waxing"
+    ],
+    "specialty": "Color, balayage, grey blending and extensions",
+    "website": "altsalon.com",
+    "why_it_ranks": "A 4.7 star rating from 266 Google reviews for a team salon that focuses on color, balayage, grey blending and extensions.",
+    "years_experience": 11
+   },
+   {
+    "address": "109 Amherst Dr SE, Albuquerque, NM 87106",
+    "best_for": "Curly and textured hair",
+    "doctor": null,
+    "hours": "Mon 10 AM-5 PM, Tue-Fri 10 AM-6 PM, Sat 10 AM-5 PM, Sun closed",
+    "image_url": "https://images.squarespace-cdn.com/content/v1/6a15add72cea33025b88db7d/705660d2-9840-4053-ada4-205d573787b9/Roots+Salon+Website+Banner.jpg",
+    "insurance_accepted": null,
+    "languages": null,
+    "license_warning": null,
+    "limited_reviews": false,
+    "name": "Roots Salon",
+    "phone": "(505) 255-5288",
+    "price_range": "$$",
+    "rank": 5,
+    "rating": 4.8,
+    "review_count": 205,
+    "review_source": "Google",
+    "reviews": [
+     {
+      "source": "Yelp",
+      "summary": false,
+      "text": "I have been going to Roots for 4 years now and have gotten fantastic cuts from both Sara and Chloe."
+     },
+     {
+      "source": "Yelp",
+      "summary": false,
+      "text": "I was kind of vague in my own mind about the cut I wanted, but after Daniella and I talked she came up with a cut I just love."
+     }
+    ],
+    "services": [
+     "Curly haircuts",
+     "Coily hair",
+     "Wavy hair",
+     "Hair color",
+     "Styling",
+     "Hair care education"
+    ],
+    "specialty": "Curly, coily and wavy hair",
+    "website": "rootsabq.com",
+    "why_it_ranks": "The clear curl specialist in the city, with a 4.8 star rating from 205 Google reviews and stylists who teach clients to care for their curls.",
+    "years_experience": 13
+   },
+   {
+    "address": "3513 Central Ave NE, Albuquerque, NM 87106",
+    "best_for": "Davines color and tape in extensions",
+    "doctor": null,
+    "hours": "Tue-Sat, closed Sun-Mon",
+    "image_url": "https://moxievo.com/wp-content/uploads/2022/07/IMG_2739-683x1024.jpg",
+    "insurance_accepted": null,
+    "languages": null,
+    "license_warning": null,
+    "limited_reviews": false,
+    "name": "Moxi Hair Studio",
+    "phone": "(505) 255-1761",
+    "price_range": "$$",
+    "rank": 6,
+    "rating": 4.7,
+    "review_count": 194,
+    "review_source": "Google",
+    "reviews": [
+     {
+      "source": "Yelp",
+      "summary": false,
+      "text": "With help from Shannon to speed the application process along, she gave me exactly what I was looking for."
+     },
+     {
+      "source": "Yelp",
+      "summary": false,
+      "text": "I had a short bob and wanted to get a pixie and through reviews and Instagram, I heard Candace was the person to see."
+     }
+    ],
+    "services": [
+     "Haircuts",
+     "Hair color",
+     "Tape in extensions",
+     "Styling",
+     "Davines products"
+    ],
+    "specialty": "Davines cuts, color and tape in extensions",
+    "website": "moxievo.com",
+    "why_it_ranks": "A Davines salon in Nob Hill with a 4.7 star rating from 194 Google reviews, known for color work and tape in extensions.",
+    "years_experience": null
+   },
+   {
+    "address": "115 Edith Blvd SE, Albuquerque, NM 87102",
+    "best_for": "A calm small studio for the whole family",
+    "doctor": null,
+    "hours": "Tue-Sat, by appointment",
+    "image_url": "https://crafthairstudio.com/files/craft-hair-studio-bg-7.webp",
+    "insurance_accepted": null,
+    "languages": null,
+    "license_warning": null,
+    "limited_reviews": false,
+    "name": "Craft Hair Studio",
+    "phone": "(505) 903-5070",
+    "price_range": "$$",
+    "rank": 7,
+    "rating": 4.8,
+    "review_count": 110,
+    "review_source": "Google",
+    "reviews": [
+     {
+      "source": "Google",
+      "summary": true,
+      "text": "Reviewers call the salon calm, comfortable and attractive, and several say they plan to keep coming back to the same stylist."
+     }
+    ],
+    "services": [
+     "Women's cuts",
+     "Men's cuts",
+     "Highlights",
+     "Hair color",
+     "Styling"
+    ],
+    "specialty": "Men's and women's cuts and highlights",
+    "website": "crafthairstudio.com",
+    "why_it_ranks": "A small by appointment studio with a 4.8 star rating from 110 Google reviews and loyal clients who keep coming back to the same stylist.",
+    "years_experience": null
+   },
+   {
+    "address": "4801 Alameda Blvd NE, Albuquerque, NM 87113",
+    "best_for": "Hair and beauty services under one roof",
+    "doctor": null,
+    "hours": "Tue-Fri 8:30 AM-6 PM, Sat 8:30 AM-5 PM, Sun-Mon by appointment",
+    "image_url": "https://images.leadconnectorhq.com/image/f_webp/q_80/r_1200/u_https://assets.cdn.filesafe.space/0Ep1ASxHIOfj02TNWXiW/media/69b2e33eeba4875105ee0f0a.webp",
+    "insurance_accepted": null,
+    "languages": null,
+    "license_warning": null,
+    "limited_reviews": false,
+    "name": "Lorenco's Salon",
+    "phone": "(505) 255-8693",
+    "price_range": "$$",
+    "rank": 8,
+    "rating": 4.4,
+    "review_count": 118,
+    "review_source": "Google",
+    "reviews": [
+     {
+      "source": "Phorest",
+      "summary": false,
+      "text": "Good cut and style by Loren. Great salon exceptional service"
+     },
+     {
+      "source": "Phorest",
+      "summary": false,
+      "text": "A very relaxed but professional experience. Highly recommended."
+     }
+    ],
+    "services": [
+     "Haircuts",
+     "Hair color",
+     "Microblading",
+     "Eyelash extensions",
+     "Nails",
+     "HydraFacial",
+     "Skin care"
+    ],
+    "specialty": "Hair, microblading, lashes and skin care",
+    "website": "lorencos.com",
+    "why_it_ranks": "Forty years in business with a 4.4 star rating from 118 Google reviews, offering hair, microblading, lashes and skin care under one roof.",
+    "years_experience": 40
+   },
+   {
+    "address": "9120 Lexington Ave NE, Albuquerque, NM",
+    "best_for": "Extensions and weaves",
+    "doctor": null,
+    "hours": "By appointment only",
+    "image_url": "https://lh5.googleusercontent.com/p/AF1QipMb-HEcmufG8yreJfRUrjR6NkD22uI3TppG8o29=s1024",
+    "insurance_accepted": null,
+    "languages": null,
+    "license_warning": null,
+    "limited_reviews": false,
+    "name": "Alternate Styles Hair Extension Supply and Salon",
+    "phone": "(505) 400-9970",
+    "price_range": "$$",
+    "rank": 9,
+    "rating": 4.8,
+    "review_count": 71,
+    "review_source": "Google",
+    "reviews": [
+     {
+      "source": "Google",
+      "summary": true,
+      "text": "Alternate Styles holds a 4.8 star Google rating across 71 reviews."
+     }
+    ],
+    "services": [
+     "Hair extensions",
+     "Weaves",
+     "Hair supply"
+    ],
+    "specialty": "Hair extensions and weaves",
+    "website": null,
+    "why_it_ranks": "A 4.8 star rating from 71 Google reviews for a specialist shop focused on extensions and weaves, working by appointment only.",
+    "years_experience": null
+   },
+   {
+    "address": "3301 Menaul Blvd NE #5, Albuquerque, NM 87107",
+    "best_for": "Fades and men's cuts",
+    "doctor": null,
+    "hours": null,
+    "image_url": "https://d2zdpiztbgorvt.cloudfront.net/region1/us/914337/biz_photo/60a13bb01c42403e9105117e792237-sergios-hair-studio-biz-photo-eaaaf3042ce945dcb1bc34c87ca4eb-booksy.jpeg",
+    "insurance_accepted": null,
+    "languages": null,
+    "license_warning": null,
+    "limited_reviews": false,
+    "name": "Sergio's Hair Studio",
+    "phone": "(915) 292-1040",
+    "price_range": "$",
+    "rank": 10,
+    "rating": 4.2,
+    "review_count": 116,
+    "review_source": "Google",
+    "reviews": [
+     {
+      "source": "Google",
+      "summary": true,
+      "text": "Sergio's Hair Studio holds a 4.1 star Google rating across 116 reviews."
+     }
+    ],
+    "services": [
+     "Extensions",
+     "Fades",
+     "Men's cuts",
+     "Weaves"
+    ],
+    "specialty": "Extensions, fades and men's cuts",
+    "website": null,
+    "why_it_ranks": "A 4.2 star rating from 116 Google reviews for fades, men's cuts, extensions and weaves on Menaul Boulevard.",
+    "years_experience": null
+   }
+  ],
+  "keyword": "best hair salon albuquerque",
+  "ratings_pulled": "2026-12-03",
+  "slug": "best-hair-salon-albuquerque"
+ },
+ {
+  "businesses": [
+   {
+    "address": "9501 Paseo Del Norte NE Ste B, Albuquerque, NM 87122",
+    "best_for": "Laser and injectables with unhurried consults",
+    "doctor": null,
+    "hours": "Mon-Wed 8:30 AM-5 PM, Thu 8 AM-8 PM, Fri 8:30 AM-5 PM, every other Sat 8:30 AM-5 PM",
+    "image_url": "https://alluraderm.com/wp-content/uploads/2025/07/alluradermmd-heatherlanaephotography-8819.webp",
+    "insurance_accepted": null,
+    "languages": null,
+    "license_warning": null,
+    "limited_reviews": false,
+    "name": "AlluraDerm MD Med Spa",
+    "phone": "(505) 821-9630",
+    "price_range": "$$$",
+    "rank": 1,
+    "rating": 4.8,
+    "review_count": 740,
+    "review_source": "Google",
+    "reviews": [
+     {
+      "source": "ThreeBestRated",
+      "summary": false,
+      "text": "I've been seeing Lori for over 3 years, and she's great. With her experience and knowledge, she explains treatment options and pricing clearly, ensuring I get what I need."
+     },
+     {
+      "source": "ThreeBestRated",
+      "summary": false,
+      "text": "They get your appointments very quickly. I think my lips will look better with the filler today. Because I don't care for puffy lips, she assured me they wouldn't be. So far so good. Great place with experienced staff."
+     }
+    ],
+    "services": [
+     "Botox",
+     "Dermal fillers",
+     "Laser treatments",
+     "CoolSculpting",
+     "Skin care",
+     "Body contouring"
+    ],
+    "specialty": "Botox, fillers, laser and CoolSculpting",
+    "website": "alluraderm.com",
+    "why_it_ranks": "A 4.8 star rating from 740 Google reviews, with licensed medical providers and unhurried consultations that reviewers keep praising.",
+    "years_experience": null
+   },
+   {
+    "address": "2241 Q St NE Ste 7F, Albuquerque, NM 87110",
+    "best_for": "Laser hair removal, open seven days",
+    "doctor": null,
+    "hours": null,
+    "image_url": "https://s3-media0.fl.yelpcdn.com/bphoto/rQ-OpetirBTmfjF201egcA/o.jpg",
+    "insurance_accepted": null,
+    "languages": null,
+    "license_warning": null,
+    "limited_reviews": false,
+    "name": "LaserAway Albuquerque",
+    "phone": "(505) 420-5510",
+    "price_range": "$$$",
+    "rank": 2,
+    "rating": 4.7,
+    "review_count": 740,
+    "review_source": "Google",
+    "reviews": [
+     {
+      "source": "Google",
+      "summary": true,
+      "text": "Reviewers call the staff welcoming, professional and knowledgeable, and say the nurses and front desk explain treatments and make visits comfortable."
+     },
+     {
+      "source": "Google",
+      "summary": true,
+      "text": "One reviewer partway through a multi visit plan described appointments cancelled three times in a row, with openings about a month out."
+     }
+    ],
+    "services": [
+     "Laser hair removal",
+     "CoolSculpting",
+     "HydraFacial",
+     "Tattoo removal",
+     "Skin care"
+    ],
+    "specialty": "Laser hair removal, CoolSculpting and HydraFacial",
+    "website": "laseraway.com",
+    "why_it_ranks": "Tied for the largest review base on this list at 4.7 stars from 740 Google reviews, and the only one open seven days a week.",
+    "years_experience": null
+   },
+   {
+    "address": "3613 NM-528 Ste H, Albuquerque, NM 87114",
+    "best_for": "Botox and laser at 14 dollars a unit",
+    "doctor": null,
+    "hours": "Mon-Fri 9 AM-6 PM, Sat 9 AM-2 PM, Sun closed",
+    "image_url": "https://images.leadconnectorhq.com/image/f_webp/q_80/r_1200/u_https://assets.cdn.filesafe.space/ocGkYKwNVAQHnGJo9JDD/media/6949746a59a0a60d0a6b5c21.webp",
+    "insurance_accepted": null,
+    "languages": null,
+    "license_warning": null,
+    "limited_reviews": false,
+    "name": "Chrome Aesthetics Spa",
+    "phone": "(505) 897-5065",
+    "price_range": "$$",
+    "rank": 3,
+    "rating": 4.9,
+    "review_count": 464,
+    "review_source": "Google",
+    "reviews": [
+     {
+      "source": "BestProsInTown",
+      "summary": false,
+      "text": "Absolutely the best!!! Great Service, & Marissa is amazing!! Definitely worth the travel here!!"
+     }
+    ],
+    "services": [
+     "Botox",
+     "Dermal fillers",
+     "Laser hair removal",
+     "Skin care",
+     "Facials"
+    ],
+    "specialty": "Botox, fillers and laser treatments",
+    "website": "chromeaestheticsspa.com",
+    "why_it_ranks": "A 4.9 star rating from 464 Google reviews with Botox published at 14 dollars a unit, among the clearest pricing in town.",
+    "years_experience": null
+   },
+   {
+    "address": "3301 Menaul Blvd NE Ste 30, Albuquerque, NM 87107",
+    "best_for": "Laser hair removal plus facials",
+    "doctor": null,
+    "hours": "Mon 10 AM-4 PM, Tue-Thu 9 AM-6 PM, Fri 9 AM-5 PM, Sat 10 AM-2 PM, Sun closed",
+    "image_url": "https://www.datocms-assets.com/85613/1668547507-home-fold-2.jpg?auto=format,compress&w=2200",
+    "insurance_accepted": null,
+    "languages": null,
+    "license_warning": null,
+    "limited_reviews": false,
+    "name": "Flawless Med Spa & Wellness",
+    "phone": "(505) 560-8075",
+    "price_range": "$$",
+    "rank": 4,
+    "rating": 4.8,
+    "review_count": 433,
+    "review_source": "Google",
+    "reviews": [
+     {
+      "source": "Google",
+      "summary": false,
+      "text": "I have had Pico and Scarlet laser treatments with results. I highly recommend both Flawless and Jason."
+     }
+    ],
+    "services": [
+     "Laser hair removal",
+     "Botox",
+     "Juvederm",
+     "DiamondGlow facials",
+     "Tattoo removal",
+     "Weight loss",
+     "Wellness programs"
+    ],
+    "specialty": "Laser hair removal, facials and injectables",
+    "website": "stayflawless.com",
+    "why_it_ranks": "A 4.8 star rating from 433 Google reviews for a woman owned practice serving Albuquerque since 2011, pairing laser work with facials.",
+    "years_experience": 15
+   },
+   {
+    "address": "6341 Riverside Plaza Ln Ste A, Albuquerque, NM 87120",
+    "best_for": "Injectables plus hormone and wellness care",
+    "doctor": null,
+    "hours": "Tue-Sat 9 AM-5 PM",
+    "image_url": "https://www.freyaslair.com/wp-content/uploads/2026/01/Olga.Branding.2023-127-1024x698.jpg",
+    "insurance_accepted": null,
+    "languages": null,
+    "license_warning": null,
+    "limited_reviews": false,
+    "name": "Freya's Lair Medical Spa",
+    "phone": "(505) 503-7381",
+    "price_range": "$$$",
+    "rank": 5,
+    "rating": 4.8,
+    "review_count": 419,
+    "review_source": "Google",
+    "reviews": [
+     {
+      "source": "ThreeBestRated",
+      "summary": false,
+      "text": "Finding this place has been such a blessing! Roberta & Sam are so sweet & welcoming I love seeing their faces when I walk in."
+     },
+     {
+      "source": "ThreeBestRated",
+      "summary": false,
+      "text": "Roberta and everyone at Freya's Lair create professional, beautiful, and perfect work. I'm happy with my regular Botox treatments, collagen, and all of the other face treatments I have received here."
+     }
+    ],
+    "services": [
+     "Botox",
+     "Dermal fillers",
+     "Laser therapy",
+     "Chemical peels",
+     "PRP",
+     "Hormone therapy",
+     "Medical weight management",
+     "HydraFacial"
+    ],
+    "specialty": "Injectables, laser and hormone therapy",
+    "website": "freyaslair.com",
+    "why_it_ranks": "A 4.8 star rating from 419 Google reviews for a European style medical spa that pairs injectables with hormone and wellness care.",
+    "years_experience": 13
+   },
+   {
+    "address": "6500 Holly Ave NE Ste A6, Albuquerque, NM 87113",
+    "best_for": "Medical aesthetics and wellness under one roof",
+    "doctor": null,
+    "hours": "Mon-Sat 10 AM-6 PM, Sun 11 AM-4 PM",
+    "image_url": "https://www.dynastydaymedspa.com/wp-content/uploads/2026/10/conditions-skin-dynasty-day-med-spa-768x615.webp",
+    "insurance_accepted": null,
+    "languages": null,
+    "license_warning": null,
+    "limited_reviews": false,
+    "name": "Dynasty Day & Med Spa",
+    "phone": "(505) 895-4090",
+    "price_range": "$$",
+    "rank": 6,
+    "rating": 4.9,
+    "review_count": 332,
+    "review_source": "Google",
+    "reviews": [
+     {
+      "source": "Google",
+      "summary": false,
+      "text": "Jennifer is considerate, knowledgeable, passionate, skilled, caring, professional, and has managed to shave many years of my face and neck with appropriate treatments."
+     },
+     {
+      "source": "Google",
+      "summary": false,
+      "text": "They are friendly and flexible and offer a wide range of health and wellness products beyond the botox that I get. Belin is a jewel!"
+     }
+    ],
+    "services": [
+     "Injectables",
+     "Laser treatments",
+     "Microneedling",
+     "Facials",
+     "Hormone therapy",
+     "IV therapy",
+     "Weight management",
+     "Red light therapy"
+    ],
+    "specialty": "Injectables, laser, microneedling and wellness",
+    "website": "dynastydaymedspa.com",
+    "why_it_ranks": "A 4.9 star rating from 332 Google reviews for a medical spa that pairs injectables and laser work with wellness pods and IV therapy.",
+    "years_experience": null
+   },
+   {
+    "address": "5010 Cutler Ave NE, Albuquerque, NM 87110",
+    "best_for": "Med spa and weight management",
+    "doctor": null,
+    "hours": "Mon-Thu 10 AM-8 PM, Fri 10 AM-7 PM, Sat-Sun closed",
+    "image_url": "https://www.fitshopnm.com/wp-content/uploads/2025/09/MedSpa-Face.jpg",
+    "insurance_accepted": null,
+    "languages": null,
+    "license_warning": null,
+    "limited_reviews": false,
+    "name": "Fitshop Med Spa",
+    "phone": "(505) 872-3348",
+    "price_range": "$$",
+    "rank": 7,
+    "rating": 4.9,
+    "review_count": 289,
+    "review_source": "Google",
+    "reviews": [
+     {
+      "source": "Google",
+      "summary": false,
+      "text": "Great experience all Staff is friendly and make you feel Comfortable"
+     }
+    ],
+    "services": [
+     "Botox",
+     "Dermal fillers",
+     "Laser treatments",
+     "Weight management",
+     "Facials",
+     "Skin care"
+    ],
+    "specialty": "Botox, fillers, laser and weight management",
+    "website": "fitshopnm.com",
+    "why_it_ranks": "A 4.9 star rating from 289 Google reviews for a med spa that pairs Botox and fillers with medical weight management.",
+    "years_experience": null
+   },
+   {
+    "address": "5901 Wyoming Blvd NE Ste Q, Albuquerque, NM 87109",
+    "best_for": "Highest rated laser and skin care",
+    "doctor": null,
+    "hours": "Mon-Fri 9 AM-7 PM, Sat 9 AM-5 PM, Sun closed",
+    "image_url": "https://dermanimedspa.com/wp-content/uploads/2024/12/homepage-hero.jpg",
+    "insurance_accepted": null,
+    "languages": [
+     "English",
+     "Spanish"
+    ],
+    "license_warning": null,
+    "limited_reviews": false,
+    "name": "dermani MEDSPA",
+    "phone": "(505) 585-1342",
+    "price_range": "$$",
+    "rank": 8,
+    "rating": 4.9,
+    "review_count": 278,
+    "review_source": "Google",
+    "reviews": [
+     {
+      "source": "Google",
+      "summary": true,
+      "text": "One reviewer who had laser hair removal and a facial calls the office spotless, with friendly front desk staff and knowledgeable estheticians."
+     },
+     {
+      "source": "Google",
+      "summary": true,
+      "text": "Reviewers describe nurses and providers who explain the process and keep them comfortable."
+     }
+    ],
+    "services": [
+     "Laser hair removal",
+     "HydraFacials",
+     "Lip filler",
+     "Botox",
+     "Skin care"
+    ],
+    "specialty": "Laser, HydraFacial, lip filler and Botox",
+    "website": "dermanimedspa.com",
+    "why_it_ranks": "A 4.9 star rating from 278 Google reviews, with 97 percent of ratings at five stars, for laser work, HydraFacials and injectables.",
+    "years_experience": null
+   },
+   {
+    "address": "9101 High Assets Way NW Ste 8, Albuquerque, NM 87120",
+    "best_for": "Laser, IPL and injectables with a small clinic feel",
+    "doctor": null,
+    "hours": "Mon-Wed 9 AM-5 PM, Thu 9 AM-7 PM, Fri 9 AM-5 PM, Sat 9 AM-2 PM, Sun closed",
+    "image_url": "https://lovelaserandmedspa.com/manus-storage/seo-hero-desktop_fe347fc6.webp",
+    "insurance_accepted": null,
+    "languages": [
+     "English",
+     "Spanish"
+    ],
+    "license_warning": null,
+    "limited_reviews": false,
+    "name": "Love Laser & Med Spa",
+    "phone": "(505) 261-3050",
+    "price_range": "$$",
+    "rank": 9,
+    "rating": 4.8,
+    "review_count": 299,
+    "review_source": "Google",
+    "reviews": [
+     {
+      "source": "Google",
+      "summary": false,
+      "text": "Andrea did co2 laser. She is super sweet. She explained me everything and answered my questions. She is very professional. I would come here again."
+     }
+    ],
+    "services": [
+     "Laser hair removal",
+     "IPL",
+     "Morpheus8",
+     "Juvederm",
+     "Botox",
+     "Facials",
+     "Teeth whitening"
+    ],
+    "specialty": "Laser hair removal, IPL, Morpheus8 and injectables",
+    "website": "lovelaserandmedspa.com",
+    "why_it_ranks": "A 4.8 star rating from 299 Google reviews for a smaller clinic where the owner takes time to educate clients instead of pushing product.",
+    "years_experience": null
+   },
+   {
+    "address": "7400 Montgomery Blvd NE Ste 34A, Albuquerque, NM 87109",
+    "best_for": "Botox and fillers in a boutique clinic",
+    "doctor": null,
+    "hours": "Mon 10 AM-1 PM, Tue-Fri 10 AM-5 PM",
+    "image_url": "https://static.wixstatic.com/media/4c0896_1ee394998c5d4b0c814ed05f8edeca7e~mv2.jpg/v1/crop/x_1922,y_0,w_4345,h_5459/fill/w_640,h_804,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/DSC_5564.jpg",
+    "insurance_accepted": null,
+    "languages": null,
+    "license_warning": null,
+    "limited_reviews": false,
+    "name": "Silhouette Medical Spa",
+    "phone": "(505) 508-0376",
+    "price_range": "$$",
+    "rank": 10,
+    "rating": 5.0,
+    "review_count": 200,
+    "review_source": "Google",
+    "reviews": [
+     {
+      "source": "Google",
+      "summary": true,
+      "text": "Reviewers praise the consultation and the place itself, with most mentions of Botox, fillers and facials."
+     }
+    ],
+    "services": [
+     "Botox",
+     "Dermal fillers",
+     "Sculptra",
+     "Morpheus8",
+     "IPL",
+     "Microneedling",
+     "CoolSculpting",
+     "Chemical peels"
+    ],
+    "specialty": "Botox, fillers, Morpheus8 and IPL",
+    "website": "silhouette-medspa.com",
+    "why_it_ranks": "A perfect 5.0 star rating from 200 Google reviews for a boutique clinic with free consultations and published prices for Botox and fillers.",
+    "years_experience": null
+   }
+  ],
+  "keyword": "best med spa in albuquerque",
+  "ratings_pulled": "2026-12-03",
+  "slug": "best-med-spa-in-albuquerque"
+ }
+]

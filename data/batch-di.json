@@ -1,0 +1,759 @@
+[
+  {
+    "businesses": [
+      {
+        "address": "1041 Juan Tabo Blvd NE, Albuquerque, NM 87112",
+        "best_for": "Everyday care for dogs and cats",
+        "doctor": null,
+        "hours": "Monday to Friday, 7:00 AM to 6:00 PM",
+        "image_url": "https://images.ctfassets.net/rt5zmd3ipxai/6jVeBJoGL19Iysv96K2LJI/6c9e5f651476d67e782a4ab672244051/MAC-Front.jpg?fit=fill&fm=webp&h=480&w=782&q=72",
+        "insurance_accepted": null,
+        "languages": null,
+        "license_warning": null,
+        "limited_reviews": false,
+        "name": "Manzano Animal Clinic",
+        "phone": "(505) 298-5543",
+        "price_range": null,
+        "rank": 1,
+        "rating": 4.8,
+        "review_count": 1003,
+        "review_source": "Google",
+        "reviews": [
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "Reviewers praise clear communication about prognosis, treatment and costs, along with courteous staff and knowledgeable veterinarians."
+          }
+        ],
+        "services": [
+          "Wellness exams",
+          "Vaccinations",
+          "Dental care",
+          "Surgery",
+          "Spay and neuter",
+          "Orthopedic surgery",
+          "In house pharmacy",
+          "Nutritional counseling"
+        ],
+        "specialty": "Dogs and cats, orthopedic surgery",
+        "website": "https://www.manzanoanimalclinic.com/",
+        "why_it_ranks": "The highest score in this set comes from a 4.8 rating across 1,003 Google reviews, and reviewers keep praising clear explanations about prognosis, treatment and cost.",
+        "years_experience": 63
+      },
+      {
+        "address": "9401 Golf Course Rd NW Ste D, Albuquerque, NM 87114",
+        "best_for": "West side families who want a full service hospital",
+        "doctor": null,
+        "hours": "Monday to Friday, 8:00 AM to 5:30 PM",
+        "image_url": "https://images.ctfassets.net/rt5zmd3ipxai/6KtWoWSmIsj4vhvJ80nZNW/4c7d968a375f1efa4f59d4d2b11e5eb7/master-5-card-clinic-dog-black-white.jpg?fit=fill&fm=webp&h=567&w=1485&q=75",
+        "insurance_accepted": null,
+        "languages": null,
+        "license_warning": null,
+        "limited_reviews": false,
+        "name": "Taylor Ranch Veterinary Hospital",
+        "phone": "(505) 792-9666",
+        "price_range": null,
+        "rank": 2,
+        "rating": 4.8,
+        "review_count": 969,
+        "review_source": "Google",
+        "reviews": [
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "Reviewers describe a full service hospital that covers routine preventive care and medical and surgical care through every stage of a pet's life."
+          }
+        ],
+        "services": [
+          "Wellness exams",
+          "Vaccinations",
+          "Dental care",
+          "Surgery",
+          "Spay and neuter",
+          "Parasite control",
+          "Senior pet care"
+        ],
+        "specialty": "Dogs and cats, lifetime care",
+        "website": "https://www.taylorranchveterinaryhospital.com/",
+        "why_it_ranks": "A 4.8 rating across 969 Google reviews puts it a fraction behind the leader, and ThreeBestRated scored it 114 out of 120 on its inspection.",
+        "years_experience": 22
+      },
+      {
+        "address": "4340 Coal Ave SE, Albuquerque, NM 87108",
+        "best_for": "Anxious pets and Saturday appointments",
+        "doctor": null,
+        "hours": "Monday to Friday, 8:00 AM to 5:30 PM; Saturday, 8:00 AM to 1:00 PM",
+        "image_url": "https://aztecanimalclinic.com/wp-content/uploads/2024/06/header-image-southwest.png",
+        "insurance_accepted": null,
+        "languages": null,
+        "license_warning": null,
+        "limited_reviews": false,
+        "name": "Aztec Animal Clinic",
+        "phone": "(505) 265-4939",
+        "price_range": null,
+        "rank": 3,
+        "rating": 4.7,
+        "review_count": 798,
+        "review_source": "Google",
+        "reviews": [
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "Reviewers value responsive and personalized care and Fear Free handling that helps anxious pets feel calm."
+          }
+        ],
+        "services": [
+          "Wellness exams",
+          "Vaccinations",
+          "Dental care",
+          "Surgery",
+          "Spay and neuter",
+          "Emergency care",
+          "Radiology",
+          "Bloodwork"
+        ],
+        "specialty": "Dogs and cats, Fear Free certified care",
+        "website": "https://aztecanimalclinic.com/",
+        "why_it_ranks": "A 4.7 rating across 798 Google reviews and Fear Free certification since 1990 give it the third best score in this set.",
+        "years_experience": 36
+      },
+      {
+        "address": "2801 Eubank Blvd NE Ste X, Albuquerque, NM 87112",
+        "best_for": "Exotic pets and online appointment booking",
+        "doctor": null,
+        "hours": "Monday to Friday, 8:00 AM to 6:00 PM; Saturday, CLOSED; Sunday, CLOSED",
+        "image_url": "https://images.ctfassets.net/rt5zmd3ipxai/4HLyJt8yGfvIO2Ety6qoDW/972ac0329abaf67f0b382a4824cf67a2/Hero.png?fit=fill&fm=webp&h=567&w=1485&q=75",
+        "insurance_accepted": null,
+        "languages": null,
+        "license_warning": null,
+        "limited_reviews": false,
+        "name": "ABQ Pet Care Hospital",
+        "phone": "(505) 299-8387",
+        "price_range": null,
+        "rank": 4,
+        "rating": 4.6,
+        "review_count": 902,
+        "review_source": "Google",
+        "reviews": [
+          {
+            "source": "Google",
+            "summary": false,
+            "text": "A big plus is the pet portal where you can keep up with what your pets need."
+          },
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "Reviewers praise the family care approach and the online booking and medicine ordering options."
+          }
+        ],
+        "services": [
+          "Wellness exams",
+          "Vaccinations",
+          "Dental care",
+          "Surgery",
+          "Exotic pet care",
+          "Nutritional counseling"
+        ],
+        "specialty": "Dogs, cats and exotics",
+        "website": "https://www.abqpetcarehospital.com/",
+        "why_it_ranks": "A 4.6 rating across 902 Google reviews puts it fourth, and it is one of the few clinics here that treats birds, reptiles and rabbits as well as dogs and cats.",
+        "years_experience": 17
+      },
+      {
+        "address": "1720 Wyoming Blvd NE, Albuquerque, NM 87112",
+        "best_for": "Uptown pet owners who want Fear Free handling",
+        "doctor": null,
+        "hours": "Monday to Friday, 7:30 AM to 6:00 PM; Saturday, 8:00 AM to 12:00 PM",
+        "image_url": "https://tlcpethospital.net/wp-content/uploads/2026/06/pet-surgery.jpg",
+        "insurance_accepted": null,
+        "languages": null,
+        "license_warning": null,
+        "limited_reviews": false,
+        "name": "TLC Pet Hospital",
+        "phone": "(505) 275-3647",
+        "price_range": null,
+        "rank": 5,
+        "rating": 4.7,
+        "review_count": 758,
+        "review_source": "Google",
+        "reviews": [
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "Reviewers note Fear Free care, orthopedic surgery and advanced imaging at the Uptown clinic near Wyoming and Indian School."
+          }
+        ],
+        "services": [
+          "Wellness exams",
+          "Vaccinations",
+          "Dental cleaning",
+          "Orthopedic surgery",
+          "Spay and neuter",
+          "Ultrasound",
+          "Radiology",
+          "End of life care"
+        ],
+        "specialty": "Dogs and cats, Fear Free certified care",
+        "website": "https://tlcpethospital.net/",
+        "why_it_ranks": "A 4.7 rating across 758 Google reviews and a Fear Free certified team with specialist surgery put it fifth in this set.",
+        "years_experience": 66
+      },
+      {
+        "address": "1670 University Blvd NE, Albuquerque, NM 87102",
+        "best_for": "A brand new hospital near the Big I",
+        "doctor": "Dr. Ashlee Andrews",
+        "hours": "Monday to Friday, 7:30 AM to 5:00 PM",
+        "image_url": "https://images.squarespace-cdn.com/content/v1/640fd54ab55f805fbeb16d4d/9038efae-3818-4e43-bc99-92d01502ba8a/pexels-alexandra-bilham-41703424-7329892.jpg",
+        "insurance_accepted": null,
+        "languages": null,
+        "license_warning": null,
+        "limited_reviews": false,
+        "name": "Blue Cross Animal Clinic",
+        "phone": "(505) 255-5250",
+        "price_range": null,
+        "rank": 6,
+        "rating": 4.8,
+        "review_count": 560,
+        "review_source": "Google",
+        "reviews": [
+          {
+            "source": "givemeavet.com",
+            "summary": true,
+            "text": "Reviewers praise the new award winning hospital, AAHA accredited care and clear communication from the team."
+          }
+        ],
+        "services": [
+          "Wellness exams",
+          "Vaccinations",
+          "Dental care",
+          "Surgery",
+          "Emergency care",
+          "Bloodwork"
+        ],
+        "specialty": "Dogs and cats, AAHA accredited care",
+        "website": "https://bluecrossvetnm.com/",
+        "why_it_ranks": "A 4.8 rating across 560 Google reviews puts it sixth, in a brand new award winning hospital that opened after the clinic outgrew its Carlisle Boulevard home.",
+        "years_experience": 74
+      },
+      {
+        "address": "413 Monta\u00f1o Rd NE Ste A, Albuquerque, NM 87107",
+        "best_for": "Affordable vaccines and preventive care",
+        "doctor": null,
+        "hours": "Monday, CLOSED; Tuesday, 9:00 AM to 12:00 PM and 2:00 PM to 5:00 PM; Wednesday, CLOSED; Thursday, CLOSED; Friday, 2:00 PM to 5:00 PM; Saturday, 1:00 PM to 4:00 PM; Sunday, CLOSED",
+        "image_url": "https://valleyvetcopets.com/wp-content/uploads/2023/03/lobby.jpg",
+        "insurance_accepted": null,
+        "languages": null,
+        "license_warning": null,
+        "limited_reviews": false,
+        "name": "Valley Vetco",
+        "phone": "(505) 344-0780",
+        "price_range": "$",
+        "rank": 7,
+        "rating": 4.4,
+        "review_count": 958,
+        "review_source": "Google",
+        "reviews": [
+          {
+            "source": "ThreeBestRated",
+            "summary": false,
+            "text": "have been coming here for years, and let me tell you this: the ladies at Valley Vet Co. do an excellent job keeping prices low while providing top-notch care!"
+          },
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "Reviewers praise the low prices and the walk in shot clinics, while some note long waits on busy days."
+          }
+        ],
+        "services": [
+          "Walk in vaccinations",
+          "Spay and neuter",
+          "Microchipping",
+          "Dental care",
+          "Deworming",
+          "Heartworm testing"
+        ],
+        "specialty": "Low cost preventive care and spay and neuter",
+        "website": "https://valleyvetcopets.com/",
+        "why_it_ranks": "A 4.4 rating across 958 Google reviews gives it the seventh best score, and ThreeBestRated gave it a perfect 120 out of 120 on its inspection.",
+        "years_experience": 39
+      },
+      {
+        "address": "1620 Central Ave SE, Albuquerque, NM 87106",
+        "best_for": "Affordable sterilization surgery",
+        "doctor": null,
+        "hours": "Tuesday to Friday, 7:30 AM to 4:30 PM",
+        "image_url": "https://images.squarespace-cdn.com/content/v1/6682de460d8ad4649789ac52/47128db8-cb9c-4a65-9674-7cc214a354c7/ABQSpay%26Neuter+%283+of+14%29.jpg",
+        "insurance_accepted": null,
+        "languages": null,
+        "license_warning": null,
+        "limited_reviews": false,
+        "name": "ABQ Spay and Neuter",
+        "phone": "(505) 532-3325",
+        "price_range": "$",
+        "rank": 8,
+        "rating": 4.9,
+        "review_count": 470,
+        "review_source": "Google",
+        "reviews": [
+          {
+            "source": "givemeavet.com",
+            "summary": true,
+            "text": "Reviewers praise affordable spay and neuter care and the clinic's dentistry and soft tissue surgery."
+          }
+        ],
+        "services": [
+          "Spay and neuter",
+          "Dentistry",
+          "Soft tissue surgery",
+          "Vaccinations"
+        ],
+        "specialty": "Spay and neuter, dentistry and soft tissue surgery",
+        "website": "https://www.abqspayneuter.com/",
+        "why_it_ranks": "A 4.9 rating across 470 Google reviews puts it eighth, and it is the only clinic in this set focused mainly on sterilization surgery.",
+        "years_experience": null
+      },
+      {
+        "address": "240 Rio Bravo Blvd SE, Albuquerque, NM 87105",
+        "best_for": "South Valley pet owners and exotic pets",
+        "doctor": null,
+        "hours": "Monday to Friday, 8:00 AM to 5:00 PM",
+        "image_url": "https://images.squarespace-cdn.com/content/v1/64bb13e2baef8f33f7d17938/cd7acdbc-d6f5-4500-9061-b6dbab8a0d6d/DSC01371.jpg",
+        "insurance_accepted": null,
+        "languages": "English, Spanish",
+        "license_warning": null,
+        "limited_reviews": false,
+        "name": "Rio Bravo Veterinary Hospital",
+        "phone": "(505) 877-8370",
+        "price_range": null,
+        "rank": 9,
+        "rating": 4.7,
+        "review_count": 603,
+        "review_source": "Google",
+        "reviews": [
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "Reviewers praise the professionalism, care and kindness shown to pets and owners, including end of life support."
+          }
+        ],
+        "services": [
+          "Wellness exams",
+          "Dental care",
+          "Surgery",
+          "Advanced imaging",
+          "Exotic pet care",
+          "In house laboratory",
+          "Urgent care"
+        ],
+        "specialty": "Dogs and cats, exotics and urgent care",
+        "website": "https://www.riobravovet.com/",
+        "why_it_ranks": "A 4.7 rating across 603 Google reviews puts it ninth, with reviewers praising gentle handling of anxious animals and fair pricing.",
+        "years_experience": null
+      },
+      {
+        "address": "6600 Holly Ave NE Ste B-5, Albuquerque, NM 87113",
+        "best_for": "Far northeast heights and urgent care for dogs and cats",
+        "doctor": null,
+        "hours": "Monday to Thursday, 8:00 AM to 5:30 PM",
+        "image_url": "https://images.ctfassets.net/8hq8guzcncfs/ZnJl69XOmCIbTu7t0Tlbr/9345ce955bf08cd771c6bad87eef9d01/4paws.png?w=3840&fm=webp",
+        "insurance_accepted": null,
+        "languages": null,
+        "license_warning": null,
+        "limited_reviews": false,
+        "name": "4 Paws Animal Clinic",
+        "phone": "(505) 821-0309",
+        "price_range": null,
+        "rank": 10,
+        "rating": 4.7,
+        "review_count": 560,
+        "review_source": "Google",
+        "reviews": [],
+        "services": [
+          "Wellness exams",
+          "Vaccinations",
+          "Dental care",
+          "Surgery",
+          "Spay and neuter",
+          "Ultrasound",
+          "Endoscopy",
+          "Allergy testing"
+        ],
+        "specialty": "Dogs and cats, primary and urgent care",
+        "website": "https://4pawspethospital.com/",
+        "why_it_ranks": "A 4.7 rating across 560 Google reviews puts it tenth, and the far northeast heights hospital offers primary and urgent care for dogs and cats with a friendly, service focused team.",
+        "years_experience": 12
+      }
+    ],
+    "keyword": "best vet in albuquerque",
+    "ratings_pulled": "Google, December 2026",
+    "slug": "best-vet-in-albuquerque"
+  },
+  {
+    "businesses": [
+      {
+        "address": "8216 Louisiana Blvd NE, Albuquerque, NM 87113",
+        "best_for": "A 4.9 rating with friendly personal care",
+        "doctor": "Dr. Lilly Padilla, DDS",
+        "hours": "Monday to Friday, 9:00 AM to 5:00 PM",
+        "image_url": "https://successsmiles.com/socialbooking/wp-content/uploads/2025/02/staff-success-smiles-orthodontics.jpg",
+        "insurance_accepted": null,
+        "languages": null,
+        "license_warning": null,
+        "limited_reviews": false,
+        "name": "Success Smiles Orthodontics",
+        "phone": "(505) 569-6639",
+        "price_range": null,
+        "rank": 1,
+        "rating": 4.9,
+        "review_count": 836,
+        "review_source": "Google",
+        "reviews": [
+          {
+            "source": "ThreeBestRated",
+            "summary": false,
+            "text": "Dr. Lilly and her staff are so amazing!! my teeth are so beautiful and i feel so much more confident smiling!!"
+          },
+          {
+            "source": "ThreeBestRated",
+            "summary": false,
+            "text": "I love this place. The atmosphere, attitudes, and professionalism from everyone is amazing. Definitely kid friendly and meets the needs of the patients."
+          }
+        ],
+        "services": [
+          "Metal braces",
+          "Ceramic braces",
+          "Clear aligners",
+          "Free consultation"
+        ],
+        "specialty": "Orthodontics, braces and clear aligners",
+        "website": "https://successsmiles.com/",
+        "why_it_ranks": "The highest score in this set comes from a 4.9 rating across 836 Google reviews, the largest review count among the dedicated orthodontics practices here.",
+        "years_experience": 8
+      },
+      {
+        "address": "2801 Eubank Blvd NE Ste J, Albuquerque, NM 87112",
+        "best_for": "Kids and teens who need braces",
+        "doctor": null,
+        "hours": "Monday, 8:00 AM to 5:00 PM; Tuesday and Thursday, 7:00 AM to 6:00 PM; Wednesday, 8:00 AM to 6:00 PM; Friday, 8:00 AM to 4:00 PM",
+        "image_url": "https://www.smilesforkidsdentistry.com/wp-content/uploads/sites/30/2022/04/hero-smile-boy-with-glasses.jpg",
+        "insurance_accepted": null,
+        "languages": null,
+        "license_warning": null,
+        "limited_reviews": false,
+        "name": "Smiles For Kids Dentistry & Orthodontics, East",
+        "phone": "(505) 299-9606",
+        "price_range": null,
+        "rank": 2,
+        "rating": 4.4,
+        "review_count": 1371,
+        "review_source": "Google",
+        "reviews": [
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "Reviewers give the East clinic a 4.5 across 1,359 Google reviews, with about 237 of them posted in the last 12 months."
+          }
+        ],
+        "services": [
+          "Braces",
+          "Invisalign",
+          "Pediatric dentistry"
+        ],
+        "specialty": "Pediatric dentistry and orthodontics",
+        "website": "https://www.smilesforkidsdentistry.com/",
+        "why_it_ranks": "A 4.4 rating across 1,371 Google reviews, the largest review count in this set, gives it the second best score even with a lower rating than the leader.",
+        "years_experience": null
+      },
+      {
+        "address": "7520 Montgomery Blvd NE #D9, Albuquerque, NM 87109",
+        "best_for": "Independent orthodontic care without a corporate chain",
+        "doctor": "Dr. Robert Hann",
+        "hours": "Tuesday to Thursday, 8:00 AM to 5:00 PM; Friday, 8:00 AM to 3:00 PM",
+        "image_url": "https://www.abqortho.com/wp-content/uploads/2023/01/dr-hann.jpg",
+        "insurance_accepted": null,
+        "languages": null,
+        "license_warning": null,
+        "limited_reviews": false,
+        "name": "Straightline Orthodontics",
+        "phone": "(505) 884-5610",
+        "price_range": null,
+        "rank": 3,
+        "rating": 5.0,
+        "review_count": 459,
+        "review_source": "Google",
+        "reviews": [
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "Reviewers give Straightline a perfect 5.0 across 460 Google reviews, with about 33 of them posted in the last 12 months."
+          }
+        ],
+        "services": [
+          "Braces",
+          "Invisalign"
+        ],
+        "specialty": "Orthodontics, braces and Invisalign",
+        "website": "https://www.abqortho.com/",
+        "why_it_ranks": "A perfect 5.0 rating across 459 Google reviews puts it third, and Dr. Hann opened the practice to keep orthodontics independent of corporate dentistry.",
+        "years_experience": null
+      },
+      {
+        "address": "2010 Wyoming Blvd NE G, Albuquerque, NM 87112",
+        "best_for": "Fixing past orthodontic work and Invisalign",
+        "doctor": "Dr. Russell Trapnell, DMD",
+        "hours": "Tuesday to Friday, 8:00 AM to 5:00 PM",
+        "image_url": "https://www.abqorthodontics.com/wp-content/uploads/2025/06/img-team-new.webp",
+        "insurance_accepted": null,
+        "languages": null,
+        "license_warning": null,
+        "limited_reviews": false,
+        "name": "ABQ Orthodontics",
+        "phone": "(505) 458-0132",
+        "price_range": null,
+        "rank": 4,
+        "rating": 4.9,
+        "review_count": 494,
+        "review_source": "Google",
+        "reviews": [
+          {
+            "source": "ThreeBestRated",
+            "summary": false,
+            "text": "Doctor Trapnell, made me feel so comfortable and safe as well as the other staff! I didn't think I would be excited to go the dentist but the staff there makes the experience worth it."
+          },
+          {
+            "source": "ThreeBestRated",
+            "summary": false,
+            "text": "Everyone is so helpful and friendly. The prices are affordable and payment plans are also an option. The atmosphere is pleasant. I highly recommend this place."
+          }
+        ],
+        "services": [
+          "Braces",
+          "Invisalign",
+          "Clear braces"
+        ],
+        "specialty": "Orthodontics, braces and Invisalign",
+        "website": "https://abqorthodontics.com/",
+        "why_it_ranks": "A 4.9 rating across 494 Google reviews puts it fourth, and the practice is known for fixing orthodontic work that went wrong elsewhere.",
+        "years_experience": 17
+      },
+      {
+        "address": "10433 Lagrima De Oro Rd NE, Albuquerque, NM 87111",
+        "best_for": "A 54 year family practice with three Albuquerque offices",
+        "doctor": "Dr. Darren Haltom, DDS",
+        "hours": "Monday to Thursday, 7:30 AM to 5:00 PM",
+        "image_url": "https://haltomorthodontics.com/wp-content/uploads/2024/09/Standing-girl-scaled.jpg",
+        "insurance_accepted": null,
+        "languages": null,
+        "license_warning": null,
+        "limited_reviews": false,
+        "name": "Haltom Orthodontics",
+        "phone": "(505) 299-4458",
+        "price_range": null,
+        "rank": 5,
+        "rating": 4.9,
+        "review_count": 391,
+        "review_source": "Google",
+        "reviews": [
+          {
+            "source": "ThreeBestRated",
+            "summary": false,
+            "text": "Dr. Haltom and his staff are very friendly, knowledgeable and helpful. I am doing the invisiline trays and love the progress of my teeth so far."
+          },
+          {
+            "source": "ThreeBestRated",
+            "summary": false,
+            "text": "The staff at Haltom are friendly, helpful, and professional! We rarely have to wait in the lobby; they always take my daughter back right away."
+          }
+        ],
+        "services": [
+          "Braces",
+          "Invisalign",
+          "TMJ treatment",
+          "Free consultation"
+        ],
+        "specialty": "Orthodontics, braces, Invisalign and TMJ treatment",
+        "website": "https://www.haltomorthodontics.com/",
+        "why_it_ranks": "A 4.9 rating across 391 Google reviews puts it fifth, and the family owned practice has served Albuquerque for over 54 years with three offices across the city.",
+        "years_experience": 54
+      },
+      {
+        "address": "3710 Bosque Plaza Ln NW Ste 100, Albuquerque, NM 87120",
+        "best_for": "West side families and surgical orthodontics",
+        "doctor": "Dr. Thomas Wynn Dunn",
+        "hours": "Monday to Thursday, 8:00 AM to 5:00 PM; Friday, 8:00 AM to 2:00 PM",
+        "image_url": "https://www.drdunnortho.com/assets/images/slideshow/slide1.jpg",
+        "insurance_accepted": null,
+        "languages": null,
+        "license_warning": null,
+        "limited_reviews": false,
+        "name": "Dunn Orthodontics",
+        "phone": "(505) 897-2060",
+        "price_range": null,
+        "rank": 6,
+        "rating": 4.9,
+        "review_count": 276,
+        "review_source": "Google",
+        "reviews": [
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "Reviewers give Dunn Orthodontics a 4.9 across 273 Google reviews, with about 29 of them posted in the last 12 months."
+          }
+        ],
+        "services": [
+          "Braces",
+          "Invisalign",
+          "Surgical orthodontics",
+          "Emergency care"
+        ],
+        "specialty": "Orthodontics and surgical orthodontics",
+        "website": "https://www.drdunnortho.com/",
+        "why_it_ranks": "A 4.9 rating across 276 Google reviews puts it sixth, with a west side office that also handles surgical cases and urgent visits.",
+        "years_experience": null
+      },
+      {
+        "address": "5910 Cubero Dr NE Ste D, Albuquerque, NM 87109",
+        "best_for": "A perfect 5.0 rating in a small personal practice",
+        "doctor": "Dr. Dana M. Casaus, DDS, MS",
+        "hours": "Monday and Wednesday, 9:00 AM to 5:00 PM; Tuesday, 10:00 AM to 5:00 PM; Thursday, 9:00 AM to 3:00 PM",
+        "image_url": "https://www.casausorthodontics.com/assets/images/office-tour/1.jpg",
+        "insurance_accepted": null,
+        "languages": null,
+        "license_warning": null,
+        "limited_reviews": false,
+        "name": "Dr. Dana Casaus",
+        "phone": "(505) 508-4939",
+        "price_range": null,
+        "rank": 7,
+        "rating": 5.0,
+        "review_count": 191,
+        "review_source": "Google",
+        "reviews": [
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "Reviewers give Dr. Casaus a perfect 5.0 across 187 Google reviews, with about 31 of them posted in the last 12 months."
+          }
+        ],
+        "services": [
+          "Braces",
+          "Invisalign"
+        ],
+        "specialty": "Orthodontics, braces and Invisalign",
+        "website": "https://www.casausorthodontics.com/",
+        "why_it_ranks": "A perfect 5.0 rating across 191 Google reviews puts it seventh, with about 31 of those reviews posted in the last 12 months.",
+        "years_experience": null
+      },
+      {
+        "address": "3309 Juan Tabo Blvd NE A, Albuquerque, NM 87111",
+        "best_for": "Evening appointments on the east side",
+        "doctor": "Dr. Monica Boehmer, DDS",
+        "hours": "Tuesday and Thursday, 9:00 AM to 6:00 PM; Wednesday and Friday, 9:00 AM to 5:00 PM",
+        "image_url": "https://www.boehmerdds.com/assets/images/index-banner.webp",
+        "insurance_accepted": null,
+        "languages": null,
+        "license_warning": null,
+        "limited_reviews": false,
+        "name": "Dr. Monica Boehmer",
+        "phone": "(505) 271-8009",
+        "price_range": null,
+        "rank": 8,
+        "rating": 4.8,
+        "review_count": 216,
+        "review_source": "Google",
+        "reviews": [
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "Reviewers give Dr. Boehmer a 4.8 across 213 Google reviews, with about 89 of them posted in the last 12 months."
+          }
+        ],
+        "services": [
+          "Braces",
+          "Invisalign"
+        ],
+        "specialty": "Orthodontics, braces and Invisalign",
+        "website": "https://www.boehmerdds.com/",
+        "why_it_ranks": "A 4.8 rating across 216 Google reviews puts it eighth, with evening hours on Tuesdays and Thursdays and about 89 reviews posted in the last 12 months.",
+        "years_experience": null
+      },
+      {
+        "address": "3809 Eubank Blvd NE, Albuquerque, NM 87111",
+        "best_for": "Free orthodontic consultations and same day emergency care",
+        "doctor": "Dr. Christopher Padilla, DDS",
+        "hours": "Monday to Thursday, 7:30 AM to 5:00 PM",
+        "image_url": "https://www.padilladental.com/wp-content/uploads/2024/07/padilla_dental_still_18_retouched-980x1302low.jpg",
+        "insurance_accepted": null,
+        "languages": null,
+        "license_warning": null,
+        "limited_reviews": false,
+        "name": "Padilla Dentistry & Orthodontics",
+        "phone": "(505) 292-2323",
+        "price_range": null,
+        "rank": 9,
+        "rating": 4.9,
+        "review_count": 164,
+        "review_source": "Google",
+        "reviews": [
+          {
+            "source": "Padilla Dentistry & Orthodontics website",
+            "summary": false,
+            "text": "Padilla Dentistry & Orthodontics is a great place with excellent staff and facilities."
+          },
+          {
+            "source": "Google",
+            "summary": true,
+            "text": "Reviewers give the practice a 4.9 across 160 Google reviews, with about 45 of them posted in the last 12 months."
+          }
+        ],
+        "services": [
+          "Braces",
+          "Invisalign",
+          "Free orthodontic consultation",
+          "General dentistry",
+          "Cosmetic dentistry",
+          "Emergency dentistry",
+          "Dental implants"
+        ],
+        "specialty": "General dentistry and orthodontics",
+        "website": "https://www.padilladental.com/",
+        "why_it_ranks": "A 4.9 rating across 164 Google reviews puts it ninth, with free first consultations and same day urgent appointments at the Eubank office.",
+        "years_experience": null
+      },
+      {
+        "address": "7500 Holly Ave NE Bldg 2, Albuquerque, NM 87113",
+        "best_for": "One orthodontist handling every case personally",
+        "doctor": "Dr. Ross Mohr, DMD, MS",
+        "hours": "Monday to Wednesday, 8:00 AM to 5:00 PM; Thursday, 7:00 AM to 4:00 PM; Friday, 8:00 AM to 12:00 PM",
+        "image_url": "https://www.smilemohr.com/wp-content/uploads/2025/04/MOHR-Orthodontics-Team-2048x1045.jpg",
+        "insurance_accepted": null,
+        "languages": null,
+        "license_warning": null,
+        "limited_reviews": false,
+        "name": "Mohr Orthodontics",
+        "phone": "(505) 292-1282",
+        "price_range": null,
+        "rank": 10,
+        "rating": 4.9,
+        "review_count": 84,
+        "review_source": "Google",
+        "reviews": [],
+        "services": [
+          "Braces",
+          "Clear aligners",
+          "Early orthodontic treatment",
+          "Retainers",
+          "Free consultation",
+          "Emergency care"
+        ],
+        "specialty": "Orthodontics, braces and clear aligners",
+        "website": "https://www.smilemohr.com/",
+        "why_it_ranks": "A 4.9 rating across 84 Google reviews puts it tenth, and Dr. Ross Mohr personally evaluates every patient and builds every treatment plan himself.",
+        "years_experience": 23
+      }
+    ],
+    "keyword": "best orthodontist in albuquerque",
+    "ratings_pulled": "Google, December 2026",
+    "slug": "best-orthodontist-in-albuquerque"
+  }
+]
