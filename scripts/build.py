@@ -25,7 +25,7 @@ BUILD_DATE_STR = _BUILD_TODAY.strftime("%B %d, %Y").replace(" 0", " ")
 ROOT = Path(__file__).resolve().parent.parent
 DATA_DIR = ROOT / "data"
 OUT = ROOT / "public"
-BATCHES = ["batch-%s" % c for c in "abcdefghijklmnopqrstuvwxyz"] + ["batch-aa", "batch-ab", "batch-ac", "batch-ad", "batch-ae", "batch-af", "batch-ag", "batch-ah", "batch-ai", "batch-aj", "batch-ak", "batch-al", "batch-am", "batch-an", "batch-ao", "batch-ap", "batch-aq", "batch-ar", "batch-as", "batch-at", "batch-au", "batch-av", "batch-aw", "batch-ax", "batch-ay", "batch-az", "batch-ba", "batch-bb", "batch-bc", "batch-bd", "batch-be", "batch-bf", "batch-bg", "batch-bh", "batch-bi", "batch-bj", "batch-bk", "batch-bl", "batch-bm", "batch-bn", "batch-bo", "batch-bp", "batch-bq", "batch-br", "batch-bs", "batch-bt", "batch-bu", "batch-bv", "batch-bw", "batch-bx", "batch-by", "batch-bz", "batch-ca", "batch-cb", "batch-cc", "batch-cd", "batch-ce", "batch-cf", "batch-cg", "batch-ch", "batch-ci", "batch-cj", "batch-ck", "batch-cl", "batch-cm", "batch-cn", "batch-co", "batch-cp", "batch-cq", "batch-cr", "batch-cs", "batch-ct", "batch-cv"]
+BATCHES = ["batch-%s" % c for c in "abcdefghijklmnopqrstuvwxyz"] + ["batch-aa", "batch-ab", "batch-ac", "batch-ad", "batch-ae", "batch-af", "batch-ag", "batch-ah", "batch-ai", "batch-aj", "batch-ak", "batch-al", "batch-am", "batch-an", "batch-ao", "batch-ap", "batch-aq", "batch-ar", "batch-as", "batch-at", "batch-au", "batch-av", "batch-aw", "batch-ax", "batch-ay", "batch-az", "batch-ba", "batch-bb", "batch-bc", "batch-bd", "batch-be", "batch-bf", "batch-bg", "batch-bh", "batch-bi", "batch-bj", "batch-bk", "batch-bl", "batch-bm", "batch-bn", "batch-bo", "batch-bp", "batch-bq", "batch-br", "batch-bs", "batch-bt", "batch-bu", "batch-bv", "batch-bw", "batch-bx", "batch-by", "batch-bz", "batch-ca", "batch-cb", "batch-cc", "batch-cd", "batch-ce", "batch-cf", "batch-cg", "batch-ch", "batch-ci", "batch-cj", "batch-ck", "batch-cl", "batch-cm", "batch-cn", "batch-co", "batch-cp", "batch-cq", "batch-cr", "batch-cs", "batch-ct", "batch-cu", "batch-cv", "batch-cw", "batch-cx", "batch-cy", "batch-cz", "batch-da", "batch-db", "batch-dc", "batch-dd", "batch-de", "batch-df", "batch-dg", "batch-dh", "batch-di", "batch-dj"]
 SITE_NAME = "The Best Albuquerque"
 DOMAIN = "https://thebestalbuquerque.com"
 UPDATED = "November 2026"
@@ -46,7 +46,9 @@ CATEGORIES = [
                   "best ford dealerships albuquerque reviews",
                   "best car rental albuquerque airport",
                   "best car wash in albuquerque",
-                  "best car dealerships albuquerque"]},
+                  "best car dealerships albuquerque",
+                  "best auto repair shops in albuquerque",
+                  "best car detailing in albuquerque"]},
     {"slug": "trucks-and-commercial-vehicles", "name": "Trucks and Commercial Vehicles",
      "tag": "Rigs, work trucks and the shops that keep them running",
      "desc": ("Work trucks, box trucks and heavy duty rigs. The dealers and "
@@ -122,7 +124,10 @@ CATEGORIES = [
                   "best hospital in albuquerque",
                   "best ophthalmologist in albuquerque",
                   "best obgyn in albuquerque",
-                  "best psychiatrist albuquerque"]},
+                  "best psychiatrist albuquerque",
+                  "best therapist in albuquerque",
+                  "best neuropsychologists in albuquerque",
+                  "best orthodontist in albuquerque"]},
     {"slug": "home-services", "name": "Home Services",
      "tag": "Pros who show up and do it right",
      "desc": ("When something breaks at home, you want someone who shows up "
@@ -138,7 +143,9 @@ CATEGORIES = [
                   "best dry cleaner in albuquerque",
                   "best hvac companies in albuquerque",
                   "best water damage restoration in albuquerque",
-                  "best appliance repair albuquerque"]},
+                  "best appliance repair albuquerque",
+                  "best fence companies in albuquerque",
+                  "best carpet cleaning in albuquerque"]},
     {"slug": "restaurants-and-hotels", "name": "Restaurants and Hotels",
      "tag": "Eat well, sleep well",
      "desc": ("From green chile breakfasts to date night dinners, and a good "
@@ -205,7 +212,11 @@ CATEGORIES = [
                   "best hotels near albuquerque airport",
                   "best romantic restaurants albuquerque",
                   "best sushi in albuquerque",
-                  "best asian food in albuquerque"]},
+                  "best asian food in albuquerque",
+                  "best winery in albuquerque",
+                  "best pizza albuquerque",
+                  "best indian food in albuquerque",
+                  "best rv parks in albuquerque"]},
     {"slug": "legal-services", "name": "Legal Services",
      "tag": "Lawyers with strong client reviews",
      "desc": ("When you need a lawyer, you need a good one. These firms have "
@@ -217,7 +228,9 @@ CATEGORIES = [
                   "best disability lawyer in albuquerque",
                   "best truck accident lawyers albuquerque",
                   "best malpractice attorney in albuquerque",
-                  "best immigration lawyer in albuquerque"]},
+                  "best immigration lawyer in albuquerque",
+                  "best civil lawyers in albuquerque",
+                  "best divorce attorney albuquerque"]},
     {"slug": "shopping-and-gifts", "name": "Shopping and Gifts",
      "tag": "Local shops, thoughtful gifts",
      "desc": ("Flowers and thoughtful gifts from local shops. Small "
@@ -238,12 +251,18 @@ CATEGORIES = [
                   "best barber in albuquerque",
                   "best gyms in albuquerque",
                   "best massage therapist albuquerque",
-                  "best tattoo artist in albuquerque"]},
+                  "best tattoo artist in albuquerque",
+                  "best microblading albuquerque",
+                  "best pedicure in albuquerque",
+                  "best hair salon albuquerque",
+                  "best med spa in albuquerque"]},
     {"slug": "education", "name": "Education",
      "tag": "Learn and grow in Albuquerque",
      "desc": ("Daycares, schools and learning centers in Albuquerque, ranked "
               "by what real parents and families say."),
-     "keywords": ["best daycare in albuquerque"]},
+     "keywords": ["best daycare in albuquerque",
+                  "best cosmetology schools in albuquerque",
+                  "best preschools in albuquerque"]},
     {"slug": "real-estate", "name": "Real Estate",
      "tag": "Find your place in Albuquerque",
      "desc": ("Real estate agents, agencies and apartment communities in "
@@ -251,14 +270,17 @@ CATEGORIES = [
               "Find someone you can trust with your next move."),
      "keywords": ["best affordable apartments in albuquerque",
                   "best apartments albuquerque",
-                  "best realtors albuquerque"]},
+                  "best realtors albuquerque",
+                  "best property management companies in albuquerque"]},
     {"slug": "events-and-entertainment", "name": "Events and Entertainment",
      "tag": "Get out and enjoy Albuquerque",
      "desc": ("Golf courses, venues and things to do around the city, ranked "
               "by real customer reviews."),
      "keywords": ["best public golf courses in albuquerque",
                   "best event venues in albuquerque",
-                  "best movie theater albuquerque"]},
+                  "best movie theater albuquerque",
+                  "best hot air balloon rides in albuquerque",
+                  "best casino in albuquerque"]},
     {"slug": "financial-services", "name": "Financial Services",
      "tag": "Banks and money, ranked by real reviews",
      "desc": ("Banks, credit unions and financial services in Albuquerque, "
@@ -270,13 +292,19 @@ CATEGORIES = [
      "desc": ("Pet stores, vets and groomers in Albuquerque, ranked by what "
               "local pet owners say."),
      "keywords": ["best pet stores in albuquerque",
-                  "best dog boarding in albuquerque"]},
+                  "best dog boarding in albuquerque",
+                  "best dog training albuquerque",
+                  "best dog groomers in albuquerque",
+                  "best vet in albuquerque"]},
     {"slug": "business-services", "name": "Business Services",
      "tag": "Help for your business",
      "desc": ("IT support, accountants and business services in Albuquerque, "
               "ranked by what local businesses say."),
      "keywords": ["best managed it services in albuquerque",
-                  "best temp agencies in albuquerque"]},
+                  "best temp agencies in albuquerque",
+                  "best seo services albuquerque",
+                  "best movers albuquerque",
+                  "best driving school albuquerque"]},
 ]
 
 FEATURED_KEYWORDS = ["best restaurants in albuquerque",
@@ -452,7 +480,17 @@ LATEST_KEYWORDS = ["best commercial truck dealerships albuquerque",
                    "best water damage restoration in albuquerque",
     "best tattoo artist in albuquerque", "best movie theater albuquerque",
     "best asian food in albuquerque", "best psychiatrist albuquerque",
-    "best dog boarding in albuquerque", "best appliance repair albuquerque"]
+    "best dog boarding in albuquerque", "best appliance repair albuquerque",
+                   "best fence companies in albuquerque", "best civil lawyers in albuquerque", "best dog training albuquerque",
+                   "best auto repair shops in albuquerque", "best winery in albuquerque", "best carpet cleaning in albuquerque",
+                   "best seo services albuquerque", "best hot air balloon rides in albuquerque", "best cosmetology schools in albuquerque",
+                   "best movers albuquerque", "best preschools in albuquerque", "best microblading albuquerque",
+                   "best pizza albuquerque", "best therapist in albuquerque", "best driving school albuquerque",
+                   "best rv parks in albuquerque", "best pedicure in albuquerque", "best hair salon albuquerque",
+                   "best med spa in albuquerque", "best neuropsychologists in albuquerque", "best dog groomers in albuquerque",
+                   "best property management companies in albuquerque", "best casino in albuquerque", "best divorce attorney albuquerque",
+                   "best indian food in albuquerque", "best vet in albuquerque", "best orthodontist in albuquerque",
+                   "best car detailing in albuquerque"]
 
 # ---------------------------------------------------------------- helpers
 def slugify(keyword: str) -> str:
