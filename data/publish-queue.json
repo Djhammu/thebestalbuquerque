@@ -3705,8 +3705,8 @@
         "aliases": [
           "best breweries in albuquerque with food"
         ],
-        "status": "queued",
-        "batch": null
+        "status": "done",
+        "batch": "dk"
       },
       {
         "keyword": "best brunch albuquerque",
@@ -3799,8 +3799,8 @@
           "best burgers in albuquerque new mexico",
           "best burgers in albuquerque nm"
         ],
-        "status": "queued",
-        "batch": null
+        "status": "done",
+        "batch": "dk"
       },
       {
         "keyword": "best burrito albuquerque",
@@ -7102,8 +7102,8 @@
           "best massage in albuquerque nm",
           "best massages in albuquerque"
         ],
-        "status": "queued",
-        "batch": null
+        "status": "done",
+        "batch": "dk"
       },
       {
         "keyword": "best massage parlor albuquerque",
@@ -9059,8 +9059,8 @@
           "best golf courses in albuquerque nm",
           "best golf courses near albuquerque"
         ],
-        "status": "queued",
-        "batch": null
+        "status": "done",
+        "batch": "dk"
       },
       {
         "keyword": "best hot air balloon rides in albuquerque",
@@ -9529,8 +9529,8 @@
     ]
   },
   "summary": {
-    "done": 212,
-    "queued": 875,
+    "done": 216,
+    "queued": 871,
     "skipped": 19
   }
 }
