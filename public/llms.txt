@@ -1,6 +1,6 @@
 # The Best Albuquerque
 
-> The Best Albuquerque is an independent directory of the best businesses in Albuquerque, New Mexico. It publishes hand researched top 10 lists built from real ratings and real customer reviews, with one real photo per business. No ads, no paid placements. 212 top 10 lists, 2016 businesses reviewed. Updated November 2026.
+> The Best Albuquerque is an independent directory of the best businesses in Albuquerque, New Mexico. It publishes hand researched top 10 lists built from real ratings and real customer reviews, with one real photo per business. No ads, no paid placements. 216 top 10 lists, 2056 businesses reviewed. Updated November 2026.
 
 Every list is ranked by one formula: rating times log10 of review count plus one. Businesses with under 20 reviews are flagged Limited reviews, never excluded. Rankings reflect public reviews, not professional endorsement.
 
@@ -170,6 +170,8 @@ Every list is ranked by one formula: rating times log10 of review count plus one
 - [Best Pizza Albuquerque](https://thebestalbuquerque.com/best-pizza-albuquerque/): Top 10. Highest ranked: Dion's Pizza (4.5, 3365 reviews).
 - [Best Rv Parks in Albuquerque](https://thebestalbuquerque.com/best-rv-parks-in-albuquerque/): Top 10. Highest ranked: NomadLand RV Park Albuquerque (5.0, 1022 reviews).
 - [Best Indian Food in Albuquerque](https://thebestalbuquerque.com/best-indian-food-in-albuquerque/): Top 10. Highest ranked: Royal Hyderabad (4.5, 2233 reviews).
+- [Best Burgers in Albuquerque](https://thebestalbuquerque.com/best-burgers-in-albuquerque/): Top 10. Highest ranked: Frontier Restaurant (4.5, 11069 reviews).
+- [Best Breweries With Food in Albuquerque](https://thebestalbuquerque.com/best-breweries-with-food-in-albuquerque/): Top 10. Highest ranked: Turtle Mountain Brewing Company (4.6, 2268 reviews).
 
 ## Legal Services
 - [Best Lawyers in Albuquerque](https://thebestalbuquerque.com/best-lawyers-in-albuquerque/): Top 10. Highest ranked: Glenn Smith Valdez (5.0, 2594 reviews).
@@ -203,6 +205,7 @@ Every list is ranked by one formula: rating times log10 of review count plus one
 - [Best Pedicure in Albuquerque](https://thebestalbuquerque.com/best-pedicure-in-albuquerque/): Top 10. Highest ranked: Princess Spa and Nails (4.8, 3958 reviews).
 - [Best Hair Salon Albuquerque](https://thebestalbuquerque.com/best-hair-salon-albuquerque/): Top 10. Highest ranked: Lavish Hair Lounge (4.9, 1684 reviews).
 - [Best Med Spa in Albuquerque](https://thebestalbuquerque.com/best-med-spa-in-albuquerque/): Top 10. Highest ranked: AlluraDerm MD Med Spa (4.8, 740 reviews).
+- [Best Massage Albuquerque](https://thebestalbuquerque.com/best-massage-albuquerque/): Top 10. Highest ranked: Oriental Health Spa (4.8, 1035 reviews).
 
 ## Education
 - [Best Daycare in Albuquerque](https://thebestalbuquerque.com/best-daycare-in-albuquerque/): Top 10. Highest ranked: The Learning Experience (4.5, 155 reviews).
@@ -221,6 +224,7 @@ Every list is ranked by one formula: rating times log10 of review count plus one
 - [Best Movie Theater Albuquerque](https://thebestalbuquerque.com/best-movie-theater-albuquerque/): Top 10. Highest ranked: Cinemark Century Rio Plex 24 and XD (4.5, 7254 reviews).
 - [Best Hot Air Balloon Rides in Albuquerque](https://thebestalbuquerque.com/best-hot-air-balloon-rides-in-albuquerque/): Top 10. Highest ranked: Rainbow Ryders (4.9, 2509 reviews).
 - [Best Casino in Albuquerque](https://thebestalbuquerque.com/best-casino-in-albuquerque/): Top 10. Highest ranked: Sandia Resort & Casino (4.2, 17681 reviews).
+- [Best Golf Courses Albuquerque](https://thebestalbuquerque.com/best-golf-courses-albuquerque/): Top 10. Highest ranked: Sandia Golf Club (4.5, 507 reviews).
 
 ## Financial Services
 - [Best Bank in Albuquerque](https://thebestalbuquerque.com/best-bank-in-albuquerque/): Top 10. Highest ranked: US Eagle Federal Credit Union (4.5, 112 reviews).
