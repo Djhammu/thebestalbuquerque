@@ -1,0 +1,170 @@
+[
+  {
+    "keyword": "best brunch albuquerque",
+    "slug": "best-brunch-albuquerque",
+    "businesses": [
+      {
+        "name": "Frontier Restaurant",
+        "email": "info@frontierabq.com",
+        "source": "ThreeBestRated '3 Best Mexican Restaurants in Albuquerque, NM' listing (re-verified fresh 2026-12-02); own site returns 403 from this VM"
+      },
+      {
+        "name": "66 Diner",
+        "email": null,
+        "source": "Null: own site + contact page fetched live, no email in HTML; no published email found anywhere"
+      },
+      {
+        "name": "Vic's Daily Cafe",
+        "email": null,
+        "source": "Null: own site + contact page fetched live, no email in HTML; no published email found anywhere"
+      },
+      {
+        "name": "Two Fools Tavern",
+        "email": "2foolstavern@gmail.com",
+        "source": "Own site contact page (2foolstavern.com/contact/, fetched 2026-12-07): address, phone and 2foolstavern@gmail.com listed; corroborated by ThreeBestRated '3 Best Pubs in Albuquerque, NM' contact block"
+      },
+      {
+        "name": "The Original Cocina Azul",
+        "email": "originalcocinaazul@gmail.com",
+        "source": "Own site cocinaazul.com Contact us section (fetched directly): 'Write us at originalcocinaazul@gmail.com' for The Original Cocina Azul, 1134 Mountain Rd NW"
+      },
+      {
+        "name": "Mac's La Sierra Coffee Shop",
+        "email": null,
+        "source": "Null: own site macslasierraabq.com publishes phone only; no email in any directory or search result"
+      },
+      {
+        "name": "Golden Pride",
+        "email": null,
+        "source": "Null: chain site goldenpride.com fetched live, no email in HTML; no published email found in any directory or search result (NeverBounce pattern guess John@goldenpride.net rejected as broker-only)"
+      },
+      {
+        "name": "Owl Cafe",
+        "email": "corey@owlcafenm.com",
+        "source": "Own site (owlcafenm.com, fetched 2026-12-02): 'Write us at corey@owlcafenm.com' mailto; the cafe's only published email"
+      },
+      {
+        "name": "Golden Pride East",
+        "email": null,
+        "source": "Null: same chain as Golden Pride, goldenpride.com publishes no email; no published email found in any directory or search result for this location"
+      },
+      {
+        "name": "Sunnyside Up Breakfast and Lunch Cafe",
+        "email": null,
+        "source": "Null: own site returns 000 from this VM (BT/BW precedent); a live-browser check could rescue an email if one is published there"
+      }
+    ]
+  },
+  {
+    "keyword": "best street tacos in albuquerque",
+    "slug": "best-street-tacos-in-albuquerque",
+    "businesses": [
+      {
+        "name": "The ORIGINAL Cocina Azul at 12th & Mountain Rd",
+        "email": "originalcocinaazul@gmail.com",
+        "source": "Own website cocinaazul.com Contact us section: 'Write us at originalcocinaazul@gmail.com' for The Original Cocina Azul, 1134 Mountain Rd NW, alongside phone (505) 831-2500. Rejected cocinaazulpaseo@gmail.com, the Paseo location's email."
+      },
+      {
+        "name": "Padilla's Mexican Kitchen",
+        "email": null,
+        "source": "No email published anywhere. No website of its own; all directory listings publish phone (505) 262-0115 only. Rejected worldlocationmap.com masked placeholder."
+      },
+      {
+        "name": "Taqueria Mexico",
+        "email": "info@taqueriamexicoabq.com",
+        "source": "Own website taqueriamexicoabq.com 'Get In Touch With Us' block publishes 'Email: info@taqueriamexicoabq.com', verified by direct fetch in earlier batches and corroborated by Cylex."
+      },
+      {
+        "name": "Barbacoa El Primo",
+        "email": "barbacoaelprimo505@gmail.com",
+        "source": "Own website barbacoaelprimoabq.com Contact Us section publishes barbacoaelprimo505@gmail.com alongside phone (505) 433-4261 and the 1300 San Mateo Blvd SE address."
+      },
+      {
+        "name": "El Sabor De Juarez",
+        "email": null,
+        "source": "No email published anywhere found. Own site elsabordejuarez.shop and all directory listings publish phone (505) 265-3338 only, so null."
+      },
+      {
+        "name": "TacoTote! Albuquerque",
+        "email": null,
+        "source": "No email published anywhere found. Chain site tacotote.com and all directory listings publish phone (505) 265-5188 only, so null."
+      },
+      {
+        "name": "Duran's Station",
+        "email": null,
+        "source": "No email published anywhere found. Google business site and all directory listings publish phone (505) 830-0007 only, so null."
+      },
+      {
+        "name": "Juani's Kitchen",
+        "email": "litzel0522@gmail.com",
+        "source": "Own website juaniskitchen.com contact block publishes litzel0522@gmail.com alongside phone (505) 584-8330 and the 5010 Cutler Ave NE address; it is the business's only published email."
+      },
+      {
+        "name": "Birrieria y Tacos de Alex Tijuana Style",
+        "email": null,
+        "source": "No email published anywhere found. Own site birrieriaytacosdealex.com publishes phone only. Rejected Birrieriadonjose1@gmail.com, which belongs to a different business (Birrieria Don Jose)."
+      },
+      {
+        "name": "Ay Mi Mexico Restaurant",
+        "email": null,
+        "source": "No email published anywhere found. Own site aymimexicorestaurant.com and all directory listings publish phone (505) 503-6014 only, so null."
+      }
+    ]
+  },
+  {
+    "businesses": [
+      {
+        "email": "info@frontierabq.com",
+        "name": "Frontier Restaurant",
+        "source": "ThreeBestRated"
+      },
+      {
+        "email": "originalcocinaazul@gmail.com",
+        "name": "The Original Cocina Azul",
+        "source": "Official website cocinaazul.com"
+      },
+      {
+        "email": "orders@goldencrown.biz",
+        "name": "Golden Crown Panaderia",
+        "source": "Official website goldencrown.biz"
+      },
+      {
+        "email": "whatscooking@indianpueblokitchen.org",
+        "name": "Indian Pueblo Kitchen",
+        "source": "Trustindex"
+      },
+      {
+        "email": "pie@farinapizzeria.com",
+        "name": "Farina Pizzeria & Wine Bar",
+        "source": "ThreeBestRated"
+      },
+      {
+        "email": "barbacoaelprimo505@gmail.com",
+        "name": "Barbacoa El Primo",
+        "source": "Official website barbacoaelprimoabq.com"
+      },
+      {
+        "email": null,
+        "name": "Mary & Tito's Cafe",
+        "source": null
+      },
+      {
+        "email": null,
+        "name": "El Patio De Albuquerque",
+        "source": null
+      },
+      {
+        "email": null,
+        "name": "Antiquity Restaurant",
+        "source": null
+      },
+      {
+        "email": "littleanitas02@gmail.com",
+        "name": "Little Anita's New Mexican Food",
+        "source": "Official website littleanitasrestaurants.com"
+      }
+    ],
+    "keyword": "best local food in albuquerque",
+    "slug": "best-local-food-in-albuquerque"
+  }
+]
