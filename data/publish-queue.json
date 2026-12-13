@@ -3722,8 +3722,8 @@
           "best brunch restaurants albuquerque nm",
           "best brunch restaurants in albuquerque"
         ],
-        "status": "queued",
-        "batch": null
+        "status": "done",
+        "batch": "dl"
       },
       {
         "keyword": "best brunch in albuquerque mimosas",
@@ -4935,8 +4935,8 @@
           "best local restaurants albuquerque",
           "best local restaurants in albuquerque"
         ],
-        "status": "queued",
-        "batch": null
+        "status": "done",
+        "batch": "dl"
       },
       {
         "keyword": "best lunch in albuquerque",
@@ -5900,8 +5900,8 @@
         "aliases": [
           "best street tacos albuquerque"
         ],
-        "status": "queued",
-        "batch": null
+        "status": "done",
+        "batch": "dl"
       },
       {
         "keyword": "best sunday brunch albuquerque",
@@ -9529,8 +9529,8 @@
     ]
   },
   "summary": {
-    "done": 216,
-    "queued": 871,
+    "done": 219,
+    "queued": 868,
     "skipped": 19
   }
 }
