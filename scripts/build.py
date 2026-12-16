@@ -25,7 +25,7 @@ BUILD_DATE_STR = _BUILD_TODAY.strftime("%B %d, %Y").replace(" 0", " ")
 ROOT = Path(__file__).resolve().parent.parent
 DATA_DIR = ROOT / "data"
 OUT = ROOT / "public"
-BATCHES = ["batch-%s" % c for c in "abcdefghijklmnopqrstuvwxyz"] + ["batch-aa", "batch-ab", "batch-ac", "batch-ad", "batch-ae", "batch-af", "batch-ag", "batch-ah", "batch-ai", "batch-aj", "batch-ak", "batch-al", "batch-am", "batch-an", "batch-ao", "batch-ap", "batch-aq", "batch-ar", "batch-as", "batch-at", "batch-au", "batch-av", "batch-aw", "batch-ax", "batch-ay", "batch-az", "batch-ba", "batch-bb", "batch-bc", "batch-bd", "batch-be", "batch-bf", "batch-bg", "batch-bh", "batch-bi", "batch-bj", "batch-bk", "batch-bl", "batch-bm", "batch-bn", "batch-bo", "batch-bp", "batch-bq", "batch-br", "batch-bs", "batch-bt", "batch-bu", "batch-bv", "batch-bw", "batch-bx", "batch-by", "batch-bz", "batch-ca", "batch-cb", "batch-cc", "batch-cd", "batch-ce", "batch-cf", "batch-cg", "batch-ch", "batch-ci", "batch-cj", "batch-ck", "batch-cl", "batch-cm", "batch-cn", "batch-co", "batch-cp", "batch-cq", "batch-cr", "batch-cs", "batch-ct", "batch-cu", "batch-cv", "batch-cw", "batch-cx", "batch-cy", "batch-cz", "batch-da", "batch-db", "batch-dc", "batch-dd", "batch-de", "batch-df", "batch-dg", "batch-dh", "batch-di", "batch-dj", "batch-dk"]
+BATCHES = ["batch-%s" % c for c in "abcdefghijklmnopqrstuvwxyz"] + ["batch-aa", "batch-ab", "batch-ac", "batch-ad", "batch-ae", "batch-af", "batch-ag", "batch-ah", "batch-ai", "batch-aj", "batch-ak", "batch-al", "batch-am", "batch-an", "batch-ao", "batch-ap", "batch-aq", "batch-ar", "batch-as", "batch-at", "batch-au", "batch-av", "batch-aw", "batch-ax", "batch-ay", "batch-az", "batch-ba", "batch-bb", "batch-bc", "batch-bd", "batch-be", "batch-bf", "batch-bg", "batch-bh", "batch-bi", "batch-bj", "batch-bk", "batch-bl", "batch-bm", "batch-bn", "batch-bo", "batch-bp", "batch-bq", "batch-br", "batch-bs", "batch-bt", "batch-bu", "batch-bv", "batch-bw", "batch-bx", "batch-by", "batch-bz", "batch-ca", "batch-cb", "batch-cc", "batch-cd", "batch-ce", "batch-cf", "batch-cg", "batch-ch", "batch-ci", "batch-cj", "batch-ck", "batch-cl", "batch-cm", "batch-cn", "batch-co", "batch-cp", "batch-cq", "batch-cr", "batch-cs", "batch-ct", "batch-cu", "batch-cv", "batch-cw", "batch-cx", "batch-cy", "batch-cz", "batch-da", "batch-db", "batch-dc", "batch-dd", "batch-de", "batch-df", "batch-dg", "batch-dh", "batch-di", "batch-dj", "batch-dk", "batch-dl"]
 SITE_NAME = "The Best Albuquerque"
 DOMAIN = "https://thebestalbuquerque.com"
 UPDATED = "November 2026"
@@ -218,7 +218,10 @@ CATEGORIES = [
                   "best indian food in albuquerque",
                   "best rv parks in albuquerque",
                   "best burgers in albuquerque",
-                  "best breweries with food in albuquerque"]},
+                  "best breweries with food in albuquerque",
+                  "best brunch albuquerque",
+                  "best street tacos in albuquerque",
+                  "best local food in albuquerque"]},
     {"slug": "legal-services", "name": "Legal Services",
      "tag": "Lawyers with strong client reviews",
      "desc": ("When you need a lawyer, you need a good one. These firms have "
@@ -496,7 +499,9 @@ LATEST_KEYWORDS = ["best commercial truck dealerships albuquerque",
                    "best indian food in albuquerque", "best vet in albuquerque", "best orthodontist in albuquerque",
                    "best car detailing in albuquerque",
                    "best burgers in albuquerque", "best golf courses albuquerque", "best massage albuquerque",
-                   "best breweries with food in albuquerque"]
+                   "best breweries with food in albuquerque",
+                   "best brunch albuquerque", "best street tacos in albuquerque",
+                   "best local food in albuquerque"]
 
 # ---------------------------------------------------------------- helpers
 def slugify(keyword: str) -> str:
