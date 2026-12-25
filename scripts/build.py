@@ -505,7 +505,11 @@ LATEST_KEYWORDS = ["best commercial truck dealerships albuquerque",
 
 # ---------------------------------------------------------------- helpers
 def slugify(keyword: str) -> str:
-    s = keyword.lower()
+    # Drop apostrophes first so "men's" slugs to "mens", matching the
+    # slug stored in the batch/articles/emails files (dry run 2026-12-18:
+    # without this the men's health page built at best-men-s-... with
+    # 0 of 10 articles attached).
+    s = keyword.lower().replace("'", "").replace("’", "")
     s = re.sub(r"[^a-z0-9]+", "-", s)
     return s.strip("-")
 
@@ -1819,10 +1823,21 @@ def keyword_page(k):
         )
         faq_html = (f'<section class="faq" aria-label="Frequently asked questions">'
                     f'<h2>Frequently asked questions</h2>{items}</section>')
-    others = [o for o in keywords if o["slug"] != k["slug"]]
+    # Related lists only, capped: linking every keyword page from every
+    # other page made this section ~20 KB / 218 links at 219 pages and
+    # would reach ~56 KB / 615 links at 616 pages, diluting internal
+    # linking and bloating every page. Same-category lists (max 12)
+    # plus the category hub keep discovery via hubs and the sitemap.
+    others = [o for o in keywords
+              if o["slug"] != k["slug"]
+              and k["category_slug"]
+              and o["category_slug"] == k["category_slug"]][:12]
     more = "".join(
         f'<li><a href="/{o["slug"]}/">{esc(o["title"])}</a></li>' for o in others
     )
+    if k["category_slug"]:
+        more += (f'<li><a href="/categories/{k["category_slug"]}/">'
+                 f'All {esc(k["category"])} lists</a></li>')
     cat_crumb = (f'<a href="/categories/{k["category_slug"]}/">{esc(k["category"])}</a>'
                  if k["category_slug"] else f'<a href="/categories/">{esc(k["category"])}</a>')
     body = f"""<div class="wrap">
@@ -2281,9 +2296,21 @@ def write_agent_files():
     write_page("404.html", page_shell(f"Page Not Found | {SITE_NAME}",
                "The page you were looking for does not exist on The Best Albuquerque.",
                "", body, extra_head='<meta name="robots" content="noindex">'))
+    # Keep the 301s for the 7 duplicate pages deleted 2026-12-03 plus
+    # roofers -> roofing in this generated file: writing only the two
+    # .well-known rules here wiped them on every rebuild (found in the
+    # 2026-12-18 bank dry run).
     (OUT / "_redirects").write_text(
         "/.well-known/ard.json /404.html 404\n"
-        "/.well-known/ai-catalog.json /404.html 404\n",
+        "/.well-known/ai-catalog.json /404.html 404\n"
+        "/best-food-albuquerque/ /best-places-to-eat-in-albuquerque/ 301\n"
+        "/best-food-places-in-albuquerque/ /best-places-to-eat-in-albuquerque/ 301\n"
+        "/best-lunch-in-albuquerque/ /best-places-to-eat-in-albuquerque/ 301\n"
+        "/best-dinner-restaurants-in-albuquerque/ /best-places-to-eat-in-albuquerque/ 301\n"
+        "/best-neurosurgeon-in-albuquerque/ /best-spine-surgeon-in-albuquerque/ 301\n"
+        "/best-psychologist-in-albuquerque/ /best-clinical-psychologists-in-albuquerque/ 301\n"
+        "/best-personal-injury-lawyers-albuquerque/ /best-motorcycle-accident-lawyer-albuquerque/ 301\n"
+        "/best-roofers-in-albuquerque/ /best-roofing-albuquerque/ 301\n",
         encoding="utf-8")
 
 
