@@ -25,7 +25,7 @@ BUILD_DATE_STR = _BUILD_TODAY.strftime("%B %d, %Y").replace(" 0", " ")
 ROOT = Path(__file__).resolve().parent.parent
 DATA_DIR = ROOT / "data"
 OUT = ROOT / "public"
-BATCHES = ["batch-%s" % c for c in "abcdefghijklmnopqrstuvwxyz"] + ["batch-aa", "batch-ab", "batch-ac", "batch-ad", "batch-ae", "batch-af", "batch-ag", "batch-ah", "batch-ai", "batch-aj", "batch-ak", "batch-al", "batch-am", "batch-an", "batch-ao", "batch-ap", "batch-aq", "batch-ar", "batch-as", "batch-at", "batch-au", "batch-av", "batch-aw", "batch-ax", "batch-ay", "batch-az", "batch-ba", "batch-bb", "batch-bc", "batch-bd", "batch-be", "batch-bf", "batch-bg", "batch-bh", "batch-bi", "batch-bj", "batch-bk", "batch-bl", "batch-bm", "batch-bn", "batch-bo", "batch-bp", "batch-bq", "batch-br", "batch-bs", "batch-bt", "batch-bu", "batch-bv", "batch-bw", "batch-bx", "batch-by", "batch-bz", "batch-ca", "batch-cb", "batch-cc", "batch-cd", "batch-ce", "batch-cf", "batch-cg", "batch-ch", "batch-ci", "batch-cj", "batch-ck", "batch-cl", "batch-cm", "batch-cn", "batch-co", "batch-cp", "batch-cq", "batch-cr", "batch-cs", "batch-ct", "batch-cu", "batch-cv", "batch-cw", "batch-cx", "batch-cy", "batch-cz", "batch-da", "batch-db", "batch-dc", "batch-dd", "batch-de", "batch-df", "batch-dg", "batch-dh", "batch-di", "batch-dj", "batch-dk", "batch-dl"]
+BATCHES = ["batch-%s" % c for c in "abcdefghijklmnopqrstuvwxyz"] + ["batch-aa", "batch-ab", "batch-ac", "batch-ad", "batch-ae", "batch-af", "batch-ag", "batch-ah", "batch-ai", "batch-aj", "batch-ak", "batch-al", "batch-am", "batch-an", "batch-ao", "batch-ap", "batch-aq", "batch-ar", "batch-as", "batch-at", "batch-au", "batch-av", "batch-aw", "batch-ax", "batch-ay", "batch-az", "batch-ba", "batch-bb", "batch-bc", "batch-bd", "batch-be", "batch-bf", "batch-bg", "batch-bh", "batch-bi", "batch-bj", "batch-bk", "batch-bl", "batch-bm", "batch-bn", "batch-bo", "batch-bp", "batch-bq", "batch-br", "batch-bs", "batch-bt", "batch-bu", "batch-bv", "batch-bw", "batch-bx", "batch-by", "batch-bz", "batch-ca", "batch-cb", "batch-cc", "batch-cd", "batch-ce", "batch-cf", "batch-cg", "batch-ch", "batch-ci", "batch-cj", "batch-ck", "batch-cl", "batch-cm", "batch-cn", "batch-co", "batch-cp", "batch-cq", "batch-cr", "batch-cs", "batch-ct", "batch-cu", "batch-cv", "batch-cw", "batch-cx", "batch-cy", "batch-cz", "batch-da", "batch-db", "batch-dc", "batch-dd", "batch-de", "batch-df", "batch-dg", "batch-dh", "batch-di", "batch-dj", "batch-dk", "batch-dl", "batch-dn", "batch-do", "batch-dp", "batch-dq", "batch-dr", "batch-ds-a"]
 SITE_NAME = "The Best Albuquerque"
 DOMAIN = "https://thebestalbuquerque.com"
 UPDATED = "November 2026"
@@ -314,6 +314,68 @@ CATEGORIES = [
                   "best driving school albuquerque"]},
 ]
 
+# Day 1 bank publish wiring (2026-12-26): DN+DO+DP+DQ+DR+first 2 DS = 50 pages.
+# batch-ds-b.json holds the remaining 8 DS pages for Day 2; never wire batch-ds whole.
+if not any(c["slug"] == "other-services" for c in CATEGORIES):
+    CATEGORIES.append({"slug": "other-services", "name": "Other Services",
+                       "tag": "More local services, ranked by real reviews",
+                       "desc": "Other Albuquerque services ranked by what real customers say.",
+                       "keywords": []})
+_DAY1_WIRING = [
+    ('best electricians albuquerque', 'home-services'),
+    ('best handyman albuquerque', 'home-services'),
+    ('best landscapers in albuquerque', 'home-services'),
+    ('best tree services in albuquerque', 'home-services'),
+    ('best yoga studios in albuquerque', 'beauty-and-wellness'),
+    ('best bookstore in albuquerque', 'shopping-and-gifts'),
+    ('best antique stores in albuquerque', 'shopping-and-gifts'),
+    ('best bike shop in albuquerque', 'shopping-and-gifts'),
+    ('best bankruptcy lawyer in albuquerque', 'legal-services'),
+    ('best criminal defense lawyers in albuquerque', 'legal-services'),
+    ('best tire shops in albuquerque', 'cars-and-dealerships'),
+    ('best oil change in albuquerque', 'cars-and-dealerships'),
+    ('best nephrologist in albuquerque', 'doctors-and-health'),
+    ('best oncologist in albuquerque', 'doctors-and-health'),
+    ('best periodontist albuquerque', 'doctors-and-health'),
+    ('best pharmacy in albuquerque', 'doctors-and-health'),
+    ('best physical therapy in albuquerque', 'doctors-and-health'),
+    ('best estate attorney albuquerque', 'legal-services'),
+    ('best dialysis centers in albuquerque', 'doctors-and-health'),
+    ('best hospice care in albuquerque', 'doctors-and-health'),
+    ('best imaging centers in albuquerque', 'doctors-and-health'),
+    ('best sleep clinics in albuquerque', 'doctors-and-health'),
+    ('best weight loss clinics in albuquerque', 'doctors-and-health'),
+    ('best elder law attorneys in albuquerque', 'legal-services'),
+    ('best house cleaners in albuquerque', 'home-services'),
+    ('best garage door repair albuquerque', 'home-services'),
+    ('best painters albuquerque', 'home-services'),
+    ('best funeral homes in albuquerque', 'other-services'),
+    ('best computer repair in albuquerque', 'business-services'),
+    ('best locksmith in albuquerque', 'home-services'),
+    ('best home inspectors in albuquerque', 'home-services'),
+    ('best rated junk removal in albuquerque', 'home-services'),
+    ('best window replacement companies albuquerque', 'home-services'),
+    ('best flooring companies albuquerque', 'home-services'),
+    ('best mortgage lenders in albuquerque', 'business-services'),
+    ('best commercial cleaning companies albuquerque', 'business-services'),
+    ('best concrete contractors albuquerque', 'home-services'),
+    ('best foundation repair in albuquerque', 'home-services'),
+    ('best stucco contractors albuquerque', 'home-services'),
+    ('best bathroom remodelers in albuquerque', 'home-services'),
+    ('best kitchen remodelers in albuquerque', 'home-services'),
+    ('best countertop installers in albuquerque', 'home-services'),
+    ('best air duct cleaning in albuquerque', 'home-services'),
+    ('best insulation companies in albuquerque', 'home-services'),
+    ('best deck builders in albuquerque', 'home-services'),
+    ('best interior designers in albuquerque', 'home-services'),
+    ('best pool builders in albuquerque', 'home-services'),
+    ('best drywall contractors in albuquerque', 'home-services'),
+    ('best boxing gyms in albuquerque', 'beauty-and-wellness'),
+    ('best jiu jitsu albuquerque', 'beauty-and-wellness'),
+]
+for _kw, _hub in _DAY1_WIRING:
+    next(c for c in CATEGORIES if c["slug"] == _hub)["keywords"].append(_kw)
+
 FEATURED_KEYWORDS = ["best restaurants in albuquerque",
                      "best dentist albuquerque",
                      "best hotels in albuquerque",
@@ -501,7 +563,57 @@ LATEST_KEYWORDS = ["best commercial truck dealerships albuquerque",
                    "best burgers in albuquerque", "best golf courses albuquerque", "best massage albuquerque",
                    "best breweries with food in albuquerque",
                    "best brunch albuquerque", "best street tacos in albuquerque",
-                   "best local food in albuquerque"]
+                   "best local food in albuquerque",
+                   'best electricians albuquerque',
+                   'best handyman albuquerque',
+                   'best landscapers in albuquerque',
+                   'best tree services in albuquerque',
+                   'best yoga studios in albuquerque',
+                   'best bookstore in albuquerque',
+                   'best antique stores in albuquerque',
+                   'best bike shop in albuquerque',
+                   'best bankruptcy lawyer in albuquerque',
+                   'best criminal defense lawyers in albuquerque',
+                   'best tire shops in albuquerque',
+                   'best oil change in albuquerque',
+                   'best nephrologist in albuquerque',
+                   'best oncologist in albuquerque',
+                   'best periodontist albuquerque',
+                   'best pharmacy in albuquerque',
+                   'best physical therapy in albuquerque',
+                   'best estate attorney albuquerque',
+                   'best dialysis centers in albuquerque',
+                   'best hospice care in albuquerque',
+                   'best imaging centers in albuquerque',
+                   'best sleep clinics in albuquerque',
+                   'best weight loss clinics in albuquerque',
+                   'best elder law attorneys in albuquerque',
+                   'best house cleaners in albuquerque',
+                   'best garage door repair albuquerque',
+                   'best painters albuquerque',
+                   'best funeral homes in albuquerque',
+                   'best computer repair in albuquerque',
+                   'best locksmith in albuquerque',
+                   'best home inspectors in albuquerque',
+                   'best rated junk removal in albuquerque',
+                   'best window replacement companies albuquerque',
+                   'best flooring companies albuquerque',
+                   'best mortgage lenders in albuquerque',
+                   'best commercial cleaning companies albuquerque',
+                   'best concrete contractors albuquerque',
+                   'best foundation repair in albuquerque',
+                   'best stucco contractors albuquerque',
+                   'best bathroom remodelers in albuquerque',
+                   'best kitchen remodelers in albuquerque',
+                   'best countertop installers in albuquerque',
+                   'best air duct cleaning in albuquerque',
+                   'best insulation companies in albuquerque',
+                   'best deck builders in albuquerque',
+                   'best interior designers in albuquerque',
+                   'best pool builders in albuquerque',
+                   'best drywall contractors in albuquerque',
+                   'best boxing gyms in albuquerque',
+                   'best jiu jitsu albuquerque']
 
 # ---------------------------------------------------------------- helpers
 def slugify(keyword: str) -> str:
@@ -1343,6 +1455,7 @@ def page_shell(title, description, slug_path, body_html, extra_head=""):
 <link rel="stylesheet" href="/assets/style.css?v={CSS_HASH}">
 <link rel="icon" type="image/png" sizes="32x32" href="https://pub-dc669bd1e6bf4574818b6df3ec05b0b1.r2.dev/favicon-32-v2.png">
 <link rel="apple-touch-icon" sizes="180x180" href="https://pub-dc669bd1e6bf4574818b6df3ec05b0b1.r2.dev/apple-touch-icon-180-v2.png">
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-3754629422589053" crossorigin="anonymous"></script>
 {extra_head}</head>
 <body>
 {nav()}
@@ -2300,6 +2413,9 @@ def write_agent_files():
     # roofers -> roofing in this generated file: writing only the two
     # .well-known rules here wiped them on every rebuild (found in the
     # 2026-12-18 bank dry run).
+    (OUT / "ads.txt").write_text(
+        "google.com, pub-3754629422589053, DIRECT, f08c47fec0942fa0\n",
+        encoding="utf-8")
     (OUT / "_redirects").write_text(
         "/.well-known/ard.json /404.html 404\n"
         "/.well-known/ai-catalog.json /404.html 404\n"
