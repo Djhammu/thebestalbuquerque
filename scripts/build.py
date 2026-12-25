@@ -1403,7 +1403,7 @@ FOOTER = f"""<footer class="site-footer">
 <div class="footer-inner">
 <div>
 <h3>The Best Albuquerque</h3>
-<p>Honest, review based rankings of the top 10 businesses in Albuquerque, New Mexico. Real ratings, real customer reviews, real photos. No paid placement, ever.</p>
+<p>Honest, review based rankings of the top 10 businesses in Albuquerque, New Mexico. Real ratings, real customer reviews, real photos. No paid placement, ever. The site carries advertising, and ads never influence our rankings.</p>
 <p>Questions or a business to suggest? Email us at <a href="mailto:{CONTACT_EMAIL}">{CONTACT_EMAIL}</a></p>
 </div>
 <div>
@@ -1442,8 +1442,40 @@ def how_we_rank_section():
 <p><a href="/how-we-rank/">Read the full method</a></p>
 </section>"""
 
-def page_shell(title, description, slug_path, body_html, extra_head=""):
+# AdSense: pages whose topic falls under the Google Publisher Restrictions
+# (sexual merchandise, recreational drugs, guns, alcohol sale, gambling
+# venues) carry no AdSense code at all. Restricted content may legally be
+# monetized with limited demand, but keeping the code off these pages is
+# the safest posture for site approval and costs little revenue.
+# https://support.google.com/adsense/answer/10437795
+ADSENSE_EXCLUDED_SLUGS = {
+    "best-adult-stores-in-albuquerque",
+    "best-marijuana-store-albuquerque",
+    "best-gun-stores-in-albuquerque",
+    "best-liquor-store-albuquerque",
+    "best-casino-in-albuquerque",
+    "best-bars-albuquerque",
+    "best-gay-bars-in-albuquerque",
+    "best-breweries-in-albuquerque",
+    "best-breweries-with-food-in-albuquerque",
+    "best-happy-hour-albuquerque",
+    "best-nightclub-in-albuquerque",
+    "best-winery-in-albuquerque",
+    "best-cocktail-bars-albuquerque",
+    "best-college-bars-in-albuquerque",
+    "best-dive-bars-in-albuquerque",
+    "best-hotel-bars-albuquerque",
+    "best-rooftop-bars-albuquerque",
+    "best-sports-bars-albuquerque",
+}
+ADSENSE_SCRIPT = ('<script async src="https://pagead2.googlesyndication.com/'
+                  'pagead/js/adsbygoogle.js?client=ca-pub-3754629422589053" '
+                  'crossorigin="anonymous"></script>\n')
+
+def page_shell(title, description, slug_path, body_html, extra_head="",
+               adsense=True):
     canon = f"{DOMAIN}/{slug_path}" if slug_path else DOMAIN + "/"
+    ads = ADSENSE_SCRIPT if adsense else ""
     return f"""<!DOCTYPE html>
 <html lang="en">
 <head>
@@ -1455,8 +1487,7 @@ def page_shell(title, description, slug_path, body_html, extra_head=""):
 <link rel="stylesheet" href="/assets/style.css?v={CSS_HASH}">
 <link rel="icon" type="image/png" sizes="32x32" href="https://pub-dc669bd1e6bf4574818b6df3ec05b0b1.r2.dev/favicon-32-v2.png">
 <link rel="apple-touch-icon" sizes="180x180" href="https://pub-dc669bd1e6bf4574818b6df3ec05b0b1.r2.dev/apple-touch-icon-180-v2.png">
-<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-3754629422589053" crossorigin="anonymous"></script>
-{extra_head}</head>
+{ads}{extra_head}</head>
 <body>
 {nav()}
 <main>
@@ -1975,7 +2006,8 @@ def keyword_page(k):
     if faqs:
         extra += "\n" + json_ld(faq_schema(faqs))
     return page_shell(f"{title} | {SITE_NAME}", desc, f"{k['slug']}/", body,
-                      extra_head=extra)
+                      extra_head=extra,
+                      adsense=k["slug"] not in ADSENSE_EXCLUDED_SLUGS)
 
 # ---------------------------------------------------------------- homepage
 def category_card(cat):
@@ -2219,6 +2251,7 @@ def about_page():
 <p>When you search for a dentist or a plumber, you mostly get ads, or lists that read like they were written by a machine. We wanted something better: a site that feels like a neighbor who already did the homework. Someone who read the reviews, checked the ratings, and can tell you plainly who is worth calling first.</p>
 <h2>How we stay independent</h2>
 <p>No business can pay to be ranked, and no business can pay to move up a list. The order comes from the data. If a list is short, we say so, and we say why. We would rather show you five solid, verified businesses than pad a list to ten with names we cannot stand behind.</p>
+<p>The site carries advertising to cover its costs. Advertisers have no say in our rankings, and we do not accept sponsored positions on any list.</p>
 <h2>Who this is for</h2>
 <p>Anyone who lives in Albuquerque, or is visiting, and wants a straight answer to a simple question: who is actually the best at this? If this site saves you one bad appointment or one disappointing dinner, it did its job.</p>
 <h2>Get in touch</h2>
@@ -2257,19 +2290,28 @@ def privacy_page():
     body = """<div class="wrap-narrow"><div class="page-head prose">
 <p class="crumbs"><a href="/">Home</a> &rsaquo; Privacy Policy</p>
 <h1>Privacy Policy</h1>
-<p class="lede">This site is a simple static website. We collect very little, and this page explains what that is.</p>
-<h2>What we collect</h2>
-<p>We do not run user accounts, and we do not ask you to sign in. The site itself does not set tracking cookies and does not collect your name, address, or browsing history. If you use the contact form, your email app sends us a message, and the only information we receive is what you choose to write in it.</p>
+<p class="lede">This page explains what information The Best Albuquerque collects, how advertising cookies work on this site, and the choices you have.</p>
+<h2>What we collect ourselves</h2>
+<p>We do not run user accounts, and we do not ask you to sign in. We do not collect your name, address, or browsing history ourselves. If you use the contact form, your own email app sends us a message, and the only information we receive is what you choose to write in it. We use that information only to reply to you.</p>
+<h2>Advertising and cookies</h2>
+<p>This site shows advertising through Google AdSense. Third party vendors, including Google, use cookies to serve ads based on your prior visits to this website or other websites. Google's use of advertising cookies enables it and its partners to serve ads to you based on your visit to this site and other sites on the Internet.</p>
+<p>Third parties may be placing and reading cookies on your browser, or using web beacons or IP addresses to collect information, as a result of ad serving on this website. Cookies and similar identifiers help Google and its partners measure ads, limit how often you see the same ad, and, where you allow it, personalize the ads you see.</p>
+<p>Other third party vendors and ad networks may also serve ads on this site through Google's advertising services, and their cookies may be used to serve ads here as well.</p>
+<h2>Your choices</h2>
+<p>You may opt out of personalized advertising by visiting <a href="https://www.google.com/settings/ads" rel="noopener">Google Ads Settings</a>. You can also opt out of some third party vendors' use of cookies for personalized advertising by visiting <a href="https://www.aboutads.info" rel="noopener">www.aboutads.info</a>. Most browsers also let you block or delete cookies in their settings, though some site features may work less well if you do.</p>
+<p>To learn more about how Google uses information from sites that use its services, see <a href="https://policies.google.com/technologies/partner-sites" rel="noopener">How Google uses data when you use our partners' sites or apps</a>.</p>
 <h2>Photos and business information</h2>
-<p>Business names, addresses, phone numbers, hours, ratings, reviews and photos on this site come from public listings and the businesses themselves. Photos shown on this site are hosted by us alongside our pages, from copies of photos the businesses or review sites published publicly.</p>
+<p>Business names, addresses, phone numbers, hours, ratings, reviews and photos on this site come from public listings and the businesses themselves. Photos shown on this site are hosted by us alongside our pages, from copies of photos the businesses or review sites published publicly. If you are a business owner and want a photo or listing corrected or removed, email us and we will act on it promptly.</p>
 <h2>Links to other sites</h2>
 <p>Our pages link out to business websites, Google, Yelp and other review sites. Those sites have their own privacy policies, and we are not responsible for how they handle your information once you leave our site.</p>
+<h2>Children</h2>
+<p>This site is written for a general adult audience choosing local businesses. It is not directed at children under 13, and we do not knowingly collect personal information from children.</p>
 <h2>Changes to this policy</h2>
 <p>If this policy changes, we will update this page and the date below.</p>
-<p>Last updated: November 2026. Questions? Email us at <a href="mailto:meetdjhammu@gmail.com">meetdjhammu@gmail.com</a>.</p>
+<p>Last updated: December 2026. Questions? Email us at <a href="mailto:meetdjhammu@gmail.com">meetdjhammu@gmail.com</a>.</p>
 </div></div>"""
     return page_shell(f"Privacy Policy | {SITE_NAME}",
-                      "Privacy policy for The Best Albuquerque. What information this site collects and how it is used.",
+                      "Privacy policy for The Best Albuquerque. How advertising cookies work on this site and the choices you have.",
                       "privacy-policy/", body)
 
 def terms_page():
@@ -2285,11 +2327,15 @@ def terms_page():
 <p>Ratings and review quotes on this site come from Google, Yelp and other public review sites, and we name the source wherever we can. Reviews are the opinions of the customers who wrote them, not ours.</p>
 <h2>No paid placement</h2>
 <p>No business can pay to appear on a list or to move up a ranking. If a business ever offers payment for placement, we turn it down.</p>
+<h2>Advertising</h2>
+<p>This site carries advertising served by Google AdSense and its partners. Ads are labeled by the ad network and are separate from our rankings. Advertisers do not influence which businesses we list or the order they appear in, and an ad appearing on a page is not an endorsement of the advertiser.</p>
+<h2>Copyright</h2>
+<p>Our rankings, write ups and site design are our own work. Business names and trademarks belong to their owners. Photos come from the businesses themselves or public listings, and short review quotes are credited to their source. If you believe something on this site infringes your copyright, email us with the page address and we will review and remove it promptly if the claim checks out.</p>
 <h2>Links to other sites</h2>
 <p>Pages on this site link to business websites and review platforms. We do not control those sites and are not responsible for their content, prices, or services.</p>
 <h2>Changes</h2>
 <p>We may update these terms from time to time. The date below shows the latest version.</p>
-<p>Last updated: November 2026. Questions? Email us at <a href="mailto:meetdjhammu@gmail.com">meetdjhammu@gmail.com</a>.</p>
+<p>Last updated: December 2026. Questions? Email us at <a href="mailto:meetdjhammu@gmail.com">meetdjhammu@gmail.com</a>.</p>
 </div></div>"""
     return page_shell(f"Terms of Service | {SITE_NAME}",
                       "Terms of service for The Best Albuquerque.",
@@ -2310,7 +2356,7 @@ def how_we_rank_page():
 <h2>Step 2: We read what people actually wrote</h2>
 <p>Star counts only tell part of the story, so we read the reviews. We look for the same praise and the same complaints coming up again and again. When we quote a customer, we name the source. When no direct quote was available, we say clearly that the note is a summary of what reviewers say, not a quote.</p>
 <h2>Step 3: We rank, and no one can pay to move up</h2>
-<p>The order comes from the formula above, nothing else. Businesses cannot pay for a better spot. There are no sponsored positions on any list, and no business gets a heads up before a list goes live.</p>
+<p>The order comes from the formula above, nothing else. Businesses cannot pay for a better spot. There are no sponsored positions on any list, and no business gets a heads up before a list goes live. The site carries advertising, and ads never change a score or a position.</p>
 <h2>When a list is short</h2>
 <p>Sometimes a category only has a few businesses with enough verified review data to rank honestly. When that happens, we publish a shorter list and say so on the page, instead of padding it with businesses we cannot stand behind.</p>
 <h2>Photos</h2>
@@ -2344,7 +2390,7 @@ def write_llms_txt():
         f"> {SITE_NAME} is an independent directory of the best businesses "
         f"in Albuquerque, New Mexico. It publishes hand researched top 10 "
         f"lists built from real ratings and real customer reviews, with one "
-        f"real photo per business. No ads, no paid placements. "
+        f"real photo per business. No paid placements; advertising never influences rankings. "
         f"{len(keywords)} top 10 lists, {TOTAL_BUSINESSES} businesses reviewed. "
         f"Updated {UPDATED}."
     )
@@ -2408,7 +2454,8 @@ def write_agent_files():
 </div></div>"""
     write_page("404.html", page_shell(f"Page Not Found | {SITE_NAME}",
                "The page you were looking for does not exist on The Best Albuquerque.",
-               "", body, extra_head='<meta name="robots" content="noindex">'))
+               "", body, extra_head='<meta name="robots" content="noindex">',
+               adsense=False))
     # Keep the 301s for the 7 duplicate pages deleted 2026-12-03 plus
     # roofers -> roofing in this generated file: writing only the two
     # .well-known rules here wiped them on every rebuild (found in the
