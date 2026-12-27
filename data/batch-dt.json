@@ -1,0 +1,4439 @@
+[
+ {
+  "keyword": "best grocery store in albuquerque",
+  "slug": "best-grocery-store-in-albuquerque",
+  "cat": "Shopping and Gifts",
+  "ratings_pulled": "google",
+  "businesses": [
+   {
+    "address": "2200 Uptown Loop NE, Albuquerque, NM 87110",
+    "best_for": "Specialty foods and easy weeknight meals",
+    "doctor": null,
+    "hours": null,
+    "image_url": null,
+    "insurance_accepted": null,
+    "languages": null,
+    "license_warning": null,
+    "limited_reviews": false,
+    "name": "Trader Joe's",
+    "phone": null,
+    "price_range": null,
+    "rank": 1,
+    "rating": 4.6,
+    "review_count": 3604,
+    "review_source": "Google",
+    "reviews": [
+     {
+      "source": "Google",
+      "summary": true,
+      "text": "Google reviewers give Trader Joe's 4.6 stars across 3,604 reviews."
+     }
+    ],
+    "services": [
+     "Frozen meals",
+     "Snacks",
+     "Wine and beer",
+     "Fresh produce",
+     "Flowers",
+     "Seasonal items"
+    ],
+    "specialty": "Specialty grocery store",
+    "website": "https://www.traderjoes.com/",
+    "why_it_ranks": "Google reviewers give Trader Joe's 4.6 stars across 3,604 reviews.",
+    "years_experience": null
+   },
+   {
+    "address": "88 Louisiana Blvd SE, Albuquerque, NM 87108",
+    "best_for": "International foods from around the world",
+    "doctor": null,
+    "hours": "Mon-Sun 9:00 AM-6:00 PM",
+    "image_url": null,
+    "insurance_accepted": null,
+    "languages": null,
+    "license_warning": null,
+    "limited_reviews": false,
+    "name": "Talin Market",
+    "phone": "(505) 268-0206",
+    "price_range": null,
+    "rank": 2,
+    "rating": 4.4,
+    "review_count": 4182,
+    "review_source": "Google",
+    "reviews": [
+     {
+      "source": "Google",
+      "summary": true,
+      "text": "Google reviewers give Talin Market 4.4 stars across 4,182 reviews."
+     }
+    ],
+    "services": [
+     "Asian groceries",
+     "International foods",
+     "Fresh seafood",
+     "Produce",
+     "Noodles and rice",
+     "Specialty ingredients"
+    ],
+    "specialty": "International grocery store",
+    "website": "https://www.talinmarket.com/",
+    "why_it_ranks": "Google reviewers give Talin Market 4.4 stars across 4,182 reviews.",
+    "years_experience": null
+   },
+   {
+    "address": "2100 Carlisle Blvd NE, Albuquerque, NM 87110",
+    "best_for": "Organic groceries and prepared foods",
+    "doctor": null,
+    "hours": null,
+    "image_url": "https://m.media-amazon.com/images/S/assets.wholefoodsmarket.com/content/b5/68/d0e7dfed477d8afdb7234aeaab11/wfm-og-homepage-rectangle.png",
+    "insurance_accepted": null,
+    "languages": null,
+    "license_warning": null,
+    "limited_reviews": false,
+    "name": "Whole Foods Market",
+    "phone": null,
+    "price_range": null,
+    "rank": 3,
+    "rating": 4.3,
+    "review_count": 3459,
+    "review_source": "Google",
+    "reviews": [
+     {
+      "source": "Google",
+      "summary": true,
+      "text": "Google reviewers give Whole Foods Market 4.3 stars across 3,459 reviews."
+     }
+    ],
+    "services": [
+     "Organic produce",
+     "Prepared foods",
+     "Bakery",
+     "Meat and seafood",
+     "Cheese",
+     "Supplements"
+    ],
+    "specialty": "Natural and organic grocery store",
+    "website": "https://www.wholefoodsmarket.com/",
+    "why_it_ranks": "Google reviewers give Whole Foods Market 4.3 stars across 3,459 reviews.",
+    "years_experience": null
+   },
+   {
+    "address": "4950 Montgomery Blvd NE, Albuquerque, NM 87109",
+    "best_for": "A full weekly shop on Montgomery",
+    "doctor": null,
+    "hours": null,
+    "image_url": null,
+    "insurance_accepted": null,
+    "languages": null,
+    "license_warning": null,
+    "limited_reviews": false,
+    "name": "Albertsons Market",
+    "phone": null,
+    "price_range": null,
+    "rank": 4,
+    "rating": 4.2,
+    "review_count": 2550,
+    "review_source": "Google",
+    "reviews": [
+     {
+      "source": "Google",
+      "summary": true,
+      "text": "Google reviewers give Albertsons Market 4.2 stars across 2,550 reviews."
+     }
+    ],
+    "services": [
+     "Fresh produce",
+     "Bakery",
+     "Deli",
+     "Meat department",
+     "Pharmacy",
+     "Weekly deals"
+    ],
+    "specialty": "Full service supermarket",
+    "website": "https://www.albertsons.com/",
+    "why_it_ranks": "Google reviewers give Albertsons Market 4.2 stars across 2,550 reviews.",
+    "years_experience": null
+   },
+   {
+    "address": "5600 Coors Blvd NW, Albuquerque, NM 87120",
+    "best_for": "Fresh produce and natural foods",
+    "doctor": null,
+    "hours": null,
+    "image_url": "https://www.sprouts.com/wp-content/uploads/2024/02/Sprouts-Social-Fallback-Image_1200x630.jpg",
+    "insurance_accepted": null,
+    "languages": null,
+    "license_warning": null,
+    "limited_reviews": false,
+    "name": "Sprouts Farmers Market",
+    "phone": null,
+    "price_range": null,
+    "rank": 5,
+    "rating": 4.5,
+    "review_count": 1208,
+    "review_source": "Google",
+    "reviews": [
+     {
+      "source": "Google",
+      "summary": true,
+      "text": "Google reviewers give Sprouts Farmers Market 4.5 stars across 1,208 reviews."
+     }
+    ],
+    "services": [
+     "Fresh produce",
+     "Bulk foods",
+     "Vitamins",
+     "Deli",
+     "Meat and seafood",
+     "Plant based foods"
+    ],
+    "specialty": "Natural grocery store",
+    "website": "https://www.sprouts.com/",
+    "why_it_ranks": "Google reviewers give Sprouts Farmers Market 4.5 stars across 1,208 reviews.",
+    "years_experience": null
+   },
+   {
+    "address": "205 Silver Ave SW Ste A, Albuquerque, NM 87102",
+    "best_for": "Downtown groceries and hot deli food",
+    "doctor": null,
+    "hours": "Mon-Sun 7:00 AM-9:00 PM",
+    "image_url": null,
+    "insurance_accepted": null,
+    "languages": null,
+    "license_warning": null,
+    "limited_reviews": false,
+    "name": "Silver Street Market",
+    "phone": "(505) 924-2800",
+    "price_range": null,
+    "rank": 6,
+    "rating": 4.4,
+    "review_count": 1361,
+    "review_source": "Google",
+    "reviews": [
+     {
+      "source": "Google",
+      "summary": true,
+      "text": "Google reviewers give Silver Street Market 4.4 stars across 1,361 reviews."
+     }
+    ],
+    "services": [
+     "Deli",
+     "Hot food",
+     "Fresh produce",
+     "Bakery",
+     "Meat department",
+     "Local products"
+    ],
+    "specialty": "Locally owned grocery store",
+    "website": "https://www.silverstreetmarket.com/",
+    "why_it_ranks": "Google reviewers give Silver Street Market 4.4 stars across 1,361 reviews.",
+    "years_experience": null
+   },
+   {
+    "address": "701 11th St NW, Albuquerque, NM 87102",
+    "best_for": "Downtown value and everyday basics",
+    "doctor": null,
+    "hours": null,
+    "image_url": null,
+    "insurance_accepted": null,
+    "languages": null,
+    "license_warning": null,
+    "limited_reviews": false,
+    "name": "Lowe's Corner Market",
+    "phone": null,
+    "price_range": null,
+    "rank": 7,
+    "rating": 4.2,
+    "review_count": 1607,
+    "review_source": "Google",
+    "reviews": [
+     {
+      "source": "Google",
+      "summary": true,
+      "text": "Google reviewers give Lowe's Corner Market 4.2 stars across 1,607 reviews."
+     }
+    ],
+    "services": [
+     "Fresh produce",
+     "Meat department",
+     "Bakery",
+     "Deli",
+     "Pantry staples",
+     "Weekly specials"
+    ],
+    "specialty": "Neighborhood grocery store",
+    "website": null,
+    "why_it_ranks": "Google reviewers give Lowe's Corner Market 4.2 stars across 1,607 reviews.",
+    "years_experience": null
+   },
+   {
+    "address": "4701 4th St NW, Albuquerque, NM 87107",
+    "best_for": "Budget shopping on 4th Street",
+    "doctor": null,
+    "hours": null,
+    "image_url": null,
+    "insurance_accepted": null,
+    "languages": null,
+    "license_warning": null,
+    "limited_reviews": false,
+    "name": "Food King",
+    "phone": null,
+    "price_range": null,
+    "rank": 8,
+    "rating": 4.2,
+    "review_count": 1166,
+    "review_source": "Google",
+    "reviews": [
+     {
+      "source": "Google",
+      "summary": true,
+      "text": "Google reviewers give Food King 4.2 stars across 1,166 reviews."
+     }
+    ],
+    "services": [
+     "Fresh produce",
+     "Meat department",
+     "Bakery",
+     "Pantry staples",
+     "Weekly deals",
+     "Family packs"
+    ],
+    "specialty": "Family owned grocery store",
+    "website": null,
+    "why_it_ranks": "Google reviewers give Food King 4.2 stars across 1,166 reviews.",
+    "years_experience": null
+   },
+   {
+    "address": "8301 Golf Course Rd NW, Albuquerque, NM 87120",
+    "best_for": "Rewards, fuel points and one stop shopping",
+    "doctor": null,
+    "hours": null,
+    "image_url": null,
+    "insurance_accepted": null,
+    "languages": null,
+    "license_warning": null,
+    "limited_reviews": false,
+    "name": "Smith's",
+    "phone": null,
+    "price_range": null,
+    "rank": 9,
+    "rating": 4.2,
+    "review_count": 1128,
+    "review_source": "Google",
+    "reviews": [
+     {
+      "source": "Google",
+      "summary": true,
+      "text": "Google reviewers give Smith's 4.2 stars across 1,128 reviews."
+     }
+    ],
+    "services": [
+     "Pharmacy",
+     "Fuel center",
+     "Bakery",
+     "Deli",
+     "Fresh produce",
+     "Rewards program"
+    ],
+    "specialty": "Full service supermarket",
+    "website": "https://www.smithsfoodanddrug.com/",
+    "why_it_ranks": "Google reviewers give Smith's 4.2 stars across 1,128 reviews.",
+    "years_experience": null
+   },
+   {
+    "address": "3500 Central Ave SE, Albuquerque, NM 87106",
+    "best_for": "Local produce and community owned shopping",
+    "doctor": null,
+    "hours": "Mon-Sun 7:00 AM-9:00 PM",
+    "image_url": "https://lamontanita.coop/wp-content/uploads/2026/11/hero-.webp",
+    "insurance_accepted": null,
+    "languages": null,
+    "license_warning": null,
+    "limited_reviews": false,
+    "name": "La Montañita Food Co-op",
+    "phone": "(505) 265-4631",
+    "price_range": null,
+    "rank": 10,
+    "rating": 4.5,
+    "review_count": 448,
+    "review_source": "Google",
+    "reviews": [
+     {
+      "source": "Google",
+      "summary": true,
+      "text": "Google reviewers give La Montañita Food Co-op 4.5 stars across 448 reviews."
+     }
+    ],
+    "services": [
+     "Local produce",
+     "Organic foods",
+     "Bulk foods",
+     "Deli",
+     "Bakery",
+     "Natural body care"
+    ],
+    "specialty": "Community owned food co-op",
+    "website": "https://lamontanita.coop/",
+    "why_it_ranks": "Google reviewers give La Montañita Food Co-op 4.5 stars across 448 reviews.",
+    "years_experience": null
+   }
+  ]
+ },
+ {
+  "keyword": "best liquor store albuquerque",
+  "slug": "best-liquor-store-albuquerque",
+  "cat": "Shopping and Gifts",
+  "ratings_pulled": "google",
+  "businesses": [
+   {
+    "address": "6701 Uptown Blvd NE, Albuquerque, NM 87110",
+    "best_for": "Huge selection and sharp prices",
+    "doctor": null,
+    "hours": "Mon-Sat 9:00 AM-10:00 PM, Sun 9:00 AM-9:00 PM",
+    "image_url": null,
+    "insurance_accepted": null,
+    "languages": null,
+    "license_warning": null,
+    "limited_reviews": false,
+    "name": "Total Wine & More",
+    "phone": "(505) 830-2080",
+    "price_range": null,
+    "rank": 1,
+    "rating": 4.6,
+    "review_count": 4051,
+    "review_source": "Google",
+    "reviews": [
+     {
+      "source": "Google",
+      "summary": true,
+      "text": "Google reviewers give Total Wine & More 4.6 stars across 4,051 reviews."
+     }
+    ],
+    "services": [
+     "Wine",
+     "Spirits",
+     "Craft beer",
+     "Cigars",
+     "Gift items",
+     "Online ordering"
+    ],
+    "specialty": "Wine, beer and spirits store",
+    "website": "https://www.totalwine.com/",
+    "why_it_ranks": "Google reviewers give Total Wine & More 4.6 stars across 4,051 reviews.",
+    "years_experience": null
+   },
+   {
+    "address": "3512 Lomas Blvd NE, Albuquerque, NM 87106",
+    "best_for": "Curated bottles and expert advice",
+    "doctor": null,
+    "hours": "Mon-Sat 10:00 AM-7:00 PM, Sun 12:00 PM-6:00 PM",
+    "image_url": "http://jubilationabq.wpengine.com/wp-content/uploads/2018/07/Jubilation_SocialShare.jpg",
+    "insurance_accepted": null,
+    "languages": null,
+    "license_warning": null,
+    "limited_reviews": false,
+    "name": "Jubilation Wine & Spirits",
+    "phone": "(505) 255-4404",
+    "price_range": null,
+    "rank": 2,
+    "rating": 4.6,
+    "review_count": 910,
+    "review_source": "Google",
+    "reviews": [
+     {
+      "source": "Google",
+      "summary": true,
+      "text": "Google reviewers give Jubilation Wine & Spirits 4.6 stars across 910 reviews."
+     }
+    ],
+    "services": [
+     "Fine wine",
+     "Small batch spirits",
+     "Craft beer",
+     "Barrel picks",
+     "Gift advice",
+     "Local favorites"
+    ],
+    "specialty": "Independent wine and spirits store",
+    "website": "http://www.jubilationwines.com/",
+    "why_it_ranks": "Google reviewers give Jubilation Wine & Spirits 4.6 stars across 910 reviews.",
+    "years_experience": null
+   },
+   {
+    "address": "6531 Paradise Blvd NW, Albuquerque, NM 87114",
+    "best_for": "West side selection and a tap room",
+    "doctor": null,
+    "hours": "Mon-Thu 10:00 AM-9:00 PM, Fri-Sat 10:00 AM-10:00 PM, Sun 12:00 PM-9:00 PM",
+    "image_url": null,
+    "insurance_accepted": null,
+    "languages": null,
+    "license_warning": null,
+    "limited_reviews": false,
+    "name": "Paradise Liquors",
+    "phone": "(505) 897-0088",
+    "price_range": null,
+    "rank": 3,
+    "rating": 4.5,
+    "review_count": 516,
+    "review_source": "Google",
+    "reviews": [
+     {
+      "source": "Google",
+      "summary": true,
+      "text": "Google reviewers give Paradise Liquors 4.5 stars across 516 reviews."
+     }
+    ],
+    "services": [
+     "Wine",
+     "Craft beer",
+     "Spirits",
+     "Tap room",
+     "Local beer",
+     "Gift items"
+    ],
+    "specialty": "Liquor store and tap room",
+    "website": "https://www.paradiseliquorsnm.com/",
+    "why_it_ranks": "Google reviewers give Paradise Liquors 4.5 stars across 516 reviews.",
+    "years_experience": null
+   },
+   {
+    "address": "1401 Valencia Dr SE, Albuquerque, NM 87108",
+    "best_for": "Late hours and discount prices",
+    "doctor": null,
+    "hours": "Mon-Sun 9:00 AM-12:00 AM",
+    "image_url": null,
+    "insurance_accepted": null,
+    "languages": null,
+    "license_warning": null,
+    "limited_reviews": false,
+    "name": "The Bird of Paradise Discount Liquors",
+    "phone": "(505) 268-1424",
+    "price_range": null,
+    "rank": 4,
+    "rating": 4.3,
+    "review_count": 597,
+    "review_source": "Google",
+    "reviews": [
+     {
+      "source": "Google",
+      "summary": true,
+      "text": "Google reviewers give The Bird of Paradise Discount Liquors 4.3 stars across 597 reviews."
+     }
+    ],
+    "services": [
+     "Wine",
+     "Beer",
+     "Spirits",
+     "Discount deals",
+     "Late hours"
+    ],
+    "specialty": "Discount liquor store",
+    "website": null,
+    "why_it_ranks": "Google reviewers give The Bird of Paradise Discount Liquors 4.3 stars across 597 reviews.",
+    "years_experience": null
+   },
+   {
+    "address": "801 Yale Blvd SE, Albuquerque, NM 87106",
+    "best_for": "Discount bottles near the university",
+    "doctor": null,
+    "hours": "Mon-Sat 9:00 AM-9:00 PM, Sun 11:00 AM-4:00 PM",
+    "image_url": null,
+    "insurance_accepted": null,
+    "languages": null,
+    "license_warning": null,
+    "limited_reviews": false,
+    "name": "Quarters Discount Liquors",
+    "phone": "(505) 247-8579",
+    "price_range": null,
+    "rank": 5,
+    "rating": 4.4,
+    "review_count": 502,
+    "review_source": "Google",
+    "reviews": [
+     {
+      "source": "Google",
+      "summary": true,
+      "text": "Google reviewers give Quarters Discount Liquors 4.4 stars across 502 reviews."
+     }
+    ],
+    "services": [
+     "Wine",
+     "Beer",
+     "Spirits",
+     "Discount deals",
+     "Party supplies"
+    ],
+    "specialty": "Discount liquor store",
+    "website": null,
+    "why_it_ranks": "Google reviewers give Quarters Discount Liquors 4.4 stars across 502 reviews.",
+    "years_experience": null
+   },
+   {
+    "address": "6124 4th St NW, Los Ranchos de Albuquerque, NM 87107",
+    "best_for": "A local chain with everyday low prices",
+    "doctor": null,
+    "hours": "Mon-Thu 10:00 AM-8:00 PM, Fri-Sat 10:00 AM-9:00 PM, Sun 10:00 AM-7:00 PM",
+    "image_url": null,
+    "insurance_accepted": null,
+    "languages": null,
+    "license_warning": null,
+    "limited_reviews": false,
+    "name": "Kelly Liquors",
+    "phone": "(505) 828-1133",
+    "price_range": null,
+    "rank": 6,
+    "rating": 4.4,
+    "review_count": 283,
+    "review_source": "Google",
+    "reviews": [
+     {
+      "source": "Google",
+      "summary": true,
+      "text": "Google reviewers give Kelly Liquors 4.4 stars across 283 reviews."
+     }
+    ],
+    "services": [
+     "Wine",
+     "Beer",
+     "Spirits",
+     "Kegs",
+     "Tastings",
+     "Party supplies"
+    ],
+    "specialty": "Local liquor store chain",
+    "website": null,
+    "why_it_ranks": "Google reviewers give Kelly Liquors 4.4 stars across 283 reviews.",
+    "years_experience": null
+   },
+   {
+    "address": "2425 Isleta Blvd SW, Albuquerque, NM 87105",
+    "best_for": "Package liquor and groceries in the South Valley",
+    "doctor": null,
+    "hours": "Sun-Thu 9:00 AM-10:00 PM, Fri-Sat 9:00 AM-11:00 PM",
+    "image_url": null,
+    "insurance_accepted": null,
+    "languages": null,
+    "license_warning": null,
+    "limited_reviews": false,
+    "name": "Mike's Place",
+    "phone": "(505) 877-5802",
+    "price_range": null,
+    "rank": 7,
+    "rating": 4.4,
+    "review_count": 209,
+    "review_source": "Google",
+    "reviews": [
+     {
+      "source": "Google",
+      "summary": true,
+      "text": "Google reviewers give Mike's Place 4.4 stars across 209 reviews."
+     }
+    ],
+    "services": [
+     "Package liquor",
+     "Beer",
+     "Wine",
+     "Groceries",
+     "Convenience items"
+    ],
+    "specialty": "Package liquor and grocery store",
+    "website": null,
+    "why_it_ranks": "Google reviewers give Mike's Place 4.4 stars across 209 reviews.",
+    "years_experience": null
+   },
+   {
+    "address": "1649 Bridge Blvd SW, Albuquerque, NM 87105",
+    "best_for": "South Valley bottles on Bridge Boulevard",
+    "doctor": null,
+    "hours": "Mon-Thu 10:00 AM-8:00 PM, Fri-Sat 10:00 AM-9:00 PM, Sun 11:00 AM-8:00 PM",
+    "image_url": null,
+    "insurance_accepted": null,
+    "languages": null,
+    "license_warning": null,
+    "limited_reviews": false,
+    "name": "Casa Liquors",
+    "phone": "(505) 247-2525",
+    "price_range": null,
+    "rank": 8,
+    "rating": 4.2,
+    "review_count": 207,
+    "review_source": "Google",
+    "reviews": [
+     {
+      "source": "Google",
+      "summary": true,
+      "text": "Google reviewers give Casa Liquors 4.2 stars across 207 reviews."
+     }
+    ],
+    "services": [
+     "Wine",
+     "Beer",
+     "Spirits",
+     "Cocktail lounge",
+     "Local favorites"
+    ],
+    "specialty": "Neighborhood liquor store",
+    "website": null,
+    "why_it_ranks": "Google reviewers give Casa Liquors 4.2 stars across 207 reviews.",
+    "years_experience": null
+   },
+   {
+    "address": "622 Central Ave SW, Albuquerque, NM 87102",
+    "best_for": "Downtown bottles in a historic theater",
+    "doctor": null,
+    "hours": "Mon-Sun 11:00 AM-10:00 PM",
+    "image_url": "https://elreyliquors.com/img/store1.jpg",
+    "insurance_accepted": null,
+    "languages": null,
+    "license_warning": null,
+    "limited_reviews": false,
+    "name": "El Rey Liquors",
+    "phone": "(505) 582-2693",
+    "price_range": null,
+    "rank": 9,
+    "rating": 4.2,
+    "review_count": 134,
+    "review_source": "Google",
+    "reviews": [
+     {
+      "source": "Google",
+      "summary": true,
+      "text": "Google reviewers give El Rey Liquors 4.2 stars across 134 reviews."
+     }
+    ],
+    "services": [
+     "Local craft beer",
+     "Imported wine",
+     "Spirits",
+     "Canned cocktails",
+     "Event services"
+    ],
+    "specialty": "Downtown liquor store",
+    "website": "https://www.elreyliquors.com/",
+    "why_it_ranks": "Google reviewers give El Rey Liquors 4.2 stars across 134 reviews.",
+    "years_experience": null
+   },
+   {
+    "address": "913 San Pedro Dr SE, Albuquerque, NM 87108",
+    "best_for": "Neighborhood liquor and groceries on San Pedro",
+    "doctor": null,
+    "hours": "Sun-Thu 9:00 AM-10:00 PM, Fri-Sat 9:00 AM-11:00 PM",
+    "image_url": null,
+    "insurance_accepted": null,
+    "languages": null,
+    "license_warning": null,
+    "limited_reviews": false,
+    "name": "Damacio's Grocery & Liquor",
+    "phone": "(505) 256-9396",
+    "price_range": null,
+    "rank": 10,
+    "rating": 4.3,
+    "review_count": 110,
+    "review_source": "Google",
+    "reviews": [
+     {
+      "source": "Google",
+      "summary": true,
+      "text": "Google reviewers give Damacio's Grocery & Liquor 4.3 stars across 110 reviews."
+     }
+    ],
+    "services": [
+     "Liquor",
+     "Beer",
+     "Groceries",
+     "Convenience items",
+     "Financial services"
+    ],
+    "specialty": "Grocery and liquor store",
+    "website": null,
+    "why_it_ranks": "Google reviewers give Damacio's Grocery & Liquor 4.3 stars across 110 reviews.",
+    "years_experience": null
+   }
+  ]
+ },
+ {
+  "keyword": "best marijuana store albuquerque",
+  "slug": "best-marijuana-store-albuquerque",
+  "cat": "Shopping and Gifts",
+  "ratings_pulled": "google",
+  "businesses": [
+   {
+    "address": "3500 Menaul Blvd NE Ste 6, Albuquerque, NM 87107",
+    "best_for": "Medical and recreational shopping in Midtown",
+    "doctor": null,
+    "hours": "Mon-Sun 10:00 AM-8:00 PM",
+    "image_url": "https://www.oasiscannabisnm.com/images/seasons/holidays/og.jpg",
+    "insurance_accepted": null,
+    "languages": null,
+    "license_warning": null,
+    "limited_reviews": false,
+    "name": "Oasis Cannabis Dispensary",
+    "phone": "(505) 312-7973",
+    "price_range": null,
+    "rank": 1,
+    "rating": 4.9,
+    "review_count": 3794,
+    "review_source": "Google",
+    "reviews": [
+     {
+      "source": "Google",
+      "summary": true,
+      "text": "Google reviewers give Oasis Cannabis Dispensary 4.9 stars across 3,794 reviews."
+     }
+    ],
+    "services": [
+     "Flower",
+     "Edibles",
+     "Vapes",
+     "Concentrates",
+     "Online ordering",
+     "Medical and recreational"
+    ],
+    "specialty": "Cannabis dispensary",
+    "website": "https://www.oasiscannabisnm.com/",
+    "why_it_ranks": "Google reviewers give Oasis Cannabis Dispensary 4.9 stars across 3,794 reviews.",
+    "years_experience": null
+   },
+   {
+    "address": "4000 Menaul Blvd NE Ste F, Albuquerque, NM 87110",
+    "best_for": "Long hours and a large Menaul store",
+    "doctor": null,
+    "hours": "Mon-Sun 8:00 AM-10:00 PM",
+    "image_url": "https://purlifenm.com/wp-content/uploads/2026/12/PurLife-Winter-Banner-1.jpg",
+    "insurance_accepted": null,
+    "languages": null,
+    "license_warning": null,
+    "limited_reviews": false,
+    "name": "PurLife Dispensary",
+    "phone": "(505) 548-3248",
+    "price_range": null,
+    "rank": 2,
+    "rating": 4.7,
+    "review_count": 2365,
+    "review_source": "Google",
+    "reviews": [
+     {
+      "source": "Google",
+      "summary": true,
+      "text": "Google reviewers give PurLife Dispensary 4.7 stars across 2,365 reviews."
+     }
+    ],
+    "services": [
+     "Flower",
+     "Edibles",
+     "Vapes",
+     "Concentrates",
+     "Medical and recreational",
+     "Daily deals"
+    ],
+    "specialty": "Cannabis dispensary",
+    "website": "https://purlifenm.com/",
+    "why_it_ranks": "Google reviewers give PurLife Dispensary 4.7 stars across 2,365 reviews.",
+    "years_experience": null
+   },
+   {
+    "address": "904 Broadway Blvd NE, Albuquerque, NM 87102",
+    "best_for": "A perfect rating on Broadway",
+    "doctor": null,
+    "hours": "Mon-Sat 8:00 AM-8:00 PM, Sun 10:00 AM-6:00 PM",
+    "image_url": "https://static.wixstatic.com/media/867a2b_f635937f831a45478c6f88e4ae31098f~mv2.jpg/v1/fill/w_197,h_288,al_c,q_80,usm_0.66_1.00_0.01,blur_2,enc_avif,quality_auto/867a2b_f635937f831a45478c6f88e4ae31098f~mv2.jpg",
+    "insurance_accepted": null,
+    "languages": null,
+    "license_warning": null,
+    "limited_reviews": false,
+    "name": "Happy Dispensary",
+    "phone": "(505) 200-0053",
+    "price_range": null,
+    "rank": 3,
+    "rating": 5.0,
+    "review_count": 1414,
+    "review_source": "Google",
+    "reviews": [
+     {
+      "source": "Google",
+      "summary": true,
+      "text": "Google reviewers give Happy Dispensary 5.0 stars across 1,414 reviews."
+     }
+    ],
+    "services": [
+     "Flower",
+     "Edibles",
+     "Vapes",
+     "Concentrates",
+     "Medical and recreational"
+    ],
+    "specialty": "Cannabis dispensary",
+    "website": "https://www.ismokehappy.com/",
+    "why_it_ranks": "Google reviewers give Happy Dispensary 5.0 stars across 1,414 reviews.",
+    "years_experience": null
+   },
+   {
+    "address": "7301 San Antonio Dr NE, Albuquerque, NM 87109",
+    "best_for": "Family owned and pesticide free",
+    "doctor": null,
+    "hours": "Mon-Sun 9:00 AM-8:00 PM",
+    "image_url": "https://images.verdescannabis.com/cdn-cgi/image/width=1200,quality=75,fit=scale-down,format=auto,onerror=redirect/site/854ec42f7a465444b616221acccf9a99.jpg",
+    "insurance_accepted": null,
+    "languages": null,
+    "license_warning": null,
+    "limited_reviews": false,
+    "name": "Verdes Cannabis",
+    "phone": "(505) 280-2814",
+    "price_range": null,
+    "rank": 4,
+    "rating": 4.7,
+    "review_count": 1528,
+    "review_source": "Google",
+    "reviews": [
+     {
+      "source": "Google",
+      "summary": true,
+      "text": "Google reviewers give Verdes Cannabis 4.7 stars across 1,528 reviews."
+     }
+    ],
+    "services": [
+     "Flower",
+     "Vapes",
+     "Edibles",
+     "Topicals",
+     "Medical and recreational",
+     "Family owned"
+    ],
+    "specialty": "Cannabis dispensary",
+    "website": "https://verdescannabis.com/albuquerque-heights-dispensary/",
+    "why_it_ranks": "Google reviewers give Verdes Cannabis 4.7 stars across 1,528 reviews.",
+    "years_experience": null
+   },
+   {
+    "address": "2201 Louisiana Blvd NE Ste E, Albuquerque, NM 87110",
+    "best_for": "Late hours in Uptown",
+    "doctor": null,
+    "hours": "Mon-Sat 8:00 AM-11:00 PM, Sun 8:00 AM-10:00 PM",
+    "image_url": null,
+    "insurance_accepted": null,
+    "languages": null,
+    "license_warning": null,
+    "limited_reviews": false,
+    "name": "Everest Cannabis Co.",
+    "phone": "(505) 872-6150",
+    "price_range": null,
+    "rank": 5,
+    "rating": 4.8,
+    "review_count": 1072,
+    "review_source": "Google",
+    "reviews": [
+     {
+      "source": "Google",
+      "summary": true,
+      "text": "Google reviewers give Everest Cannabis Co. 4.8 stars across 1,072 reviews."
+     }
+    ],
+    "services": [
+     "Flower",
+     "Edibles",
+     "Vapes",
+     "Rewards program",
+     "Medical and recreational",
+     "Free parking"
+    ],
+    "specialty": "Cannabis dispensary",
+    "website": "https://everestnm.com/stores/uptown-dispensary",
+    "why_it_ranks": "Google reviewers give Everest Cannabis Co. 4.8 stars across 1,072 reviews.",
+    "years_experience": null
+   },
+   {
+    "address": "4414 Menaul Blvd NE Ste 1, Albuquerque, NM 87110",
+    "best_for": "A trusted New Mexico name in Midtown",
+    "doctor": null,
+    "hours": "Mon-Sun 8:00 AM-10:00 PM",
+    "image_url": "https://rgreenleaf.com/images/site/r-greenleaf-flower.webp",
+    "insurance_accepted": null,
+    "languages": null,
+    "license_warning": null,
+    "limited_reviews": false,
+    "name": "R.Greenleaf",
+    "phone": "(505) 217-9086",
+    "price_range": null,
+    "rank": 6,
+    "rating": 4.5,
+    "review_count": 1183,
+    "review_source": "Google",
+    "reviews": [
+     {
+      "source": "Google",
+      "summary": true,
+      "text": "Google reviewers give R.Greenleaf 4.5 stars across 1,183 reviews."
+     }
+    ],
+    "services": [
+     "Flower",
+     "Edibles",
+     "Vapes",
+     "Concentrates",
+     "Medical and recreational"
+    ],
+    "specialty": "Cannabis dispensary",
+    "website": "https://rgreenleaf.com/",
+    "why_it_ranks": "Google reviewers give R.Greenleaf 4.5 stars across 1,183 reviews.",
+    "years_experience": null
+   },
+   {
+    "address": "1514 Coors Blvd NW Ste B, Albuquerque, NM 87121",
+    "best_for": "Strong reviews on the west side",
+    "doctor": null,
+    "hours": null,
+    "image_url": null,
+    "insurance_accepted": null,
+    "languages": null,
+    "license_warning": null,
+    "limited_reviews": false,
+    "name": "Prohibition 37",
+    "phone": null,
+    "price_range": null,
+    "rank": 7,
+    "rating": 4.9,
+    "review_count": 449,
+    "review_source": "Google",
+    "reviews": [
+     {
+      "source": "Google",
+      "summary": true,
+      "text": "Google reviewers give Prohibition 37 4.9 stars across 449 reviews."
+     }
+    ],
+    "services": [
+     "Flower",
+     "Edibles",
+     "Vapes",
+     "Medical and recreational"
+    ],
+    "specialty": "Cannabis dispensary",
+    "website": null,
+    "why_it_ranks": "Google reviewers give Prohibition 37 4.9 stars across 449 reviews.",
+    "years_experience": null
+   },
+   {
+    "address": "2601 Louisiana Blvd NE, Albuquerque, NM 87110",
+    "best_for": "Craft focus on Louisiana",
+    "doctor": null,
+    "hours": "Mon-Sun 8:00 AM-10:00 PM",
+    "image_url": "https://albuquerquecraftcannabis.com/assets/heros/abq-cannabis.webp",
+    "insurance_accepted": null,
+    "languages": null,
+    "license_warning": null,
+    "limited_reviews": false,
+    "name": "Albuquerque Craft Cannabis",
+    "phone": "(505) 554-1991",
+    "price_range": null,
+    "rank": 8,
+    "rating": 4.8,
+    "review_count": 493,
+    "review_source": "Google",
+    "reviews": [
+     {
+      "source": "Google",
+      "summary": true,
+      "text": "Google reviewers give Albuquerque Craft Cannabis 4.8 stars across 493 reviews."
+     }
+    ],
+    "services": [
+     "Flower",
+     "Edibles",
+     "Vapes",
+     "Concentrates",
+     "Medical and recreational"
+    ],
+    "specialty": "Cannabis dispensary",
+    "website": "https://albuquerquecraftcannabis.com/",
+    "why_it_ranks": "Google reviewers give Albuquerque Craft Cannabis 4.8 stars across 493 reviews.",
+    "years_experience": null
+   },
+   {
+    "address": "3504 Montgomery Blvd NE, Albuquerque, NM 87107",
+    "best_for": "Buy one get one deals and midnight closing",
+    "doctor": null,
+    "hours": "Mon-Sun 6:00 AM-12:00 AM",
+    "image_url": null,
+    "insurance_accepted": null,
+    "languages": null,
+    "license_warning": null,
+    "limited_reviews": false,
+    "name": "BOGO Dispensary",
+    "phone": "(505) 249-4985",
+    "price_range": null,
+    "rank": 9,
+    "rating": 4.7,
+    "review_count": 539,
+    "review_source": "Google",
+    "reviews": [
+     {
+      "source": "Google",
+      "summary": true,
+      "text": "Google reviewers give BOGO Dispensary 4.7 stars across 539 reviews."
+     }
+    ],
+    "services": [
+     "Flower",
+     "Edibles",
+     "Vapes",
+     "Daily deals",
+     "Medical and recreational",
+     "Late hours"
+    ],
+    "specialty": "Cannabis dispensary",
+    "website": "https://www.bogocannabis.com/",
+    "why_it_ranks": "Google reviewers give BOGO Dispensary 4.7 stars across 539 reviews.",
+    "years_experience": null
+   },
+   {
+    "address": "100 Coors Blvd NW, Albuquerque, NM 87121",
+    "best_for": "South Valley access on Coors",
+    "doctor": null,
+    "hours": null,
+    "image_url": null,
+    "insurance_accepted": null,
+    "languages": null,
+    "license_warning": null,
+    "limited_reviews": false,
+    "name": "Ultra Health",
+    "phone": null,
+    "price_range": null,
+    "rank": 10,
+    "rating": 4.3,
+    "review_count": 224,
+    "review_source": "Google",
+    "reviews": [
+     {
+      "source": "Google",
+      "summary": true,
+      "text": "Google reviewers give Ultra Health 4.3 stars across 224 reviews."
+     }
+    ],
+    "services": [
+     "Flower",
+     "Edibles",
+     "Vapes",
+     "Medical and recreational"
+    ],
+    "specialty": "Cannabis dispensary",
+    "website": null,
+    "why_it_ranks": "Google reviewers give Ultra Health 4.3 stars across 224 reviews.",
+    "years_experience": null
+   }
+  ]
+ },
+ {
+  "keyword": "best gun stores in albuquerque",
+  "slug": "best-gun-stores-in-albuquerque",
+  "cat": "Shopping and Gifts",
+  "ratings_pulled": "google",
+  "businesses": [
+   {
+    "address": "11215 Central Ave NE, Albuquerque, NM 87123",
+    "best_for": "Handguns, long guns and CCW training",
+    "doctor": null,
+    "hours": "Mon-Fri 10 AM-6 PM; Sat 10 AM-5 PM",
+    "image_url": null,
+    "insurance_accepted": null,
+    "languages": null,
+    "license_warning": null,
+    "limited_reviews": false,
+    "name": "Omni Tactical",
+    "phone": "(505) 508-5830",
+    "price_range": null,
+    "rank": 1,
+    "rating": 4.6,
+    "review_count": 541,
+    "review_source": "Google",
+    "reviews": [
+     {
+      "source": "Google",
+      "summary": true,
+      "text": "Google reviewers give Omni Tactical 4.6 stars across 541 reviews."
+     }
+    ],
+    "services": [
+     "Handguns",
+     "Long guns",
+     "CCW classes",
+     "Holsters",
+     "Optics",
+     "Ammunition"
+    ],
+    "specialty": "Gun store",
+    "website": "https://www.omnitacticalusa.com",
+    "why_it_ranks": "Omni Tactical ranks here with 4.6 stars across 541 Google reviews, the strongest score on this list.",
+    "years_experience": null
+   },
+   {
+    "address": "4340 Cutler Ave NE, Albuquerque, NM 87110",
+    "best_for": "Shopping and shooting under one roof",
+    "doctor": null,
+    "hours": null,
+    "image_url": "https://www.americanosports.com/wp-content/uploads/2026/10/calibers.jpg",
+    "insurance_accepted": null,
+    "languages": null,
+    "license_warning": null,
+    "limited_reviews": false,
+    "name": "Calibers",
+    "phone": "(505) 800-5103",
+    "price_range": null,
+    "rank": 2,
+    "rating": 4.3,
+    "review_count": 792,
+    "review_source": "Google",
+    "reviews": [
+     {
+      "source": "Google",
+      "summary": true,
+      "text": "Google reviewers give Calibers 4.3 stars across 792 reviews."
+     }
+    ],
+    "services": [
+     "Firearms",
+     "Ammunition",
+     "Indoor range",
+     "Training classes",
+     "Accessories",
+     "FFL transfers"
+    ],
+    "specialty": "Gun store and shooting range",
+    "website": "https://calibersusa.com",
+    "why_it_ranks": "Calibers ranks here with 4.3 stars across 792 Google reviews.",
+    "years_experience": null
+   },
+   {
+    "address": "6301 Riverside Plaza Ln NW Ste 3, Albuquerque, NM 87120",
+    "best_for": "A west side shop with transfer friendly pricing",
+    "doctor": null,
+    "hours": null,
+    "image_url": "https://i0.wp.com/abqguns.com/wp-content/uploads/20744-scaled.jpeg?resize=768%2C401&ssl=1",
+    "insurance_accepted": null,
+    "languages": null,
+    "license_warning": null,
+    "limited_reviews": false,
+    "name": "ABQ Guns",
+    "phone": "(505) 899-1144",
+    "price_range": null,
+    "rank": 3,
+    "rating": 4.3,
+    "review_count": 448,
+    "review_source": "Google",
+    "reviews": [
+     {
+      "source": "Google",
+      "summary": true,
+      "text": "Google reviewers give ABQ Guns 4.3 stars across 448 reviews."
+     }
+    ],
+    "services": [
+     "Firearms",
+     "Ammunition",
+     "FFL transfers",
+     "NFA items",
+     "Accessories"
+    ],
+    "specialty": "Gun store",
+    "website": "https://abqguns.com",
+    "why_it_ranks": "ABQ Guns ranks here with 4.3 stars across 448 Google reviews.",
+    "years_experience": null
+   },
+   {
+    "address": "2615 Coors Blvd SW, Albuquerque, NM 87121",
+    "best_for": "Tactical gear and suppressor shopping",
+    "doctor": null,
+    "hours": "Mon-Fri 10 AM-6 PM; Sat 10 AM-5 PM",
+    "image_url": null,
+    "insurance_accepted": null,
+    "languages": null,
+    "license_warning": null,
+    "limited_reviews": false,
+    "name": "BMC Tactical",
+    "phone": "(505) 877-5357",
+    "price_range": null,
+    "rank": 4,
+    "rating": 4.6,
+    "review_count": 273,
+    "review_source": "Google",
+    "reviews": [
+     {
+      "source": "Google",
+      "summary": true,
+      "text": "Google reviewers give BMC Tactical 4.6 stars across 273 reviews."
+     }
+    ],
+    "services": [
+     "Firearms",
+     "Suppressors",
+     "Tactical gear",
+     "Ammunition",
+     "FFL transfers",
+     "CCW classes"
+    ],
+    "specialty": "Gun store",
+    "website": "https://bmctactical.com",
+    "why_it_ranks": "BMC Tactical ranks here with 4.6 stars across 273 Google reviews.",
+    "years_experience": null
+   },
+   {
+    "address": "11200 Montgomery Blvd NE Ste 9, Albuquerque, NM 87111",
+    "best_for": "Veteran owned service and gunsmithing",
+    "doctor": null,
+    "hours": "Mon-Sat 10 AM-6 PM",
+    "image_url": "https://static.wixstatic.com/media/de47c2_ad8d4fd9516944068354e4648049a48c~mv2.jpg/v1/fill/w_980,h_735,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/de47c2_ad8d4fd9516944068354e4648049a48c~mv2.jpg",
+    "insurance_accepted": null,
+    "languages": null,
+    "license_warning": null,
+    "limited_reviews": false,
+    "name": "Right To Bear Arms",
+    "phone": "(505) 200-9747",
+    "price_range": null,
+    "rank": 5,
+    "rating": 4.6,
+    "review_count": 261,
+    "review_source": "Google",
+    "reviews": [
+     {
+      "source": "Google",
+      "summary": true,
+      "text": "Google reviewers give Right To Bear Arms 4.6 stars across 261 reviews."
+     }
+    ],
+    "services": [
+     "Firearms",
+     "Ammunition",
+     "Gunsmithing",
+     "CCW classes",
+     "FFL transfers",
+     "Optics"
+    ],
+    "specialty": "Gun store",
+    "website": "https://www.righttobeararmsnm.com",
+    "why_it_ranks": "Right To Bear Arms ranks here with 4.6 stars across 261 Google reviews.",
+    "years_experience": null
+   },
+   {
+    "address": "7600 Menaul Blvd NE, Albuquerque, NM 87110",
+    "best_for": "Repairs and appraisals from a gunsmith",
+    "doctor": null,
+    "hours": "Tue-Fri 9 AM-5 PM; Sat 9 AM-3 PM",
+    "image_url": null,
+    "insurance_accepted": null,
+    "languages": null,
+    "license_warning": null,
+    "limited_reviews": false,
+    "name": "Charlie's Gunsmithing",
+    "phone": "(505) 293-5290",
+    "price_range": null,
+    "rank": 6,
+    "rating": 4.2,
+    "review_count": 278,
+    "review_source": "Google",
+    "reviews": [
+     {
+      "source": "Google",
+      "summary": true,
+      "text": "Google reviewers give Charlie's Gunsmithing 4.2 stars across 278 reviews."
+     }
+    ],
+    "services": [
+     "Gunsmithing",
+     "Firearms",
+     "Gun appraisals",
+     "Fishing gear",
+     "Cases"
+    ],
+    "specialty": "Gunsmith and gun store",
+    "website": null,
+    "why_it_ranks": "Charlie's Gunsmithing ranks here with 4.2 stars across 278 Google reviews.",
+    "years_experience": null
+   },
+   {
+    "address": "4418 Central Ave SE, Albuquerque, NM 87108",
+    "best_for": "Browsing a long running Central Avenue shop",
+    "doctor": null,
+    "hours": "Mon-Fri 10 AM-4 PM",
+    "image_url": null,
+    "insurance_accepted": null,
+    "languages": null,
+    "license_warning": null,
+    "limited_reviews": false,
+    "name": "Ron Peterson Firearms",
+    "phone": "(505) 260-4790",
+    "price_range": null,
+    "rank": 7,
+    "rating": 3.9,
+    "review_count": 244,
+    "review_source": "Google",
+    "reviews": [
+     {
+      "source": "Google",
+      "summary": true,
+      "text": "Google reviewers give Ron Peterson Firearms 3.9 stars across 244 reviews."
+     }
+    ],
+    "services": [
+     "Firearms",
+     "Ammunition",
+     "Accessories",
+     "Online sales"
+    ],
+    "specialty": "Gun store",
+    "website": "https://www.ronpetersonfirearms.com",
+    "why_it_ranks": "Ron Peterson Firearms ranks here with 3.9 stars across 244 Google reviews.",
+    "years_experience": null
+   },
+   {
+    "address": "8000 Paseo Del Norte NE Ste C6, Albuquerque, NM 87122",
+    "best_for": "A small family shop in the far northeast",
+    "doctor": null,
+    "hours": "Tue-Wed 10 AM-5 PM; Thu-Sat 10 AM-6 PM",
+    "image_url": null,
+    "insurance_accepted": null,
+    "languages": null,
+    "license_warning": null,
+    "limited_reviews": false,
+    "name": "Integrity Arms",
+    "phone": "(505) 821-6863",
+    "price_range": null,
+    "rank": 8,
+    "rating": 4.9,
+    "review_count": 70,
+    "review_source": "Google",
+    "reviews": [
+     {
+      "source": "Google",
+      "summary": true,
+      "text": "Google reviewers give Integrity Arms 4.9 stars across 70 reviews."
+     }
+    ],
+    "services": [
+     "Firearms",
+     "Ammunition",
+     "Accessories",
+     "FFL transfers"
+    ],
+    "specialty": "Gun store",
+    "website": "https://integrityfirearmsabq.net",
+    "why_it_ranks": "Integrity Arms ranks here with 4.9 stars across 70 Google reviews.",
+    "years_experience": null
+   },
+   {
+    "address": "9812 Cochiti Rd SE Ste A, Albuquerque, NM 87123",
+    "best_for": "Custom rifle work and accuracy builds",
+    "doctor": null,
+    "hours": null,
+    "image_url": "https://cdn.prod.website-files.com/67ea64a02575ee887c0fbbb7/6a1c4b9f32022b8d7a40ff91_6a1c4b9ec00e26d706a16fa7_score-high-gunsmithing-profile.webp",
+    "insurance_accepted": null,
+    "languages": null,
+    "license_warning": null,
+    "limited_reviews": false,
+    "name": "Score High Gunsmithing",
+    "phone": "(505) 292-5532",
+    "price_range": null,
+    "rank": 9,
+    "rating": 4.8,
+    "review_count": 32,
+    "review_source": "Google",
+    "reviews": [
+     {
+      "source": "Google",
+      "summary": true,
+      "text": "Google reviewers give Score High Gunsmithing 4.8 stars across 32 reviews."
+     }
+    ],
+    "services": [
+     "Custom rifles",
+     "Barrel work",
+     "Cerakote",
+     "Gunsmithing",
+     "FFL transfers"
+    ],
+    "specialty": "Custom gunsmith",
+    "website": "https://scorehi.com",
+    "why_it_ranks": "Score High Gunsmithing ranks here with 4.8 stars across 32 Google reviews.",
+    "years_experience": null
+   },
+   {
+    "address": "4310 Paseo Del Norte NE Ste A, Albuquerque, NM 87113",
+    "best_for": "A small Paseo del Norte dealer",
+    "doctor": null,
+    "hours": null,
+    "image_url": "https://lh5.googleusercontent.com/p/AF1QipNcVC9rigd6p9Ylq_Ti_G7DVm4XewZhO8TDd2Qx=w480-h240-k-no",
+    "insurance_accepted": null,
+    "languages": null,
+    "license_warning": null,
+    "limited_reviews": false,
+    "name": "Global Arms",
+    "phone": "(505) 888-7575",
+    "price_range": null,
+    "rank": 10,
+    "rating": 4.8,
+    "review_count": 23,
+    "review_source": "Google",
+    "reviews": [
+     {
+      "source": "Google",
+      "summary": true,
+      "text": "Google reviewers give Global Arms 4.8 stars across 23 reviews."
+     }
+    ],
+    "services": [
+     "Firearms",
+     "Ammunition",
+     "FFL transfers"
+    ],
+    "specialty": "Gun store",
+    "website": null,
+    "why_it_ranks": "Global Arms ranks here with 4.8 stars across 23 Google reviews.",
+    "years_experience": null
+   }
+  ]
+ },
+ {
+  "keyword": "best garden centers in albuquerque",
+  "slug": "best-garden-centers-in-albuquerque",
+  "cat": "Shopping and Gifts",
+  "ratings_pulled": "google",
+  "businesses": [
+   {
+    "address": "1051 San Mateo Blvd SE, Albuquerque, NM 87108",
+    "best_for": "Hydroponics and indoor growing supplies",
+    "doctor": null,
+    "hours": null,
+    "image_url": "https://cdn3.localdatacdn.com/nm/albuquerque/5070277/original/QuTUshjQfO.jpg",
+    "insurance_accepted": null,
+    "languages": null,
+    "license_warning": null,
+    "limited_reviews": false,
+    "name": "AHL Garden Supply",
+    "phone": "(505) 255-3677",
+    "price_range": null,
+    "rank": 1,
+    "rating": 4.9,
+    "review_count": 420,
+    "review_source": "Google",
+    "reviews": [
+     {
+      "source": "Google",
+      "summary": true,
+      "text": "Google reviewers give AHL Garden Supply 4.9 stars across 420 reviews."
+     }
+    ],
+    "services": [
+     "Hydroponics",
+     "Grow lights",
+     "Nutrients",
+     "Soil",
+     "Garden supplies"
+    ],
+    "specialty": "Garden supply store",
+    "website": null,
+    "why_it_ranks": "AHL Garden Supply ranks here with 4.9 stars across 420 Google reviews.",
+    "years_experience": null
+   },
+   {
+    "address": "5801 Lomas Blvd NE, Albuquerque, NM 87110",
+    "best_for": "A neighborhood nursery on Lomas",
+    "doctor": null,
+    "hours": null,
+    "image_url": "https://cdn10.localdatacdn.com/nm/albuquerque/5091577/original/J3XvERO5dG.jpeg",
+    "insurance_accepted": null,
+    "languages": null,
+    "license_warning": null,
+    "limited_reviews": false,
+    "name": "Rehm's Nursery and Garden Center",
+    "phone": "(505) 266-5978",
+    "price_range": null,
+    "rank": 2,
+    "rating": 4.6,
+    "review_count": 440,
+    "review_source": "Google",
+    "reviews": [
+     {
+      "source": "Google",
+      "summary": true,
+      "text": "Google reviewers give Rehm's Nursery and Garden Center 4.6 stars across 440 reviews."
+     }
+    ],
+    "services": [
+     "Perennials",
+     "Xeriscape plants",
+     "Fruit trees",
+     "Pottery",
+     "Soil",
+     "Natural pest control"
+    ],
+    "specialty": "Nursery and garden center",
+    "website": "https://www.rehmsnurserynm.com",
+    "why_it_ranks": "Rehm's Nursery and Garden Center ranks here with 4.6 stars across 440 Google reviews.",
+    "years_experience": null
+   },
+   {
+    "address": "501 Osuna Rd NE, Albuquerque, NM 87113",
+    "best_for": "A big greenhouse and plant advice",
+    "doctor": null,
+    "hours": "Daily 9 AM-5 PM",
+    "image_url": "https://enthusiasticaboutlife.com/wp-content/uploads/2024/06/osuna-nurseryIMG_7304-1024x768.jpeg",
+    "insurance_accepted": null,
+    "languages": null,
+    "license_warning": null,
+    "limited_reviews": false,
+    "name": "Osuna Nursery",
+    "phone": "(505) 345-6644",
+    "price_range": null,
+    "rank": 3,
+    "rating": 4.2,
+    "review_count": 622,
+    "review_source": "Google",
+    "reviews": [
+     {
+      "source": "Google",
+      "summary": true,
+      "text": "Google reviewers give Osuna Nursery 4.2 stars across 622 reviews."
+     }
+    ],
+    "services": [
+     "Greenhouse plants",
+     "Roses",
+     "Fruit trees",
+     "Native plants",
+     "Fountains",
+     "Delivery",
+     "Planting service"
+    ],
+    "specialty": "Nursery and garden center",
+    "website": "https://osunanursery.com",
+    "why_it_ranks": "Osuna Nursery ranks here with 4.2 stars across 622 Google reviews.",
+    "years_experience": null
+   },
+   {
+    "address": "101 Alameda Blvd NW, Albuquerque, NM 87114",
+    "best_for": "Trees, sod and desert friendly plants",
+    "doctor": null,
+    "hours": "Mon-Sat 9 AM-5 PM; Sun 11 AM-5 PM",
+    "image_url": "https://jericho-content.nyc3.cdn.digitaloceanspaces.com/2026May21/yard-1822.jpg",
+    "insurance_accepted": null,
+    "languages": null,
+    "license_warning": null,
+    "limited_reviews": false,
+    "name": "Jericho Nursery",
+    "phone": "(505) 899-7555",
+    "price_range": null,
+    "rank": 4,
+    "rating": 4.4,
+    "review_count": 365,
+    "review_source": "Google",
+    "reviews": [
+     {
+      "source": "Google",
+      "summary": true,
+      "text": "Google reviewers give Jericho Nursery 4.4 stars across 365 reviews."
+     }
+    ],
+    "services": [
+     "Trees",
+     "Perennials",
+     "Annuals",
+     "Sod",
+     "Pottery",
+     "Delivery",
+     "Planting service"
+    ],
+    "specialty": "Nursery and garden center",
+    "website": "https://www.jerichonursery.com",
+    "why_it_ranks": "Jericho Nursery ranks here with 4.4 stars across 365 Google reviews.",
+    "years_experience": null
+   },
+   {
+    "address": "250 El Pueblo Rd NE, Albuquerque, NM 87113",
+    "best_for": "A huge wholesale style nursery with club pricing",
+    "doctor": null,
+    "hours": "Mon-Fri 7 AM-4:30 PM; Sat 8 AM-4 PM",
+    "image_url": null,
+    "insurance_accepted": null,
+    "languages": null,
+    "license_warning": null,
+    "limited_reviews": false,
+    "name": "Plant World",
+    "phone": "(505) 898-9627",
+    "price_range": null,
+    "rank": 5,
+    "rating": 4.4,
+    "review_count": 361,
+    "review_source": "Google",
+    "reviews": [
+     {
+      "source": "Google",
+      "summary": true,
+      "text": "Google reviewers give Plant World 4.4 stars across 361 reviews."
+     }
+    ],
+    "services": [
+     "Trees",
+     "Shrubs",
+     "Perennials",
+     "Pottery",
+     "Fountains",
+     "Landscape materials"
+    ],
+    "specialty": "Nursery and garden center",
+    "website": "https://plantworldinc.com",
+    "why_it_ranks": "Plant World ranks here with 4.4 stars across 361 Google reviews.",
+    "years_experience": null
+   },
+   {
+    "address": "6400 San Mateo Blvd NE, Albuquerque, NM 87109",
+    "best_for": "Plants plus pots and home decor",
+    "doctor": null,
+    "hours": null,
+    "image_url": null,
+    "insurance_accepted": null,
+    "languages": null,
+    "license_warning": null,
+    "limited_reviews": false,
+    "name": "Jackalope Albuquerque",
+    "phone": "(505) 349-0955",
+    "price_range": null,
+    "rank": 6,
+    "rating": 4.6,
+    "review_count": 270,
+    "review_source": "Google",
+    "reviews": [
+     {
+      "source": "Google",
+      "summary": true,
+      "text": "Google reviewers give Jackalope Albuquerque 4.6 stars across 270 reviews."
+     }
+    ],
+    "services": [
+     "Annuals",
+     "Perennials",
+     "Shrubs",
+     "Succulents",
+     "Pottery",
+     "Home decor"
+    ],
+    "specialty": "Home and garden store",
+    "website": null,
+    "why_it_ranks": "Jackalope Albuquerque ranks here with 4.6 stars across 270 Google reviews.",
+    "years_experience": null
+   },
+   {
+    "address": "1800 Candelaria Rd NW, Albuquerque, NM 87107",
+    "best_for": "Ponds, koi and aquatic plants",
+    "doctor": null,
+    "hours": "Mon-Sat 9 AM-5 PM",
+    "image_url": null,
+    "insurance_accepted": null,
+    "languages": null,
+    "license_warning": null,
+    "limited_reviews": false,
+    "name": "Albuquerque Water Gardens & Nursery",
+    "phone": "(505) 246-8278",
+    "price_range": null,
+    "rank": 7,
+    "rating": 4.7,
+    "review_count": 176,
+    "review_source": "Google",
+    "reviews": [
+     {
+      "source": "Google",
+      "summary": true,
+      "text": "Google reviewers give Albuquerque Water Gardens & Nursery 4.7 stars across 176 reviews."
+     }
+    ],
+    "services": [
+     "Aquatic plants",
+     "Pond supplies",
+     "Koi",
+     "Perennials",
+     "Trees and shrubs",
+     "Pond consultation"
+    ],
+    "specialty": "Water garden nursery",
+    "website": "https://www.albuquerquewatergardens.com",
+    "why_it_ranks": "Albuquerque Water Gardens & Nursery ranks here with 4.7 stars across 176 Google reviews.",
+    "years_experience": null
+   },
+   {
+    "address": "9515 4th St NW, Albuquerque, NM 87114",
+    "best_for": "Vegetable starts and seasonal color",
+    "doctor": null,
+    "hours": "Daily 9 AM-5 PM",
+    "image_url": "https://cdn2.localdatacdn.com/nm/albuquerque/5091627/original/H5FGV1ovIW.jpg",
+    "insurance_accepted": null,
+    "languages": null,
+    "license_warning": null,
+    "limited_reviews": false,
+    "name": "Alameda Greenhouse",
+    "phone": "(505) 898-3562",
+    "price_range": null,
+    "rank": 8,
+    "rating": 4.5,
+    "review_count": 221,
+    "review_source": "Google",
+    "reviews": [
+     {
+      "source": "Google",
+      "summary": true,
+      "text": "Google reviewers give Alameda Greenhouse 4.5 stars across 221 reviews."
+     }
+    ],
+    "services": [
+     "Annuals",
+     "Perennials",
+     "Houseplants",
+     "Vegetable starts",
+     "Trees",
+     "Poinsettias"
+    ],
+    "specialty": "Greenhouse and nursery",
+    "website": "https://alamedagreenhouseabq.com",
+    "why_it_ranks": "Alameda Greenhouse ranks here with 4.5 stars across 221 Google reviews.",
+    "years_experience": null
+   },
+   {
+    "address": "6680 4th St NW, Albuquerque, NM 87107",
+    "best_for": "Native plants and native seed",
+    "doctor": null,
+    "hours": "Thu to Sat 9 AM to 3 PM",
+    "image_url": null,
+    "insurance_accepted": null,
+    "languages": null,
+    "license_warning": null,
+    "limited_reviews": false,
+    "name": "Plants of the Southwest",
+    "phone": "(505) 344-8830",
+    "price_range": null,
+    "rank": 9,
+    "rating": 4.5,
+    "review_count": 141,
+    "review_source": "Google",
+    "reviews": [
+     {
+      "source": "Google",
+      "summary": true,
+      "text": "Google reviewers give Plants of the Southwest 4.5 stars across 141 reviews."
+     }
+    ],
+    "services": [
+     "Native plants",
+     "Native seed",
+     "Cactus",
+     "Yucca",
+     "Penstemon"
+    ],
+    "specialty": "Native plant nursery",
+    "website": "https://plantsofthesouthwest.com",
+    "why_it_ranks": "Plants of the Southwest ranks here with 4.5 stars across 141 Google reviews.",
+    "years_experience": null
+   },
+   {
+    "address": "2015 Gun Club Rd SW, Albuquerque, NM 87105",
+    "best_for": "Roses and spring plants in the South Valley",
+    "doctor": null,
+    "hours": "Mon-Sat 8:30 AM-6 PM; Sun 12 PM-5 PM",
+    "image_url": null,
+    "insurance_accepted": null,
+    "languages": null,
+    "license_warning": null,
+    "limited_reviews": false,
+    "name": "Agra Greenhouses",
+    "phone": "(505) 877-5440",
+    "price_range": null,
+    "rank": 10,
+    "rating": 4.8,
+    "review_count": 81,
+    "review_source": "Google",
+    "reviews": [
+     {
+      "source": "Google",
+      "summary": true,
+      "text": "Google reviewers give Agra Greenhouses 4.8 stars across 81 reviews."
+     }
+    ],
+    "services": [
+     "Roses",
+     "Annuals",
+     "Fruit trees",
+     "Vegetables",
+     "Succulents"
+    ],
+    "specialty": "Seasonal greenhouse",
+    "website": "https://agragreenhouses.com",
+    "why_it_ranks": "Agra Greenhouses ranks here with 4.8 stars across 81 Google reviews.",
+    "years_experience": null
+   }
+  ]
+ },
+ {
+  "keyword": "best sporting goods stores in albuquerque",
+  "slug": "best-sporting-goods-stores-in-albuquerque",
+  "cat": "Shopping and Gifts",
+  "ratings_pulled": "google",
+  "businesses": [
+   {
+    "address": "5151 Lang Ave NE, Albuquerque, NM 87109",
+    "best_for": "A very large hunting and fishing store",
+    "doctor": null,
+    "hours": "Mon-Sat 9 AM-9 PM; Sun 10 AM-7 PM",
+    "image_url": null,
+    "insurance_accepted": null,
+    "languages": null,
+    "license_warning": null,
+    "limited_reviews": false,
+    "name": "Bass Pro Shops",
+    "phone": "(505) 336-2700",
+    "price_range": null,
+    "rank": 1,
+    "rating": 4.2,
+    "review_count": 5316,
+    "review_source": "Google",
+    "reviews": [
+     {
+      "source": "Google",
+      "summary": true,
+      "text": "Google reviewers give Bass Pro Shops 4.2 stars across 5,316 reviews."
+     }
+    ],
+    "services": [
+     "Hunting",
+     "Fishing",
+     "Camping",
+     "Boating",
+     "Footwear",
+     "Archery range"
+    ],
+    "specialty": "Sporting goods store",
+    "website": "https://stores.basspro.com/us/nm/albuquerque/5151-lang-ave-ne.html",
+    "why_it_ranks": "Bass Pro Shops ranks here with 4.2 stars across 5,316 Google reviews.",
+    "years_experience": null
+   },
+   {
+    "address": "1450 Renaissance Blvd NE, Albuquerque, NM 87107",
+    "best_for": "Hunting, fishing and camping in one stop",
+    "doctor": null,
+    "hours": "Mon-Sat 9 AM-9 PM; Sun 9 AM-8 PM",
+    "image_url": null,
+    "insurance_accepted": null,
+    "languages": null,
+    "license_warning": null,
+    "limited_reviews": false,
+    "name": "Sportsman's Warehouse",
+    "phone": null,
+    "price_range": null,
+    "rank": 2,
+    "rating": 4.1,
+    "review_count": 2490,
+    "review_source": "Google",
+    "reviews": [
+     {
+      "source": "Google",
+      "summary": true,
+      "text": "Google reviewers give Sportsman's Warehouse 4.1 stars across 2,490 reviews."
+     }
+    ],
+    "services": [
+     "Hunting",
+     "Fishing",
+     "Camping",
+     "Firearms",
+     "Footwear",
+     "Apparel"
+    ],
+    "specialty": "Sporting goods store",
+    "website": null,
+    "why_it_ranks": "Sportsman's Warehouse ranks here with 4.1 stars across 2,490 Google reviews.",
+    "years_experience": null
+   },
+   {
+    "address": "1550 Mercantile Ave NE, Albuquerque, NM 87107",
+    "best_for": "Hiking, camping and climbing gear",
+    "doctor": null,
+    "hours": "Mon-Fri 10 AM-9 PM; Sat 9 AM-7 PM; Sun 10 AM-6 PM",
+    "image_url": "https://cdn3.localdatacdn.com/nm/albuquerque/2106852/original/CNw3YJqho8.jpg",
+    "insurance_accepted": null,
+    "languages": null,
+    "license_warning": null,
+    "limited_reviews": false,
+    "name": "REI",
+    "phone": "(505) 247-1191",
+    "price_range": null,
+    "rank": 3,
+    "rating": 4.5,
+    "review_count": 973,
+    "review_source": "Google",
+    "reviews": [
+     {
+      "source": "Google",
+      "summary": true,
+      "text": "Google reviewers give REI 4.5 stars across 973 reviews."
+     }
+    ],
+    "services": [
+     "Hiking",
+     "Camping",
+     "Climbing",
+     "Cycling",
+     "Ski gear",
+     "Bike shop",
+     "Rentals"
+    ],
+    "specialty": "Outdoor sporting goods store",
+    "website": "https://www.rei.com/stores/albuquerque",
+    "why_it_ranks": "REI ranks here with 4.5 stars across 973 Google reviews.",
+    "years_experience": null
+   },
+   {
+    "address": "2720 San Mateo Blvd NE, Albuquerque, NM 87110",
+    "best_for": "Value priced shoes and outdoor basics",
+    "doctor": null,
+    "hours": null,
+    "image_url": "https://cdn3.localdatacdn.com/nm/albuquerque/161178/original/bCPjcyINcT.jpg",
+    "insurance_accepted": null,
+    "languages": null,
+    "license_warning": null,
+    "limited_reviews": false,
+    "name": "Big 5 Sporting Goods",
+    "phone": "(505) 884-5026",
+    "price_range": null,
+    "rank": 4,
+    "rating": 4.1,
+    "review_count": 1545,
+    "review_source": "Google",
+    "reviews": [
+     {
+      "source": "Google",
+      "summary": true,
+      "text": "Google reviewers give Big 5 Sporting Goods 4.1 stars across 1,545 reviews."
+     }
+    ],
+    "services": [
+     "Footwear",
+     "Apparel",
+     "Fitness",
+     "Outdoor gear",
+     "Team sports"
+    ],
+    "specialty": "Sporting goods store",
+    "website": "https://www.big5sportinggoods.com/locations/nm/albuquerque/2720-san-mateo-blvd-ne-196.html",
+    "why_it_ranks": "Big 5 Sporting Goods ranks here with 4.1 stars across 1,545 Google reviews.",
+    "years_experience": null
+   },
+   {
+    "address": "6915 Montgomery Blvd NE, Albuquerque, NM 87109",
+    "best_for": "Local ski, snowboard and bike expertise",
+    "doctor": null,
+    "hours": "Mon-Fri 10 AM-7 PM; Sat 10 AM-6 PM; Sun 12 PM-5 PM",
+    "image_url": "https://lh3.googleusercontent.com/places/ANXAkqHe-0W6-MSR4d8qYxEP1FjKPDShYyzi4pe30yYvmx4q2XnVdNmR-wxNZKhRTdu7uc3raHw2yEcqpkWGI6APU_H9_EWZ_BeH2w=s1600-w480",
+    "insurance_accepted": null,
+    "languages": null,
+    "license_warning": null,
+    "limited_reviews": false,
+    "name": "Sport Systems",
+    "phone": "(505) 837-9400",
+    "price_range": null,
+    "rank": 5,
+    "rating": 4.5,
+    "review_count": 730,
+    "review_source": "Google",
+    "reviews": [
+     {
+      "source": "Google",
+      "summary": true,
+      "text": "Google reviewers give Sport Systems 4.5 stars across 730 reviews."
+     }
+    ],
+    "services": [
+     "Ski gear",
+     "Snowboards",
+     "Bikes",
+     "Rentals",
+     "Repairs",
+     "Running gear"
+    ],
+    "specialty": "Sporting goods store",
+    "website": "https://www.nmsportsystems.com",
+    "why_it_ranks": "Sport Systems ranks here with 4.5 stars across 730 Google reviews.",
+    "years_experience": null
+   },
+   {
+    "address": "2817 San Mateo Blvd NE, Albuquerque, NM 87110",
+    "best_for": "Running shoe fitting and gait analysis",
+    "doctor": null,
+    "hours": "Mon-Sat 10 AM-6 PM; Sun 12 PM-4 PM",
+    "image_url": "https://cdn.localdatacdn.com/nm/albuquerque/2883225/original/GgU4V7079b.jpg",
+    "insurance_accepted": null,
+    "languages": null,
+    "license_warning": null,
+    "limited_reviews": false,
+    "name": "Heart & Sole Sports",
+    "phone": "(505) 884-5300",
+    "price_range": null,
+    "rank": 6,
+    "rating": 4.8,
+    "review_count": 426,
+    "review_source": "Google",
+    "reviews": [
+     {
+      "source": "Google",
+      "summary": true,
+      "text": "Google reviewers give Heart & Sole Sports 4.8 stars across 426 reviews."
+     }
+    ],
+    "services": [
+     "Running shoes",
+     "Gait analysis",
+     "Shoe fitting",
+     "Walking shoes",
+     "Insoles"
+    ],
+    "specialty": "Running store",
+    "website": "https://heartandsolesports.net",
+    "why_it_ranks": "Heart & Sole Sports ranks here with 4.8 stars across 426 Google reviews.",
+    "years_experience": null
+   },
+   {
+    "address": "6600 Menaul Blvd NE Ste 2000-1, Albuquerque, NM 87110",
+    "best_for": "Team sports and fitness gear at Coronado",
+    "doctor": null,
+    "hours": "Mon-Sat 9 AM-9 PM; Sun 10 AM-7 PM",
+    "image_url": null,
+    "insurance_accepted": null,
+    "languages": null,
+    "license_warning": null,
+    "limited_reviews": false,
+    "name": "Dick's Sporting Goods",
+    "phone": "(505) 884-4415",
+    "price_range": null,
+    "rank": 7,
+    "rating": 3.9,
+    "review_count": 824,
+    "review_source": "Google",
+    "reviews": [
+     {
+      "source": "Google",
+      "summary": true,
+      "text": "Google reviewers give Dick's Sporting Goods 3.9 stars across 824 reviews."
+     }
+    ],
+    "services": [
+     "Team sports",
+     "Fitness",
+     "Golf",
+     "Footwear",
+     "Apparel",
+     "Fishing"
+    ],
+    "specialty": "Sporting goods store",
+    "website": "https://stores.dickssportinggoods.com/nm/albuquerque/1116/",
+    "why_it_ranks": "Dick's Sporting Goods ranks here with 3.9 stars across 824 Google reviews.",
+    "years_experience": null
+   },
+   {
+    "address": "7212 Menaul Blvd NE #300, Albuquerque, NM 87110",
+    "best_for": "Used gear and fitness equipment",
+    "doctor": null,
+    "hours": "Mon-Fri 10 AM-6 PM; Sat 9:30 AM-6 PM; Sun 12 PM-5 PM",
+    "image_url": "https://cdn10.localdatacdn.com/nm/albuquerque/2102232/original/sLt1gFF6tE.jpg",
+    "insurance_accepted": null,
+    "languages": null,
+    "license_warning": null,
+    "limited_reviews": false,
+    "name": "Play It Again Sports",
+    "phone": "(505) 881-0551",
+    "price_range": null,
+    "rank": 8,
+    "rating": 4.2,
+    "review_count": 356,
+    "review_source": "Google",
+    "reviews": [
+     {
+      "source": "Google",
+      "summary": true,
+      "text": "Google reviewers give Play It Again Sports 4.2 stars across 356 reviews."
+     }
+    ],
+    "services": [
+     "Used gear",
+     "Fitness equipment",
+     "Skate sharpening",
+     "Club regripping",
+     "Trade ins"
+    ],
+    "specialty": "Sporting goods store",
+    "website": "https://www.playitagainsportsalbuquerque.com",
+    "why_it_ranks": "Play It Again Sports ranks here with 4.2 stars across 356 Google reviews.",
+    "years_experience": null
+   },
+   {
+    "address": "5001 Montgomery Blvd NE Spc A40, Albuquerque, NM 87109",
+    "best_for": "Sneakers and athletic apparel",
+    "doctor": null,
+    "hours": null,
+    "image_url": null,
+    "insurance_accepted": null,
+    "languages": null,
+    "license_warning": null,
+    "limited_reviews": true,
+    "name": "Hibbett Sports",
+    "phone": "(505) 269-9144",
+    "price_range": null,
+    "rank": 9,
+    "rating": 2.0,
+    "review_count": 12,
+    "review_source": "Google",
+    "reviews": [
+     {
+      "source": "Google",
+      "summary": true,
+      "text": "Google reviewers give Hibbett Sports 2.0 stars across 12 reviews."
+     }
+    ],
+    "services": [
+     "Sneakers",
+     "Athletic apparel",
+     "Team sports",
+     "Fitness"
+    ],
+    "specialty": "Sporting goods store",
+    "website": null,
+    "why_it_ranks": "Hibbett Sports ranks here with 2.0 stars across 12 Google reviews, a weak score from a small sample.",
+    "years_experience": null
+   },
+   {
+    "address": "2318 Central Ave SE, Albuquerque, NM 87106",
+    "best_for": "Skateboards and skater owned advice",
+    "doctor": null,
+    "hours": "Mon to Fri 12pm to 6pm",
+    "image_url": "https://static.wixstatic.com/media/5a5a11_3ff9cca9f37249ecbadb7399935b6cb3~mv2_d_2726_1767_s_2.jpg",
+    "insurance_accepted": null,
+    "languages": null,
+    "license_warning": null,
+    "limited_reviews": true,
+    "name": "Silver Skate Shop",
+    "phone": "(505) 264-9839",
+    "price_range": null,
+    "rank": 10,
+    "rating": null,
+    "review_count": null,
+    "review_source": null,
+    "reviews": [],
+    "services": [
+     "Skateboards",
+     "Shoes and clothing",
+     "Local skater owned"
+    ],
+    "specialty": "Skate shop",
+    "website": "http://www.silverskateshop.com/",
+    "why_it_ranks": "Silver Skate Shop has no Google rating published in the sources we checked, so it sits below the rated stores until its figure is verified.",
+    "years_experience": null
+   }
+  ]
+ },
+ {
+  "keyword": "best bridal shop in albuquerque",
+  "slug": "best-bridal-shop-in-albuquerque",
+  "cat": "Shopping and Gifts",
+  "ratings_pulled": "google",
+  "businesses": [
+   {
+    "address": "2100 Louisiana Blvd NE Ste 416, Albuquerque, NM 87110",
+    "best_for": "A large selection with alterations in one stop",
+    "doctor": null,
+    "hours": null,
+    "image_url": "https://cdn.sanity.io/images/993d44or/production/fcf3ebc74236779712b01e24ec143afccd305c6a-2160x975.jpg?q=70&fit=max&auto=format&w=1440",
+    "insurance_accepted": null,
+    "languages": null,
+    "license_warning": null,
+    "limited_reviews": false,
+    "name": "David's Bridal",
+    "phone": "(505) 837-2800",
+    "price_range": null,
+    "rank": 1,
+    "rating": 4.6,
+    "review_count": 4170,
+    "review_source": "Google",
+    "reviews": [
+     {
+      "source": "Google",
+      "summary": true,
+      "text": "Google reviewers give David's Bridal 4.6 stars across 4,170 reviews."
+     }
+    ],
+    "services": [
+     "Wedding dresses",
+     "Bridesmaid dresses",
+     "Prom dresses",
+     "Alterations",
+     "Veils and accessories",
+     "Special occasion dresses"
+    ],
+    "specialty": "Bridal and formal wear store",
+    "website": "https://www.davidsbridal.com",
+    "why_it_ranks": "Google reviewers give David's Bridal 4.6 stars across 4,170 reviews, placing it at rank 1 by our rating and review volume formula.",
+    "years_experience": null
+   },
+   {
+    "address": "6121 Menaul Blvd NE Ste D, Albuquerque, NM 87110",
+    "best_for": "Patient styling that respects your budget",
+    "doctor": null,
+    "hours": "Mon and Thu to Fri 11 AM to 6 PM, Sat 10 AM to 6 PM, Sun 11:30 AM to 5:30 PM",
+    "image_url": null,
+    "insurance_accepted": null,
+    "languages": null,
+    "license_warning": null,
+    "limited_reviews": false,
+    "name": "Ann Matthews Bridal",
+    "phone": "(505) 890-3736",
+    "price_range": null,
+    "rank": 2,
+    "rating": 4.8,
+    "review_count": 2168,
+    "review_source": "Google",
+    "reviews": [
+     {
+      "source": "Google",
+      "summary": true,
+      "text": "Google reviewers give Ann Matthews Bridal 4.8 stars across 2,168 reviews."
+     }
+    ],
+    "services": [
+     "Designer wedding gowns",
+     "Off the rack dresses",
+     "Plus size gowns",
+     "Bridesmaid dresses",
+     "Alterations",
+     "Gown preservation"
+    ],
+    "specialty": "Bridal salon",
+    "website": "https://annmatthews.com",
+    "why_it_ranks": "Google reviewers give Ann Matthews Bridal 4.8 stars across 2,168 reviews, placing it at rank 2 by our rating and review volume formula.",
+    "years_experience": null
+   },
+   {
+    "address": "2105 Vista Oeste NW Ste B, Albuquerque, NM 87120",
+    "best_for": "Private appointments and a perfect Google rating",
+    "doctor": null,
+    "hours": "Open 6 days a week, closed Mondays",
+    "image_url": null,
+    "insurance_accepted": null,
+    "languages": [
+     "English",
+     "Spanish"
+    ],
+    "license_warning": null,
+    "limited_reviews": false,
+    "name": "Boujee on a Budget Bridal",
+    "phone": "(505) 702-8147",
+    "price_range": null,
+    "rank": 3,
+    "rating": 5.0,
+    "review_count": 863,
+    "review_source": "Google",
+    "reviews": [
+     {
+      "source": "Google",
+      "summary": true,
+      "text": "Google reviewers give Boujee on a Budget Bridal 5.0 stars across 863 reviews."
+     }
+    ],
+    "services": [
+     "Wedding dresses",
+     "Quinceanera dresses",
+     "Mothers dresses",
+     "Private appointments",
+     "Essense of Australia gowns"
+    ],
+    "specialty": "Bridal and quinceanera boutique",
+    "website": "https://www.boujeeonabudgetbridal.com",
+    "why_it_ranks": "Google reviewers give Boujee on a Budget Bridal 5.0 stars across 863 reviews, placing it at rank 3 by our rating and review volume formula.",
+    "years_experience": null
+   },
+   {
+    "address": "2201 Louisiana Blvd NE Ste D, Albuquerque, NM 87110",
+    "best_for": "Inclusive sizing and a relaxed appointment",
+    "doctor": null,
+    "hours": "Tue 2 PM to 6 PM, Wed 12 PM to 6 PM, Thu 2 PM to 6 PM, Fri 12 PM to 6 PM, Sat 10 AM to 6 PM",
+    "image_url": "https://images.squarespace-cdn.com/content/v1/5a0f32a590badeeb345b524c/2405a6d5-c70f-42c7-83d6-81361fa0ac85/sale+dresses+Uptown+Bride+-+MT9A1634.jpg",
+    "insurance_accepted": null,
+    "languages": null,
+    "license_warning": null,
+    "limited_reviews": false,
+    "name": "Uptown Bride",
+    "phone": "(505) 318-0411",
+    "price_range": null,
+    "rank": 4,
+    "rating": 4.6,
+    "review_count": 540,
+    "review_source": "Google",
+    "reviews": [
+     {
+      "source": "Google",
+      "summary": true,
+      "text": "Google reviewers give Uptown Bride 4.6 stars across 540 reviews."
+     }
+    ],
+    "services": [
+     "Designer bridal gowns",
+     "Off the rack gowns",
+     "Formals",
+     "Mother of the bride dresses",
+     "Prom dresses",
+     "Alterations",
+     "Private room appointments"
+    ],
+    "specialty": "Bridal boutique",
+    "website": "https://www.uptownbrideabq.com",
+    "why_it_ranks": "Google reviewers give Uptown Bride 4.6 stars across 540 reviews, placing it at rank 4 by our rating and review volume formula.",
+    "years_experience": null
+   },
+   {
+    "address": "1301 Rio Grande Blvd NW Ste 2, Albuquerque, NM 87104",
+    "best_for": "A calm boutique with personal service",
+    "doctor": null,
+    "hours": null,
+    "image_url": "https://bridalelegancenm.com/showroom/sr1.jpeg",
+    "insurance_accepted": null,
+    "languages": null,
+    "license_warning": null,
+    "limited_reviews": false,
+    "name": "Bridal Elegance by Darlene",
+    "phone": "(505) 830-2110",
+    "price_range": null,
+    "rank": 5,
+    "rating": 4.4,
+    "review_count": 281,
+    "review_source": "Google",
+    "reviews": [
+     {
+      "source": "Google",
+      "summary": true,
+      "text": "Google reviewers give Bridal Elegance by Darlene 4.4 stars across 281 reviews."
+     }
+    ],
+    "services": [
+     "Wedding gowns",
+     "Bridesmaid dresses",
+     "Special occasion gowns",
+     "Mother of the bride dresses",
+     "Communion dresses",
+     "Fittings"
+    ],
+    "specialty": "Bridal boutique",
+    "website": "https://bridalelegancenm.com",
+    "why_it_ranks": "Google reviewers give Bridal Elegance by Darlene 4.4 stars across 281 reviews, placing it at rank 5 by our rating and review volume formula.",
+    "years_experience": null
+   },
+   {
+    "address": "4801 Alameda Blvd NE Ste E, Albuquerque, NM 87113",
+    "best_for": "Dresses under $1,000 with skilled tailoring",
+    "doctor": null,
+    "hours": "Mon to Tue and Thu to Sat 10:30 AM to 5:30 PM, closed Wed and Sun",
+    "image_url": null,
+    "insurance_accepted": null,
+    "languages": null,
+    "license_warning": null,
+    "limited_reviews": false,
+    "name": "ABQ Bridal Boutique and Alterations",
+    "phone": "(505) 890-3040",
+    "price_range": null,
+    "rank": 6,
+    "rating": 4.7,
+    "review_count": 176,
+    "review_source": "Google",
+    "reviews": [
+     {
+      "source": "Google",
+      "summary": true,
+      "text": "Google reviewers give ABQ Bridal Boutique and Alterations 4.7 stars across 176 reviews."
+     }
+    ],
+    "services": [
+     "Bridal gowns",
+     "In house alterations",
+     "Bridesmaid gowns",
+     "Flower girl dresses",
+     "Prom dresses",
+     "Dresses under $1,000"
+    ],
+    "specialty": "Bridal boutique and alterations",
+    "website": "https://abqbridalboutique.com",
+    "why_it_ranks": "Google reviewers give ABQ Bridal Boutique and Alterations 4.7 stars across 176 reviews, placing it at rank 6 by our rating and review volume formula.",
+    "years_experience": 28
+   },
+   {
+    "address": "524 Montano Rd NW, Albuquerque, NM 87107",
+    "best_for": "Family run service for the whole wedding party",
+    "doctor": null,
+    "hours": "Tue to Fri 9:30 AM to 4:30 PM, Sat 10 AM to 4 PM",
+    "image_url": null,
+    "insurance_accepted": null,
+    "languages": null,
+    "license_warning": null,
+    "limited_reviews": false,
+    "name": "Forever Yours Bridal and Formal Wear",
+    "phone": "(505) 345-9521",
+    "price_range": null,
+    "rank": 7,
+    "rating": 4.8,
+    "review_count": 128,
+    "review_source": "Google",
+    "reviews": [
+     {
+      "source": "Google",
+      "summary": true,
+      "text": "Google reviewers give Forever Yours Bridal and Formal Wear 4.8 stars across 128 reviews."
+     }
+    ],
+    "services": [
+     "Wedding gowns",
+     "Bridesmaid dresses",
+     "Tuxedo rentals",
+     "Quinceanera dresses",
+     "Prom dresses",
+     "Alterations"
+    ],
+    "specialty": "Bridal and formal wear shop",
+    "website": null,
+    "why_it_ranks": "Google reviewers give Forever Yours Bridal and Formal Wear 4.8 stars across 128 reviews, placing it at rank 7 by our rating and review volume formula.",
+    "years_experience": null
+   },
+   {
+    "address": "5401 Central Ave NW Ste B, Albuquerque, NM 87105",
+    "best_for": "Quinceanera and bridal dresses with alterations",
+    "doctor": null,
+    "hours": "Mon to Fri 10 AM to 7 PM, Sat 11 AM to 5 PM, Sun 11 AM to 4 PM",
+    "image_url": null,
+    "insurance_accepted": null,
+    "languages": null,
+    "license_warning": null,
+    "limited_reviews": false,
+    "name": "Diseños Kristal",
+    "phone": "(505) 306-1164",
+    "price_range": null,
+    "rank": 8,
+    "rating": 4.7,
+    "review_count": 29,
+    "review_source": "Google",
+    "reviews": [
+     {
+      "source": "Google",
+      "summary": true,
+      "text": "Google reviewers give Diseños Kristal 4.7 stars across 29 reviews."
+     }
+    ],
+    "services": [
+     "Wedding dresses",
+     "Quinceanera dresses",
+     "Flower girl dresses",
+     "Alterations",
+     "Wedding sets"
+    ],
+    "specialty": "Bridal and quinceanera shop",
+    "website": null,
+    "why_it_ranks": "Google reviewers give Diseños Kristal 4.7 stars across 29 reviews, placing it at rank 8 by our rating and review volume formula.",
+    "years_experience": null
+   },
+   {
+    "address": "11000 Candelaria Rd NE Ste 103-W, Albuquerque, NM 87112",
+    "best_for": "Pre loved gowns in a private boutique",
+    "doctor": null,
+    "hours": null,
+    "image_url": "https://images.squarespace-cdn.com/content/v1/6960299b5915140ec6f206d0/24252077-302b-4782-a096-45dee303b1ab/3.png",
+    "insurance_accepted": null,
+    "languages": null,
+    "license_warning": null,
+    "limited_reviews": true,
+    "name": "Oak & Vanilla Bridal",
+    "phone": "(505) 302-2030",
+    "price_range": null,
+    "rank": 9,
+    "rating": 5.0,
+    "review_count": 17,
+    "review_source": "Google",
+    "reviews": [
+     {
+      "source": "Google",
+      "summary": true,
+      "text": "Google reviewers give Oak & Vanilla Bridal 5.0 stars across 17 reviews."
+     }
+    ],
+    "services": [
+     "Pre loved wedding gowns",
+     "Private appointments",
+     "Plus size options",
+     "Upcycled dresses",
+     "Veils"
+    ],
+    "specialty": "Pre loved bridal boutique",
+    "website": "https://www.oakandvanillabridal.com",
+    "why_it_ranks": "Google reviewers give Oak & Vanilla Bridal 5.0 stars across 17 reviews, placing it at rank 9 by our rating and review volume formula.",
+    "years_experience": null
+   },
+   {
+    "address": "3403 Rio Grande Blvd NW, Albuquerque, NM 87107",
+    "best_for": "Sustainable pre owned gowns in a home studio",
+    "doctor": null,
+    "hours": "By appointment",
+    "image_url": "https://images.squarespace-cdn.com/content/v1/653fea47dee9ed2333df9a5f/b2152723-f67d-4298-b997-18ef4057019b/DAA2860A-4699-4C7D-8712-568DDECA403A.jpeg",
+    "insurance_accepted": null,
+    "languages": null,
+    "license_warning": null,
+    "limited_reviews": true,
+    "name": "Desert Flower Bridal Boutique",
+    "phone": "(505) 336-1677",
+    "price_range": null,
+    "rank": 10,
+    "rating": 5.0,
+    "review_count": 13,
+    "review_source": "Google",
+    "reviews": [
+     {
+      "source": "Google",
+      "summary": true,
+      "text": "Google reviewers give Desert Flower Bridal Boutique 5.0 stars across 13 reviews."
+     }
+    ],
+    "services": [
+     "Pre owned wedding gowns",
+     "Vintage gowns",
+     "Off the rack gowns",
+     "Sizes 00 to 26W",
+     "Consignment"
+    ],
+    "specialty": "Pre owned bridal boutique",
+    "website": "https://www.desertflowerbridalboutique.com",
+    "why_it_ranks": "Google reviewers give Desert Flower Bridal Boutique a perfect 5.0 stars across 13 reviews, a small sample that keeps its score modest for now.",
+    "years_experience": 3
+   }
+  ]
+ },
+ {
+  "keyword": "best comic book stores in albuquerque",
+  "slug": "best-comic-book-stores-in-albuquerque",
+  "cat": "Shopping and Gifts",
+  "ratings_pulled": "google",
+  "businesses": [
+   {
+    "address": "3100 Central Ave SE, Albuquerque, NM 87106",
+    "best_for": "Comics, toys and vinyl in Nob Hill",
+    "doctor": null,
+    "hours": "Mon to Sat 11 AM to 6 PM, Sun 12 PM to 5 PM",
+    "image_url": null,
+    "insurance_accepted": null,
+    "languages": null,
+    "license_warning": null,
+    "limited_reviews": false,
+    "name": "Astro-Zombies",
+    "phone": "(505) 232-7800",
+    "price_range": null,
+    "rank": 1,
+    "rating": 4.7,
+    "review_count": 959,
+    "review_source": "Google",
+    "reviews": [
+     {
+      "source": "Google",
+      "summary": true,
+      "text": "Google reviewers give Astro-Zombies 4.7 stars across 959 reviews."
+     }
+    ],
+    "services": [
+     "New comics",
+     "Back issues",
+     "Variant covers",
+     "Action figures",
+     "Vinyl records",
+     "Special orders"
+    ],
+    "specialty": "Comic book store",
+    "website": "https://astrozombies.com",
+    "why_it_ranks": "Google reviewers give Astro-Zombies 4.7 stars across 959 reviews, placing it at rank 1 by our rating and review volume formula.",
+    "years_experience": null
+   },
+   {
+    "address": "1016 Juan Tabo Blvd NE Ste D, Albuquerque, NM 87112",
+    "best_for": "New comics plus horror toys and designer vinyl",
+    "doctor": null,
+    "hours": "Mon to Sat 11 AM to 6 PM, Sun 12 PM to 5 PM",
+    "image_url": "https://images.squarespace-cdn.com/content/v1/625f5656277f1b741d29552b/6ad9a004-1cbf-4291-8ae5-a8ca5d9d5c5e/IMG_4521.png",
+    "insurance_accepted": null,
+    "languages": null,
+    "license_warning": null,
+    "limited_reviews": false,
+    "name": "Scum Pit Comics",
+    "phone": "(505) 332-0499",
+    "price_range": null,
+    "rank": 2,
+    "rating": 4.7,
+    "review_count": 513,
+    "review_source": "Google",
+    "reviews": [
+     {
+      "source": "Google",
+      "summary": true,
+      "text": "Google reviewers give Scum Pit Comics 4.7 stars across 513 reviews."
+     }
+    ],
+    "services": [
+     "New comics",
+     "Back issues",
+     "Horror toys",
+     "Action figures",
+     "Designer vinyl",
+     "Independent comics"
+    ],
+    "specialty": "Comic book store",
+    "website": "https://www.scumpittoys.com",
+    "why_it_ranks": "Google reviewers give Scum Pit Comics 4.7 stars across 513 reviews, placing it at rank 2 by our rating and review volume formula.",
+    "years_experience": null
+   },
+   {
+    "address": "3700 Osuna Rd NE Ste 513, Albuquerque, NM 87109",
+    "best_for": "Vintage back issues and Bronze Age depth",
+    "doctor": null,
+    "hours": "Tue 12 PM to 4 PM, Wed 11 AM to 6 PM, Thu to Sat 12 PM to 6 PM, Sun 12 PM to 4 PM",
+    "image_url": "https://ageofcomics.shop/cdn/shop/products/image_daec9155-3d1a-4561-bb05-778457ff1e77_580x.jpg?v=1589856360",
+    "insurance_accepted": null,
+    "languages": null,
+    "license_warning": null,
+    "limited_reviews": false,
+    "name": "Age of Comics",
+    "phone": "(505) 884-1776",
+    "price_range": null,
+    "rank": 3,
+    "rating": 4.9,
+    "review_count": 313,
+    "review_source": "Google",
+    "reviews": [
+     {
+      "source": "Google",
+      "summary": true,
+      "text": "Google reviewers give Age of Comics 4.9 stars across 313 reviews."
+     }
+    ],
+    "services": [
+     "New comics",
+     "Vintage back issues",
+     "Bronze Age comics",
+     "Statues",
+     "Funko Pops",
+     "Grading drop off"
+    ],
+    "specialty": "Comic book store",
+    "website": "https://www.ageofcomics.shop",
+    "why_it_ranks": "Google reviewers give Age of Comics 4.9 stars across 313 reviews, placing it at rank 3 by our rating and review volume formula.",
+    "years_experience": null
+   },
+   {
+    "address": "1013 San Mateo Blvd SE, Albuquerque, NM 87108",
+    "best_for": "Used books and vintage comics at low prices",
+    "doctor": null,
+    "hours": "Tue to Sat 11 AM to 5 PM",
+    "image_url": "https://img1.wsimg.com/isteam/ip/e3a6c45d-cf25-4790-a3d4-73eaf04a4dbe/IMG_2431.JPG",
+    "insurance_accepted": null,
+    "languages": null,
+    "license_warning": null,
+    "limited_reviews": false,
+    "name": "Don's Paperback Books",
+    "phone": "(505) 268-0520",
+    "price_range": null,
+    "rank": 4,
+    "rating": 4.8,
+    "review_count": 314,
+    "review_source": "Google",
+    "reviews": [
+     {
+      "source": "Google",
+      "summary": true,
+      "text": "Google reviewers give Don's Paperback Books 4.8 stars across 314 reviews."
+     }
+    ],
+    "services": [
+     "Used books",
+     "Vintage comics",
+     "Back issues",
+     "Book trade in credit",
+     "Free book search",
+     "Dollar comic sales"
+    ],
+    "specialty": "Used bookstore and comic shop",
+    "website": "https://donsbookstore.com",
+    "why_it_ranks": "Google reviewers give Don's Paperback Books 4.8 stars across 314 reviews, placing it at rank 4 by our rating and review volume formula.",
+    "years_experience": 56
+   },
+   {
+    "address": "6301 Riverside Plaza Ln NW Ste L-1, Albuquerque, NM 87120",
+    "best_for": "Comics and games on the west side",
+    "doctor": null,
+    "hours": "Tue 11 AM to 6 PM, Wed 11 AM to 9:30 PM, Thu 11 AM to 6 PM, Fri 11 AM to 10 PM, Sat 11 AM to 6 PM",
+    "image_url": "http://twinsunscomics.com/wp-content/uploads/2017/12/600_454706292.jpeg",
+    "insurance_accepted": null,
+    "languages": null,
+    "license_warning": null,
+    "limited_reviews": false,
+    "name": "Twin Suns Comics and Games",
+    "phone": "(505) 433-9490",
+    "price_range": null,
+    "rank": 5,
+    "rating": 4.4,
+    "review_count": 528,
+    "review_source": "Google",
+    "reviews": [
+     {
+      "source": "Google",
+      "summary": true,
+      "text": "Google reviewers give Twin Suns Comics and Games 4.4 stars across 528 reviews."
+     }
+    ],
+    "services": [
+     "New comics",
+     "Back issues",
+     "Magic singles",
+     "Pokemon cards",
+     "Board games",
+     "Warhammer",
+     "In store gaming"
+    ],
+    "specialty": "Comic and game store",
+    "website": "http://twinsunscomics.com",
+    "why_it_ranks": "Google reviewers give Twin Suns Comics and Games 4.4 stars across 528 reviews, placing it at rank 5 by our rating and review volume formula.",
+    "years_experience": null
+   },
+   {
+    "address": "9617 Menaul Blvd NE, Albuquerque, NM 87112",
+    "best_for": "A huge back issue stock since 1979",
+    "doctor": null,
+    "hours": "Mon to Fri 11 AM to 7 PM, Sat 11 AM to 6 PM, Sun 12 PM to 5 PM",
+    "image_url": null,
+    "insurance_accepted": null,
+    "languages": null,
+    "license_warning": null,
+    "limited_reviews": false,
+    "name": "Comic Warehouse",
+    "phone": "(505) 293-3065",
+    "price_range": null,
+    "rank": 6,
+    "rating": 4.7,
+    "review_count": 350,
+    "review_source": "Google",
+    "reviews": [
+     {
+      "source": "Google",
+      "summary": true,
+      "text": "Google reviewers give Comic Warehouse 4.7 stars across 350 reviews."
+     }
+    ],
+    "services": [
+     "New comics",
+     "Vintage comics",
+     "Back issues",
+     "Trading cards",
+     "Collector supplies",
+     "Anime"
+    ],
+    "specialty": "Comic book store",
+    "website": "http://www.c-warehouse.com",
+    "why_it_ranks": "Google reviewers give Comic Warehouse 4.7 stars across 350 reviews, placing it at rank 6 by our rating and review volume formula.",
+    "years_experience": 47
+   },
+   {
+    "address": "7401 Menaul Blvd NE, Albuquerque, NM 87110",
+    "best_for": "Comics mixed with cards, coins and toys",
+    "doctor": null,
+    "hours": "Tue to Thu 11 AM to 5 PM, Fri to Sat 10 AM to 5:30 PM",
+    "image_url": null,
+    "insurance_accepted": null,
+    "languages": null,
+    "license_warning": null,
+    "limited_reviews": false,
+    "name": "Collectors World",
+    "phone": "(505) 304-3527",
+    "price_range": null,
+    "rank": 7,
+    "rating": 4.8,
+    "review_count": 185,
+    "review_source": "Google",
+    "reviews": [
+     {
+      "source": "Google",
+      "summary": true,
+      "text": "Google reviewers give Collectors World 4.8 stars across 185 reviews."
+     }
+    ],
+    "services": [
+     "Comic books",
+     "Graded comics",
+     "Sports cards",
+     "Pokemon cards",
+     "Coins",
+     "Toys",
+     "Vinyl records"
+    ],
+    "specialty": "Collectibles store",
+    "website": "https://collectorsworldabc.com",
+    "why_it_ranks": "Google reviewers give Collectors World 4.8 stars across 185 reviews, placing it at rank 7 by our rating and review volume formula.",
+    "years_experience": null
+   },
+   {
+    "address": "11200 Montgomery Blvd NE Ste 6, Albuquerque, NM 87111",
+    "best_for": "Manga, Gunpla and anime goods",
+    "doctor": null,
+    "hours": "Tue to Sat 11 AM to 7 PM, Sun 11 AM to 5 PM",
+    "image_url": null,
+    "insurance_accepted": null,
+    "languages": null,
+    "license_warning": null,
+    "limited_reviews": false,
+    "name": "Slice of Life Anime and Manga",
+    "phone": "(505) 218-0872",
+    "price_range": null,
+    "rank": 8,
+    "rating": 5.0,
+    "review_count": 119,
+    "review_source": "Google",
+    "reviews": [
+     {
+      "source": "Google",
+      "summary": true,
+      "text": "Google reviewers give Slice of Life Anime and Manga 5.0 stars across 119 reviews."
+     }
+    ],
+    "services": [
+     "Manga",
+     "Anime merchandise",
+     "Gunpla model kits",
+     "Figures",
+     "Trading cards",
+     "Stationery",
+     "Special orders"
+    ],
+    "specialty": "Anime and manga store",
+    "website": "https://www.sliceoflifeshop.com",
+    "why_it_ranks": "Google reviewers give Slice of Life Anime and Manga 5.0 stars across 119 reviews, placing it at rank 8 by our rating and review volume formula.",
+    "years_experience": null
+   },
+   {
+    "address": "3107 Eubank Blvd NE Unit 27, Albuquerque, NM 87111",
+    "best_for": "A small shop for vintage comics and cards",
+    "doctor": null,
+    "hours": "Mon to Sat 11 AM to 5 PM, Sun 12 PM to 4 PM",
+    "image_url": null,
+    "insurance_accepted": null,
+    "languages": null,
+    "license_warning": null,
+    "limited_reviews": false,
+    "name": "Surreal Comics & Cards",
+    "phone": "(505) 453-0590",
+    "price_range": null,
+    "rank": 9,
+    "rating": 4.9,
+    "review_count": 21,
+    "review_source": "Google",
+    "reviews": [
+     {
+      "source": "Google",
+      "summary": true,
+      "text": "Google reviewers give Surreal Comics & Cards 4.9 stars across 21 reviews."
+     }
+    ],
+    "services": [
+     "New comics",
+     "Vintage comics",
+     "Graded collectibles",
+     "Trading cards",
+     "Collection buying"
+    ],
+    "specialty": "Comic and card shop",
+    "website": null,
+    "why_it_ranks": "Google reviewers give Surreal Comics & Cards 4.9 stars across 21 reviews, placing it at rank 9 by our rating and review volume formula.",
+    "years_experience": null
+   },
+   {
+    "address": "2438 San Mateo Pl NE, Albuquerque, NM 87110",
+    "best_for": "A tight, well organized midtown selection",
+    "doctor": null,
+    "hours": null,
+    "image_url": null,
+    "insurance_accepted": null,
+    "languages": null,
+    "license_warning": null,
+    "limited_reviews": true,
+    "name": "Comics, Comics, Comics",
+    "phone": "(505) 340-5700",
+    "price_range": null,
+    "rank": 10,
+    "rating": 4.7,
+    "review_count": 11,
+    "review_source": "Google",
+    "reviews": [
+     {
+      "source": "Google",
+      "summary": true,
+      "text": "Google reviewers give Comics, Comics, Comics 4.7 stars across 11 reviews."
+     }
+    ],
+    "services": [
+     "New comics",
+     "Back issues",
+     "Independent comics",
+     "Marvel comics",
+     "DC comics"
+    ],
+    "specialty": "Comic book store",
+    "website": null,
+    "why_it_ranks": "Google reviewers give Comics, Comics, Comics 4.7 stars across 11 reviews, placing it at rank 10 by our rating and review volume formula.",
+    "years_experience": null
+   }
+  ]
+ },
+ {
+  "keyword": "best wedding venues in albuquerque",
+  "slug": "best-wedding-venues-in-albuquerque",
+  "cat": "Events and Entertainment",
+  "ratings_pulled": "google",
+  "businesses": [
+   {
+    "address": "1701 4th St SW, Albuquerque, NM 87102",
+    "best_for": "Cultural spaces for a distinctive celebration",
+    "doctor": null,
+    "hours": null,
+    "image_url": "https://www.nhcc.dca.nm.gov/wp-content/uploads/sites/12/2023/09/Welcome-Center-Torreon.jpeg",
+    "insurance_accepted": null,
+    "languages": null,
+    "license_warning": null,
+    "limited_reviews": false,
+    "name": "National Hispanic Cultural Center",
+    "phone": "(505) 246-2261",
+    "price_range": null,
+    "rank": 1,
+    "rating": 4.6,
+    "review_count": 403,
+    "review_source": "Google",
+    "reviews": [
+     {
+      "source": "Google",
+      "summary": true,
+      "text": "Google reviewers give National Hispanic Cultural Center 4.6 stars across 403 reviews."
+     }
+    ],
+    "services": [
+     "Wedding ceremonies",
+     "Receptions",
+     "Indoor and outdoor spaces",
+     "On site catering partners",
+     "Plaza and courtyard settings"
+    ],
+    "specialty": "Cultural center and event venue",
+    "website": "https://www.nhccnm.org",
+    "why_it_ranks": "Google reviewers give National Hispanic Cultural Center 4.6 stars across 403 reviews, placing it at rank 1 by our rating and review volume formula.",
+    "years_experience": null
+   },
+   {
+    "address": "233 San Pedro Dr NE, Albuquerque, NM 87108",
+    "best_for": "A spacious hall with attentive coordination",
+    "doctor": null,
+    "hours": null,
+    "image_url": "https://paraiso.skyparaiso.com/assets/fotos01/paraiso/gallery-02.jpeg?v=edited1",
+    "insurance_accepted": null,
+    "languages": null,
+    "license_warning": null,
+    "limited_reviews": false,
+    "name": "ABQ Eventos Paraiso",
+    "phone": "(505) 818-5696",
+    "price_range": null,
+    "rank": 2,
+    "rating": 4.9,
+    "review_count": 259,
+    "review_source": "Google",
+    "reviews": [
+     {
+      "source": "Google",
+      "summary": true,
+      "text": "Google reviewers give ABQ Eventos Paraiso 4.9 stars across 259 reviews."
+     }
+    ],
+    "services": [
+     "Wedding receptions",
+     "Ceremonies",
+     "Quinceaneras",
+     "Event coordination",
+     "Spacious hall"
+    ],
+    "specialty": "Event venue",
+    "website": "https://paraiso.skyparaiso.com",
+    "why_it_ranks": "Google reviewers give ABQ Eventos Paraiso 4.9 stars across 259 reviews, placing it at rank 2 by our rating and review volume formula.",
+    "years_experience": null
+   },
+   {
+    "address": "3013 Central Ave NE, Albuquerque, NM 87106",
+    "best_for": "A historic Nob Hill theater for weddings",
+    "doctor": null,
+    "hours": null,
+    "image_url": null,
+    "insurance_accepted": null,
+    "languages": null,
+    "license_warning": null,
+    "limited_reviews": false,
+    "name": "Historic Lobo Theater and Event Center",
+    "phone": "(505) 876-7176",
+    "price_range": null,
+    "rank": 3,
+    "rating": 4.7,
+    "review_count": 319,
+    "review_source": "Google",
+    "reviews": [
+     {
+      "source": "Google",
+      "summary": true,
+      "text": "Google reviewers give Historic Lobo Theater and Event Center 4.7 stars across 319 reviews."
+     }
+    ],
+    "services": [
+     "Wedding ceremonies",
+     "Receptions",
+     "Banquet hall",
+     "Bar service",
+     "Historic theater setting"
+    ],
+    "specialty": "Theater and event center",
+    "website": "https://loboabq.com",
+    "why_it_ranks": "Google reviewers give Historic Lobo Theater and Event Center 4.7 stars across 319 reviews, placing it at rank 3 by our rating and review volume formula.",
+    "years_experience": null
+   },
+   {
+    "address": "10020 Country Club Ln NW, Albuquerque, NM 87114",
+    "best_for": "An intimate courtyard wedding with rooms on site",
+    "doctor": null,
+    "hours": null,
+    "image_url": null,
+    "insurance_accepted": null,
+    "languages": null,
+    "license_warning": null,
+    "limited_reviews": false,
+    "name": "El Verde Inn",
+    "phone": "(505) 288-4562",
+    "price_range": null,
+    "rank": 4,
+    "rating": 4.9,
+    "review_count": 193,
+    "review_source": "Google",
+    "reviews": [
+     {
+      "source": "Google",
+      "summary": true,
+      "text": "Google reviewers give El Verde Inn 4.9 stars across 193 reviews."
+     }
+    ],
+    "services": [
+     "Courtyard ceremonies",
+     "Elopements",
+     "16 guest rooms",
+     "Bridal suite",
+     "Golf course views",
+     "Event lawn"
+    ],
+    "specialty": "Boutique inn and event venue",
+    "website": "https://www.elverdeinn.com",
+    "why_it_ranks": "Google reviewers give El Verde Inn 4.9 stars across 193 reviews, placing it at rank 4 by our rating and review volume formula.",
+    "years_experience": null
+   },
+   {
+    "address": "10120 Lomas Blvd NE, Albuquerque, NM 87112",
+    "best_for": "Garden ceremonies at a friendly price",
+    "doctor": null,
+    "hours": null,
+    "image_url": "https://static.wixstatic.com/media/2f743c_a106cd9a3db34925bc39c19c9d319e19%7Emv2.jpg/v1/fit/w_2500,h_1330,al_c/2f743c_a106cd9a3db34925bc39c19c9d319e19%7Emv2.jpg",
+    "insurance_accepted": null,
+    "languages": null,
+    "license_warning": null,
+    "limited_reviews": false,
+    "name": "Albuquerque Garden Center",
+    "phone": "(505) 296-6020",
+    "price_range": null,
+    "rank": 5,
+    "rating": 4.5,
+    "review_count": 267,
+    "review_source": "Google",
+    "reviews": [
+     {
+      "source": "Google",
+      "summary": true,
+      "text": "Google reviewers give Albuquerque Garden Center 4.5 stars across 267 reviews."
+     }
+    ],
+    "services": [
+     "Garden ceremonies",
+     "Receptions",
+     "Indoor hall",
+     "Patio packages",
+     "Wedding rental packages"
+    ],
+    "specialty": "Garden and event venue",
+    "website": "https://albuquerquegardencenter.org",
+    "why_it_ranks": "Google reviewers give Albuquerque Garden Center 4.5 stars across 267 reviews, placing it at rank 5 by our rating and review volume formula.",
+    "years_experience": null
+   },
+   {
+    "address": "911 Four Hills Rd SE, Albuquerque, NM 87123",
+    "best_for": "Sunset views over the golf course",
+    "doctor": null,
+    "hours": null,
+    "image_url": null,
+    "insurance_accepted": null,
+    "languages": null,
+    "license_warning": null,
+    "limited_reviews": false,
+    "name": "The Canyon Club at Four Hills",
+    "phone": "(505) 299-9555",
+    "price_range": null,
+    "rank": 6,
+    "rating": 4.5,
+    "review_count": 252,
+    "review_source": "Google",
+    "reviews": [
+     {
+      "source": "Google",
+      "summary": true,
+      "text": "Google reviewers give The Canyon Club at Four Hills 4.5 stars across 252 reviews."
+     }
+    ],
+    "services": [
+     "Wedding ceremonies",
+     "Receptions",
+     "Clubhouse dining",
+     "Patios",
+     "Golf course views"
+    ],
+    "specialty": "Country club",
+    "website": "https://canyonclubgolf.com",
+    "why_it_ranks": "Google reviewers give The Canyon Club at Four Hills 4.5 stars across 252 reviews, placing it at rank 6 by our rating and review volume formula.",
+    "years_experience": null
+   },
+   {
+    "address": "4591 Vista Fuente Rd NW, Albuquerque, NM 87114",
+    "best_for": "A modern hall with patios and a dance floor",
+    "doctor": null,
+    "hours": null,
+    "image_url": null,
+    "insurance_accepted": null,
+    "languages": null,
+    "license_warning": null,
+    "limited_reviews": false,
+    "name": "Olympus Event Center",
+    "phone": "(505) 918-4107",
+    "price_range": null,
+    "rank": 7,
+    "rating": 4.8,
+    "review_count": 158,
+    "review_source": "Google",
+    "reviews": [
+     {
+      "source": "Google",
+      "summary": true,
+      "text": "Google reviewers give Olympus Event Center 4.8 stars across 158 reviews."
+     }
+    ],
+    "services": [
+     "Wedding ceremonies",
+     "Receptions",
+     "Two rooms",
+     "Outdoor patios",
+     "Wooden dance floor",
+     "Bring your own caterer"
+    ],
+    "specialty": "Event center",
+    "website": "http://olympus-events.com",
+    "why_it_ranks": "Google reviewers give Olympus Event Center 4.8 stars across 158 reviews, placing it at rank 7 by our rating and review volume formula.",
+    "years_experience": null
+   },
+   {
+    "address": "10801 Academy Rd NE, Albuquerque, NM 87111",
+    "best_for": "Mountain views and polished club service",
+    "doctor": null,
+    "hours": null,
+    "image_url": "https://www.tanoancountryclub.com/wp-content/uploads/sites/62/2025/01/hero-course-shot.jpg",
+    "insurance_accepted": null,
+    "languages": null,
+    "license_warning": null,
+    "limited_reviews": false,
+    "name": "Tanoan Country Club",
+    "phone": "(505) 822-0422",
+    "price_range": null,
+    "rank": 8,
+    "rating": 4.3,
+    "review_count": 228,
+    "review_source": "Google",
+    "reviews": [
+     {
+      "source": "Google",
+      "summary": true,
+      "text": "Google reviewers give Tanoan Country Club 4.3 stars across 228 reviews."
+     }
+    ],
+    "services": [
+     "Wedding ceremonies",
+     "Receptions",
+     "Mountain views",
+     "Club dining",
+     "Golf course setting"
+    ],
+    "specialty": "Country club",
+    "website": "https://www.tanoancountryclub.com",
+    "why_it_ranks": "Google reviewers give Tanoan Country Club 4.3 stars across 228 reviews, placing it at rank 8 by our rating and review volume formula.",
+    "years_experience": null
+   },
+   {
+    "address": "3741 NM-528, Albuquerque, NM 87114",
+    "best_for": "A spacious hall you can customize",
+    "doctor": null,
+    "hours": null,
+    "image_url": "https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=1440,h=756,fit=crop,f=jpeg/mePb1LLWD7H3y4Bl/wedding-decor-lgml-8-of-29-YanJqb3PRgcOxyOB.jpg",
+    "insurance_accepted": null,
+    "languages": null,
+    "license_warning": null,
+    "limited_reviews": false,
+    "name": "La Grande Maison Lumiere Event Center",
+    "phone": "(754) 266-3014",
+    "price_range": null,
+    "rank": 9,
+    "rating": 5.0,
+    "review_count": 56,
+    "review_source": "Google",
+    "reviews": [
+     {
+      "source": "Google",
+      "summary": true,
+      "text": "Google reviewers give La Grande Maison Lumiere Event Center 5.0 stars across 56 reviews."
+     }
+    ],
+    "services": [
+     "Wedding ceremonies",
+     "Receptions",
+     "Customizable space",
+     "Spacious interior",
+     "Event staff"
+    ],
+    "specialty": "Event center",
+    "website": "https://lagrandemaisonlumiereeventcenter.com",
+    "why_it_ranks": "Google reviewers give La Grande Maison Lumiere Event Center 5.0 stars across 56 reviews, placing it at rank 9 by our rating and review volume formula.",
+    "years_experience": null
+   },
+   {
+    "address": "9670 Eagle Ranch Rd NW Ste 3, Albuquerque, NM 87114",
+    "best_for": "A modern space with strong sound and light",
+    "doctor": null,
+    "hours": null,
+    "image_url": "https://thenestabq.com/wp-content/uploads/2025/11/thenest-events-image.jpg",
+    "insurance_accepted": null,
+    "languages": null,
+    "license_warning": null,
+    "limited_reviews": false,
+    "name": "The Nest ABQ",
+    "phone": "(505) 934-4060",
+    "price_range": null,
+    "rank": 10,
+    "rating": 4.8,
+    "review_count": 61,
+    "review_source": "Google",
+    "reviews": [
+     {
+      "source": "Google",
+      "summary": true,
+      "text": "Google reviewers give The Nest ABQ 4.8 stars across 61 reviews."
+     }
+    ],
+    "services": [
+     "Wedding receptions",
+     "Modern event space",
+     "Sound system",
+     "Lighting",
+     "Wellness and dance events"
+    ],
+    "specialty": "Event venue",
+    "website": "https://www.thenestabq.com",
+    "why_it_ranks": "Google reviewers give The Nest ABQ 4.8 stars across 61 reviews, placing it at rank 10 by our rating and review volume formula.",
+    "years_experience": null
+   }
+  ]
+ },
+ {
+  "keyword": "best art galleries in albuquerque",
+  "slug": "best-art-galleries-in-albuquerque",
+  "cat": "Events and Entertainment",
+  "ratings_pulled": "google",
+  "businesses": [
+   {
+    "address": "5935 Wyoming Blvd NE, Albuquerque, NM 87109",
+    "best_for": "New Mexico art and custom framing",
+    "doctor": null,
+    "hours": "Mon to Sat 10am to 5pm",
+    "image_url": "http://weemsgallery.com/cdn/shop/files/20260217-3N9A1373.jpg?v=1790358698",
+    "insurance_accepted": null,
+    "languages": null,
+    "license_warning": null,
+    "limited_reviews": false,
+    "name": "Weems Gallery and Framing",
+    "phone": "(505) 293-6133",
+    "price_range": null,
+    "rank": 1,
+    "rating": 4.7,
+    "review_count": 110,
+    "review_source": "Google",
+    "reviews": [
+     {
+      "source": "Google",
+      "summary": true,
+      "text": "Google reviewers give Weems Gallery and Framing 4.7 stars across 110 reviews."
+     }
+    ],
+    "services": [
+     "Paintings",
+     "Sculpture",
+     "Jewelry",
+     "Custom framing",
+     "Art restoration",
+     "Local artists"
+    ],
+    "specialty": "Contemporary New Mexico art and custom framing",
+    "website": "https://weemsgallery.com",
+    "why_it_ranks": "Weems Gallery and Framing ranks first with a Google rating of 4.7 stars across 110 reviews, the strongest score on this list.",
+    "years_experience": 45
+   },
+   {
+    "address": "3500 Central Ave SE, Albuquerque, NM 87106",
+    "best_for": "Contemporary craft and jewelry gifts",
+    "doctor": null,
+    "hours": "Mon to Sat 11am to 6pm, Sun 12pm to 5pm",
+    "image_url": "https://mariposa-gallery.com/wp-content/uploads/2017/02/Mariposa.jpeg",
+    "insurance_accepted": null,
+    "languages": null,
+    "license_warning": null,
+    "limited_reviews": false,
+    "name": "Mariposa Gallery",
+    "phone": "(505) 268-6828",
+    "price_range": null,
+    "rank": 2,
+    "rating": 4.5,
+    "review_count": 88,
+    "review_source": "Google",
+    "reviews": [
+     {
+      "source": "Google",
+      "summary": true,
+      "text": "Google reviewers give Mariposa Gallery 4.5 stars across 88 reviews."
+     }
+    ],
+    "services": [
+     "Jewelry",
+     "Ceramics",
+     "Sculpture",
+     "Wood art",
+     "Mixed media",
+     "Local artists"
+    ],
+    "specialty": "Contemporary craft art",
+    "website": "https://mariposa-gallery.com",
+    "why_it_ranks": "Mariposa Gallery holds a Google rating of 4.5 stars across 88 reviews, a deep review base for a local gallery.",
+    "years_experience": 52
+   },
+   {
+    "address": "508 1st St NW, Albuquerque, NM 87102",
+    "best_for": "Free contemporary art exhibitions downtown",
+    "doctor": null,
+    "hours": "Tue to Sat 12pm to 5pm",
+    "image_url": "https://516arts.org/wp-content/uploads/2026/11/Kiliwehi-Installation-View-FINAL-1-1024x740.jpg",
+    "insurance_accepted": null,
+    "languages": null,
+    "license_warning": null,
+    "limited_reviews": false,
+    "name": "516 ARTS",
+    "phone": "(505) 242-7646",
+    "price_range": "Free",
+    "rank": 3,
+    "rating": 4.4,
+    "review_count": 77,
+    "review_source": "Google",
+    "reviews": [
+     {
+      "source": "Google",
+      "summary": true,
+      "text": "Google reviewers give 516 ARTS 4.4 stars across 77 reviews."
+     }
+    ],
+    "services": [
+     "Exhibitions",
+     "Artist talks",
+     "Workshops",
+     "Free admission",
+     "Public programs"
+    ],
+    "specialty": "Nonprofit contemporary art museum",
+    "website": "https://www.516arts.org",
+    "why_it_ranks": "516 ARTS holds a Google rating of 4.4 stars across 77 reviews.",
+    "years_experience": 20
+   },
+   {
+    "address": "2000 Bellamah Ave NW, Albuquerque, NM 87104",
+    "best_for": "Indigenous and LatinX contemporary art",
+    "doctor": null,
+    "hours": "Tue to Sun 11am to 5pm",
+    "image_url": "http://static1.squarespace.com/static/5e40b8b0f10c1041772efe52/t/687efc418a02fc221da0f2e7/1753152577460/IMG_6068.jpg?format=1500w",
+    "insurance_accepted": null,
+    "languages": null,
+    "license_warning": null,
+    "limited_reviews": false,
+    "name": "Gallery Hózhó at Hotel Chaco",
+    "phone": "(505) 306-2977",
+    "price_range": null,
+    "rank": 4,
+    "rating": 5.0,
+    "review_count": 38,
+    "review_source": "Google",
+    "reviews": [
+     {
+      "source": "Google",
+      "summary": true,
+      "text": "Google reviewers give Gallery Hózhó at Hotel Chaco 5.0 stars across 38 reviews."
+     }
+    ],
+    "services": [
+     "Paintings",
+     "Sculpture",
+     "Indigenous artists",
+     "LatinX artists",
+     "Hotel gallery"
+    ],
+    "specialty": "Contemporary Indigenous and LatinX art",
+    "website": "https://galleryhozho.com",
+    "why_it_ranks": "Gallery Hózhó at Hotel Chaco holds a perfect Google rating of 5.0 stars across 38 reviews.",
+    "years_experience": null
+   },
+   {
+    "address": "1 Patio Market, 206 1/2 San Felipe St NW, Albuquerque, NM 87104",
+    "best_for": "Old Town cooperative art and jewelry",
+    "doctor": null,
+    "hours": "Daily 10am to 5pm",
+    "image_url": "https://static.wixstatic.com/media/1a7907_49201047dce9495ab4004200351962b7%7Emv2.jpg/v1/fit/w_2500,h_1330,al_c/1a7907_49201047dce9495ab4004200351962b7%7Emv2.jpg",
+    "insurance_accepted": null,
+    "languages": null,
+    "license_warning": null,
+    "limited_reviews": false,
+    "name": "Yucca Art Gallery",
+    "phone": "(505) 247-8931",
+    "price_range": null,
+    "rank": 5,
+    "rating": 4.8,
+    "review_count": 36,
+    "review_source": "Google",
+    "reviews": [
+     {
+      "source": "Google",
+      "summary": true,
+      "text": "Google reviewers give Yucca Art Gallery 4.8 stars across 36 reviews."
+     }
+    ],
+    "services": [
+     "Paintings",
+     "Pottery",
+     "Jewelry",
+     "Photography",
+     "Local artists"
+    ],
+    "specialty": "Artist cooperative gallery",
+    "website": "https://www.yuccaartgallery.com",
+    "why_it_ranks": "Yucca Art Gallery holds a Google rating of 4.8 stars across 36 reviews.",
+    "years_experience": 62
+   },
+   {
+    "address": "206 1/2 San Felipe St NW Ste 3, Albuquerque, NM 87104",
+    "best_for": "Local contemporary art in Old Town",
+    "doctor": null,
+    "hours": "Daily 11am to 6pm",
+    "image_url": null,
+    "insurance_accepted": null,
+    "languages": null,
+    "license_warning": null,
+    "limited_reviews": false,
+    "name": "Ghostwolf Gallery",
+    "phone": "(505) 246-9653",
+    "price_range": null,
+    "rank": 6,
+    "rating": 5.0,
+    "review_count": 23,
+    "review_source": "Google",
+    "reviews": [
+     {
+      "source": "Google",
+      "summary": true,
+      "text": "Google reviewers give Ghostwolf Gallery 5.0 stars across 23 reviews."
+     }
+    ],
+    "services": [
+     "Paintings",
+     "Jewelry",
+     "Ceramics",
+     "Local artists",
+     "Gifts"
+    ],
+    "specialty": "Contemporary fine art and craft",
+    "website": null,
+    "why_it_ranks": "Ghostwolf Gallery holds a perfect Google rating of 5.0 stars across 23 reviews.",
+    "years_experience": null
+   },
+   {
+    "address": "328 San Felipe St NW Ste B, Albuquerque, NM 87104",
+    "best_for": "Fine art photography by local photographers",
+    "doctor": null,
+    "hours": "Mon to Sat 11am to 5pm, Sun 12pm to 5pm",
+    "image_url": "https://images.squarespace-cdn.com/content/v1/66f8717f1cc14529b5d53834/fbc23a13-2c33-461a-9ce6-2aef06bdbce5/Amy+Jemez.jpg",
+    "insurance_accepted": null,
+    "languages": null,
+    "license_warning": null,
+    "limited_reviews": false,
+    "name": "Albuquerque Photographers Gallery",
+    "phone": "(505) 244-9195",
+    "price_range": null,
+    "rank": 7,
+    "rating": 4.8,
+    "review_count": 24,
+    "review_source": "Google",
+    "reviews": [
+     {
+      "source": "Google",
+      "summary": true,
+      "text": "Google reviewers give Albuquerque Photographers Gallery 4.8 stars across 24 reviews."
+     }
+    ],
+    "services": [
+     "Photography prints",
+     "Landscapes",
+     "Portraits",
+     "Local photographers"
+    ],
+    "specialty": "Fine art photography cooperative",
+    "website": "https://www.abqphotogallery.com",
+    "why_it_ranks": "Albuquerque Photographers Gallery holds a Google rating of 4.8 stars across 24 reviews.",
+    "years_experience": 23
+   },
+   {
+    "address": "8210 Menaul Blvd NE, Albuquerque, NM 87110",
+    "best_for": "Artist owned cooperative with rotating shows",
+    "doctor": null,
+    "hours": "Tue to Sat 11am to 4pm",
+    "image_url": "https://static.wixstatic.com/media/b6057c_140bfa99a8ab4b2c99be933f926c1fda~mv2.jpg/v1/crop/x_0,y_96,w_1024,h_541/fill/w_594,h_307,al_c,q_80,usm_0.66_1.00_0.01,enc_avif,quality_auto/GalleryABQ13%20-%20website%20header%20image%20-%202026.jpg",
+    "insurance_accepted": null,
+    "languages": null,
+    "license_warning": null,
+    "limited_reviews": false,
+    "name": "The Gallery ABQ",
+    "phone": "(505) 292-9333",
+    "price_range": null,
+    "rank": 8,
+    "rating": 4.9,
+    "review_count": 21,
+    "review_source": "Google",
+    "reviews": [
+     {
+      "source": "Google",
+      "summary": true,
+      "text": "Google reviewers give The Gallery ABQ 4.9 stars across 21 reviews."
+     }
+    ],
+    "services": [
+     "Paintings",
+     "Photography",
+     "Sculpture",
+     "Member artists",
+     "Rotating exhibitions"
+    ],
+    "specialty": "Artist cooperative gallery",
+    "website": "https://thegalleryabq.com",
+    "why_it_ranks": "The Gallery ABQ holds a Google rating of 4.9 stars across 21 reviews.",
+    "years_experience": 24
+   },
+   {
+    "address": "208 Broadway Blvd SE, Albuquerque, NM 87102",
+    "best_for": "Experimental contemporary shows",
+    "doctor": null,
+    "hours": "Thu to Sat 10am to 4pm, and by appointment",
+    "image_url": "https://s3.amazonaws.com/images.icompendium.com/sites/exhibit1/bg/7599438_Exhibit-208.jpg?1dfc81c466c552fa2c7107f8d4ec22d6",
+    "insurance_accepted": null,
+    "languages": null,
+    "license_warning": null,
+    "limited_reviews": true,
+    "name": "Exhibit/208",
+    "phone": "(505) 450-6884",
+    "price_range": null,
+    "rank": 9,
+    "rating": 4.6,
+    "review_count": 16,
+    "review_source": "Google",
+    "reviews": [
+     {
+      "source": "Google",
+      "summary": true,
+      "text": "Google reviewers give Exhibit/208 4.6 stars across 16 reviews."
+     }
+    ],
+    "services": [
+     "Solo exhibitions",
+     "Group shows",
+     "Artist receptions",
+     "Local artists"
+    ],
+    "specialty": "Contemporary art exhibitions",
+    "website": "https://www.exhibit208.com",
+    "why_it_ranks": "Exhibit/208 holds a Google rating of 4.6 stars across 16 reviews, a limited review count.",
+    "years_experience": 27
+   },
+   {
+    "address": "514 Central Ave SW, Albuquerque, NM 87102",
+    "best_for": "Museum level contemporary exhibitions",
+    "doctor": null,
+    "hours": "Wed to Sat 11am to 4pm, and by appointment",
+    "image_url": "https://levygallery.sfo2.digitaloceanspaces.com/wp-content/uploads/2024/04/31171533/2024_fourbyfour_19-scaled-1-1024x683.jpg",
+    "insurance_accepted": null,
+    "languages": null,
+    "license_warning": null,
+    "limited_reviews": true,
+    "name": "Richard Levy Gallery",
+    "phone": "(505) 766-9888",
+    "price_range": null,
+    "rank": 10,
+    "rating": 4.8,
+    "review_count": 11,
+    "review_source": "Google",
+    "reviews": [
+     {
+      "source": "Google",
+      "summary": true,
+      "text": "Google reviewers give Richard Levy Gallery 4.8 stars across 11 reviews."
+     }
+    ],
+    "services": [
+     "Contemporary art",
+     "Exhibitions",
+     "Art consulting",
+     "National artists"
+    ],
+    "specialty": "Contemporary art gallery",
+    "website": "https://levygallery.com",
+    "why_it_ranks": "Richard Levy Gallery holds a Google rating of 4.8 stars across 11 reviews, a limited review count.",
+    "years_experience": 35
+   }
+  ]
+ },
+ {
+  "keyword": "best farmers markets in albuquerque",
+  "slug": "best-farmers-markets-in-albuquerque",
+  "cat": "Events and Entertainment",
+  "ratings_pulled": "google",
+  "businesses": [
+   {
+    "address": "810 Copper Ave NW, Albuquerque, NM 87102",
+    "best_for": "Saturday produce and artisan goods downtown",
+    "doctor": null,
+    "hours": "Saturdays 8am to 12pm, April to November",
+    "image_url": "https://images.squarespace-cdn.com/content/v1/67c6222bd563be36c9ccac8d/5b148809-b95f-4e75-bad3-a692267c8758/IMG_3755.jpg",
+    "insurance_accepted": null,
+    "languages": null,
+    "license_warning": null,
+    "limited_reviews": false,
+    "name": "Downtown Growers' Market",
+    "phone": "(505) 252-2959",
+    "price_range": null,
+    "rank": 1,
+    "rating": 4.7,
+    "review_count": 1082,
+    "review_source": "Google",
+    "reviews": [
+     {
+      "source": "Google",
+      "summary": true,
+      "text": "Google reviewers give Downtown Growers' Market 4.7 stars across 1082 reviews."
+     }
+    ],
+    "services": [
+     "Fresh produce",
+     "Baked goods",
+     "Artisan goods",
+     "Live music",
+     "SNAP and EBT"
+    ],
+    "specialty": "Growers market",
+    "website": "https://downtowngrowers.org",
+    "why_it_ranks": "Downtown Growers' Market ranks first with a Google rating of 4.7 stars across 1082 reviews.",
+    "years_experience": 30
+   },
+   {
+    "address": "777 1st St SW, Albuquerque, NM 87102",
+    "best_for": "Sunday market in the historic Rail Yards",
+    "doctor": null,
+    "hours": "Sundays 10am to 2pm, May to December",
+    "image_url": "https://railyardsmarket.org/resources/19.png.opt445x445o0%2C0s445x445.png",
+    "insurance_accepted": null,
+    "languages": null,
+    "license_warning": null,
+    "limited_reviews": false,
+    "name": "Rail Yards Market",
+    "phone": "(505) 600-1109",
+    "price_range": null,
+    "rank": 2,
+    "rating": 4.6,
+    "review_count": 1201,
+    "review_source": "Google",
+    "reviews": [
+     {
+      "source": "Google",
+      "summary": true,
+      "text": "Google reviewers give Rail Yards Market 4.6 stars across 1201 reviews."
+     }
+    ],
+    "services": [
+     "Fresh produce",
+     "Prepared food",
+     "Artisan goods",
+     "Live music",
+     "Historic venue"
+    ],
+    "specialty": "Farmers and artisan market",
+    "website": "https://railyardsmarket.org",
+    "why_it_ranks": "Rail Yards Market holds a Google rating of 4.6 stars across 1201 reviews, the most reviews on this list.",
+    "years_experience": 12
+   },
+   {
+    "address": "500 Jones Rd, Corrales, NM 87048",
+    "best_for": "Sunday produce in the village of Corrales",
+    "doctor": null,
+    "hours": "Wed and Sun 9am to 12pm, late April to early November, plus winter holiday markets",
+    "image_url": "https://images.squarespace-cdn.com/content/v1/5aaedbef9772ae15edd741e0/1776878005137-PLSLE35CMVT698VY4FZQ/IMG_3355.jpeg",
+    "insurance_accepted": null,
+    "languages": null,
+    "license_warning": null,
+    "limited_reviews": false,
+    "name": "Corrales Growers' Market",
+    "phone": "(505) 898-6336",
+    "price_range": null,
+    "rank": 3,
+    "rating": 4.7,
+    "review_count": 432,
+    "review_source": "Google",
+    "reviews": [
+     {
+      "source": "Google",
+      "summary": true,
+      "text": "Google reviewers give Corrales Growers' Market 4.7 stars across 432 reviews."
+     }
+    ],
+    "services": [
+     "Fresh produce",
+     "Baked goods",
+     "Honey and jams",
+     "Flowers",
+     "Local makers"
+    ],
+    "specialty": "Growers market",
+    "website": "https://corralesgrowersmarket.com/",
+    "why_it_ranks": "Corrales Growers' Market holds a Google rating of 4.7 stars across 432 reviews.",
+    "years_experience": null
+   },
+   {
+    "address": "6718 Rio Grande Blvd NW, Los Ranchos de Albuquerque, NM 87107",
+    "best_for": "North Valley produce on Saturday mornings",
+    "doctor": null,
+    "hours": "Saturdays 8am to 11am, May to November, plus winter market days",
+    "image_url": null,
+    "insurance_accepted": null,
+    "languages": null,
+    "license_warning": null,
+    "limited_reviews": false,
+    "name": "Los Ranchos Growers' Market",
+    "phone": "(505) 890-2799",
+    "price_range": null,
+    "rank": 4,
+    "rating": 4.6,
+    "review_count": 156,
+    "review_source": "Google",
+    "reviews": [
+     {
+      "source": "Google",
+      "summary": true,
+      "text": "Google reviewers give Los Ranchos Growers' Market 4.6 stars across 156 reviews."
+     }
+    ],
+    "services": [
+     "Fresh produce",
+     "Baked goods",
+     "Flowers",
+     "Art market",
+     "Local honey"
+    ],
+    "specialty": "Growers and art market",
+    "website": "https://www.losranchosnm.gov/growers-arts-market",
+    "why_it_ranks": "Los Ranchos Growers' Market holds a Google rating of 4.6 stars across 156 reviews.",
+    "years_experience": null
+   },
+   {
+    "address": "100 Isleta Blvd SW, Albuquerque, NM 87105",
+    "best_for": "South Valley farm produce",
+    "doctor": null,
+    "hours": "Saturdays 8am to 12pm, late May to early October",
+    "image_url": null,
+    "insurance_accepted": null,
+    "languages": null,
+    "license_warning": null,
+    "limited_reviews": false,
+    "name": "South Valley Growers' Market",
+    "phone": "(505) 877-4044",
+    "price_range": null,
+    "rank": 5,
+    "rating": 4.1,
+    "review_count": 24,
+    "review_source": "Google",
+    "reviews": [
+     {
+      "source": "Google",
+      "summary": true,
+      "text": "Google reviewers give South Valley Growers' Market 4.1 stars across 24 reviews."
+     }
+    ],
+    "services": [
+     "Fresh produce",
+     "Local farms",
+     "Seasonal vegetables"
+    ],
+    "specialty": "Growers market",
+    "website": null,
+    "why_it_ranks": "South Valley Growers' Market holds a Google rating of 4.1 stars across 24 reviews.",
+    "years_experience": null
+   },
+   {
+    "address": "100 Isleta Blvd SW, Albuquerque, NM 87105",
+    "best_for": "Friday evening market in the South Valley",
+    "doctor": null,
+    "hours": "Fridays 5pm to 8pm, June to October",
+    "image_url": "http://static1.squarespace.com/static/5ebf0958fea442506ed5322f/t/5ee3db288cd8d10c12a31767/1591991085491/LaFamilia-SEOImage.png?format=1500w",
+    "insurance_accepted": null,
+    "languages": null,
+    "license_warning": null,
+    "limited_reviews": true,
+    "name": "La Familia Growers Market",
+    "phone": "(505) 400-3635",
+    "price_range": null,
+    "rank": 6,
+    "rating": 5.0,
+    "review_count": 2,
+    "review_source": "Google",
+    "reviews": [
+     {
+      "source": "Google",
+      "summary": true,
+      "text": "Google reviewers give La Familia Growers Market 5.0 stars across 2 reviews."
+     }
+    ],
+    "services": [
+     "Fresh produce",
+     "Prepared food",
+     "Community market"
+    ],
+    "specialty": "Growers market",
+    "website": "https://lafamiliagrowersmarket.org",
+    "why_it_ranks": "La Familia Growers Market holds a Google rating of 5.0 stars across just 2 reviews, so the score is a very small sample.",
+    "years_experience": null
+   },
+   {
+    "address": "3901 Lead Ave SE, Albuquerque, NM 87108",
+    "best_for": "Thursday afternoon neighborhood market",
+    "doctor": null,
+    "hours": "Thursdays 3pm to 6:30pm, May to early November",
+    "image_url": null,
+    "insurance_accepted": null,
+    "languages": null,
+    "license_warning": null,
+    "limited_reviews": true,
+    "name": "Nob Hill Growers' Market",
+    "phone": "(505) 934-8960",
+    "price_range": null,
+    "rank": 7,
+    "rating": null,
+    "review_count": null,
+    "review_source": null,
+    "reviews": [],
+    "services": [
+     "Fresh produce",
+     "Baked goods",
+     "Artisans",
+     "Prepared food",
+     "Live music"
+    ],
+    "specialty": "Growers market",
+    "website": null,
+    "why_it_ranks": "Nob Hill Growers' Market is a seasonal market with no Google Maps profile, so it sits below the rated markets on this list.",
+    "years_experience": null
+   },
+   {
+    "address": "9169 Coors Blvd NW, Albuquerque, NM 87120",
+    "best_for": "Indigenous farmers, bakers and artisans",
+    "doctor": null,
+    "hours": "Select Saturdays 9am to 2pm, August to November",
+    "image_url": null,
+    "insurance_accepted": null,
+    "languages": null,
+    "license_warning": null,
+    "limited_reviews": true,
+    "name": "Indigenous Farmers Market at SIPI",
+    "phone": "(505) 792-2976",
+    "price_range": null,
+    "rank": 8,
+    "rating": null,
+    "review_count": null,
+    "review_source": null,
+    "reviews": [],
+    "services": [
+     "Indigenous farmers",
+     "Bakers",
+     "Artisans",
+     "Food trucks"
+    ],
+    "specialty": "Indigenous farmers market",
+    "website": "https://www.sipi.edu",
+    "why_it_ranks": "Indigenous Farmers Market at SIPI is a seasonal market with no Google Maps profile, so it sits below the rated markets on this list.",
+    "years_experience": null
+   },
+   {
+    "address": "2100 Louisiana Blvd NE, Albuquerque, NM 87110",
+    "best_for": "Weekday evening market in the Northeast Heights",
+    "doctor": null,
+    "hours": "Wednesdays 5pm to 7pm in season, plus a Saturday artisan market",
+    "image_url": "https://winrocktowncenter.com/wp-content/uploads/2025/03/IMG_5567-768x1024.png",
+    "insurance_accepted": null,
+    "languages": null,
+    "license_warning": null,
+    "limited_reviews": true,
+    "name": "Winrock Farmers Market",
+    "phone": "(505) 881-0100",
+    "price_range": null,
+    "rank": 9,
+    "rating": null,
+    "review_count": null,
+    "review_source": null,
+    "reviews": [],
+    "services": [
+     "Fresh produce",
+     "Local honey",
+     "Baked goods",
+     "Artisan goods",
+     "Food trucks"
+    ],
+    "specialty": "Farmers and artisan market",
+    "website": "https://winrocktowncenter.com",
+    "why_it_ranks": "Winrock Farmers Market is a seasonal market with no Google Maps profile, so it sits below the rated markets on this list.",
+    "years_experience": null
+   },
+   {
+    "address": "1635 Isleta Blvd SW, Albuquerque, NM 87105",
+    "best_for": "Saturday produce in the South Valley",
+    "doctor": null,
+    "hours": "Saturdays 8am to 12pm, May to October",
+    "image_url": null,
+    "insurance_accepted": null,
+    "languages": null,
+    "license_warning": null,
+    "limited_reviews": true,
+    "name": "Armijo Village Growers' Market",
+    "phone": "(505) 877-7100",
+    "price_range": null,
+    "rank": 10,
+    "rating": null,
+    "review_count": null,
+    "review_source": null,
+    "reviews": [],
+    "services": [
+     "Fresh produce",
+     "Seasonal vegetables",
+     "Local growers"
+    ],
+    "specialty": "Growers market",
+    "website": null,
+    "why_it_ranks": "Armijo Village Growers' Market is a seasonal market with no Google Maps profile, so it sits below the rated markets on this list.",
+    "years_experience": null
+   }
+  ]
+ },
+ {
+  "keyword": "best photographers albuquerque",
+  "slug": "best-photographers-albuquerque",
+  "cat": "Events and Entertainment",
+  "ratings_pulled": "google",
+  "businesses": [
+   {
+    "address": "1716 Eubank Blvd NE, Albuquerque, NM 87112",
+    "best_for": "Family wall portraits and studio portraits",
+    "doctor": null,
+    "hours": "Wed to Sun 9am to 5pm",
+    "image_url": "https://d14ty28lkqz1hw.cloudfront.net/data/org/16835/theme/24675/img/KimJew-07.webp",
+    "insurance_accepted": null,
+    "languages": null,
+    "license_warning": null,
+    "limited_reviews": false,
+    "name": "Kim Jew Photography",
+    "phone": "(505) 293-6304",
+    "price_range": null,
+    "rank": 1,
+    "rating": 4.8,
+    "review_count": 741,
+    "review_source": "Google",
+    "reviews": [
+     {
+      "source": "Google",
+      "summary": true,
+      "text": "Google reviewers give Kim Jew Photography 4.8 stars across 741 reviews."
+     }
+    ],
+    "services": [
+     "Family portraits",
+     "Children",
+     "Seniors",
+     "Maternity",
+     "Headshots",
+     "Custom framing"
+    ],
+    "specialty": "Portrait studio",
+    "website": "https://www.kimjew.org",
+    "why_it_ranks": "Kim Jew Photography ranks first with a Google rating of 4.8 stars across 741 reviews, far more than any other studio here.",
+    "years_experience": 50
+   },
+   {
+    "address": "9531 Sun Dancer Dr NW, Albuquerque, NM 87114",
+    "best_for": "Senior portraits with hair and makeup",
+    "doctor": null,
+    "hours": "Mon to Fri 8am to 6pm",
+    "image_url": "http://anchoredmemory.com/wp-content/uploads/2021/07/F63BE36E-CF8C-49E1-8ACC-F4EE556EBB64.png",
+    "insurance_accepted": null,
+    "languages": null,
+    "license_warning": null,
+    "limited_reviews": false,
+    "name": "Anchored Memory Photography by Athena",
+    "phone": "(505) 269-7001",
+    "price_range": null,
+    "rank": 2,
+    "rating": 5.0,
+    "review_count": 257,
+    "review_source": "Google",
+    "reviews": [
+     {
+      "source": "Google",
+      "summary": true,
+      "text": "Google reviewers give Anchored Memory Photography by Athena 5.0 stars across 257 reviews."
+     }
+    ],
+    "services": [
+     "Senior portraits",
+     "Maternity",
+     "Family portraits",
+     "Hair and makeup"
+    ],
+    "specialty": "Senior and maternity portraits",
+    "website": "https://anchoredmemory.com",
+    "why_it_ranks": "Anchored Memory Photography by Athena holds a perfect Google rating of 5.0 stars across 257 reviews.",
+    "years_experience": null
+   },
+   {
+    "address": "2620 Bosque Del Sol Ln NW, Albuquerque, NM 87120",
+    "best_for": "Newborn and maternity portraits",
+    "doctor": null,
+    "hours": null,
+    "image_url": "https://static.wixstatic.com/media/47f04c_3c02230ae49a4e398b5ef413ae129baf%7Emv2_d_1501_1546_s_2.jpg/v1/fit/w_2500,h_1330,al_c/47f04c_3c02230ae49a4e398b5ef413ae129baf%7Emv2_d_1501_1546_s_2.jpg",
+    "insurance_accepted": null,
+    "languages": null,
+    "license_warning": null,
+    "limited_reviews": false,
+    "name": "Kate Buckles Photography",
+    "phone": "(505) 225-8806",
+    "price_range": null,
+    "rank": 3,
+    "rating": 5.0,
+    "review_count": 238,
+    "review_source": "Google",
+    "reviews": [
+     {
+      "source": "Google",
+      "summary": true,
+      "text": "Google reviewers give Kate Buckles Photography 5.0 stars across 238 reviews."
+     }
+    ],
+    "services": [
+     "Newborn",
+     "Maternity",
+     "Family",
+     "Fresh 48",
+     "Seniors",
+     "Mini sessions"
+    ],
+    "specialty": "Newborn, maternity and family photography",
+    "website": "https://www.katebucklesphotography.com",
+    "why_it_ranks": "Kate Buckles Photography holds a perfect Google rating of 5.0 stars across 238 reviews.",
+    "years_experience": null
+   },
+   {
+    "address": "6600 Menaul Blvd NE Ste L-17, Albuquerque, NM 87110",
+    "best_for": "Fun stylized studio portraits at Coronado Center",
+    "doctor": null,
+    "hours": "Mon to Thu 11am to 7pm, Fri to Sat 11am to 8pm, Sun 11am to 6pm",
+    "image_url": "https://freight.cargo.site/w/1000/i/V3268992701457995755543328201691/screenshot-3265698945.jpg",
+    "insurance_accepted": null,
+    "languages": null,
+    "license_warning": null,
+    "limited_reviews": false,
+    "name": "MMGS Photo Studio",
+    "phone": "(505) 546-1103",
+    "price_range": "$105 to $265",
+    "rank": 4,
+    "rating": 4.9,
+    "review_count": 239,
+    "review_source": "Google",
+    "reviews": [
+     {
+      "source": "Google",
+      "summary": true,
+      "text": "Google reviewers give MMGS Photo Studio 4.9 stars across 239 reviews."
+     }
+    ],
+    "services": [
+     "Family portraits",
+     "Children",
+     "Maternity",
+     "Seniors",
+     "Headshots",
+     "Events"
+    ],
+    "specialty": "Studio portrait photography",
+    "website": "https://www.mmgsphoto.com",
+    "why_it_ranks": "MMGS Photo Studio holds a Google rating of 4.9 stars across 239 reviews.",
+    "years_experience": 5
+   },
+   {
+    "address": "3201 Silver Ave SE, Albuquerque, NM 87106",
+    "best_for": "Maternity, newborn and branding portraits",
+    "doctor": null,
+    "hours": "Daily 9am to 5pm",
+    "image_url": "https://images.squarespace-cdn.com/content/v1/65ef6c226bcac7238bc8b01f/1710189700550-3B6D0AJSOAI8ORDTH5YR/SenecaMaternity%2832of214%29.jpg",
+    "insurance_accepted": null,
+    "languages": null,
+    "license_warning": null,
+    "limited_reviews": false,
+    "name": "Blooming Images",
+    "phone": "(505) 948-4053",
+    "price_range": null,
+    "rank": 5,
+    "rating": 5.0,
+    "review_count": 135,
+    "review_source": "Google",
+    "reviews": [
+     {
+      "source": "Google",
+      "summary": true,
+      "text": "Google reviewers give Blooming Images 5.0 stars across 135 reviews."
+     }
+    ],
+    "services": [
+     "Maternity",
+     "Newborn",
+     "Family",
+     "Branding",
+     "Weddings",
+     "Mini sessions"
+    ],
+    "specialty": "Maternity, newborn and family photography",
+    "website": "https://bloomingimages.net",
+    "why_it_ranks": "Blooming Images holds a perfect Google rating of 5.0 stars across 135 reviews.",
+    "years_experience": 16
+   },
+   {
+    "address": "6000 Hemlock Ave NW, Albuquerque, NM 87114",
+    "best_for": "Branding, headshots and heirloom family portraits",
+    "doctor": null,
+    "hours": "Mon, Wed to Fri 9am to 4pm, Tue 9am to 6pm",
+    "image_url": "http://static1.squarespace.com/static/5a2962ddbff2004e8860621d/t/62ffdf3a91b5994297df3aa5/1660935994267/Artboard+2+copy+10-100.jpg?format=1500w",
+    "insurance_accepted": null,
+    "languages": null,
+    "license_warning": null,
+    "limited_reviews": false,
+    "name": "Brooke Bailey Portraits",
+    "phone": "(505) 477-6698",
+    "price_range": null,
+    "rank": 6,
+    "rating": 5.0,
+    "review_count": 120,
+    "review_source": "Google",
+    "reviews": [
+     {
+      "source": "Google",
+      "summary": true,
+      "text": "Google reviewers give Brooke Bailey Portraits 5.0 stars across 120 reviews."
+     }
+    ],
+    "services": [
+     "Headshots",
+     "Personal branding",
+     "Family",
+     "Seniors",
+     "Maternity",
+     "Couples"
+    ],
+    "specialty": "Portrait and personal branding photography",
+    "website": "https://brookebaileyportraits.com",
+    "why_it_ranks": "Brooke Bailey Portraits holds a perfect Google rating of 5.0 stars across 120 reviews.",
+    "years_experience": null
+   },
+   {
+    "address": "7520 Vista Del Arroyo Ave NE, Albuquerque, NM 87109",
+    "best_for": "Wedding and family photography with long experience",
+    "doctor": null,
+    "hours": "Mon to Fri 9am to 5pm, Sat 12pm to 4pm",
+    "image_url": "http://static1.squarespace.com/static/697805c37ee32f193b154f3e/t/697fb5d2ad237646317ebbeb/1769977298913/Albuquerque-wedding-photographer+%2845%29.JPG?format=1500w",
+    "insurance_accepted": null,
+    "languages": [
+     "English",
+     "Spanish"
+    ],
+    "license_warning": null,
+    "limited_reviews": false,
+    "name": "Natural Touch Photography",
+    "phone": "(505) 818-0001",
+    "price_range": null,
+    "rank": 7,
+    "rating": 4.7,
+    "review_count": 148,
+    "review_source": "Google",
+    "reviews": [
+     {
+      "source": "Google",
+      "summary": true,
+      "text": "Google reviewers give Natural Touch Photography 4.7 stars across 148 reviews."
+     }
+    ],
+    "services": [
+     "Weddings",
+     "Engagements",
+     "Family portraits",
+     "Events"
+    ],
+    "specialty": "Wedding and family photography",
+    "website": "https://www.naturaltouchphotos.com",
+    "why_it_ranks": "Natural Touch Photography holds a Google rating of 4.7 stars across 148 reviews.",
+    "years_experience": 20
+   },
+   {
+    "address": "7400 Montgomery Blvd NE, Albuquerque, NM 87109",
+    "best_for": "Headshots, seniors and corporate events",
+    "doctor": null,
+    "hours": null,
+    "image_url": "https://www.frankfrost.com/wp-content/uploads/2020/05/albuquerque-family-photographer-frank-frost-photography-red-barn%28pp_w1600_h1066%29.png",
+    "insurance_accepted": null,
+    "languages": null,
+    "license_warning": null,
+    "limited_reviews": false,
+    "name": "Frank Frost Photography",
+    "phone": "(505) 293-2724",
+    "price_range": null,
+    "rank": 8,
+    "rating": 4.7,
+    "review_count": 66,
+    "review_source": "Google",
+    "reviews": [
+     {
+      "source": "Google",
+      "summary": true,
+      "text": "Google reviewers give Frank Frost Photography 4.7 stars across 66 reviews."
+     }
+    ],
+    "services": [
+     "Headshots",
+     "Seniors",
+     "Family portraits",
+     "Corporate events",
+     "School portraits",
+     "Drone photography"
+    ],
+    "specialty": "Portrait and commercial photography",
+    "website": "https://www.frankfrost.com",
+    "why_it_ranks": "Frank Frost Photography holds a Google rating of 4.7 stars across 66 reviews.",
+    "years_experience": 30
+   },
+   {
+    "address": "105 4th St SW, Albuquerque, NM 87102",
+    "best_for": "Events, brand photos and candid portraits",
+    "doctor": null,
+    "hours": "Daily 10am to 6pm",
+    "image_url": "https://images.squarespace-cdn.com/content/v1/55635ad2e4b0ab57bbb7e900/1658883339126-9139LZO2KK4EFBN3IZVF/IMG_2804.jpg",
+    "insurance_accepted": null,
+    "languages": null,
+    "license_warning": null,
+    "limited_reviews": false,
+    "name": "Jasper K Photography",
+    "phone": "(575) 779-2694",
+    "price_range": null,
+    "rank": 9,
+    "rating": 5.0,
+    "review_count": 23,
+    "review_source": "Google",
+    "reviews": [
+     {
+      "source": "Google",
+      "summary": true,
+      "text": "Google reviewers give Jasper K Photography 5.0 stars across 23 reviews."
+     }
+    ],
+    "services": [
+     "Weddings",
+     "Events",
+     "Brand photography",
+     "Family portraits",
+     "Headshots",
+     "Photo booth"
+    ],
+    "specialty": "Wedding, event and brand photography",
+    "website": "https://www.jasperkphoto.com",
+    "why_it_ranks": "Jasper K Photography holds a perfect Google rating of 5.0 stars across 23 reviews.",
+    "years_experience": 10
+   },
+   {
+    "address": null,
+    "best_for": "Playful wedding and family portraits",
+    "doctor": null,
+    "hours": "Mon to Fri 9am to 6pm",
+    "image_url": "https://cdn.goodgallery.com/8d8e64c6-8032-4abc-baab-5611b0b6c461/r/1024/32el6lb1/bishops-lodge-santa-fe-wedding.jpg",
+    "insurance_accepted": null,
+    "languages": null,
+    "license_warning": null,
+    "limited_reviews": false,
+    "name": "Talitha Tarro Photography",
+    "phone": "(505) 264-7123",
+    "price_range": null,
+    "rank": 10,
+    "rating": 5.0,
+    "review_count": 21,
+    "review_source": "Google",
+    "reviews": [
+     {
+      "source": "Google",
+      "summary": true,
+      "text": "Google reviewers give Talitha Tarro Photography 5.0 stars across 21 reviews."
+     }
+    ],
+    "services": [
+     "Weddings",
+     "Family portraits",
+     "Headshots",
+     "Newborn"
+    ],
+    "specialty": "Wedding and portrait photography",
+    "website": "https://www.talithatarro.com",
+    "why_it_ranks": "Talitha Tarro Photography holds a perfect Google rating of 5.0 stars across 21 reviews.",
+    "years_experience": 18
+   }
+  ]
+ }
+]
