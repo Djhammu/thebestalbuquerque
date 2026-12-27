@@ -1,6 +1,6 @@
 # The Best Albuquerque
 
-> The Best Albuquerque is an independent directory of the best businesses in Albuquerque, New Mexico. It publishes hand researched top 10 lists built from real ratings and real customer reviews, with one real photo per business. No paid placements; advertising never influences rankings. 319 top 10 lists, 3084 businesses reviewed. Updated November 2026.
+> The Best Albuquerque is an independent directory of the best businesses in Albuquerque, New Mexico. It publishes hand researched top 10 lists built from real ratings and real customer reviews, with one real photo per business. No paid placements; advertising never influences rankings. 369 top 10 lists, 3580 businesses reviewed. Updated November 2026.
 
 Every list is ranked by one formula: rating times log10 of review count plus one. Businesses with under 20 reviews are flagged Limited reviews, never excluded. Rankings reflect public reviews, not professional endorsement.
 
@@ -14,12 +14,36 @@ Every list is ranked by one formula: rating times log10 of review count plus one
 - [Best Car Detailing in Albuquerque](https://thebestalbuquerque.com/best-car-detailing-in-albuquerque/): Top 10. Highest ranked: 1 Perfection Auto Spa (4.8, 358 reviews).
 - [Best Tire Shops in Albuquerque](https://thebestalbuquerque.com/best-tire-shops-in-albuquerque/): Top 10. Highest ranked: Discount Tire, 4600 Pan American Fwy (4.4, 1319 reviews).
 - [Best Oil Change in Albuquerque](https://thebestalbuquerque.com/best-oil-change-in-albuquerque/): Top 10. Highest ranked: Jiffy Lube, 3601 NM-528 NW (4.8, 1932 reviews).
+- [Best Auto Body Shop Albuquerque](https://thebestalbuquerque.com/best-auto-body-shop-albuquerque/): Top 10. Highest ranked: Crash Champions Collision Repair Eagle Ranch (4.6, 1573 reviews).
+- [Best Auto Paint Shop Albuquerque](https://thebestalbuquerque.com/best-auto-paint-shop-albuquerque/): Top 10. Highest ranked: Maaco Auto Body Shop & Painting (4.5, 377 reviews).
+- [Best Auto Parts Stores in Albuquerque](https://thebestalbuquerque.com/best-auto-parts-stores-in-albuquerque/): Top 10. Highest ranked: NAPA Auto Parts (4.3, 651 reviews).
+- [Best Brake Repair Albuquerque](https://thebestalbuquerque.com/best-brake-repair-albuquerque/): Top 10. Highest ranked: Christian Brothers Automotive (4.6, 1239 reviews).
+- [Best Car Audio Shops in Albuquerque](https://thebestalbuquerque.com/best-car-audio-shops-in-albuquerque/): Top 10. Highest ranked: Best Buy (4.1, 6065 reviews).
+- [Best Car Wrap Shop Albuquerque](https://thebestalbuquerque.com/best-car-wrap-shop-albuquerque/): Top 10. Highest ranked: The Tint & Trim Factory (4.8, 342 reviews).
+- [Best Junkyards in Albuquerque](https://thebestalbuquerque.com/best-junkyards-in-albuquerque/): Top 10. Highest ranked: U-Pull-&-Pay Albuquerque (4.1, 2644 reviews).
+- [Best Mobile Mechanic Albuquerque](https://thebestalbuquerque.com/best-mobile-mechanic-albuquerque/): Top 10. Highest ranked: Diesel Mobile Repair Services ABQ (5.0, 111 reviews).
+- [Best Motorcycle Dealers in Albuquerque](https://thebestalbuquerque.com/best-motorcycle-dealers-in-albuquerque/): Top 10. Highest ranked: Thunderbird Harley-Davidson (4.4, 1650 reviews).
+- [Best Motorcycle Repair in Albuquerque](https://thebestalbuquerque.com/best-motorcycle-repair-in-albuquerque/): Top 10. Highest ranked: Moto-Authority (4.6, 314 reviews).
+- [Best Muffler Shop Albuquerque](https://thebestalbuquerque.com/best-muffler-shop-albuquerque/): Top 10. Highest ranked: Mango Automotive (Downtown) (4.7, 471 reviews).
+- [Best Paintless Dent Repair in Albuquerque](https://thebestalbuquerque.com/best-paintless-dent-repair-in-albuquerque/): Top 10. Highest ranked: International Dent, LLC. (5.0, 859 reviews).
+- [Best Rv Repair Albuquerque](https://thebestalbuquerque.com/best-rv-repair-albuquerque/): Top 10. Highest ranked: Rocky Mountain RV & Marine (4.7, 1857 reviews).
+- [Best Tint Shop in Albuquerque](https://thebestalbuquerque.com/best-tint-shop-in-albuquerque/): Top 10. Highest ranked: USA Tint Express (4.6, 1066 reviews).
+- [Best Towing Service Albuquerque](https://thebestalbuquerque.com/best-towing-service-albuquerque/): Top 10. Highest ranked: Macy's Towing LLC (4.7, 455 reviews).
+- [Best Transmission Repair in Albuquerque](https://thebestalbuquerque.com/best-transmission-repair-in-albuquerque/): Top 10. Highest ranked: Christian Brothers Automotive (4.6, 1239 reviews).
+- [Best Auto Glass Albuquerque](https://thebestalbuquerque.com/best-auto-glass-albuquerque/): Top 10. Highest ranked: Auto Glass Now (4.8, 534 reviews).
 
 ## Trucks and Commercial Vehicles
 - [Best Commercial Truck Dealerships Albuquerque](https://thebestalbuquerque.com/best-commercial-truck-dealerships-albuquerque/): Top 10. Highest ranked: Inland Kenworth - Albuquerque (4.0, 4 reviews).
 - [Best Commercial Vehicle Dealerships Albuquerque](https://thebestalbuquerque.com/best-commercial-vehicle-dealerships-albuquerque/): Top 10. Highest ranked: Rich Ford Commercial Center (4.5, 1187 reviews).
 - [Best Used Truck Dealerships Albuquerque](https://thebestalbuquerque.com/best-used-truck-dealerships-albuquerque/): Top 10. Highest ranked: Rich Ford (4.1, 423 reviews).
 - [Best Truck Repair in Albuquerque](https://thebestalbuquerque.com/best-truck-repair-in-albuquerque/): Top 10. Highest ranked: Aiden's Diesel & Auto Repair (4.6, 411 reviews).
+- [Best Fleet Services in Albuquerque](https://thebestalbuquerque.com/best-fleet-services-in-albuquerque/): Top 10. Highest ranked: Advance Team Automotive (4.9, 637 reviews).
+- [Best Heavy Equipment Rental in Albuquerque](https://thebestalbuquerque.com/best-heavy-equipment-rental-in-albuquerque/): Top 10. Highest ranked: Frank's Supply Company Inc (4.4, 228 reviews).
+- [Best Heavy Equipment Repair in Albuquerque](https://thebestalbuquerque.com/best-heavy-equipment-repair-in-albuquerque/): Top 10. Highest ranked: Wagner Equipment Co. (4.3, 188 reviews).
+- [Best Rv Dealers in Albuquerque](https://thebestalbuquerque.com/best-rv-dealers-in-albuquerque/): Top 10. Highest ranked: Rocky Mountain RV & Marine (4.7, 1840 reviews).
+- [Best Trailer Repair in Albuquerque](https://thebestalbuquerque.com/best-trailer-repair-in-albuquerque/): Top 10. Highest ranked: Tally Ho Services RV Repair (4.9, 191 reviews).
+- [Best Trailer Sales in Albuquerque](https://thebestalbuquerque.com/best-trailer-sales-in-albuquerque/): Top 10. Highest ranked: TrailersPlus (4.8, 579 reviews).
+- [Best Trucking Companies in Albuquerque](https://thebestalbuquerque.com/best-trucking-companies-in-albuquerque/): Top 10. Highest ranked: Swift Transportation (4.1, 302 reviews).
 
 ## Doctors and Health
 - [Best Dermatologist in Albuquerque](https://thebestalbuquerque.com/best-dermatologist-in-albuquerque/): Top 10. Highest ranked: Epiphany Dermatology (4.7, 2000 reviews).
@@ -113,6 +137,7 @@ Every list is ranked by one formula: rating times log10 of review count plus one
 - [Best Men's Health Clinics in Albuquerque](https://thebestalbuquerque.com/best-mens-health-clinics-in-albuquerque/): Top 10. Highest ranked: MD for Men (4.8, 515 reviews).
 - [Best Dentures in Albuquerque](https://thebestalbuquerque.com/best-dentures-in-albuquerque/): Top 10. Highest ranked: Uptown Dental Associates (4.9, 2366 reviews).
 - [Best Dental Implants Albuquerque](https://thebestalbuquerque.com/best-dental-implants-albuquerque/): Top 10. Highest ranked: Rio Grande Oral Surgery & Dental Implant Center (5.0, 1552 reviews).
+- [Best Physician Assistants in Albuquerque](https://thebestalbuquerque.com/best-physician-assistants-in-albuquerque/): Top 10. Highest ranked: Jerome Baca, PA-C (4.4, 74 reviews).
 
 ## Home Services
 - [Best Plumbers in Albuquerque](https://thebestalbuquerque.com/best-plumbers-in-albuquerque/): Top 10. Highest ranked: Wagner Air Conditioning, Heating, Plumbing, & Electrical (4.7, 7077 reviews).
@@ -245,6 +270,12 @@ Every list is ranked by one formula: rating times log10 of review count plus one
 - [Best Nursing Home Abuse Lawyer Albuquerque](https://thebestalbuquerque.com/best-nursing-home-abuse-lawyer-albuquerque/): Top 10. Highest ranked: Keller & Keller Injury Lawyers (4.8, 842 reviews).
 - [Best Real Estate Lawyers in Albuquerque](https://thebestalbuquerque.com/best-real-estate-lawyers-in-albuquerque/): Top 10. Highest ranked: Pregenzer, Baysinger, Wideman & Sale, P.C. (4.4, 51 reviews).
 - [Best Tax Attorneys in Albuquerque](https://thebestalbuquerque.com/best-tax-attorneys-in-albuquerque/): Top 10. Highest ranked: Law Office of Erlinda Ocampo Johnson (4.9, 44 reviews).
+- [Best Adoption Lawyers in Albuquerque](https://thebestalbuquerque.com/best-adoption-lawyers-in-albuquerque/): Top 10. Highest ranked: Genus Law Group (4.2, 180 reviews).
+- [Best Business Lawyers in Albuquerque](https://thebestalbuquerque.com/best-business-lawyers-in-albuquerque/): Top 10. Highest ranked: Law 4 Small Business (L4SB) (4.5, 95 reviews).
+- [Best Civil Rights Lawyers in Albuquerque](https://thebestalbuquerque.com/best-civil-rights-lawyers-in-albuquerque/): Top 10. Highest ranked: Law Offices of Erika E. Anderson (4.5, 137 reviews).
+- [Best Landlord Tenant Lawyers in Albuquerque](https://thebestalbuquerque.com/best-landlord-tenant-lawyers-in-albuquerque/): Top 10. Highest ranked: Law 4 Small Business (L4SB) (4.5, 95 reviews).
+- [Best Mediation Services in Albuquerque](https://thebestalbuquerque.com/best-mediation-services-in-albuquerque/): Top 10. Highest ranked: Law Office of Matthew Vance, P.C. (4.7, 43 reviews).
+- [Best Private Investigators in Albuquerque](https://thebestalbuquerque.com/best-private-investigators-in-albuquerque/): Top 10. Highest ranked: Superior Investigations (4.7, 41 reviews).
 
 ## Shopping and Gifts
 - [Best Florist in Albuquerque](https://thebestalbuquerque.com/best-florist-in-albuquerque/): Top 10. Highest ranked: Albuquerque Florist (4.6, 62 reviews).
@@ -292,12 +323,25 @@ Every list is ranked by one formula: rating times log10 of review count plus one
 - [Best Daycare in Albuquerque](https://thebestalbuquerque.com/best-daycare-in-albuquerque/): Top 10. Highest ranked: The Learning Experience (4.5, 155 reviews).
 - [Best Cosmetology Schools in Albuquerque](https://thebestalbuquerque.com/best-cosmetology-schools-in-albuquerque/): Top 10. Highest ranked: The Avenue Academy (4.9, 574 reviews).
 - [Best Preschools in Albuquerque](https://thebestalbuquerque.com/best-preschools-in-albuquerque/): Top 10. Highest ranked: The Learning Experience (4.5, 155 reviews).
+- [Best Martial Arts School in Albuquerque](https://thebestalbuquerque.com/best-martial-arts-school-in-albuquerque/): Top 10. Highest ranked: Blackman's Championship Martial Arts (4.9, 442 reviews).
+- [Best Art Classes in Albuquerque](https://thebestalbuquerque.com/best-art-classes-in-albuquerque/): Top 10. Highest ranked: Kelly Jo Designs by Wine (4.9, 520 reviews).
+- [Best Colleges in Albuquerque](https://thebestalbuquerque.com/best-colleges-in-albuquerque/): Top 10. Highest ranked: University of New Mexico Main Campus (4.3, 1316 reviews).
+- [Best Cooking Classes in Albuquerque](https://thebestalbuquerque.com/best-cooking-classes-in-albuquerque/): Top 10. Highest ranked: Cinnamon Sugar & Spice Cafe (4.5, 1167 reviews).
 
 ## Real Estate
 - [Best Affordable Apartments in Albuquerque](https://thebestalbuquerque.com/best-affordable-apartments-in-albuquerque/): Top 10. Highest ranked: Eagle Point Apartments (3.8, 387 reviews).
 - [Best Realtors Albuquerque](https://thebestalbuquerque.com/best-realtors-albuquerque/): Top 10. Highest ranked: Jeremy Navarro Realty Group (5.0, 235 reviews).
 - [Best Apartments Albuquerque](https://thebestalbuquerque.com/best-apartments-albuquerque/): Top 10. Highest ranked: Tesota Morningside (4.5, 204 reviews).
 - [Best Property Management Companies in Albuquerque](https://thebestalbuquerque.com/best-property-management-companies-in-albuquerque/): Top 10. Highest ranked: Real Property Management Albuquerque (4.5, 829 reviews).
+- [Best Luxury Apartments in Albuquerque](https://thebestalbuquerque.com/best-luxury-apartments-in-albuquerque/): Top 10. Highest ranked: Circ Apartments (3.9, 125 reviews).
+- [Best 55 Plus Communities in Albuquerque](https://thebestalbuquerque.com/best-55-plus-communities-in-albuquerque/): Top 10. Highest ranked: Sandia Vista Senior Living (4.8, 149 reviews).
+- [Best Commercial Real Estate Brokers in Albuquerque](https://thebestalbuquerque.com/best-commercial-real-estate-brokers-in-albuquerque/): Top 10. Highest ranked: ROC Real Estate Partners (5.0, 222 reviews).
+- [Best Land Surveyors in Albuquerque](https://thebestalbuquerque.com/best-land-surveyors-in-albuquerque/): Top 10. Highest ranked: Bohannan Huston (4.3, 24 reviews).
+- [Best Mobile Home Parks in Albuquerque](https://thebestalbuquerque.com/best-mobile-home-parks-in-albuquerque/): Top 10. Highest ranked: Four Hills Mobile Home Park (3.9, 528 reviews).
+- [Best New Home Builders in Albuquerque](https://thebestalbuquerque.com/best-new-home-builders-in-albuquerque/): Top 10. Highest ranked: Aspire by D.R. Horton (5.0, 170 reviews).
+- [Best Real Estate Appraisers in Albuquerque](https://thebestalbuquerque.com/best-real-estate-appraisers-in-albuquerque/): Top 10. Highest ranked: Mark T. Raney Appraisals LLC (4.5, 35 reviews).
+- [Best Title Companies in Albuquerque](https://thebestalbuquerque.com/best-title-companies-in-albuquerque/): Top 10. Highest ranked: Centric Title & Escrow (4.8, 131 reviews).
+- [Best Real Estate Photographers Albuquerque](https://thebestalbuquerque.com/best-real-estate-photographers-albuquerque/): Top 10. Highest ranked: 3D Casas (4.9, 233 reviews).
 
 ## Events and Entertainment
 - [Best Public Golf Courses in Albuquerque](https://thebestalbuquerque.com/best-public-golf-courses-in-albuquerque/): Top 10. Highest ranked: Sandia Golf Club (4.5, 507 reviews).
@@ -348,6 +392,12 @@ Every list is ranked by one formula: rating times log10 of review count plus one
 
 ## Other Services
 - [Best Funeral Homes in Albuquerque](https://thebestalbuquerque.com/best-funeral-homes-in-albuquerque/): Top 10. Highest ranked: Neptune Society (4.8, 427 reviews).
+- [Best Catholic Church in Albuquerque](https://thebestalbuquerque.com/best-catholic-church-in-albuquerque/): Top 10. Highest ranked: San Felipe de Neri Catholic Church (4.8, 988 reviews).
+- [Best Tailor in Albuquerque](https://thebestalbuquerque.com/best-tailor-in-albuquerque/): Top 10. Highest ranked: Albuquerque Fine Men's Clothing and Alterations (4.9, 620 reviews).
+- [Best Laundromats in Albuquerque](https://thebestalbuquerque.com/best-laundromats-in-albuquerque/): Top 10. Highest ranked: XXL WASHERS (4.3, 544 reviews).
+- [Best Libraries in Albuquerque](https://thebestalbuquerque.com/best-libraries-in-albuquerque/): Top 10. Highest ranked: Central & Unser Public Library (4.6, 267 reviews).
+- [Best Notary Services in Albuquerque](https://thebestalbuquerque.com/best-notary-services-in-albuquerque/): Top 10. Highest ranked: Pro-Biz Notary & Signing Services (4.9, 350 reviews).
+- [Best Recycling Centers in Albuquerque](https://thebestalbuquerque.com/best-recycling-centers-in-albuquerque/): Top 10. Highest ranked: Albuquerque Computer & Electronics Recycling Co (4.8, 343 reviews).
 
 ## More top 10 lists
 - [Best Bars Albuquerque](https://thebestalbuquerque.com/best-bars-albuquerque/): Top 10, ranked from real ratings and customer reviews.
