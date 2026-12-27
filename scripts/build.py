@@ -25,7 +25,7 @@ BUILD_DATE_STR = _BUILD_TODAY.strftime("%B %d, %Y").replace(" 0", " ")
 ROOT = Path(__file__).resolve().parent.parent
 DATA_DIR = ROOT / "data"
 OUT = ROOT / "public"
-BATCHES = ["batch-%s" % c for c in "abcdefghijklmnopqrstuvwxyz"] + ["batch-aa", "batch-ab", "batch-ac", "batch-ad", "batch-ae", "batch-af", "batch-ag", "batch-ah", "batch-ai", "batch-aj", "batch-ak", "batch-al", "batch-am", "batch-an", "batch-ao", "batch-ap", "batch-aq", "batch-ar", "batch-as", "batch-at", "batch-au", "batch-av", "batch-aw", "batch-ax", "batch-ay", "batch-az", "batch-ba", "batch-bb", "batch-bc", "batch-bd", "batch-be", "batch-bf", "batch-bg", "batch-bh", "batch-bi", "batch-bj", "batch-bk", "batch-bl", "batch-bm", "batch-bn", "batch-bo", "batch-bp", "batch-bq", "batch-br", "batch-bs", "batch-bt", "batch-bu", "batch-bv", "batch-bw", "batch-bx", "batch-by", "batch-bz", "batch-ca", "batch-cb", "batch-cc", "batch-cd", "batch-ce", "batch-cf", "batch-cg", "batch-ch", "batch-ci", "batch-cj", "batch-ck", "batch-cl", "batch-cm", "batch-cn", "batch-co", "batch-cp", "batch-cq", "batch-cr", "batch-cs", "batch-ct", "batch-cu", "batch-cv", "batch-cw", "batch-cx", "batch-cy", "batch-cz", "batch-da", "batch-db", "batch-dc", "batch-dd", "batch-de", "batch-df", "batch-dg", "batch-dh", "batch-di", "batch-dj", "batch-dk", "batch-dl", "batch-dn", "batch-do", "batch-dp", "batch-dq", "batch-dr", "batch-ds-a", "batch-ds-b", "batch-dt", "batch-du", "batch-dv-a"]
+BATCHES = ["batch-%s" % c for c in "abcdefghijklmnopqrstuvwxyz"] + ["batch-aa", "batch-ab", "batch-ac", "batch-ad", "batch-ae", "batch-af", "batch-ag", "batch-ah", "batch-ai", "batch-aj", "batch-ak", "batch-al", "batch-am", "batch-an", "batch-ao", "batch-ap", "batch-aq", "batch-ar", "batch-as", "batch-at", "batch-au", "batch-av", "batch-aw", "batch-ax", "batch-ay", "batch-az", "batch-ba", "batch-bb", "batch-bc", "batch-bd", "batch-be", "batch-bf", "batch-bg", "batch-bh", "batch-bi", "batch-bj", "batch-bk", "batch-bl", "batch-bm", "batch-bn", "batch-bo", "batch-bp", "batch-bq", "batch-br", "batch-bs", "batch-bt", "batch-bu", "batch-bv", "batch-bw", "batch-bx", "batch-by", "batch-bz", "batch-ca", "batch-cb", "batch-cc", "batch-cd", "batch-ce", "batch-cf", "batch-cg", "batch-ch", "batch-ci", "batch-cj", "batch-ck", "batch-cl", "batch-cm", "batch-cn", "batch-co", "batch-cp", "batch-cq", "batch-cr", "batch-cs", "batch-ct", "batch-cu", "batch-cv", "batch-cw", "batch-cx", "batch-cy", "batch-cz", "batch-da", "batch-db", "batch-dc", "batch-dd", "batch-de", "batch-df", "batch-dg", "batch-dh", "batch-di", "batch-dj", "batch-dk", "batch-dl", "batch-dn", "batch-do", "batch-dp", "batch-dq", "batch-dr", "batch-ds-a", "batch-ds-b", "batch-dt", "batch-du", "batch-dv-a", "batch-dv-b", "batch-dw", "batch-dx-a"]
 SITE_NAME = "The Best Albuquerque"
 DOMAIN = "https://thebestalbuquerque.com"
 UPDATED = "November 2026"
@@ -433,6 +433,64 @@ _DAY2_WIRING = [
 for _kw, _hub in _DAY2_WIRING:
     next(c for c in CATEGORIES if c["slug"] == _hub)["keywords"].append(_kw)
 
+# Day 3 bank publish wiring (2026-12-28): DV-b7+DW24+DX first 19 = 50 pages.
+# batch-dx-b.json holds remaining 5 DX pages for Day 4; never wire batch-dx whole.
+# Slug typos fixed before wiring: physician assistants, best auto glass.
+_DAY3_WIRING = [
+    ('best adoption lawyers in albuquerque', 'legal-services'),
+    ('best business lawyers in albuquerque', 'legal-services'),
+    ('best civil rights lawyers in albuquerque', 'legal-services'),
+    ('best landlord tenant lawyers in albuquerque', 'legal-services'),
+    ('best mediation services in albuquerque', 'legal-services'),
+    ('best private investigators in albuquerque', 'legal-services'),
+    ('best physician assistants in albuquerque', 'doctors-and-health'),
+    ('best auto body shop albuquerque', 'cars-and-dealerships'),
+    ('best auto paint shop albuquerque', 'cars-and-dealerships'),
+    ('best auto parts stores in albuquerque', 'cars-and-dealerships'),
+    ('best brake repair albuquerque', 'cars-and-dealerships'),
+    ('best car audio shops in albuquerque', 'cars-and-dealerships'),
+    ('best car wrap shop albuquerque', 'cars-and-dealerships'),
+    ('best fleet services in albuquerque', 'trucks-and-commercial-vehicles'),
+    ('best heavy equipment rental in albuquerque', 'trucks-and-commercial-vehicles'),
+    ('best heavy equipment repair in albuquerque', 'trucks-and-commercial-vehicles'),
+    ('best junkyards in albuquerque', 'cars-and-dealerships'),
+    ('best mobile mechanic albuquerque', 'cars-and-dealerships'),
+    ('best motorcycle dealers in albuquerque', 'cars-and-dealerships'),
+    ('best motorcycle repair in albuquerque', 'cars-and-dealerships'),
+    ('best muffler shop albuquerque', 'cars-and-dealerships'),
+    ('best paintless dent repair in albuquerque', 'cars-and-dealerships'),
+    ('best rv dealers in albuquerque', 'trucks-and-commercial-vehicles'),
+    ('best rv repair albuquerque', 'cars-and-dealerships'),
+    ('best tint shop in albuquerque', 'cars-and-dealerships'),
+    ('best towing service albuquerque', 'cars-and-dealerships'),
+    ('best trailer repair in albuquerque', 'trucks-and-commercial-vehicles'),
+    ('best trailer sales in albuquerque', 'trucks-and-commercial-vehicles'),
+    ('best transmission repair in albuquerque', 'cars-and-dealerships'),
+    ('best trucking companies in albuquerque', 'trucks-and-commercial-vehicles'),
+    ('best auto glass albuquerque', 'cars-and-dealerships'),
+    ('best luxury apartments in albuquerque', 'real-estate'),
+    ('best 55 plus communities in albuquerque', 'real-estate'),
+    ('best commercial real estate brokers in albuquerque', 'real-estate'),
+    ('best land surveyors in albuquerque', 'real-estate'),
+    ('best mobile home parks in albuquerque', 'real-estate'),
+    ('best new home builders in albuquerque', 'real-estate'),
+    ('best real estate appraisers in albuquerque', 'real-estate'),
+    ('best title companies in albuquerque', 'real-estate'),
+    ('best real estate photographers albuquerque', 'real-estate'),
+    ('best catholic church in albuquerque', 'other-services'),
+    ('best tailor in albuquerque', 'other-services'),
+    ('best laundromats in albuquerque', 'other-services'),
+    ('best libraries in albuquerque', 'other-services'),
+    ('best notary services in albuquerque', 'other-services'),
+    ('best recycling centers in albuquerque', 'other-services'),
+    ('best martial arts school in albuquerque', 'education'),
+    ('best art classes in albuquerque', 'education'),
+    ('best colleges in albuquerque', 'education'),
+    ('best cooking classes in albuquerque', 'education'),
+]
+for _kw, _hub in _DAY3_WIRING:
+    next(c for c in CATEGORIES if c["slug"] == _hub)["keywords"].append(_kw)
+
 FEATURED_KEYWORDS = ["best restaurants in albuquerque",
                      "best dentist albuquerque",
                      "best hotels in albuquerque",
@@ -720,7 +778,57 @@ LATEST_KEYWORDS = ["best commercial truck dealerships albuquerque",
                    'best workers compensation lawyer albuquerque',
                    'best nursing home abuse lawyer albuquerque',
                    'best real estate lawyers in albuquerque',
-                   'best tax attorneys in albuquerque']
+                   'best tax attorneys in albuquerque',
+                   'best adoption lawyers in albuquerque',
+                   'best business lawyers in albuquerque',
+                   'best civil rights lawyers in albuquerque',
+                   'best landlord tenant lawyers in albuquerque',
+                   'best mediation services in albuquerque',
+                   'best private investigators in albuquerque',
+                   'best physician assistants in albuquerque',
+                   'best auto body shop albuquerque',
+                   'best auto paint shop albuquerque',
+                   'best auto parts stores in albuquerque',
+                   'best brake repair albuquerque',
+                   'best car audio shops in albuquerque',
+                   'best car wrap shop albuquerque',
+                   'best fleet services in albuquerque',
+                   'best heavy equipment rental in albuquerque',
+                   'best heavy equipment repair in albuquerque',
+                   'best junkyards in albuquerque',
+                   'best mobile mechanic albuquerque',
+                   'best motorcycle dealers in albuquerque',
+                   'best motorcycle repair in albuquerque',
+                   'best muffler shop albuquerque',
+                   'best paintless dent repair in albuquerque',
+                   'best rv dealers in albuquerque',
+                   'best rv repair albuquerque',
+                   'best tint shop in albuquerque',
+                   'best towing service albuquerque',
+                   'best trailer repair in albuquerque',
+                   'best trailer sales in albuquerque',
+                   'best transmission repair in albuquerque',
+                   'best trucking companies in albuquerque',
+                   'best auto glass albuquerque',
+                   'best luxury apartments in albuquerque',
+                   'best 55 plus communities in albuquerque',
+                   'best commercial real estate brokers in albuquerque',
+                   'best land surveyors in albuquerque',
+                   'best mobile home parks in albuquerque',
+                   'best new home builders in albuquerque',
+                   'best real estate appraisers in albuquerque',
+                   'best title companies in albuquerque',
+                   'best real estate photographers albuquerque',
+                   'best catholic church in albuquerque',
+                   'best tailor in albuquerque',
+                   'best laundromats in albuquerque',
+                   'best libraries in albuquerque',
+                   'best notary services in albuquerque',
+                   'best recycling centers in albuquerque',
+                   'best martial arts school in albuquerque',
+                   'best art classes in albuquerque',
+                   'best colleges in albuquerque',
+                   'best cooking classes in albuquerque']
 
 # ---------------------------------------------------------------- helpers
 def slugify(keyword: str) -> str:
